@@ -1,1 +1,22 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gIjA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+aZmuaKpV8yMDI2LTEyLTA3Lm1kIgpzID0gaW8ub3BlbihwLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKCmFuY2hvciA9ICItICoq5Zu95pmf56eR5oqA5YWJ5LyP5Li76KaB5a2Q5YWs5Y+45bCa5pyq5aSN5LqnIgppID0gcy5maW5kKGFuY2hvcikKYXNzZXJ0IGkgPiAwCgppdGVtID0gKAogICAgIi0gKioqU1TkuJznj6DluILlgLzov57nu60xNeS4quS6pOaYk+aXpeS9juS6jjXkur/lhYPjgIHogqHku7fot4znoLQx5YWD77yM5Y+M6YeN6YCA5biC6aOO6Zmp5Y6L6aG2KirvvJoiCiAgICAi5YWs5Y+4MTLmnIg35pel55uY5ZCO5oqr6Zyy5byC5Yqo5pqo6aOO6Zmp5o+Q56S65YWs5ZGK77yMMTLmnIgz5pel44CBNOaXpeOAgTfml6XkuInml6XmlLbnm5jot4zluYXlgY/nprvlgLzntK/orqHotoUyMCXvvIwiCiAgICAi5YW25Lit5Lik5pel6LeM5YGc77yM5pS25oqlMC44M+WFg+OAgeaAu+W4guWAvDMuNzDkur/lhYPvvIzlubTlhoXot4w5MS4zJeOAgiIKICAgICLlhazlj7jmj5DnpLrkuqTmmJPnsbvkuI7otKLliqHnsbvkuKTnsbvlvLrliLbpgIDluILlj6/og73vvIzlkIzml6XmiqvpnLLnrKzlha3mrKHluILlgLzpo47pmanmj5DnpLrlj4rpppbmrKHogqHku7fkvY7kuo4x5YWD5o+Q56S677yMIgogICAgIuW5tuensOeUn+S6p+e7j+iQpeato+W4uOOAgeaXoOW6lOaKq+mcsuacquaKq+mcsuS6i+mhueOAgiIKICAgICLvvIjmnaXmupDvvJpb5q+P5pel57uP5rWO5paw6Ze7wrfkuJzmlrnotKLlr4xdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMDczOTQ5MTQ3NzQwLmh0bWwp772cMTLmnIg35pelMjA6NDfvvIlcblxuIgopCgpzID0gc1s6aV0gKyBpdGVtICsgc1tpOl0KaW8ub3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMpCnByaW50KCJvayIsIGxlbihzKSk=
+# -*- coding: utf-8 -*-
+import io
+
+p = "05_归档/2026-12/新闻晚报_2026-12-07.md"
+s = io.open(p, encoding="utf-8").read()
+
+anchor = "- **国晟科技光伏主要子公司尚未复产"
+i = s.find(anchor)
+assert i > 0
+
+item = (
+    "- ***ST东珠市值连续15个交易日低于5亿元、股价跌破1元，双重退市风险压顶**："
+    "公司12月7日盘后披露异动暨风险提示公告，12月3日、4日、7日三日收盘跌幅偏离值累计超20%，"
+    "其中两日跌停，收报0.83元、总市值3.70亿元，年内跌91.3%。"
+    "公司提示交易类与财务类两类强制退市可能，同日披露第六次市值风险提示及首次股价低于1元提示，"
+    "并称生产经营正常、无应披露未披露事项。"
+    "（来源：[每日经济新闻·东方财富](https://finance.eastmoney.com/a/202612073949147740.html)｜12月7日20:47）\n\n"
+)
+
+s = s[:i] + item + s[i:]
+io.open(p, "w", encoding="utf-8").write(s)
+print("ok", len(s))

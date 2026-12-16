@@ -1,1 +1,10 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnAgPSAnMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDgubWQnCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQphbmNob3IgPSAnLSAqKuW+rui9r+iHqueglOaooeWei+etlueVpei9rOWQkSLlv6vpgJ/ot5/ov5siJwphc3NlcnQgcy5jb3VudChhbmNob3IpID09IDEKbmV3ID0gJy0gKirnvo7lm73lpLTpg6hBSeaooeWei+WPkeeOsOakreWchuabsue6v+WvhueggeWtpuWtmOWcqOiWhOW8seeOr+iKgu+8jEFudGhyb3BpY+S4jk9wZW5BSeWFiOWQjueLrOeri+WkjeeOsCoq77ya55+l5oOF5Lq65aOr56ewQW50aHJvcGlj5LqOMTDmnIjnjoflhYjlj5HnjrDjgIFPcGVuQUnlnKgxMeaciOW3puWPs+WkjeeOsO+8jOS4pOWutuWFrOWPuOS4iuWRqOacq+iBlOWQiOWjsOaYjuehruiupCLlkIToh6rni6znq4vlj5HnjrDpg6jliIbkupLogZTnvZHpmLLmiqTlr4bnoIHkvZPns7vlrZjlnKjoloTlvLHnjq/oioIi44CCTlNB5LiOQ0lTQeensOW9k+WJjemjjumZqeS7jeWPr+aOp++8jOacquWvueaXpeW4uOS6kuiBlOe9kea1gemHj+aehOaIkOebtOaOpeW5v+azm+WogeiDge+8m+W6lE5TQeimgeaxgu+8jE9wZW5BSeOAgUFudGhyb3BpY+S4juiwt+atjOW3suaaguWBnOaVj+aEn+WvhueggeWtpueglOeptuW3peS9nOOAgu+8iOadpea6kO+8mlvkuJzmlrnotKLlr4zCt+i0ouiBlOekvl0oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIwODM5NDk5MDQyMzkuaHRtbCnvvZwxMuaciDjml6UxMjowOe+8iVxuXG4nCnMgPSBzLnJlcGxhY2UoYW5jaG9yLCBuZXcgKyBhbmNob3IpCmlvLm9wZW4ocCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzKQpwcmludCgnYWRkZWQnKQo=
+# -*- coding: utf-8 -*-
+import io
+p = '05_归档/2026-12/新闻午报_2026-12-08.md'
+s = io.open(p, encoding='utf-8').read()
+anchor = '- **微软自研模型策略转向"快速跟进"'
+assert s.count(anchor) == 1
+new = '- **美国头部AI模型发现椭圆曲线密码学存在薄弱环节，Anthropic与OpenAI先后独立复现**：知情人士称Anthropic于10月率先发现、OpenAI在11月左右复现，两家公司上周末联合声明确认"各自独立发现部分互联网防护密码体系存在薄弱环节"。NSA与CISA称当前风险仍可控，未对日常互联网流量构成直接广泛威胁；应NSA要求，OpenAI、Anthropic与谷歌已暂停敏感密码学研究工作。（来源：[东方财富·财联社](https://finance.eastmoney.com/a/202612083949904239.html)｜12月8日12:09）\n\n'
+s = s.replace(anchor, new + anchor)
+io.open(p, 'w', encoding='utf-8').write(s)
+print('added')

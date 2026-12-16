@@ -1,1 +1,33 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gIjA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+aZmuaKpV8yMDI2LTEyLTA3Lm1kIgpzID0gaW8ub3BlbihwLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKCiMgMSkg6KGM5Lia5Yqo5oCB77ya5Lym6ZOc5pel5YaF6LeM6L+RMiXvvIjlv4Xph4fikaXnsbvvvIzku7fmoLzlj5jliqjvvIkKYW5jaG9yID0gIi0gKirmmbrliKkxMeaciOmTnOWHuuWPo+aUtuWFpTUzLjjkur/nvo7lhYMqKiIKaSA9IHMuZmluZChhbmNob3IpCmFzc2VydCBpID4gMAppdGVtMSA9ICgKICAgICItICoq5Lym6ZOc5pel5YaF6LeM6L+RMiXmiqUxMjEzNS41MOe+juWFgy/lkKjvvIzkuI7mmbrliKnlh7rlj6PmlbDmja7lvaLmiJDog4znprsqKu+8miIKICAgICIxMuaciDfml6XmrKfnvo7ml7bmrrXkvKbpk5zotbDkvY7vvIzml6XlhoXot4zluYXov5EyJeOAguatpOWJjeaZuuWIqeWkruihjOWFrOW4gzEx5pyI6ZOc5Ye65Y+j5pS25YWlNTMuOOS6v+e+juWFg++8jCIKICAgICLpk5znsr7nn7/kvpvlupTlgY/ntKfkuI7liqDlt6XotLnlm57ljYfnmoTnjrDotKfog4zmma/lsJrmnKrlnKjnm5jpnaLlhZHnjrDvvIznn63mnJ/lrprku7fmm7TlpJrlj5fnvo7lhYPkuI7po47pmanlgY/lpb3pqbHliqjjgIIiCiAgICAi77yI5p2l5rqQ77yaW+S4nOaWuei0ouWvjF0oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIwNzM5NDkxNDI0MTEuaHRtbCnvvZwxMuaciDfml6UyMDo0M++8iVxuXG4iCikKcyA9IHNbOmldICsgaXRlbTEgKyBzW2k6XQoKIyAyKSDlhazlj7jmlrDpl7vvvJrlm73mmZ/np5HmioDooqvlrp7mlr3lhbbku5bpo47pmanorabnpLoKYW5jaG9yMiA9ICItICoq5Lq65L+d5YGl5bq35pu05o2i5YWa5aeU5Lmm6K6wIgpqID0gcy5maW5kKGFuY2hvcjIpCmFzc2VydCBqID4gMAppdGVtMiA9ICgKICAgICItICoq5Zu95pmf56eR5oqA5YWJ5LyP5Li76KaB5a2Q5YWs5Y+45bCa5pyq5aSN5Lqn77yMMTLmnIg55pel6LW36KKr5a6e5pa95YW25LuW6aOO6Zmp6K2m56S644CB566A56ew5Y+Y5pu05Li6U1Tlm73mmZ8qKu+8miIKICAgICLlhazlj7gxMuaciDfml6XmmZrlhazlkYrvvIzlhYnkvI/kuJrliqHmnb/lnZfkuLvopoHlrZDlhazlj7joh6oyMDI25bm0OeaciDjml6XotbflgZzkuqfjgIHoh7Pku4rmnKrmgaLlpI3vvIwiCiAgICAi6Kem5Y+K5LiK5Lqk5omA5YW25LuW6aOO6Zmp6K2m56S65oOF5b2i77yM6IKh56Wo5bCG5LqOMTLmnIg55pel6LW35Yag5LulU1TjgILlgZzkuqflu7bnu63pgL7kuInkuKrmnIjvvIwiCiAgICAi5oSP5ZGz552A5YWo5bm05YWJ5LyP55u45YWz5pS25YWl56Gu6K6k5a2Y5Zyo57y65Y+j44CCIgogICAgIu+8iOadpea6kO+8mlvkuJzmlrnotKLlr4xdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMDczOTQ5MTQyNjExLmh0bWwp772cMTLmnIg35pelMjA6NDLvvIlcblxuIgopCnMgPSBzWzpqXSArIGl0ZW0yICsgc1tqOl0KCmlvLm9wZW4ocCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZShzKQpwcmludCgib2siLCBsZW4ocykp
+# -*- coding: utf-8 -*-
+import io
+
+p = "05_归档/2026-12/新闻晚报_2026-12-07.md"
+s = io.open(p, encoding="utf-8").read()
+
+# 1) 行业动态：伦铜日内跌近2%（必采⑥类，价格变动）
+anchor = "- **智利11月铜出口收入53.8亿美元**"
+i = s.find(anchor)
+assert i > 0
+item1 = (
+    "- **伦铜日内跌近2%报12135.50美元/吨，与智利出口数据形成背离**："
+    "12月7日欧美时段伦铜走低，日内跌幅近2%。此前智利央行公布11月铜出口收入53.8亿美元，"
+    "铜精矿供应偏紧与加工费回升的现货背景尚未在盘面兑现，短期定价更多受美元与风险偏好驱动。"
+    "（来源：[东方财富](https://finance.eastmoney.com/a/202612073949142411.html)｜12月7日20:43）\n\n"
+)
+s = s[:i] + item1 + s[i:]
+
+# 2) 公司新闻：国晟科技被实施其他风险警示
+anchor2 = "- **人保健康更换党委书记"
+j = s.find(anchor2)
+assert j > 0
+item2 = (
+    "- **国晟科技光伏主要子公司尚未复产，12月9日起被实施其他风险警示、简称变更为ST国晟**："
+    "公司12月7日晚公告，光伏业务板块主要子公司自2026年9月8日起停产、至今未恢复，"
+    "触及上交所其他风险警示情形，股票将于12月9日起冠以ST。停产延续逾三个月，"
+    "意味着全年光伏相关收入确认存在缺口。"
+    "（来源：[东方财富](https://finance.eastmoney.com/a/202612073949142611.html)｜12月7日20:42）\n\n"
+)
+s = s[:j] + item2 + s[j:]
+
+io.open(p, "w", encoding="utf-8").write(s)
+print("ok", len(s))

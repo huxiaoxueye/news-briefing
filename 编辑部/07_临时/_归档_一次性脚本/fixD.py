@@ -1,1 +1,18 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZQpwID0gciJDOlxVc2Vyc1xBZG1pbmlzdHJhdG9yXFdvcmtCdWRkeVxzcGFjZXNcMjAyNl8xMV8xOV8yMS0wOS0yMVznvJbovpHpg6hcMDVf5b2S5qGjXDIwMjYtMTJc5paw6Ze75pep5oqlXzIwMjYtMTItMDMubWQiCnQgPSBpby5vcGVuKHAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQoKIyDpgJ/op4jvvJrmiorjgIzkuK3ogIHpk4Hot6/jgI3mjaLlm57jgIzkuK3lip7lm73lip7ln7rnoYDmlZnogrLmhI/op4HjgI3igJTigJTmlZnogrLmhI/op4HmmK/lvZPml6XlpLTmnaHnuqflv4Xph4fikaAKbSA9IHJlLnNlYXJjaChyIjhcLiBcKlwqXHU0ZTVkXHU5MGU4XHU5NWU4W15cbl0qXG4iLCB0KQppZiBub3QgbToKICAgIHByaW50KCJNSVNTIOmAn+iniDgiKTsgcmFpc2UgU3lzdGVtRXhpdCgxKQpuZXc4ID0gKCI4LiAqKlx1NGUyZFx1NTI5ZVx1MzAwMVx1NTZmZFx1NTI5ZVx1NTM3MFx1NTNkMVx1NTdmYVx1Nzg0MFx1NjU1OVx1ODBiMlx1OWFkOFx1OGQyOFx1OTFjZlx1NTNkMVx1NWM1NVx1NjEwZlx1ODljMVx1ZmYwY1x1OTBlOFx1N2Y3MjVcdTRlMmFcdTY1YjlcdTk3NjIxN1x1OTg3OVx1NGVmYlx1NTJhMVx1MzAwMioqICIKICAgICAgICAiXHU1MjMwMjAzMFx1NWU3NFx1NTE0ZFx1OGQzOVx1NjU1OVx1ODBiMlx1ODMwM1x1NTZmNFx1N2EzM1x1NmI2NVx1NjI2OVx1NTkyN1x1ZmYwY1x1NjNhMlx1N2QyMlx1NWVmNlx1OTU3Zlx1NGU0OVx1NTJhMVx1NjU1OVx1ODBiMlx1NWU3NFx1OTY1MFx1MzAwMiIKICAgICAgICAiXHVmZjA4W1x1NGViYVx1NmMxMVx1NjVlNVx1NjJhNV0oaHR0cHM6Ly9wYXBlci5wZW9wbGUuY29tLmNuL3JtcmIvcGMvY29udGVudC8yMDI2MTIvMDMvY29udGVudF8zMDE5NDQ2OC5odG1sKVx1ZmY1YzEyXHU2NzA4Mlx1NjVlNVx1ZmYwOVxuIikKdCA9IHRbOm0uc3RhcnQoKV0gKyBuZXc4ICsgdFttLmVuZCgpOl0KCiMg44CM5Lit6ICB6ZOB6Lev44CN5oyq5Zue56ysIDcg5L2N5YmN77yf5LiN77ya55u05o6l5oqK5Y6f56ysIDgg5p2h77yI5Z+O5biC5rK755CG77yJ5L+d55WZ5Zyo5q2j5paH77yM6YCf6KeI5Y+q5o2i5YaF5a6544CCCmlvLm9wZW4ocCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZSh0KQpwcmludCgiT0siKQpwcmludCgi6YCf6KeI5p2h5pWwOiIsIGxlbihyZS5maW5kYWxsKHIiXlxkK1wuIFwqXCoiLCB0LCByZS5NKSkp
+# -*- coding: utf-8 -*-
+import io, re
+p = r"C:\Users\Administrator\WorkBuddy\spaces\2026_11_19_21-09-21\编辑部\05_归档\2026-12\新闻早报_2026-12-03.md"
+t = io.open(p, encoding="utf-8").read()
+
+# 速览：把「中老铁路」换回「中办国办基础教育意见」——教育意见是当日头条级必采①
+m = re.search(r"8\. \*\*\u4e5d\u90e8\u95e8[^\n]*\n", t)
+if not m:
+    print("MISS 速览8"); raise SystemExit(1)
+new8 = ("8. **\u4e2d\u529e\u3001\u56fd\u529e\u5370\u53d1\u57fa\u7840\u6559\u80b2\u9ad8\u8d28\u91cf\u53d1\u5c55\u610f\u89c1\uff0c\u90e8\u7f725\u4e2a\u65b9\u976217\u9879\u4efb\u52a1\u3002** "
+        "\u52302030\u5e74\u514d\u8d39\u6559\u80b2\u8303\u56f4\u7a33\u6b65\u6269\u5927\uff0c\u63a2\u7d22\u5ef6\u957f\u4e49\u52a1\u6559\u80b2\u5e74\u9650\u3002"
+        "\uff08[\u4eba\u6c11\u65e5\u62a5](https://paper.people.com.cn/rmrb/pc/content/202612/03/content_30194468.html)\uff5c12\u67082\u65e5\uff09\n")
+t = t[:m.start()] + new8 + t[m.end():]
+
+# 「中老铁路」挪回第 7 位前？不：直接把原第 8 条（城市治理）保留在正文，速览只换内容。
+io.open(p, "w", encoding="utf-8").write(t)
+print("OK")
+print("速览条数:", len(re.findall(r"^\d+\. \*\*", t, re.M)))

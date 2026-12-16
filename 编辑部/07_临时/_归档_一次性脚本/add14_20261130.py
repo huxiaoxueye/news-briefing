@@ -1,1 +1,16 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gciJDOi9Vc2Vycy9BZG1pbmlzdHJhdG9yL1dvcmtCdWRkeS9zcGFjZXMvMjAyNl8xMV8xOV8yMS0wOS0yMS/nvJbovpHpg6gvMDVf5b2S5qGjLzIwMjYtMTEv5paw6Ze75Y2I5oqlXzIwMjYtMTEtMzAubWQiCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQoKYW5jaG9yID0gIi0gKipBZG9iZSBBbmFseXRpY3PmlbDmja7mmL7npLrvvIznvo7lm73pu5HoibLmmJ/mnJ/kupTnur/kuIrmlK/lh7oiCmFkZCA9ICIiIi0gKipDTUUi576O6IGU5YKo6KeC5a+fIjEx5pyIMzDml6XmlbDmja7mmL7npLrvvIzluILlnLrpooTmnJ/nvo7ogZTlgqgxMuaciOWKoOaBrzI15Liq5Z+654K555qE5qaC546H5Li6OTguOSXjgIHnu7TmjIHkuI3lj5jku4UxLjEl77yb5Yiw5piO5bm0MeaciOe0r+iuoeWKoOaBrzUw5Liq5Z+654K555qE5qaC546H5Li6NjUuOSXjgIIqKiDliqDmga/ot6/lvoTmiJDkuLrkurrmsJHluIHmsYfnjofkuI7lpJbotYTmtYHlkJHnmoTkuLvopoHlpJbpg6jlj5jph4/vvIzlvZPml6XkuK3pl7Tku7fmiqU2LjcwODDjgIHotKzlgLw15Liq5Z+654K544CC77yI5p2l5rqQ77yaW+iFvuiur+aWsOmXu8K36K+B5Yi45LmL5pifXShodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTEzMEEwOEIzMTAwKe+9nOaXtumXtO+8mjEx5pyIMzDml6UxMuaXtu+8iQoKIiIiCmFzc2VydCBhbmNob3IgaW4gcywgImFuY2hvciBtaXNzaW5nIgphc3NlcnQgIjk4LjklIiBub3QgaW4gcwpzID0gcy5yZXBsYWNlKGFuY2hvciwgYWRkICsgYW5jaG9yLCAxKQoKaW8ub3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMpCnByaW50KCJPSywgbGVuOiIsIGxlbihzKSk=
+# -*- coding: utf-8 -*-
+import io
+
+p = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-11/新闻午报_2026-11-30.md"
+s = io.open(p, encoding="utf-8").read()
+
+anchor = "- **Adobe Analytics数据显示，美国黑色星期五线上支出"
+add = """- **CME"美联储观察"11月30日数据显示，市场预期美联储12月加息25个基点的概率为98.9%、维持不变仅1.1%；到明年1月累计加息50个基点的概率为65.9%。** 加息路径成为人民币汇率与外资流向的主要外部变量，当日中间价报6.7080、贬值5个基点。（来源：[腾讯新闻·证券之星](https://news.qq.com/rain/a/20261130A08B3100)｜时间：11月30日12时）
+
+"""
+assert anchor in s, "anchor missing"
+assert "98.9%" not in s
+s = s.replace(anchor, add + anchor, 1)
+
+io.open(p, "w", encoding="utf-8").write(s)
+print("OK, len:", len(s))

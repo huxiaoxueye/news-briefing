@@ -1,1 +1,18 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZSwgc3lzCnN5cy5zdGRvdXQgPSBpby5UZXh0SU9XcmFwcGVyKHN5cy5zdGRvdXQuYnVmZmVyLCBlbmNvZGluZz0ndXRmLTgnKQoKUCA9IHIiMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75pep5oqlXzIwMjYtMTItMDQubWQiCmxpbmVzID0gb3BlbihQLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkuc3BsaXQoJ1xuJykKCmxpbmVzWzEwOF0gPSAnJyctICoq5qyn55uf5Yid5q2l6K6k5a6aTWV0Yei/neWPjeOAiuaVsOWtl+acjeWKoeazleOAi++8jOe9muasvuS4iumZkOS4uuWFqOeQg+W5tOiQpeS4muminTYlKirvvJrmrKfnm5/lp5TlkZjkvJoxMuaciDPml6XlhazmiqXnp7DvvIxNZXRh5pyq6IO95YWF5YiG6K+E5Lyw5ZKM6ZmN5L2OSW5zdGFncmFt5LiORmFjZWJvb2vkvKDmkq3or4jpqpflub/lkYrnmoTpo47pmanvvIzmlbDnmb7kuIfmnaHor4jpqpflub/lkYrntK/orqHlsZXnpLrmlbDljYHkur/mrKHvvIzpg6jliIbliKnnlKhBSeeUn+aIkOWGkuWFheWFrOS8l+S6uueJqe+8m01ldGHkuqbmnKrmnInmlYjor4bliKvlpKfph4/lj5HluIPor4jpqpflub/lkYrnmoTotKbmiLfvvIzmnKrmj5DkvpvotrPlpJ/kuL7miqXlt6XlhbfjgILoi6XmnIDnu4jnoa7orqTvvIzlj6/lpITku6XlhbblhajnkIPlubTokKXkuJrpop3mnIDpq5g2JeeahOe9muasvuOAgk1ldGHnp7DlnZrlhrPlj43lr7nor6XmjIfmjqfvvIwyMDI15bm05Yig6Zmk6LaFMS41OeS6v+adoeiviOmql+W5v+WRiuOAgu+8iOadpea6kO+8mlvlm73pmYXlnKjnur9dKGh0dHBzOi8vbmV3cy5jcmkuY24vMjAyNjEyMDQvMWE0YzkzNzUtMzE3ZC00MTI4LWE3MGYtN2I2Y2U0ODc1NzEwLmh0bWwp772c5Y+R5biD77yaMTLmnIg05pel77yJJycnCgpkZWYgY250KGl0KToKICAgIHBsYWluID0gcmUuc3ViKHIiW++8iChdXHMqXFtbXlxdXSpcXVwoW14pXSpcKVte77yJKV0qW++8iSldIiwgIiIsIGl0KQogICAgcGxhaW4gPSByZS5zdWIociJb77yIKF1ccypcW1teXF1dKlxdXChbXildKlwpXHMqW++8iSldIiwgIiIsIHBsYWluKQogICAgcGxhaW4gPSByZS5zdWIociJcWyhbXlxdXSopXF1cKFteKV0qXCkiLCByIlwxIiwgcGxhaW4pCiAgICBwbGFpbiA9IHJlLnN1YihyIlwqXCp8X198WypgPl0iLCAiIiwgcGxhaW4pCiAgICByZXR1cm4gbGVuKHJlLnN1YihyIlxzIiwgIiIsIHBsYWluKSkKCnByaW50KDEwOSwgY250KGxpbmVzWzEwOF0pKQpvcGVuKFAsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUoJ1xuJy5qb2luKGxpbmVzKSk=
+# -*- coding: utf-8 -*-
+import io, re, sys
+sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
+
+P = r"05_归档/2026-12/新闻早报_2026-12-04.md"
+lines = open(P, encoding='utf-8').read().split('\n')
+
+lines[108] = '''- **欧盟初步认定Meta违反《数字服务法》，罚款上限为全球年营业额6%**：欧盟委员会12月3日公报称，Meta未能充分评估和降低Instagram与Facebook传播诈骗广告的风险，数百万条诈骗广告累计展示数十亿次，部分利用AI生成冒充公众人物；Meta亦未有效识别大量发布诈骗广告的账户，未提供足够举报工具。若最终确认，可处以其全球年营业额最高6%的罚款。Meta称坚决反对该指控，2025年删除超1.59亿条诈骗广告。（来源：[国际在线](https://news.cri.cn/20261204/1a4c9375-317d-4128-a70f-7b6ce4875710.html)｜发布：12月4日）'''
+
+def cnt(it):
+    plain = re.sub(r"[（(]\s*\[[^\]]*\]\([^)]*\)[^）)]*[）)]", "", it)
+    plain = re.sub(r"[（(]\s*\[[^\]]*\]\([^)]*\)\s*[）)]", "", plain)
+    plain = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", plain)
+    plain = re.sub(r"\*\*|__|[*`>]", "", plain)
+    return len(re.sub(r"\s", "", plain))
+
+print(109, cnt(lines[108]))
+open(P, 'w', encoding='utf-8').write('\n'.join(lines))

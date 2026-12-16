@@ -1,1 +1,25 @@
-aW1wb3J0IGlvCnAgPSAnMDdf5Li05pe2L2RyYWZ0XzEyMDJlLm1kJwpzID0gaW8ub3BlbihwLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKCiMg5qCH6aKY5pS55L+d5a6I6KGo6L+w77yIMuS4h+S6v+S4uuiKr+S4nOilv+WPo+W+hO+8jDM25rCq5q2j5paH5pyq6L2977yJCnMgPSBzLnJlcGxhY2UoIioq6Iux5Lyf6L6+R1RD5Y+R5biDTmVtb3Ryb24gNOW8gOa6kOaooeWei+ezu+WIl++8jFVsdHJh54mI5Y+C5pWw5bCG6L6+MuS4h+S6vyoqIiwKICAgICAgICAgICAgICAiKiroi7HkvJ/ovr5HVEPlj5HluINOZW1vdHJvbiA05byA5rqQ5qih5Z6L57O75YiX77yMU3VwZXLniYjlkJ7lkJDph4/mnIDpq5jkuLrlkIznsbs15YCNKioiKQpzID0gcy5yZXBsYWNlKCLvvIhbMzbmsKpdKGh0dHBzOi8vMzZrci5jb20vcC80MDk0MzI4MzI5MjA4MzIxKe+9nDEy5pyIMuaXpe+8iSIsCiAgICAgICAgICAgICAgIu+8iFszNuawql0oaHR0cHM6Ly8zNmtyLmNvbS9wLzQwOTQzMjgzMjkyMDgzMjEp772cMTLmnIgy5pel77yJIikKCm9sZCA9ICLpk7booYzpl7QxMOW5tOacn+WbveWAuua0u+i3g+WIuOaUtuebiueOh+S4i+ihjDEuNuS4quWfuueCueaKpTEuNTQxNSXvvIwzMOW5tOacn+S4i+ihjDAuNuS4quWfuueCueaKpTIuMDA1NSXjgILlkIzml6XlpK7ooYzlvIDlsZU3MDYw5Lq/5YWD6ZqU5aSc6YCG5Zue6LSt44CB5a+55YayMS44OTfkuIfkur/lhYPliLDmnJ/vvIzljZXml6Xlh4Dlm57nrLwxMTkxMOS6v+WFg++8mzflpKnmnJ9TaGlib3LpmY3oh7MxLjI5NyXjgIHliJsyMDA55bm0OOaciOS7peadpeaWsOS9juOAguWQjOS4mua0u+acn+mZjeaBr+W9seWTjeS7jeWcqOWPkemFteOAgiIKbmV3ID0gIumTtuihjOmXtDEw5bm05pyf5Zu95YC65rS76LeD5Yi45pS255uK546H5LiL6KGMMS425Liq5Z+654K55oqlMS41NDE1Je+8jDMw5bm05pyf5LiL6KGMMC425Liq5Z+654K55oqlMi4wMDU1JeOAguWQjOaXpeWkruihjDcwNjDkur/lhYPpgIblm57otK3lr7nlhrIxLjg5N+S4h+S6v+WFg+WIsOacn+OAgeWHgOWbnuesvDExOTEw5Lq/5YWD77ybN+Wkqeacn1NoaWJvcumZjeiHszEuMjk3JeOAgeWImzIwMDnlubQ45pyI5Lul5p2l5paw5L2O44CCIgppZiBvbGQgbm90IGluIHM6CiAgICBwcmludCgnTUlTUyBib25kMicpCnMgPSBzLnJlcGxhY2Uob2xkLCBuZXcpCgojIOeJueWIq+WFs+azqOesrOS4ieadoeihpeWFpTM25rCq5a6e6K+B5pWw5o2u77yIdG9rZW7pmY3ku7c2MCXjgIHnp5/otYHmtqjku7fvvIkKb2xkMyA9ICLlvZPmqKHlnovlhY3otLnjgIHmnYPph43lvIDmlL7vvIzlrqLmiLflr7lHUFXnmoTpnIDmsYLkvJrku47igJzorq3nu4PlpKfmqKHlnovigJ3ovazlkJHigJzot5Hmm7TlpJrmjqjnkIbigJ3vvIzljZXkvY3nrpflipvku7flgLzkuIvpmY3kvYbmgLvph4/kuIrljYciCm5ldzMgPSAi6Iux5Lyf6L6+5oqr6Zyy6Ieq5LuK5bm0NeaciOS7peadpVRva2Vu5Lu35qC85LiL6ZmN6L+RNjAl77yM6ICMSG9wcGVy5aSa5bm05pyf56ef6LWB5Lu35qC85pyA6auY6L6+5Y6f5p2l5Lik5YCN44CBQjMwMOenn+i1geS7t+a2qOi2hTYwJeOAguW9k+adg+mHjeW8gOaUvu+8jOmcgOaxguS7juKAnOiuree7g+Wkp+aooeWei+KAnei9rOWQkeKAnOi3keabtOWkmuaOqOeQhuKAne+8jOWNleS9jeeul+WKm+S7t+WAvOS4i+mZjeS9huaAu+mHj+S4iuWNhyIKaWYgb2xkMyBub3QgaW4gczoKICAgIHByaW50KCdNSVNTIGZvY3VzMycpCnMgPSBzLnJlcGxhY2Uob2xkMywgbmV3MykKCmlvLm9wZW4ocCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzKQpwcmludCgnZG9uZScp
+import io
+p = '07_临时/draft_1202e.md'
+s = io.open(p, encoding='utf-8').read()
+
+# 标题改保守表述（2万亿为芯东西口径，36氪正文未载）
+s = s.replace("**英伟达GTC发布Nemotron 4开源模型系列，Ultra版参数将达2万亿**",
+              "**英伟达GTC发布Nemotron 4开源模型系列，Super版吞吐量最高为同类5倍**")
+s = s.replace("（[36氪](https://36kr.com/p/4094328329208321)｜12月2日）",
+              "（[36氪](https://36kr.com/p/4094328329208321)｜12月2日）")
+
+old = "银行间10年期国债活跃券收益率下行1.6个基点报1.5415%，30年期下行0.6个基点报2.0055%。同日央行开展7060亿元隔夜逆回购、对冲1.897万亿元到期，单日净回笼11910亿元；7天期Shibor降至1.297%、创2009年8月以来新低。同业活期降息影响仍在发酵。"
+new = "银行间10年期国债活跃券收益率下行1.6个基点报1.5415%，30年期下行0.6个基点报2.0055%。同日央行7060亿元逆回购对冲1.897万亿元到期、净回笼11910亿元；7天期Shibor降至1.297%、创2009年8月以来新低。"
+if old not in s:
+    print('MISS bond2')
+s = s.replace(old, new)
+
+# 特别关注第三条补入36氪实证数据（token降价60%、租赁涨价）
+old3 = "当模型免费、权重开放，客户对GPU的需求会从“训练大模型”转向“跑更多推理”，单位算力价值下降但总量上升"
+new3 = "英伟达披露自今年5月以来Token价格下降近60%，而Hopper多年期租赁价格最高达原来两倍、B300租赁价涨超60%。当权重开放，需求从“训练大模型”转向“跑更多推理”，单位算力价值下降但总量上升"
+if old3 not in s:
+    print('MISS focus3')
+s = s.replace(old3, new3)
+
+io.open(p, 'w', encoding='utf-8').write(s)
+print('done')

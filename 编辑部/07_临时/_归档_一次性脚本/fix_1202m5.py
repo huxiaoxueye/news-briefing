@@ -1,1 +1,11 @@
-aW1wb3J0IHJlCnAgPSAiQzovVXNlcnMvQWRtaW5pc3RyYXRvci9Xb3JrQnVkZHkvc3BhY2VzLzIwMjZfMTFfMTlfMjEtMDktMjEv57yW6L6R6YOoLzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+WNiOaKpV8yMDI2LTEyLTAyLm1kIgpzID0gb3BlbihwLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKCm9sZCA9ICItICoq56iA5Zyf5rC456OB5p2/5Z2X5LiK5Y2I5Zue6LCDMS43Je+8jOWMl+aWueeogOWcn+WbnuWQkOaYqOaXpea2qOW5heS4ieWIhuS5i+S4gCoq77ya5oiq6IezMTHml7YzMOWIhuadv+Wdl+aMh+aVsOaKpTI0ODMuODPngrnvvIzkuLvlipvlh4DmtYHlh7o4LjMw5Lq/5YWD44CC5YyX5pa556iA5Zyf5LulMzUuODTlhYPlvIDnm5jjgIHlhrLpq5gzNS45OOWFg+WQjui1sOS9ju+8jOS4iuWNiOi3jDMuNDYl44CC5rCn5YyW6ZWo6ZKV546w6LSnMTLmnIgx5pel5oqlNzMuNTXkuIflhYPvvI/lkKjjgIHml6XlhoXln7rmnKzmjIHlubPvvIzlsJrmnKrot5/pmo/ogqHku7fkuIrooYzjgIIiCm5ldyA9ICItICoq56iA5Zyf5rC456OB5p2/5Z2X5LiK5Y2I5Zue6LCDMS43Je+8jOWMl+aWueeogOWcn+WbnuWQkOaYqOaXpea2qOW5heS4ieWIhuS5i+S4gCoq77ya5oiq6IezMTHml7YzMOWIhuadv+Wdl+aMh+aVsOaKpTI0ODMuODPngrnjgIHot4wxLjcwJe+8jOS4u+WKm+WHgOa1geWHujguMzDkur/lhYPjgILljJfmlrnnqIDlnJ/ku6UzNS44NOWFg+W8gOebmOOAgeWGsumrmDM1Ljk45YWD5ZCO6LWw5L2O77yM5Y2I55uY5oqlMzQuOTDlhYPjgIHot4wyLjYwJeOAguawp+WMlumVqOmSleeOsOi0p+aKpTczLjU15LiH5YWD77yP5ZCo44CB5pel5YaF5Z+65pys5oyB5bmz77yM5bCa5pyq6Lef6ZqP6IKh5Lu35LiK6KGM44CCIgphc3NlcnQgb2xkIGluIHMKcyA9IHMucmVwbGFjZShvbGQsIG5ldykKCm9wZW4ocCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzKQpwcmludCgib2siKQ==
+import re
+p = "C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻午报_2026-12-02.md"
+s = open(p, encoding='utf-8').read()
+
+old = "- **稀土永磁板块上午回调1.7%，北方稀土回吐昨日涨幅三分之一**：截至11时30分板块指数报2483.83点，主力净流出8.30亿元。北方稀土以35.84元开盘、冲高35.98元后走低，上午跌3.46%。氧化镨钕现货12月1日报73.55万元／吨、日内基本持平，尚未跟随股价上行。"
+new = "- **稀土永磁板块上午回调1.7%，北方稀土回吐昨日涨幅三分之一**：截至11时30分板块指数报2483.83点、跌1.70%，主力净流出8.30亿元。北方稀土以35.84元开盘、冲高35.98元后走低，午盘报34.90元、跌2.60%。氧化镨钕现货报73.55万元／吨、日内基本持平，尚未跟随股价上行。"
+assert old in s
+s = s.replace(old, new)
+
+open(p, 'w', encoding='utf-8').write(s)
+print("ok")

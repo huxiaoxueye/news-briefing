@@ -1,1 +1,11 @@
-aW1wb3J0IGlvLCBqc29uCmQgPSBqc29uLmxvYWQoaW8ub3BlbignX2UxMXQuanNvbicsIGVuY29kaW5nPSd1dGYtOCcpKQppdGVtcyA9IGQgaWYgaXNpbnN0YW5jZShkLCBsaXN0KSBlbHNlIGQuZ2V0KCdpdGVtcycsIFtdKQpmb3IgeCBpbiBpdGVtczoKICAgIHQgPSB4LmdldCgndGl0bGUnKSBvciAnJwogICAgaWYgJ+aZuuiwsScgaW4gdCBvciAn5pel5pys5Zu95YC6JyBpbiB0IG9yICfljYjpl7TmtqjlgZzlpI3nm5gnIGluIHQ6CiAgICAgICAgcHJpbnQoJy0tLScpCiAgICAgICAgcHJpbnQoeC5nZXQoJ3RpbWUnKSwgeC5nZXQoJ3NyY19uYW1lJyksIHguZ2V0KCdsZXZlbCcpKQogICAgICAgIHByaW50KHQpCiAgICAgICAgcHJpbnQoeC5nZXQoJ3VybCcpKQogICAgICAgIHByaW50KCh4LmdldCgnc3VtbWFyeScpIG9yICcnKVs6NDAwXSkK
+import io, json
+d = json.load(io.open('_e11t.json', encoding='utf-8'))
+items = d if isinstance(d, list) else d.get('items', [])
+for x in items:
+    t = x.get('title') or ''
+    if '智谱' in t or '日本国债' in t or '午间涨停复盘' in t:
+        print('---')
+        print(x.get('time'), x.get('src_name'), x.get('level'))
+        print(t)
+        print(x.get('url'))
+        print((x.get('summary') or '')[:400])

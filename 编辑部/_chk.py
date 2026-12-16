@@ -1,1 +1,16 @@
-aW1wb3J0IHN5cywgcmUsIGh0bWwsIHVybGxpYi5yZXF1ZXN0LCBjb25jdXJyZW50LmZ1dHVyZXMKCmRlZiBjaGsodSk6CiAgICB0cnk6CiAgICAgICAgcmVxID0gdXJsbGliLnJlcXVlc3QuUmVxdWVzdCh1LCBoZWFkZXJzPXsnVXNlci1BZ2VudCc6ICdNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSd9KQogICAgICAgIHIgPSB1cmxsaWIucmVxdWVzdC51cmxvcGVuKHJlcSwgdGltZW91dD0xMikKICAgICAgICB0ID0gci5yZWFkKCkuZGVjb2RlKCd1dGYtOCcsICdpZ25vcmUnKQogICAgICAgIG0gPSByZS5zZWFyY2gocic8dGl0bGU+KC4qPyk8L3RpdGxlPicsIHQsIHJlLlMpCiAgICAgICAgcmV0dXJuICh1LCByLnN0YXR1cywgKGh0bWwudW5lc2NhcGUobS5ncm91cCgxKSkuc3RyaXAoKVs6NzBdIGlmIG0gZWxzZSAnTk8tVElUTEUnKSkKICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICByZXR1cm4gKHUsICdFUlInLCBzdHIoZSlbOjYwXSkKCnVybHMgPSBbbC5zdHJpcCgpIGZvciBsIGluIG9wZW4oc3lzLmFyZ3ZbMV0sIGVuY29kaW5nPSd1dGYtOCcpIGlmIGwuc3RyaXAoKV0Kd2l0aCBjb25jdXJyZW50LmZ1dHVyZXMuVGhyZWFkUG9vbEV4ZWN1dG9yKG1heF93b3JrZXJzPTEwKSBhcyBleDoKICAgIGZvciB1LCBzLCB0IGluIGV4Lm1hcChjaGssIHVybHMpOgogICAgICAgIHByaW50KHMsICd8JywgdCwgJ3wnLCB1KQ==
+import sys, re, html, urllib.request, concurrent.futures
+
+def chk(u):
+    try:
+        req = urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'})
+        r = urllib.request.urlopen(req, timeout=12)
+        t = r.read().decode('utf-8', 'ignore')
+        m = re.search(r'<title>(.*?)</title>', t, re.S)
+        return (u, r.status, (html.unescape(m.group(1)).strip()[:70] if m else 'NO-TITLE'))
+    except Exception as e:
+        return (u, 'ERR', str(e)[:60])
+
+urls = [l.strip() for l in open(sys.argv[1], encoding='utf-8') if l.strip()]
+with concurrent.futures.ThreadPoolExecutor(max_workers=10) as ex:
+    for u, s, t in ex.map(chk, urls):
+        print(s, '|', t, '|', u)

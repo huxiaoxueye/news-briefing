@@ -1,1 +1,14 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnAgPSAnMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMTAubWQnCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQoKaGtnID0gKCItICoq5riv6IKhMTDml6UxMTo1OeWNiuaXpeS6pOaYk+aUtuS6jjIyNDM2LjY154K577yM5oGS5oyH5b6u6LeMMC4wMyXjgIHmgZLnp5HmtqgxLjMwJSoq77ya5riv6IKh5LiK5Y2I5Lqk5piT5pe25q6157uT5p2f77yMIgogICAgICAgIuaBkueUn+aMh+aVsOaKpTIyNDM2LjY154K577yM6L6D5YmN5pS2MjI0NDMuMjnngrnot4wwLjAzJe+8jOW9k+aXpeaMr+W5hTEuMDcl77yM5pyA6auYMjI1NTAuOTDngrnjgIHmnIDkvY4yMjMwOS44M+eCue+8myIKICAgICAgICLmgZLnlJ/np5HmioDmjIfmlbDmiqUzNTY4Ljg454K55raoMS4zMCXjgILoiq/niYfogqHotbDlvLrvvIzlpKnmlbDmmbroiq/mtqjpgL4xMyXjgIHlo4Hku57np5HmioDmtqjotoU5JeOAgeWFhuaYk+WIm+aWsOa2qOi2hTgl77yMIgogICAgICAgIuS4reiKr+WbvemZheOAgeWNjuiZueWuj+WKm+a2qOi2hTMl44CC77yI5p2l5rqQ77yaW+S4reWbveWfuumHkeaKpV0oaHR0cHM6Ly93d3cuY2huZnVuZC5jb20vYXJ0aWNsZS8yZTA0YWJjMy01YzYzLTZkMjktYWJmMy0zYTI1NzAwYzYwMDkp772cMTLmnIgxMOaXpTExOjU577yJXG5cbiIpCgphc3NlcnQgJzwhLS0gSEtfU0xPVCAtLT4nIGluIHMKcyA9IHMucmVwbGFjZSgnPCEtLSBIS19TTE9UIC0tPlxuXG4nLCBoa2cpCmlvLm9wZW4ocCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzKQpwcmludCgnb2snLCAnSEtfU0xPVCcgaW4gcyk=
+# -*- coding: utf-8 -*-
+import io
+p = '05_归档/2026-12/新闻午报_2026-12-10.md'
+s = io.open(p, encoding='utf-8').read()
+
+hkg = ("- **港股10日11:59半日交易收于22436.65点，恒指微跌0.03%、恒科涨1.30%**：港股上午交易时段结束，"
+       "恒生指数报22436.65点，较前收22443.29点跌0.03%，当日振幅1.07%，最高22550.90点、最低22309.83点；"
+       "恒生科技指数报3568.88点涨1.30%。芯片股走强，天数智芯涨逾13%、壁仞科技涨超9%、兆易创新涨超8%，"
+       "中芯国际、华虹宏力涨超3%。（来源：[中国基金报](https://www.chnfund.com/article/2e04abc3-5c63-6d29-abf3-3a25700c6009)｜12月10日11:59）\n\n")
+
+assert '<!-- HK_SLOT -->' in s
+s = s.replace('<!-- HK_SLOT -->\n\n', hkg)
+io.open(p, 'w', encoding='utf-8').write(s)
+print('ok', 'HK_SLOT' in s)

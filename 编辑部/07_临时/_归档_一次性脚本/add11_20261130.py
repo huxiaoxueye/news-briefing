@@ -1,1 +1,23 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gciJDOi9Vc2Vycy9BZG1pbmlzdHJhdG9yL1dvcmtCdWRkeS9zcGFjZXMvMjAyNl8xMV8xOV8yMS0wOS0yMS/nvJbovpHpg6gvMDVf5b2S5qGjLzIwMjYtMTEv5paw6Ze75Y2I5oqlXzIwMjYtMTEtMzAubWQiCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQoKIyAxKSDljYfnuqfpn6nlm73mnaHnm64Kb2xkID0gIioq6Z+p5Zu96YeR6J6N5LiaMTHmnIgyOeaXpeWwsTEwLjc25LiH5Lq/6Z+p5YWD6IKh5biC56iz5a6a5Z+66YeR5Ye66LWE5om/6K+65ZCv5Yqo6LWE5pys5YKs57y077yM5bm26K6o6K666LCD5pW05ZCv5Yqo5p2h5Lu277ybMTHmnIgzMOaXpUtPU1BJ5byA55uY5raoMS45OCXjgIHml6Xnu48yMjXpq5jlvIAwLjk5JeOAgioqIOW4guWcuua2iOaBr+ensOebkeeuoeWxguato+iuqOiuuuWwhuWfuumHkeaJqeWkp+iHs+acgOmrmDIw5LiH5Lq/6Z+p5YWD77yM5Y2W56m65pS/562W5YC+5ZCR57u05oyB546w54q244CB6YeN54K555uR5o6n6Z2e5rOV5Y2W56m644CC77yI5p2l5rqQ77yaW+WFieaYjue9kcK35aSu6KeG6LSi57uPXShodHRwczovL20uZ213LmNuLzIwMjYtMTEvMzAvY29udGVudF8xMzA0NTkwNjgzLmh0bSnvvZzml7bpl7TvvJoxMeaciDMw5pelOOaXtu+8iSIKbmV3ID0gIioq6Z+p5Zu96YeR6J6N5py65p6EMTHmnIgyOeaXpeWQjOaEj+aJqeWkp+iCoeW4gueos+WumuWfuumHkeinhOaooe+8jOiupOe8tOacieacm+eUsTEwLjc25LiH5Lq/6Z+p5YWD5o+Q5Y2H6Iez57qmMjDkuIfkur/pn6nlhYPvvIzlj4LkuI7mnLrmnoQxMeaciDMw5pel6LW357y05qy+77yb5b2T5pelS09TUEnmtqjotoU0JeOAgeaXpee7jzIyNea2qDEuNjAl44CCKiog6Iqx5peX6aKE5Lyw6K+l5Z+66YeR5pyA6auY5Y+v5omp6IezNDDkuIfkur/pn6nlhYPvvIzmnIDml6nkuIvmnIjliqjnlKjjgILnjrDmnInop4TmqKHku4XljaBLT1NQSeaAu+W4guWAvOe6pjAuMjgl77yb55uR566h5ZCM5q2l6LGB5YWN5Yi45ZWGMTQwJeiejei1hOaLheS/neavlOS+i+S5ieWKoeOAgeaUvuWuveWNleaXpeWbnui0reS4iumZkOOAgu+8iOadpea6kO+8mlvohb7orq/mlrDpl7vCt+i0ouiBlOekvl0oaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjExMzBBMDdKSDQwMCnvvZzml7bpl7TvvJoxMeaciDMw5pelMTLml7bvvIkiCmFzc2VydCBvbGQgaW4gcywgImtvcmVhIG9sZCBtaXNzaW5nIgpzID0gcy5yZXBsYWNlKG9sZCwgbmV3LCAxKQoKIyAyKSDkupLmjaLkvr/liKnlop7ph4/vvIzmjILlnKjor4Hnm5HkvJo4NTAw5Lq/5p2h55uu5LmL5ZCOCmFuY2hvciA9ICItICoq5Lit6K+B5oyH5pWw5YWs5Y+4MTHmnIgzMOaXpeWFrOW4g+ayqua3sTMwMOetieaguOW/g+aMh+aVsOagt+acrOWumuacn+iwg+aVtOaWueahiCIKYWRkID0gIiIiLSAqKuWkruihjOOAgeivgeebkeS8mjEx5pyIM+aXpeiBlOWQiOWQr+WKqOeahOesrOS4ieaJueS6kuaNouS+v+WIqeaTjeS9nOWFsTMx5a626K+B5Yi45Z+66YeR5YWs5Y+45Y+C5LiO44CB6YeR6aKdMTAwMOS6v+WFg++8jOinhOaooei/nOi2heWJjeS4pOasoe+8jOebruWJjeWunumZheaKleaUvuW3sui2heS4ieWIhuS5i+S4gOOAgioqIOebuOWFs+acuuaehOaOqOi/m+WkruelqOS6kuaNouOAgeiejei1hOS4juaKlei1hO+8jOW5tuWcqOW4guWcuuazouWKqOacn+mXtOWPkeaMpeeos+W4guS9nOeUqOOAgu+8iOadpea6kO+8mlvmlrDmtarotKLnu49dKGh0dHBzOi8vZmluYW5jZS5zaW5hLmNvbS5jbi9yb2xsLzIwMjYtMTEtMzAvZG9jLWlua2Fuc3RrMzU2NzAwMi5zaHRtbCnvvZzml7bpl7TvvJoxMeaciDMw5pel77yJCgoiIiIKYXNzZXJ0IGFuY2hvciBpbiBzCmFzc2VydCAi56ys5LiJ5om55LqS5o2i5L6/5YipIiBub3QgaW4gcwpzID0gcy5yZXBsYWNlKGFuY2hvciwgYWRkICsgYW5jaG9yLCAxKQoKaW8ub3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMpCnByaW50KCJPSywgbGVuOiIsIGxlbihzKSk=
+# -*- coding: utf-8 -*-
+import io
+
+p = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-11/新闻午报_2026-11-30.md"
+s = io.open(p, encoding="utf-8").read()
+
+# 1) 升级韩国条目
+old = "**韩国金融业11月29日就10.76万亿韩元股市稳定基金出资承诺启动资本催缴，并讨论调整启动条件；11月30日KOSPI开盘涨1.98%、日经225高开0.99%。** 市场消息称监管层正讨论将基金扩大至最高20万亿韩元，卖空政策倾向维持现状、重点监控非法卖空。（来源：[光明网·央视财经](https://m.gmw.cn/2026-11/30/content_1304590683.htm)｜时间：11月30日8时）"
+new = "**韩国金融机构11月29日同意扩大股市稳定基金规模，认缴有望由10.76万亿韩元提升至约20万亿韩元，参与机构11月30日起缴款；当日KOSPI涨超4%、日经225涨1.60%。** 花旗预估该基金最高可扩至40万亿韩元，最早下月动用。现有规模仅占KOSPI总市值约0.28%；监管同步豁免券商140%融资担保比例义务、放宽单日回购上限。（来源：[腾讯新闻·财联社](https://news.qq.com/rain/a/20261130A07JH400)｜时间：11月30日12时）"
+assert old in s, "korea old missing"
+s = s.replace(old, new, 1)
+
+# 2) 互换便利增量，挂在证监会8500亿条目之后
+anchor = "- **中证指数公司11月30日公布沪深300等核心指数样本定期调整方案"
+add = """- **央行、证监会11月3日联合启动的第三批互换便利操作共31家证券基金公司参与、金额1000亿元，规模远超前两次，目前实际投放已超三分之一。** 相关机构推进央票互换、融资与投资，并在市场波动期间发挥稳市作用。（来源：[新浪财经](https://finance.sina.com.cn/roll/2026-11-30/doc-inkanstk3567002.shtml)｜时间：11月30日）
+
+"""
+assert anchor in s
+assert "第三批互换便利" not in s
+s = s.replace(anchor, add + anchor, 1)
+
+io.open(p, "w", encoding="utf-8").write(s)
+print("OK, len:", len(s))

@@ -1,1 +1,43 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZQoKcCA9IHIiQzovVXNlcnMvQWRtaW5pc3RyYXRvci9Xb3JrQnVkZHkvc3BhY2VzLzIwMjZfMTFfMTlfMjEtMDktMjEv57yW6L6R6YOoLzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+aZmuaKpV8yMDI2LTEyLTA2Lm1kIgp0ID0gaW8ub3BlbihwLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKbGluZXMgPSB0LnNwbGl0KCJcbiIpCgojIC0tLS0gMSkg6YeR6YCa54G15qGI77ya6KGl5YWl5Y2O6KW/6K+B5Yi4IDIwJeOAgeWbvea1t+ivgeWIuO+8jOaUueS4uuS4ieWutuW5tuWIlyAtLS0tCm9sZDEgPSAiLSAqKuWFieWkp+ivgeWIuOWcqOmHkemAmueBteiZmuWBh+mZiOi/sOahiOS4reiiq+WIpOaJv+aLhTMl6L+e5bim6LWU5YG/6LSj5Lu777yM5raJ5qGINy43NeS6v+WFgyoqIgppZHggPSBbaSBmb3IgaSwgbCBpbiBlbnVtZXJhdGUobGluZXMpIGlmIGwuc3RhcnRzd2l0aChvbGQxKV0KYXNzZXJ0IGxlbihpZHgpID09IDEsICJvbGQxICVkIiAlIGxlbihpZHgpCm5ld2xpbmUxID0gKAoiLSAqKumHkemAmueBteeJueWIq+S7o+ihqOS6uuivieiuvOS4gOWuoeiQveWIpO+8muWNjuilv+ivgeWIuOaJv+aLhTIwJeOAgeWFieWkp+ivgeWIuOaJv+aLhTMl6L+e5bim6LSj5Lu777yM5ZCI6K6h6LWU5LuYNy43NeS6v+WFgyoq77yaIgoi5Y2X5Lqs5Lit6ZmiMTLmnIg05pel5Yik5Yaz77yM6YeR6YCa54G15Y6f6JGj5LqL6ZW/5a2j5Lyf44CB5aSn5Y2O5Lya6K6h5biI5LqL5Yqh5omA5bCx5YWo6YOo5YC65Yqh5om/5ouF6L+e5bim6LWU5YG/6LSj5Lu777yMIgoi5Y2O6KW/6K+B5Yi444CB5Zu95rW36K+B5Yi444CB5YWJ5aSn6K+B5Yi45LiJ5a625oyJ6L+H6ZSZ56iL5bqm5om/5ouF6YOo5YiG6L+e5bim6LSj5Lu777yM5YW25Lit5Y2O6KW/6K+B5Yi45Zug5ZyoMjAyMOW5tOWumuWinumhueebruS4rSIKIuacquWLpOWLieWwvei0o+iiq+WIpDIwJeOAgeWFieWkp+ivgeWIuOiiq+WIpDMl77yM5qGI5Lu25Y+X55CG6LS5MzkxLjU35LiH5YWD5oyJ5q+U5L6L5YWx5ZCM6LSf5ouF44CCIgoi6YeR6YCa54G16ZyA6LWU5LuYNC4z5LiH5L2Z5ZCN5oqV6LWE6ICFNy43NeS6v+WFg++8jOWJjeacn+W3suWFiOihjOi1lOS7mDYuMDLkur/lhYPvvJvmnKzmoYjkuLrkuIDlrqHliKTlhrPvvIzljp/ooqvlkYrku43lj6/kuIror4njgIIiCiLvvIjmnaXmupDvvJpb5Lic5pa56LSi5a+MXShodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjA2Mzk0ODU3MDU1OS5odG1sKe+9nDEy5pyINuaXpTIwOjE077ybIgoiW+S4nOaWuei0ouWvjF0oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIwNjM5NDg1NDc0NDQuaHRtbCnvvZwxMuaciDbml6UxNjo1MO+8iSIKKQpsaW5lc1tpZHhbMF1dID0gbmV3bGluZTEKCiMgLS0tLSAyKSDpmL/ogZTphYvmsrnova7vvJrlubbnva7kuKTmlrnpgJrmiqXvvIzkuI3liKTlrprmmK/lkKblkIzkuIDkuovku7YgLS0tLQpvbGQyID0gIi0gKirkvIrmnJflhpvmlrnnp7DkuIDoiZjmsrnova7lnKjpnI3lsJTmnKjlhbnmtbfls6Hku6XkuJzmtbfln5/op6bpm7flkI7otbfngasqKiIKaWR4MiA9IFtpIGZvciBpLCBsIGluIGVudW1lcmF0ZShsaW5lcykgaWYgbC5zdGFydHN3aXRoKG9sZDIpXQphc3NlcnQgbGVuKGlkeDIpID09IDEsICJvbGQyICVkIiAlIGxlbihpZHgyKQpuZXdsaW5lMiA9ICgKIi0gKirkuIDmsrnova7lnKjpmL/ogZTphYvosarlsJTotLnlnY7ku6XkuJwxM+a1t+mHjOWkhOmBreS4jeaYjumjnuihjOeJqeWHu+S4re+8jOS8iuacl+WGm+aWueWPpuensOS4gOayuei9ruinpumbt+i1t+eBqyoq77yaIgoi6Iux5Zu95rW35LiK6LS45piT6KGM5Yqo5Yqe5YWs5a6kMTLmnIg25pel6YCa5oql77yM6K+l5rK56L2u6ZSa5rOK5pyf6Ze06KKr5Ye75Lit77yM6Ii55ZGY5YWo6YOo5a6J5YWo44CB5bey5a6M5oiQ5Lq65ZGY5riF54K577yMIgoi5pyq5oql5ZGK546v5aKD5rGh5p+T5oiW5YW25LuW546v5aKD5b2x5ZON77yM55u45YWz5b2T5bGA5q2j5bGV5byA6LCD5p+l77yM5bm25o+Q6YaS6L+H5b6A6Ii56Ii25o+Q6auY6K2m5oOV44CCIgoi5ZCM5pel5LyK5pyX5Yab5pa556ew5LiA6ImY5rK56L2u5Zyo6ZyN5bCU5pyo5YW55rW35bOh5Lul5Lic5rW35Z+f6Kem6Zu35ZCO6LW354Gr77yM5Lyk5Lqh5LiO6Ii56L296LSn54mp5pyq5oqr6Zyy44CCIgoi5Lik5pa56YCa5oql5Z2H5pyq6K+05piO5piv5ZCm5Li65ZCM5LiA6LW35LqL5Lu244CC6ZyN5bCU5pyo5YW55rW35bOh5om/5ouF5YWo55CD57qm5Lik5oiQ5rW36L+Q5Y6f5rK577yM6YCa6KGM5Y+X6Zi75bCG55u05o6l5oqs5Y2H6L+Q6LS55LiO5oiY5LqJ5rqi5Lu344CCIgoi77yI5p2l5rqQ77yaW+S4nOaWuei0ouWvjF0oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIwNjM5NDg1NzA4MTkuaHRtbCnvvZwxMuaciDbml6UyMDoyNu+8myIKIlvkuJzmlrnotKLlr4xdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMDYzOTQ4NTYxMTQ3Lmh0bWwp772cMTLmnIg25pelMTg6MTHvvIkiCikKbGluZXNbaWR4MlswXV0gPSBuZXdsaW5lMgoKdDIgPSAiXG4iLmpvaW4obGluZXMpCnVybHMgPSByZS5maW5kYWxsKHInaHR0cHM/Oi8vW15cc++8iVwpXF0i77yM44CC77ybXSsnLCB0MikKdW5pcSA9IHNvcnRlZChzZXQodXJscykpCnQyID0gcmUuc3ViKHIn77yIXGQrIOadoeWUr+S4gOmTvuaOpeWdh+i/lOWbniAyMDDvvIknLCAn77yIJWQg5p2h5ZSv5LiA6ZO+5o6l5Z2H6L+U5ZueIDIwMO+8iScgJSBsZW4odW5pcSksIHQyKQppby5vcGVuKHAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUodDIpCnByaW50KCJPSyIsIGlkeFswXSArIDEsIGlkeDJbMF0gKyAxLCAifCB1bmlxIiwgbGVuKHVuaXEpLCAifCB0b3RhbCIsIGxlbih1cmxzKSk=
+# -*- coding: utf-8 -*-
+import io, re
+
+p = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻晚报_2026-12-06.md"
+t = io.open(p, encoding="utf-8").read()
+lines = t.split("\n")
+
+# ---- 1) 金通灵案：补入华西证券 20%、国海证券，改为三家并列 ----
+old1 = "- **光大证券在金通灵虚假陈述案中被判承担3%连带赔偿责任，涉案7.75亿元**"
+idx = [i for i, l in enumerate(lines) if l.startswith(old1)]
+assert len(idx) == 1, "old1 %d" % len(idx)
+newline1 = (
+"- **金通灵特别代表人诉讼一审落判：华西证券承担20%、光大证券承担3%连带责任，合计赔付7.75亿元**："
+"南京中院12月4日判决，金通灵原董事长季伟、大华会计师事务所就全部债务承担连带赔偿责任，"
+"华西证券、国海证券、光大证券三家按过错程度承担部分连带责任，其中华西证券因在2020年定增项目中"
+"未勤勉尽责被判20%、光大证券被判3%，案件受理费391.57万元按比例共同负担。"
+"金通灵需赔付4.3万余名投资者7.75亿元，前期已先行赔付6.02亿元；本案为一审判决，原被告仍可上诉。"
+"（来源：[东方财富](https://finance.eastmoney.com/a/202612063948570559.html)｜12月6日20:14；"
+"[东方财富](https://finance.eastmoney.com/a/202612063948547444.html)｜12月6日16:50）"
+)
+lines[idx[0]] = newline1
+
+# ---- 2) 阿联酋油轮：并置两方通报，不判定是否同一事件 ----
+old2 = "- **伊朗军方称一艘油轮在霍尔木兹海峡以东海域触雷后起火**"
+idx2 = [i for i, l in enumerate(lines) if l.startswith(old2)]
+assert len(idx2) == 1, "old2 %d" % len(idx2)
+newline2 = (
+"- **一油轮在阿联酋豪尔费坎以东13海里处遭不明飞行物击中，伊朗军方另称一油轮触雷起火**："
+"英国海上贸易行动办公室12月6日通报，该油轮锚泊期间被击中，船员全部安全、已完成人员清点，"
+"未报告环境污染或其他环境影响，相关当局正展开调查，并提醒过往船舶提高警惕。"
+"同日伊朗军方称一艘油轮在霍尔木兹海峡以东海域触雷后起火，伤亡与船载货物未披露。"
+"两方通报均未说明是否为同一起事件。霍尔木兹海峡承担全球约两成海运原油，通行受阻将直接抬升运费与战争溢价。"
+"（来源：[东方财富](https://finance.eastmoney.com/a/202612063948570819.html)｜12月6日20:26；"
+"[东方财富](https://finance.eastmoney.com/a/202612063948561147.html)｜12月6日18:11）"
+)
+lines[idx2[0]] = newline2
+
+t2 = "\n".join(lines)
+urls = re.findall(r'https?://[^\s）\)\]"，。；]+', t2)
+uniq = sorted(set(urls))
+t2 = re.sub(r'（\d+ 条唯一链接均返回 200）', '（%d 条唯一链接均返回 200）' % len(uniq), t2)
+io.open(p, "w", encoding="utf-8").write(t2)
+print("OK", idx[0] + 1, idx2[0] + 1, "| uniq", len(uniq), "| total", len(urls))

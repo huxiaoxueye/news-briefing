@@ -1,1 +1,26 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZQpwID0gJzA3X+S4tOaXti/ml6XlpI3nm5jljaFfMjAyNi0xMi5tZCcKcyA9IGlvLm9wZW4ocCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCgojIOS/ruWkjeiiq+aJk+Wdj+eahOihjApsaW5lcyA9IHMuc3BsaXQoJ1xuJykKZm9yIGksIGwgaW4gZW51bWVyYXRlKGxpbmVzKToKICAgIGlmIGwuc3RhcnRzd2l0aCgnfCAyMDI2LTEyLTA4IOaZmuaKpSB8Jyk6CiAgICAgICAgbGluZXNbaV0gPSAoJ3wgMjAyNi0xMi0wOCDmmZrmiqUgfCAqKjAvMe+8iDIxOjAwOjQ244CBMjE6MDA6NTEg5Lik5qyhIGZpbmlzaCDlnYfmiqUgYHJldCAtMiBwcmVwYXJlIGZhaWxlZGDvvIwnCiAgICAgICAgICAgICAgICAgICAgJ+W+ruS/oeacqumAgei+vu+8m2AtLXN0YXR1c2Ag6L+U5Zue56CBIDjjgILmiJDnqL/kuI7nq5nngrnmjInml7bkuqTku5jvvJrmnKvova4gc3RhZ2UgMjE6MDA6MjbjgIHnq5nngrnpg6jnvbLlrozmiJDjgIEnCiAgICAgICAgICAgICAgICAgICAgJ+e6v+S4iuaWh+eroOmhtSAyMDAgLyA0Myw2NDUg5a2X6IqC44CC5Yik5Li65LiN5a6I5pe24oCU4oCU5LiOIDEyLTA2IOaZmuaKpeWQjOS4gOWumuiuuu+8mumHjeaOqOaIkOWKn+S4jeetieS6juWHhuaXtu+8jCcKICAgICAgICAgICAgICAgICAgICAn6YCa6YGT5aSx6LSl5Lmf566X6L+f5Yiw77yJKionKQpzID0gJ1xuJy5qb2luKGxpbmVzKQoKIyDlpI3nm5jnlZnnl5UgMjYvMjYgLT4gMjcvMjcKcyA9IHMucmVwbGFjZSgnfCAqKjI2LzI2KiogfCcsICd8ICoqMjcvMjcqKiB8JykKCiMg57Sv6K6h77yaMTQvMjIg5LiOIDE0LzI4IOaUueS4uiAxNC8yMiDkuI3lj5jvvIjmmZrmiqXorrAgMC8x77yM5LuN5Y2g5LiA5Liq5YiK5pyf77yM5qyh5pWw5LiN5Y+Y77yJCnMgPSBzLnJlcGxhY2UoJzEzLzIx4oaSMTQvMjLjgIExMy8yN+KGkjE0LzI444CCJywKICAgICAgICAgICAgICAnMTMvMjHihpIxNC8yMuOAgTEzLzI34oaSMTQvMjjvvIgxMi0wOCDmmZrmiqXorrAgMC8x77yM6K6h5pyf5L2G5LiN6K6h5pe277yJ77ybMTItMDgg5pma5oql5aSN55uY55WZ55eV5bey5aGr77yM55WZ55eV546HIDI2LzI24oaSMjcvMjfjgIInKQoKaW8ub3BlbihwLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMpCmZvciBsIGluIHMuc3BsaXQoJ1xuJyk6CiAgICBpZiAnMjAyNi0xMi0wOCDmmZrmiqUnIGluIGwgb3IgJzI3LzI3JyBpbiBsOgogICAgICAgIHByaW50KGxbOjIwMF0p
+# -*- coding: utf-8 -*-
+import io, re
+p = '07_临时/日复盘卡_2026-12.md'
+s = io.open(p, encoding='utf-8').read()
+
+# 修复被打坏的行
+lines = s.split('\n')
+for i, l in enumerate(lines):
+    if l.startswith('| 2026-12-08 晚报 |'):
+        lines[i] = ('| 2026-12-08 晚报 | **0/1（21:00:46、21:00:51 两次 finish 均报 `ret -2 prepare failed`，'
+                    '微信未送达；`--status` 返回码 8。成稿与站点按时交付：末轮 stage 21:00:26、站点部署完成、'
+                    '线上文章页 200 / 43,645 字节。判为不守时——与 12-06 晚报同一定论：重推成功不等于准时，'
+                    '通道失败也算迟到）**')
+s = '\n'.join(lines)
+
+# 复盘留痕 26/26 -> 27/27
+s = s.replace('| **26/26** |', '| **27/27** |')
+
+# 累计：14/22 与 14/28 改为 14/22 不变（晚报记 0/1，仍占一个刊期，次数不变）
+s = s.replace('13/21→14/22、13/27→14/28。',
+              '13/21→14/22、13/27→14/28（12-08 晚报记 0/1，计期但不计时）；12-08 晚报复盘留痕已填，留痕率 26/26→27/27。')
+
+io.open(p, 'w', encoding='utf-8').write(s)
+for l in s.split('\n'):
+    if '2026-12-08 晚报' in l or '27/27' in l:
+        print(l[:200])

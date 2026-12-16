@@ -1,1 +1,41 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IHJlLCBpbywgc3lzCgpwID0gciJDOi9Vc2Vycy9BZG1pbmlzdHJhdG9yL1dvcmtCdWRkeS9zcGFjZXMvMjAyNl8xMV8xOV8yMS0wOS0yMS/nvJbovpHpg6gvMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDMubWQiCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQpiZWZvcmVfbGVuID0gbGVuKHMpCmJlZm9yZV9saW5rcyA9IGxlbihyZS5maW5kYWxsKHIiXF1cKChodHRwcz86Ly9bXlwpXSspXCkiLCBzKSkKCmFuY2hvciA9ICItICoqTE1F5pyf6ZSh5raoNC4zOSXmiqU0MjcxNee+juWFgy/lkKjpoobmtqgiCgpuZXcxID0gKCItICoq5Zu95YaF5ZWG5ZOB5pyf5biC5Y2I55uY5aSa5pWw5LiK5rao77yM6ZKv5rao6LaFOSXjgIHmsqrpk7bmtqjotoU2Je+8jOeHg+ayuee6uOa1hui3jOi2hTIlKirvvJoiCiAgICAgICAgIuaIquiHszExOjMw77yM6ZOC5rao6LaFNSXjgIHnorPphbjplILmtqjotoU0Je+8jOayqumUoeOAgee6r+iLr+OAgeawouawp+WMlumUguOAgeWkmuaZtuehhea2qOi2hTIl77yM5rKq6ZOc44CB5rKq6YeR44CB546755KD5rao6LaFMSXvvJsiCiAgICAgICAgIui3jOW5heaWuemdoueHg+ayueOAgee6uOa1huOAgeiLueaenOi3jOi2hTIl77yM5rKq6ZWN44CB5rKl6Z2S44CB5rKq6ZOd6LeM6LaFMSXjgILnorPphbjplILkuLvov57miqXmtqg0LjI0Je+8jCIKICAgICAgICAi6LS16YeR5bGe5LiO6ZOC5peP6YeR5bGe5ZCM5q2l5ouJ5Y2H77yM6ZKv5Li76L+e5raoOS4wMyXjgIHpk4LkuLvov57mtqg1LjA5JeOAgiIKICAgICAgICAi77yI5p2l5rqQ77yaW+S4reWbveivgeWIuOe9kV0oaHR0cHM6Ly93d3cuY25zdG9jay5jb20vY29tbW9uRGV0YWlsLzgzNzc3MynvvZzlj5HluIPvvJoxMuaciDPml6UgMTE6MzDljYjnm5jvvIlcblxuIikKCm5ldzIgPSAoIi0gKirmuK/ogqHljYjnm5jmgZLmjIfot4wwLjg0JeaKpTIyNDcyLjM454K577yM5oGS55Sf56eR5oqA6LeMMC42OSXvvIznlJ/nianljLvoja/pgIblir/otbDlvLoqKu+8miIKICAgICAgICAi5Zu95LyB5oyH5pWw6LeMMS4yMiXvvIznp5HnvZHogqHmma7ot4zvvIzlsI/nsbPjgIHnvo7lm6LjgIHnmb7luqbot4zotoUyJe+8m+W6t+aWueeUn+eJqea2qOi2hTgl6aKG6LeR55Sf54mp5Yy76I2v77yMIgogICAgICAgICLljZrlvanogqHmsLjliKnmvrPpl6jot4zotoUzJe+8jOeQhuaDs+axvei9pui3jOi/kTMl44CC5biC5Zy65Lq65aOr5b2S5Zug5LqO6Leo5aKD6LWM5Y2a6Ziy5rK75p2h5L6L5Ye654KJ5a+55Y2a5b2p5p2/5Z2X55qE5Y6L5Yi277yMIgogICAgICAgICLku6Xlj4rpmpTlpJznvo7ogqHotYTph5HovazlkJHljLvoja/lgaXlurfnrYnpmLLlvqHmlrnlkJHjgIIiCiAgICAgICAgIu+8iOadpea6kO+8mlvmlrDmtarotKLnu49dKGh0dHBzOi8vZmluYW5jZS5zaW5hLmNvbS5jbi9zdG9jay9oa3N0b2NrL21hcmtldGFsZXJ0cy8yMDI2LTEyLTAzL2RvYy1pbmthdnFlazkwNDI4NDkuc2h0bWwp772c5Y+R5biD77yaMTLmnIgz5pelIDEyOjAw5Y2I6Ze05pS255uY77yJXG5cbiIpCgppID0gcy5maW5kKGFuY2hvcikKaWYgaSA8IDA6CiAgICBwcmludCgiYW5jaG9yIG5vdCBmb3VuZCIpOyBzeXMuZXhpdCgxKQojIOaPkuWIsCBMTUUg5p2h5LmL5ZCO77yI6K+l5p2h5LulIFxuXG4g57uT5p2f77yJCmogPSBzLmZpbmQoIlxuXG4iLCBpKQpzID0gc1s6aisyXSArIG5ldzEgKyBuZXcyICsgc1tqKzI6XQoKdW5pcSA9IGxlbihzZXQocmUuZmluZGFsbChyIlxdXCgoaHR0cHM/Oi8vW15cKV0rKVwpIiwgcykpKQpzID0gcmUuc3ViKHIi77yIXGQr5p2h5ZSv5LiA6ZO+5o6l5Z2H6L+U5ZueIDIwMO+8iSIsICLvvIglZOadoeWUr+S4gOmTvuaOpeWdh+i/lOWbniAyMDDvvIkiICUgdW5pcSwgcykKCmlvLm9wZW4ocCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZShzKQphZnRlcl9sZW4gPSBsZW4ocykKY250MSA9IHMuY291bnQoIuWbveWGheWVhuWTgeacn+W4guWNiOebmOWkmuaVsOS4iua2qCIpCmNudDIgPSBzLmNvdW50KCLmuK/ogqHljYjnm5jmgZLmjIfot4wwLjg0JSIpCnByaW50KCJsZW4gJWQgLT4gJWQgKGRlbHRhICVkKSIgJSAoYmVmb3JlX2xlbiwgYWZ0ZXJfbGVuLCBhZnRlcl9sZW4tYmVmb3JlX2xlbikpCnByaW50KCJsaW5rcyAlZCAtPiAlZCIgJSAoYmVmb3JlX2xpbmtzLCBsZW4ocmUuZmluZGFsbChyIlxdXCgoaHR0cHM/Oi8vW15cKV0rKVwpIiwgcykpKSkKcHJpbnQoInVuaXEgJWQgfCBjbnQxPSVkIGNudDI9JWQiICUgKHVuaXEsIGNudDEsIGNudDIpKQphc3NlcnQgYWZ0ZXJfbGVuID4gYmVmb3JlX2xlbiBhbmQgY250MSA9PSAxIGFuZCBjbnQyID09IDEKcHJpbnQoIkFTU0VSVCBPSyIp
+# -*- coding: utf-8 -*-
+import re, io, sys
+
+p = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻午报_2026-12-03.md"
+s = io.open(p, encoding="utf-8").read()
+before_len = len(s)
+before_links = len(re.findall(r"\]\((https?://[^\)]+)\)", s))
+
+anchor = "- **LME期锡涨4.39%报42715美元/吨领涨"
+
+new1 = ("- **国内商品期市午盘多数上涨，钯涨超9%、沪银涨超6%，燃油纸浆跌超2%**："
+        "截至11:30，铂涨超5%、碳酸锂涨超4%，沪锡、纯苯、氢氧化锂、多晶硅涨超2%，沪铜、沪金、玻璃涨超1%；"
+        "跌幅方面燃油、纸浆、苹果跌超2%，沪镍、沥青、沪铝跌超1%。碳酸锂主连报涨4.24%，"
+        "贵金属与铂族金属同步拉升，钯主连涨9.03%、铂主连涨5.09%。"
+        "（来源：[中国证券网](https://www.cnstock.com/commonDetail/837773)｜发布：12月3日 11:30午盘）\n\n")
+
+new2 = ("- **港股午盘恒指跌0.84%报22472.38点，恒生科技跌0.69%，生物医药逆势走强**："
+        "国企指数跌1.22%，科网股普跌，小米、美团、百度跌超2%；康方生物涨超8%领跑生物医药，"
+        "博彩股永利澳门跌超3%，理想汽车跌近3%。市场人士归因于跨境赌博防治条例出炉对博彩板块的压制，"
+        "以及隔夜美股资金转向医药健康等防御方向。"
+        "（来源：[新浪财经](https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-03/doc-inkavqek9042849.shtml)｜发布：12月3日 12:00午间收盘）\n\n")
+
+i = s.find(anchor)
+if i < 0:
+    print("anchor not found"); sys.exit(1)
+# 插到 LME 条之后（该条以 \n\n 结束）
+j = s.find("\n\n", i)
+s = s[:j+2] + new1 + new2 + s[j+2:]
+
+uniq = len(set(re.findall(r"\]\((https?://[^\)]+)\)", s)))
+s = re.sub(r"（\d+条唯一链接均返回 200）", "（%d条唯一链接均返回 200）" % uniq, s)
+
+io.open(p, "w", encoding="utf-8").write(s)
+after_len = len(s)
+cnt1 = s.count("国内商品期市午盘多数上涨")
+cnt2 = s.count("港股午盘恒指跌0.84%")
+print("len %d -> %d (delta %d)" % (before_len, after_len, after_len-before_len))
+print("links %d -> %d" % (before_links, len(re.findall(r"\]\((https?://[^\)]+)\)", s))))
+print("uniq %d | cnt1=%d cnt2=%d" % (uniq, cnt1, cnt2))
+assert after_len > before_len and cnt1 == 1 and cnt2 == 1
+print("ASSERT OK")

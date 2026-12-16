@@ -1,1 +1,10 @@
-aW1wb3J0IGlvLCBqc29uLCByZQpkID0ganNvbi5sb2FkKGlvLm9wZW4oJ19lMTF0Lmpzb24nLCBlbmNvZGluZz0ndXRmLTgnKSkKaXRlbXMgPSBkIGlmIGlzaW5zdGFuY2UoZCwgbGlzdCkgZWxzZSBkLmdldCgnaXRlbXMnLCBbXSkKcyA9IGlvLm9wZW4oJzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+WNiOaKpV8yMDI2LTEyLTExLm1kJywgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCmhhdmUgPSBzZXQocmUuZmluZGFsbChyJ1xdXCgoaHR0cHM/Oi8vW14pXSspXCknLCBzKSkKcHJpbnQoJ+aAu+aVsCcsIGxlbihpdGVtcyksICfnqL/kuK3llK/kuIDpk77mjqUnLCBsZW4oaGF2ZSkpCm5ldyA9IFt4IGZvciB4IGluIGl0ZW1zIGlmIHguZ2V0KCd1cmwnKSBub3QgaW4gaGF2ZV0KcHJpbnQoJ+acqui/m+eovycsIGxlbihuZXcpKQpmb3IgeCBpbiBuZXdbOjQ1XToKICAgIHByaW50KHguZ2V0KCd0aW1lJyksICd8JywgeC5nZXQoJ3NyY19uYW1lJyksICd8JywgKHguZ2V0KCd0aXRsZScpIG9yICcnKVs6NzBdKQo=
+import io, json, re
+d = json.load(io.open('_e11t.json', encoding='utf-8'))
+items = d if isinstance(d, list) else d.get('items', [])
+s = io.open('05_归档/2026-12/新闻午报_2026-12-11.md', encoding='utf-8').read()
+have = set(re.findall(r'\]\((https?://[^)]+)\)', s))
+print('总数', len(items), '稿中唯一链接', len(have))
+new = [x for x in items if x.get('url') not in have]
+print('未进稿', len(new))
+for x in new[:45]:
+    print(x.get('time'), '|', x.get('src_name'), '|', (x.get('title') or '')[:70])

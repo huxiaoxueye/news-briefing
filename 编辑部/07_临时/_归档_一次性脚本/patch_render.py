@@ -1,1 +1,31 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gJ3JlbmRlcl9hcnRpY2xlLnB5JwpzID0gaW8ub3BlbihwLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKCm9sZCA9ICcgICAgZm0gPSByZS5zZWFyY2gociJcXG5cXCooLis/KVxcKlxccyokIiwgdGFpbF9tZCwgZmxhZ3M9cmUuUyknCm5ldyA9ICgKICAgICcgICAgIyDlj6rorqTjgIzmnIDlkI7kuIDmrrXmlpzkvZPlo7DmmI7jgI3vvJrkuK3pgJTnmoQgKuKApiog5bCP5rOo77yI5aaC5biC5Zy65Lyg6Ze76IqC55qE5YWN6LSj5bCP5a2X77yJXG4nCiAgICAnICAgICMg5pu+5ZyoIHJlLlMg5LiL6KKrIC4rPyDkuIDot6/ot6jooYzlkJ7liLDmlofmnKvvvIzmiorlkI7pnaLlh6DoioLljp/mlofmlbTmrrXloZ7ov5sgPGZvb3Rlcj5cbicKICAgICcgICAgIyDvvIgyMDI2LTEyLTAyIOaXqeaKpee6v+S4iuaVhemanO+8ieOAguaVheemgeatoui3qOepuuihjOOAgeemgeatoui3qCBgIyMgYCDmoIfpopjjgIJcbicKICAgICcgICAgZm0gPSByZS5zZWFyY2gociJcXG5cXCooKD86KD8hXFxuXFxzKlxcbikoPyFcXG4jezEsNn0gKS4pKylcXCpcXHMqJCIsIHRhaWxfbWQsIGZsYWdzPXJlLlMpJwopCmFzc2VydCBvbGQgaW4gcywgJ2Zvb3RlciByZWdleCBub3QgZm91bmQnCnMgPSBzLnJlcGxhY2Uob2xkLCBuZXcpCgpvbGQyID0gKAogICAgJyAgICBtZCA9IHJlLnN1YihyIig/OlxccypcXG5cXHMqLXszLH1cXHMqKStcXHMqXFxuXFxzKlxcKlteKlxcbl0uKj/mnKznroDmiqUuKj9cXCpcXHMqJCIsXG4nCiAgICAnICAgICAgICAgICAgICAgICJcXG4iLCBtZC5yc3RyaXAoKSwgZmxhZ3M9cmUuUyknCikKbmV3MiA9ICgKICAgICcgICAgIyDlkIzmoLfnpoHmraLot6jnqbrooYzvvI/ot6jmoIfpopjvvIzpgb/lhY3miorkuK3pgJTlsI/ms6jlvZPmiJDmlofmnKvlo7DmmI7mlbTmrrXmiKrmjolcbicKICAgICcgICAgbWQgPSByZS5zdWIociIoPzpcXHMqXFxuXFxzKi17Myx9XFxzKikrXFxzKlxcblxccypcXCooPzooPyFcXG5cXHMqXFxuKSg/IVxcbiN7MSw2fSApLikrP+acrOeugOaKpSJcbicKICAgICcgICAgICAgICAgICAgICAgciIoPzooPyFcXG5cXHMqXFxuKSg/IVxcbiN7MSw2fSApLikqP1xcKlxccyokIixcbicKICAgICcgICAgICAgICAgICAgICAgIlxcbiIsIG1kLnJzdHJpcCgpLCBmbGFncz1yZS5TKScKKQphc3NlcnQgb2xkMiBpbiBzLCAncGFyc2Vfc2VjdGlvbnMgcmVnZXggbm90IGZvdW5kJwpzID0gcy5yZXBsYWNlKG9sZDIsIG5ldzIpCgppby5vcGVuKHAsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKcHJpbnQoJ3BhdGNoZWQgb2snKQ==
+# -*- coding: utf-8 -*-
+import io
+
+p = 'render_article.py'
+s = io.open(p, encoding='utf-8').read()
+
+old = '    fm = re.search(r"\\n\\*(.+?)\\*\\s*$", tail_md, flags=re.S)'
+new = (
+    '    # 只认「最后一段斜体声明」：中途的 *…* 小注（如市场传闻节的免责小字）\n'
+    '    # 曾在 re.S 下被 .+? 一路跨行吞到文末，把后面几节原文整段塞进 <footer>\n'
+    '    # （2026-12-02 早报线上故障）。故禁止跨空行、禁止跨 `## ` 标题。\n'
+    '    fm = re.search(r"\\n\\*((?:(?!\\n\\s*\\n)(?!\\n#{1,6} ).)+)\\*\\s*$", tail_md, flags=re.S)'
+)
+assert old in s, 'footer regex not found'
+s = s.replace(old, new)
+
+old2 = (
+    '    md = re.sub(r"(?:\\s*\\n\\s*-{3,}\\s*)+\\s*\\n\\s*\\*[^*\\n].*?本简报.*?\\*\\s*$",\n'
+    '                "\\n", md.rstrip(), flags=re.S)'
+)
+new2 = (
+    '    # 同样禁止跨空行／跨标题，避免把中途小注当成文末声明整段截掉\n'
+    '    md = re.sub(r"(?:\\s*\\n\\s*-{3,}\\s*)+\\s*\\n\\s*\\*(?:(?!\\n\\s*\\n)(?!\\n#{1,6} ).)+?本简报"\n'
+    '                r"(?:(?!\\n\\s*\\n)(?!\\n#{1,6} ).)*?\\*\\s*$",\n'
+    '                "\\n", md.rstrip(), flags=re.S)'
+)
+assert old2 in s, 'parse_sections regex not found'
+s = s.replace(old2, new2)
+
+io.open(p, 'w', encoding='utf-8').write(s)
+print('patched ok')

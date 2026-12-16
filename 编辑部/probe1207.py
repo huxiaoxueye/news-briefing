@@ -1,1 +1,26 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGpzb24sIHVybGxpYi5yZXF1ZXN0LCB1cmxsaWIucGFyc2UKCmRlZiBwb3N0KHVybCwgZGF0YSk6CiAgICByZXEgPSB1cmxsaWIucmVxdWVzdC5SZXF1ZXN0KAogICAgICAgIHVybCwKICAgICAgICBkYXRhPXVybGxpYi5wYXJzZS51cmxlbmNvZGUoZGF0YSkuZW5jb2RlKCksCiAgICAgICAgaGVhZGVycz17IlVzZXItQWdlbnQiOiAiTW96aWxsYS81LjAiLCAiQ29udGVudC1UeXBlIjogImFwcGxpY2F0aW9uL3gtd3d3LWZvcm0tdXJsZW5jb2RlZCIsCiAgICAgICAgICAgICAgICAgIlJlZmVyZXIiOiAiaHR0cHM6Ly93d3cuY25pbmZvLmNvbS5jbi9uZXcvY29tbW9uVXJsP3VybD1kaXNjbG9zdXJlL2xpc3Qvbm90aWNlIn0sCiAgICApCiAgICByZXR1cm4ganNvbi5sb2Fkcyh1cmxsaWIucmVxdWVzdC51cmxvcGVuKHJlcSwgdGltZW91dD0yNSkucmVhZCgpLmRlY29kZSgidXRmLTgiLCAiaWdub3JlIikpCgpmb3IgbmFtZSBpbiBbIuW+t+WKm+iCoeS7vSIsICLnhKbkvZzkuIfmlrkiXToKICAgIGZvciBkIGluIFsiMjAyNi0xMi0wOCIsICIyMDI2LTEyLTA3IiwgIjIwMjYtMTItMDUiLCAiMjAyNi0xMi0wNCIsICIyMDI2LTEyLTAzIl06CiAgICAgICAgdHJ5OgogICAgICAgICAgICByID0gcG9zdCgiaHR0cHM6Ly93d3cuY25pbmZvLmNvbS5jbi9uZXcvZnVsbHRleHRTZWFyY2gvZnVsbCIsCiAgICAgICAgICAgICAgICAgICAgIHsic2VhcmNoa2V5IjogbmFtZSwgInNkYXRlIjogZCwgImVkYXRlIjogZCwgImlzZnVsbHRleHQiOiAiZmFsc2UiLAogICAgICAgICAgICAgICAgICAgICAgInNvcnROYW1lIjogInB1YmRhdGUiLCAic29ydFR5cGUiOiAiZGVzYyIsICJwYWdlTnVtIjogIjEiLCAicGFnZVNpemUiOiAiMzAifSkKICAgICAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6CiAgICAgICAgICAgIHByaW50KG5hbWUsIGQsICJFUlIiLCBlKTsgY29udGludWUKICAgICAgICBhbm5zID0gci5nZXQoImFubm91bmNlbWVudHMiKSBvciBbXQogICAgICAgIHByaW50KG5hbWUsIGQsICItPiIsIGxlbihhbm5zKSwgInRvdGFsOiIsIHIuZ2V0KCJ0b3RhbEFubm91bmNlbWVudCIpKQogICAgICAgIGZvciBhIGluIGFubnNbOjEwXToKICAgICAgICAgICAgcHJpbnQoIiAgICAiLCBhLmdldCgic2VjTmFtZSIpLCAifCIsIGEuZ2V0KCJhbm5vdW5jZW1lbnRUaXRsZSIpLCAifCIsIGEuZ2V0KCJhZGp1bmN0VXJsIikpCiAgICAgICAgaWYgYW5uczoKICAgICAgICAgICAgYnJlYWs=
+# -*- coding: utf-8 -*-
+import json, urllib.request, urllib.parse
+
+def post(url, data):
+    req = urllib.request.Request(
+        url,
+        data=urllib.parse.urlencode(data).encode(),
+        headers={"User-Agent": "Mozilla/5.0", "Content-Type": "application/x-www-form-urlencoded",
+                 "Referer": "https://www.cninfo.com.cn/new/commonUrl?url=disclosure/list/notice"},
+    )
+    return json.loads(urllib.request.urlopen(req, timeout=25).read().decode("utf-8", "ignore"))
+
+for name in ["德力股份", "焦作万方"]:
+    for d in ["2026-12-08", "2026-12-07", "2026-12-05", "2026-12-04", "2026-12-03"]:
+        try:
+            r = post("https://www.cninfo.com.cn/new/fulltextSearch/full",
+                     {"searchkey": name, "sdate": d, "edate": d, "isfulltext": "false",
+                      "sortName": "pubdate", "sortType": "desc", "pageNum": "1", "pageSize": "30"})
+        except Exception as e:
+            print(name, d, "ERR", e); continue
+        anns = r.get("announcements") or []
+        print(name, d, "->", len(anns), "total:", r.get("totalAnnouncement"))
+        for a in anns[:10]:
+            print("    ", a.get("secName"), "|", a.get("announcementTitle"), "|", a.get("adjunctUrl"))
+        if anns:
+            break

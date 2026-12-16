@@ -1,1 +1,21 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZQpwID0gcidDOi9Vc2Vycy9BZG1pbmlzdHJhdG9yL1dvcmtCdWRkeS9zcGFjZXMvMjAyNl8xMV8xOV8yMS0wOS0yMS/nvJbovpHpg6gvMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDEubWQnCnJhdyA9IGlvLm9wZW4ocCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCmxpbmVzID0gcmF3LnJlcGxhY2UoJ1xyXG4nLCAnXG4nKS5zcGxpdCgnXG4nKQpyb3dzID0gW10KZm9yIGxpbmUgaW4gbGluZXM6CiAgICBpZiBub3QgbGluZS5zdGFydHN3aXRoKCctICoqJyk6CiAgICAgICAgY29udGludWUKICAgIGlmICfvvIjmnaXmupAnIG5vdCBpbiBsaW5lOgogICAgICAgIGNvbnRpbnVlCiAgICBtID0gcmUubWF0Y2gocictIFwqXCooLis/KVwqXCpb77yaOl0oLio/KSjvvIjmnaXmupAuKik/JCcsIGxpbmUpCiAgICBpZiBub3QgbToKICAgICAgICBjb250aW51ZQogICAgdGl0bGUgPSBtLmdyb3VwKDEpCiAgICBib2R5ID0gbS5ncm91cCgyKQogICAgdG90ID0gbGVuKHRpdGxlKSArIGxlbihib2R5KQogICAgcm93cy5hcHBlbmQoKHRvdCwgdGl0bGUsIGJvZHkpKQpyb3dzLnNvcnQocmV2ZXJzZT1UcnVlKQpmb3IgdG90LCB0LCBiIGluIHJvd3NbOjIyXToKICAgIHByaW50KHRvdCwgJ3wnLCB0WzoyNl0sICd8IGNoYXJzIGJvZHknLCBsZW4oYikp
+# -*- coding: utf-8 -*-
+import io, re
+p = r'C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻午报_2026-12-01.md'
+raw = io.open(p, encoding='utf-8').read()
+lines = raw.replace('\r\n', '\n').split('\n')
+rows = []
+for line in lines:
+    if not line.startswith('- **'):
+        continue
+    if '（来源' not in line:
+        continue
+    m = re.match(r'- \*\*(.+?)\*\*[：:](.*?)(（来源.*)?$', line)
+    if not m:
+        continue
+    title = m.group(1)
+    body = m.group(2)
+    tot = len(title) + len(body)
+    rows.append((tot, title, body))
+rows.sort(reverse=True)
+for tot, t, b in rows[:22]:
+    print(tot, '|', t[:26], '| chars body', len(b))

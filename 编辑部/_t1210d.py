@@ -1,1 +1,18 @@
-aW1wb3J0IGlvCnA9JzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+WNiOaKpV8yMDI2LTEyLTEwLm1kJwpzPWlvLm9wZW4ocCxlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKcmVwcz1bCiMg6YCf6KeIMSDnvKnliLA3MOWGhQooIioqQeiCoeWNiOebmOaUvumHj+Wkp+a2qO+8jOayquaMh+a2qDEuMDUl5oqlMzY3My4wOOeCue+8jOWIm+S4muadv+aMh+a2qDMuMjgl44CCKiog56eR5YibNTDmtqg0LjE1Je+8jOWNiuaXpeaIkOS6pDEwOTg35Lq/5YWD77yM6LaFNTEwMOWPquS4quiCoeS4iua2qOOAgiIsCiAiKipB6IKh5Y2I55uY5pS+6YeP5aSn5rao77yM5rKq5oyH5raoMS4wNSXmiqUzNjczLjA454K577yM5Yib5Lia5p2/5oyH5raoMy4yOCXjgIIqKiDljYrml6XmiJDkuqQxMDk4N+S6v+WFg++8jOi2hTUxMDDlj6rkuKrogqHkuIrmtqjjgIIiKSwKIyDpgJ/op4g4IOihpeWIsDQw5Lul5LiKCigiKirlt6XooYzjgIHlhpzooYzjgIHkuK3lm73kurrkv53lrprlop7lkIzml6Xojrfor4Hnm5HkvJrms6jlhozmibnlpI3vvIzlkIjorqHmi5/li5/otYTkuI3otoUyNzUw5Lq/5YWD44CCKioiLAogIioq5bel6KGM44CB5Yac6KGM44CB5Lit5Zu95Lq65L+d5a6a5aKe5ZCM5pel6I636K+B55uR5Lya5rOo5YaM5om55aSN77yM5ZCI6K6h5ouf5Yuf6LWE5LiN6LaFMjc1MOS6v+WFg+OAgioqIOaJueWkjTEy5Liq5pyI5YaF5pyJ5pWI77yM5Yuf6LWE6KGl5YWF5qC45b+D5LiA57qn6LWE5pys44CCIiksCiMg55Sf54yq6ZO+5o6l5L+u5q2jCigiaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIxMDM5NTIxNTQ0NjQuaHRtbCIsImh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMTAzOTUyMTM5MjE1Lmh0bWwiKSwKXQpmb3IgYSxiIGluIHJlcHM6CiAgICBhc3NlcnQgYSBpbiBzLCBhWzo0MF0KICAgIHM9cy5yZXBsYWNlKGEsYikKaW8ub3BlbihwLCd3JyxlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzKQpwcmludCgnb2snKQo=
+import io
+p='05_归档/2026-12/新闻午报_2026-12-10.md'
+s=io.open(p,encoding='utf-8').read()
+reps=[
+# 速览1 缩到70内
+("**A股午盘放量大涨，沪指涨1.05%报3673.08点，创业板指涨3.28%。** 科创50涨4.15%，半日成交10987亿元，超5100只个股上涨。",
+ "**A股午盘放量大涨，沪指涨1.05%报3673.08点，创业板指涨3.28%。** 半日成交10987亿元，超5100只个股上涨。"),
+# 速览8 补到40以上
+("**工行、农行、中国人保定增同日获证监会注册批复，合计拟募资不超2750亿元。**",
+ "**工行、农行、中国人保定增同日获证监会注册批复，合计拟募资不超2750亿元。** 批复12个月内有效，募资补充核心一级资本。"),
+# 生猪链接修正
+("https://finance.eastmoney.com/a/202612103952154464.html","https://finance.eastmoney.com/a/202612103952139215.html"),
+]
+for a,b in reps:
+    assert a in s, a[:40]
+    s=s.replace(a,b)
+io.open(p,'w',encoding='utf-8').write(s)
+print('ok')

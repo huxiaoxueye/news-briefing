@@ -1,1 +1,364 @@
-PCFET0NUWVBFIGh0bWw+CjxodG1sIGxhbmc9ImVuIj4KPGhlYWQ+Cgk8bWV0YSBjaGFyc2V0PSJnYjIzMTIiPgoJPG1ldGEgbmFtZT0idmlld3BvcnQiIGNvbnRlbnQ9IndpZHRoPWRldmljZS13aWR0aCxpbml0aWFsLXNjYWxlPTEiPgoJPG1ldGEgaHR0cC1lcXVpdj0iWC1VQS1Db21wYXRpYmxlIiBjb250ZW50PSJpZT1lZGdlIj4KICAgIDxtZXRhIGh0dHAtZXF1aXY9IkNvbnRlbnQtU2VjdXJpdHktUG9saWN5IiBjb250ZW50PSJ1cGdyYWRlLWluc2VjdXJlLXJlcXVlc3RzIj4gCgk8IS0t0MLOxc+4wMDSsy0tPgoJPE1FVEEgbmFtZT0iZmlsZXR5cGUiIGNvbnRlbnQ9IjAiPgoJPE1FVEEgbmFtZT0icHVibGlzaGVkdHlwZSIgY29udGVudD0iMSI+Cgk8TUVUQSBuYW1lPSJwYWdldHlwZSIgY29udGVudD0iMSI+Cgk8TUVUQSBuYW1lPSJjYXRhbG9ncyIgY29udGVudD0iNTA0MDU4OTA1OzUwNDEyOTgyNSI+Cgk8TUVUQSBuYW1lPSJjb250ZW50aWQiIGNvbnRlbnQ9IjUyNzg4MjgyNyI+Cgk8TUVUQSBuYW1lPSJwdWJsaXNoZGF0ZSIgY29udGVudD0iMjAyNi0xMS0yNSI+Cgk8TUVUQSBuYW1lPSJhdXRob3IiIGNvbnRlbnQ9Isbr1sfTsSI+Cgk8TUVUQSBuYW1lPSJzb3VyY2UiIGNvbnRlbnQ9ItHruePN+CI+Cgk8TUVUQSBOQU1FPSJXVC5jZ19uIiBDT05URU5UPSLR67njzfjUrbS0oaSyxr6tIj4KCTxtZXRhIG5hbWU9ImRlc2NyaXB0aW9uIiBjb250ZW50PSIiICAvPgoJPGJhc2UgdGFyZ2V0PSJfYmxhbmsiIC8+CiAgICA8dGl0bGU+MTHUwjI1yNW5+sTayczGt8bau/XK1cXM19/KxrfWu68gvbnDutXHs6w1JV/R67njzfg8L3RpdGxlPgoJPGxpbmsgcmVsPSJzdHlsZXNoZWV0IiBocmVmPSIvL3d3dy5jbnIuY24vYm93ZXJfY29tcG9uZW50cy90eXBvL3R5cG8uY3NzIj4KCTxsaW5rIHJlbD0ic3R5bGVzaGVldCIgaHJlZj0iLy93d3cuY25yLmNuLzIwMjEvc2p5L2Nzcy92b2ljZS5jc3MiPgoJPGxpbmsgcmVsPSJzdHlsZXNoZWV0IiBocmVmPSIvL3d3dy5jbnIuY24vMjAyMS9zankvY3NzL3Bvc3QuY3NzIj4KCTxsaW5rIHJlbD0ic3R5bGVzaGVldCIgaHJlZj0iLy93d3cuY25yLmNuLzIwMjEvc2p5L2Nzcy9wb3N0LW1vYmlsZS5jc3MiIG1lZGlhPSJzY3JlZW4gYW5kIChtYXgtd2lkdGg6IDc2OHB4KSI+Cgk8bGluayByZWw9InN0eWxlc2hlZXQiIGhyZWY9Ii8vd3d3LmNuci5jbi8yMDIxL3NqeS9jc3MvZm9vdGVyaGVhZGVyLmNzcyI+Cgk8bGluayByZWw9InN0eWxlc2hlZXQiIGhyZWY9Ii8vd3d3LmNuci5jbi8yMDIxL3NqeS9jc3MvZm9vdGVyaGVhZGVyLW1vYmlsZS5jc3MiIG1lZGlhPSJzY3JlZW4gYW5kIChtYXgtd2lkdGg6IDc2OHB4KSI+CiAgICA8bGluayByZWw9InN0eWxlc2hlZXQiIGhyZWY9Ii8vd3d3LmNuci5jbi8yMDIxL3NqeS9jc3MvMjAyMTEyMjEuY3NzIj4KCTxzdHlsZT4KCQkjcmVhZG1vcmUgLnNoYWRlIHsgICAgCgkJCWJhY2tncm91bmQ6IHVybCgnLy93d3cuY25yLmNuLzIwMjEvc2p5L2ltYWdlcy9zaGFkZS5wbmc/dj0yJykgcmVwZWF0LXggMCAwOwkJCQoJCX0KICAgICAgICAuVFJTX0VkaXRvciBpbWcge21heC13aWR0aDogNjYwcHg7fQoJCWVtIHtmb250LXN0eWxlOiBpdGFsaWM7fQogICAgICAgIC5hcnRpY2xlLWNvbnRlbnQgaW1nIHtwb2ludGVyLWV2ZW50czogbm9uZTt9CgkJLmFydGljbGUtbWFpbiBwIGEgaW1nIHtkaXNwbGF5OiBpbmxpbmUtYmxvY2s7fQogICAgICAgICAuYXJ0aWNsZS1jb250ZW50IHB7d29yZC1icmVhazogYnJlYWstYWxsO3dvcmQtd3JhcDogYnJlYWstd29yZDt9CiAgICAgICAgIC55YW5qaWFuIC5ib3gtYm9keSAuaXRlbSBhIGltZyB7CgkJICAgICBkaXNwbGF5OiBibG9jazsKCQkgICAgIHdpZHRoOiAxMzFweDsKCQkgICAgIGhlaWdodDogMTc0LjZweDsKCQkgICAgIG9iamVjdC1maXQ6IGNvbnRhaW47CgkJIH0KCQkgLnlhbmppYW4gLmJveC1ib2R5IC5pdGVtIHsKCQkgICAgIGhlaWdodDogMTc0LjZweDsKCQkgfQoJCSAueWFuamlhbiB7CgkJICAgICBoZWlnaHQ6IDI2NXB4OwoJCSB9Cgk8L3N0eWxlPgo8L2hlYWQ+Cjxib2R5PgoJPGltZyBzdHlsZT0iZGlzcGxheTogbm9uZTsiIHNyYz0iLy93d3cuY25yLmNuLzIwMjEvc2hhcmUyMDIxMDUyMS5wbmciIC8+Cgk8ZGl2IGNsYXNzPSJ3cmFwcGVyIj4KCQk8IS0tIM2o08PNtyAtLT4KCQk8c2NyaXB0IHR5cGU9InRleHQvamF2YXNjcmlwdCIgaWQ9Imdsb2JhbGhlYWRlciIgZGF0YS1sb2dvPSJ0cnVlIiBzcmM9Ii8vd3d3LmNuci5jbi8yMDIxL2hlYWRlci5qcz92PTExIiBjaGFyc2V0PSJ1dGYtOCI+PC9zY3JpcHQ+CgkJPCEtLSDNqNPDzbcgLS0+CgkJPGRpdiBpZD0icGVybnktbWFpbiI+CgkJCTxkaXYgY2xhc3M9InJvdyBjbGVhcmZpeCI+CgkJCQk8ZGl2IGlkPSJtYWluIj4JCQkJCgkJCQkJPGRpdiBjbGFzcz0iYnJlYWRjcnVtYiI+CgkJCQkJCTxhIGhyZWY9Ii8vd3d3LmNuci5jbi8iPsrX0rM8L2E+Jm5ic3A7PiZuYnNwOzxhIGhyZWY9Ii4uLy4uLyIgY2xhc3M9IkN1cnJDaG5sQ2xzIj7R67njzfiyxr6tPC9hPiZuYnNwOyZndDsmbmJzcDs8YSBocmVmPSIuLi8iIGNsYXNzPSJDdXJyQ2hubENscyI+0eu548341K20tKGkssa+rTwvYT4KCQkJCQk8L2Rpdj4KCQkJCQk8ZGl2IGNsYXNzPSJhcnRpY2xlIj4KCQkJCQkJPGRpdiBjbGFzcz0iYXJ0aWNsZS1oZWFkZXIiPgoJCQkJCQkJPGgxPjEx1MIyNcjVufrE2snMxrfG2rv1ytXFzNffysa31ruvIL25w7rVx7OsNSU8L2gxPgoJCQkJCQkJPGRpdiBjbGFzcz0ic291cmNlIj48c3Bhbj4yMDI2LTExLTI1IDE1OjA5OjQ3PC9zcGFuPjxzcGFuPsC01LSjutHruePN+Dwvc3Bhbj48L2Rpdj4KCQkJCQkJPC9kaXY+CgkJCQkJCTxkaXYgY2xhc3M9ImFydGljbGUtYm9keSBjbGVhcmZpeCI+CgkJCQkJCQk8ZGl2IGNsYXNzPSJhcnRpY2xlLWNvbXBzIiBpZD0iYXJ0aWNsZS1mdW5jIj4KCQkJCQkJCQk8ZGl2IGNsYXNzPSJmb250cyI+CgkJCQkJCQkJCTxkaXYgY2xhc3M9ImFkZCI+PC9kaXY+CgkJCQkJCQkJCTxkaXYgY2xhc3M9Im1pbnVzIj48L2Rpdj4KCQkJCQkJCQk8L2Rpdj4KCQkJCQkJCQk8ZGl2IGNsYXNzPSJhcHBfZG93bmxvYWQiPjxhIGhyZWY9Ii8vbmV3cy5jbnIuY24vc3BlY2lhbC9uZXdzYXBwL2luZGV4Lmh0bWwiPjwvYT48L2Rpdj4KCQkJCQkJCQk8ZGl2IGNsYXNzPSJzaGFyZXMiPgoJCQkJCQkJCQk8ZGl2IGNsYXNzPSJiZHNoYXJlLWJ1dHRvbnMiPgoJCQkJCQkJCQkJPGEgaHJlZj0iamF2YXNjcmlwdDogdm9pZCgwKTsiIHRhcmdldD0iX3NlbGYiIGNsYXNzPSJiZHNfd2VpeGluIiBkYXRhLWNtZD0id2VpeGluIiB0aXRsZT0it9bP7bW9zqLQxSI+PC9hPgoJCQkJCQkJCQkJPGEgaHJlZj0iamF2YXNjcmlwdDogdm9pZCgwKTsiIHRhcmdldD0iX3NlbGYiIGNsYXNzPSJiZHNfdHNpbmEiIGRhdGEtY21kPSJ0c2luYSIgdGl0bGU9IrfWz+21vdDCwMvOorKpIj48L2E+CgkJCQkJCQkJCQk8YSBocmVmPSJqYXZhc2NyaXB0OiB2b2lkKDApOyIgdGFyZ2V0PSJfc2VsZiIgY2xhc3M9ImJkc19xem9uZSIgZGF0YS1jbWQ9InF6b25lIiB0aXRsZT0it9bP7bW9UVG/1bzkIj48L2E+CgkJCQkJCQkJCTwvZGl2PgoJCQkJCQkJCTwvZGl2PgoJCQkJCQkJCTxkaXYgY2xhc3M9InRvVG9wIiBpZD0iZ29Ub3AiPjwvZGl2PgoJCQkJCQkJPC9kaXY+CgkJCQkJCQk8ZGl2IGNsYXNzPSJhcnRpY2xlLW1haW4iPgoJCQkJCQkJCTxhdWRpbyBzcmM9IiIgaWQ9InBvc3RlckF1ZGlvIiBzdHlsZT0iZGlzcGxheTogbm9uZTsiPjwvYXVkaW8+CgkJCQkJCQkJPGRpdiBjbGFzcz0iYXJ0aWNsZS1jb250ZW50Ij4KCQkJCQkJCQkJPCEtLWNvbnRlbnQtLT4KCQkJCQkJCQkJPHAgc3R5bGU9InRleHQtaW5kZW50OjJlbSI+MTHUwjI1yNWjrLn6xNrJzMa3xtq79crVxczX38rGt9a7r6OsuPfGt9bW1ce1+LK70ruho8nP1cfGt9bWt73D5qOsvbnDutXHs6w1JaOsUFZD1cezrDQlo6y9ucy/1ce9/DQlo6y8r9TLxbfP39XHs6wzJaOs0tK2/rS8oaLJ1bzuoaLGv8asoaK0v7G9oaK817S81cezrDIloaPPwrX4xrfW1tbQo6y7ps79tfizrDklo6y7ptL4oaLMvMvh7661+LOsOCWjrLn6vMrNrbX4vfw3JaOsu6bNraGi7tm1+LOsNiWjrLKsoaK7psLBtfizrDQlo6y7pr3woaLCwbrPvfChorum0L+horbgvqe56LX4s6wzJaOsyfrW7aGi0rq7r8b4oaK7psT4tfizrDIloaOjqNHrueOyxr6to6k8L3A+CgkJCQkJCQkJCTwhLS0vY29udGVudC0tPgoJCQkJCQkJCTwvZGl2PgoJCQkJCQkJCTxkaXYgY2xhc3M9ImFydGljbGUtZWRpdGVyIj4KCQkJCQkJCQkJPHNwYW4+seC8rTrG69bH07E8L3NwYW4+CgkJCQkJCQkJPC9kaXY+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzcz0iYXJ0aWNsZS1jb3B5cmlnaHQiIHN0eWxlPSJ0ZXh0LWFsaWduOmp1c3RpZnk7IGZvbnQtd2VpZ2h0OiBib2xkO3RleHQtaW5kZW50OjI4cHg7Ij4KCQkJCQkJCQkJPHNwYW4+uPy24L6rssrXytG2x+vU2tOm08PK0LOhz8LU2KGw0eu54834obG/zbuntsuho7u2063M4bmp0MLOxc/fy/ejrDI00KHKsbGowc/IyM/fNDAwLTgwMC0wMDg4o7vP+7fR1d/Ssr/Jzai5/dHruePN+KGw18TEvsTxz/u30dXfzbbL38a9zKihsc/fyc/NtsvfoaOw5sioyfnD96O6sb7OxNXCsObIqLnpyvTR67njzfjL+dPQo6zOtL6tytrIqLK7tcPXqtTYoaPXqtTYx+vBqs+1o7pjbnJiYW5xdWFuQGNuci5jbqOssrvX8NbY1K20tLXE0NDOqs7Sw8e9q9e3vr/U8MjOoaM8L3NwYW4+CgkJCQkJCQkJPC9kaXY+CgkJCQkJCQkJPGRpdiBjbGFzcz0iYXJ0aWNsZS1hY3Rpb25zIj4KCQkJCQkJCQkJPHNwYW4gY2xhc3M9InVwIj4KCQkJCQkJCQkJCTxpIGNsYXNzPSJpY29uIj48L2k+CgkJCQkJCQkJCTwvc3Bhbj4KCQkJCQkJCQk8L2Rpdj4KCQkJCQkJCQk8ZGl2IGNsYXNzPSJhZCI+CgkJCQkJCQkJCTwhLS1hIGhyZWY9IiI+PGltZyBzcmM9Ii8vd3d3LmNuci5jbi8yMDIxL3NqeS9pbWFnZXMvcG9zdF9BRDIucG5nIiB3aWR0aD0iNjYwIiBoZWlnaHQ9IjkwIiBhbHQ9IiI+PC9hLS0+CgkJCQkJCQkJPC9kaXY+CgkJCQkJCQkJPGRpdiBjbGFzcz0iaG90TGlzdC13cmFwcGVyIj4KCQkJCQkJCQkJPGRpdiBjbGFzcz0iaG90TGlzdCI+CgkJCQkJCQkJCQk8ZGl2IGNsYXNzPSJib3giPgoJCQkJCQkJCQkJCTxkaXYgY2xhc3M9ImJveC1oZWFkIGNsZWFyZml4Ij4KCQkJCQkJCQkJCQkJPGRpdiBjbGFzcz0ibGVmdCI+PGE+yMiw8TwvYT48L2Rpdj4KCQkJCQkJCQkJCQkJPGRpdiBjbGFzcz0icmlnaHQiPgoJCQkJCQkJCQkJCQkJPGZvcm0gYWN0aW9uPSIvL3MuY25yLmNuL2luZGV4X3N1Yi5odG1sIiBjbGFzcz0iZm9ybSIgbWV0aG9kPSJHRVQiIGFjY2VwdC1jaGFyc2V0PSJ1dGYtOCI+CgkJCQkJCQkJCQkJCQkJPGRpdiBjbGFzcz0iaW5wdXRfd3JhcHBlciI+CgkJCQkJCQkJCQkJCQkJCTxpbnB1dCB0eXBlPSJ0ZXh0IiBuYW1lPSJrZXkiIGlkPSIiIHZhbHVlPSLL0cv3IiBvbmZvY3VzPSJpZih0aGlzLnZhbHVlPT0ny9HL9ycpdGhpcy52YWx1ZT0nJzsiPgoJCQkJCQkJCQkJCQkJCQk8YnV0dG9uIHR5cGU9InN1Ym1pdCI+PC9idXR0b24+CgkJCQkJCQkJCQkJCQkJPC9kaXY+CgkJCQkJCQkJCQkJCQk8L2Zvcm0+CgkJCQkJCQkJCQkJCTwvZGl2PgoJCQkJCQkJCQkJCTwvZGl2PgoJCQkJCQkJCQkJCTxkaXYgY2xhc3M9ImJveC1ib2R5Ij4KCQkJCQkJCQkJCQkJPHVsIGlkPSJob3QtdG9wIj48L3VsPgoJCQkJCQkJCQkJCTwvZGl2PgoJCQkJCQkJCQkJPC9kaXY+CgkJCQkJCQkJCQk8ZGl2IGNsYXNzPSJjb2RlIj4KCQkJCQkJCQkJCQk8aW1nIHNyYz0iLy93d3cuY25yLmNuLzIwMjEvc2p5L2ltYWdlcy9jb2RlLnBuZyIgYWx0PSIiPgoJCQkJCQkJCQkJCTxzcGFuPrOksLS2/s6swus8YnI+udjXor6rssrE2sjdPC9zcGFuPgoJCQkJCQkJCQkJPC9kaXY+CgkJCQkJCQkJCTwvZGl2PgoJCQkJCQkJCTwvZGl2PgoJCQkJCQkJCTxkaXYgY2xhc3M9InNwZWNpYWwiPgoJCQkJCQkJCQk8ZGl2IGNsYXNzPSJib3giPgoJCQkJCQkJCQkJPGRpdiBjbGFzcz0iYm94LWhlYWQgY2xlYXJmaXgiPgoJCQkJCQkJCQkJCTxkaXYgY2xhc3M9ImxlZnQiPjxhIGhyZWY9Ii8vd3d3LmNuci5jbi96aHVhbnRpL25ld3MvIj7XqMziPC9hPjwvZGl2PgoJCQkJCQkJCQkJCTxkaXYgY2xhc3M9InJpZ2h0Ij48YSBjbGFzcz0ibW9yZSIgaHJlZj0iLy93d3cuY25yLmNuL3podWFudGkvbmV3cy8iPrj8tuAmZ3Q7Jmd0OzwvYT48L2Rpdj4KCQkJCQkJCQkJCTwvZGl2PgoJCQkJCQkJCQkJPGRpdiBjbGFzcz0iYm94LWJvZHkgY2xlYXJmaXgiPgoJCQkJCQkJCQkJCQoJCQkJCQkJCQkJCTxkaXYgY2xhc3M9Iml0ZW0iPgoJCQkJCQkJCQkJCQk8YSBocmVmPSJodHRwczovL25ld3MuY25yLmNuLzIwMjZ6dC9jcGMvIj48aW1nIHNyYz0iaHR0cHM6Ly93d3cuY25yLmNuL3podWFudGkvbmV3cy8yMDI2MDYwNy9XMDIwMjYwNzAyNTQ0Njc3NTc3MTg5LmpwZyIgd2lkdGg9IjIwMCIgaGVpZ2h0PSI5MCIgYWx0PSLH7Nej1tC5+rmysvq1s7PJwaIxMDXW3MTqIj48L2E+CgkJCQkJCQkJCQkJPC9kaXY+CgkJCQkJCQkJCQkJCgkJCQkJCQkJCQkJPGRpdiBjbGFzcz0iaXRlbSI+CgkJCQkJCQkJCQkJCTxhIGhyZWY9Imh0dHBzOi8vbmV3cy5jbnIuY24vMjAyNnp0L2NoYW5nemhlbmcvIj48aW1nIHNyYz0iaHR0cHM6Ly93d3cuY25yLmNuL3podWFudGkvbmV3cy8yMDI2MTAyMS9XMDIwMjYxMDIxNjYwMjQzMDQ4MzE0LmpwZyIgd2lkdGg9IjIwMCIgaGVpZ2h0PSI5MCIgYWx0PSLi2dD4s6TV976ryfEgt9y9+Li00MvV97PMIj48L2E+CgkJCQkJCQkJCQkJPC9kaXY+CgkJCQkJCQkJCQkJCgkJCQkJCQkJCQkJPGRpdiBjbGFzcz0iaXRlbSI+CgkJCQkJCQkJCQkJCTxhIGhyZWY9Imh0dHBzOi8vbmV3cy5jbnIuY24vMjAyNnp0LzIwMjZ3emZoLyI+PGltZyBzcmM9Imh0dHBzOi8vd3d3LmNuci5jbi96aHVhbnRpL25ld3MvMjAyNjExMDEvVzAyMDI2MTEwMTQyNzYyMDMxMDc4Mi5qcGciIHdpZHRoPSIyMDAiIGhlaWdodD0iOTAiIGFsdD0iMjAyNsTqysC957ulwarN+LTzu+HO2tXyt+W74SI+PC9hPgoJCQkJCQkJCQkJCTwvZGl2PgoJCQkJCQkJCQkJCQoJCQkJCQkJCQkJPC9kaXY+CgkJCQkJCQkJCTwvZGl2PgoJCQkJCQkJCTwvZGl2PgoJCQkJCQkJPC9kaXY+CgkJCQkJCTwvZGl2PgoJCQkJCTwvZGl2PgoJCQkJPC9kaXY+CgkJCQk8ZGl2IGlkPSJhc2lkZSI+CgkJCQkJPGRpdiBjbGFzcz0iZXJ3ZW4iPgoJCQkJCQk8ZGl2IGNsYXNzPSJib3giIHN0eWxlPSJtYXJnaW4tdG9wOiAwOyI+CgkJCQkJCQkKCQkJCQkJCTxhIGhyZWY9Imh0dHA6Ly93d3cuY25yLmNuL2Vyd2VuLyI+PGltZyBzcmM9Imh0dHBzOi8vd3d3LmNuci5jbi9lcndlbi9ld3RwLzIwMjExMjA2L1cwMjAyNTA0MDI0OTUxNTE4NDQzMjYuanBnIiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjQ2MSIgYWx0PSIiPjwvYT4KCQkJCQkJCQoJCQkJCQk8L2Rpdj4KCQkJCQk8L2Rpdj4KCQkJCQk8ZGl2IGNsYXNzPSJib3giPgoJCQkJCQk8ZGl2IGNsYXNzPSJ5YW5qaWFuIj4KCQkJCQkJCTxkaXYgY2xhc3M9ImJveC1oZWFkIGNsZWFyZml4Ij4KCQkJCQkJCQk8ZGl2IGNsYXNzPSJsZWZ0Ij48YSBocmVmPSIvL3d3dy5jbnIuY24veWFuamlhbi8iPjwvYT48L2Rpdj4KCQkJCQkJCQk8ZGl2IGNsYXNzPSJyaWdodCI+PGEgY2xhc3M9Imh1YW55aWh1YW4iIGhyZWY9ImphdmFzY3JpcHQ6IHZvaWQoMCk7Ij48L2E+PC9kaXY+CgkJCQkJCQk8L2Rpdj4KCQkJCQkJCTxkaXYgY2xhc3M9ImJveC1ib2R5IGNsZWFyZml4IiBpZD0ieWFuamlhbi1saXN0Ij48L2Rpdj4KCQkJCQkJPC9kaXY+CgkJCQkJPC9kaXY+CgkJCQkJPGRpdiBjbGFzcz0iYWQiPgoJCQkJCQk8IS0tYSBocmVmPSIiPjxpbWcgc3JjPSIvL3d3dy5jbnIuY24vMjAyMS9zankvaW1hZ2VzL3Bvc3RfQUQxLnBuZyIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMDAiIGFsdD0iIj48L2EtLT4KCQkJCQk8L2Rpdj4KCQkJCQk8ZGl2IGNsYXNzPSJ5YW5nZ3Vhbmd3YW5ncGluZyI+CgkJCQkJCTxkaXYgY2xhc3M9ImJveCI+CgkJCQkJCQk8ZGl2IGNsYXNzPSJib3gtaGVhZCBjbGVhcmZpeCI+CgkJCQkJCQkJPGRpdiBjbGFzcz0ibGVmdCI+PGEgaHJlZj0iLy9uZXdzLmNuci5jbi9jb21tZW50L2NucnAvIj7R67njzfjGwDwvYT48L2Rpdj4KCQkJCQkJCQk8ZGl2IGNsYXNzPSJyaWdodCI+PGEgY2xhc3M9Im1vcmUiIGhyZWY9Ii8vbmV3cy5jbnIuY24vY29tbWVudC9jbnJwLyI+uPy24D4+PC9hPjwvZGl2PgoJCQkJCQkJPC9kaXY+CgkJCQkJCQk8ZGl2IGNsYXNzPSJib3gtYm9keSI+CgkJCQkJCQkJPHVsPgoJCQkJCQkJCQkKCQkJCQkJCQkJPGxpPgoJCQkJCQkJCQkJPGgzPgoJCQkJCQkJCQkJCTxzcGFuPgoJCQkJCQkJCQkJCQk8YSBocmVmPSJodHRwczovL3d3dy5jbnIuY24vbmV3c2NlbnRlci9jb21tZW50L2NucnAvMjAyNjA4MjQvdDIwMjYwODI0XzUyNzc4OTkyNi5zaHRtbCI+yti7pMngvOLJz7XEsLLIq8jdsru1w6Gwwv2w68XEobE8L2E+CgkJCQkJCQkJCQkJCTxpIGNsYXNzPSJzb3VuZCI+PC9pPgoJCQkJCQkJCQkJCTwvc3Bhbj4KCQkJCQkJCQkJCTwvaDM+CgkJCQkJCQkJCTwvbGk+CgkJCQkJCQkJCQoJCQkJCQkJCQk8bGk+CgkJCQkJCQkJCQk8aDM+CgkJCQkJCQkJCQkJPHNwYW4+CgkJCQkJCQkJCQkJCTxhIGhyZWY9Imh0dHBzOi8vd3d3LmNuci5jbi9uZXdzY2VudGVyL2NvbW1lbnQvY25ycC8yMDI2MDQyNS90MjAyNjA0MjVfNTI3NjAwMjIyLnNodG1sIj5BSbS01/e1xKGwxNyhsdProbCyu8TcobEgyMvKvNbVyse6y9DEPC9hPgoJCQkJCQkJCQkJCQk8aSBjbGFzcz0ic291bmQiPjwvaT4KCQkJCQkJCQkJCQk8L3NwYW4+CgkJCQkJCQkJCQk8L2gzPgoJCQkJCQkJCQk8L2xpPgoJCQkJCQkJCQkKCQkJCQkJCQkJCgkJCQkJCQkJCTxsaT4KCQkJCQkJCQkJCTxzcGFuPgoJCQkJCQkJCQkJCTxhIGhyZWY9Imh0dHBzOi8vd3d3LmNuci5jbi9uZXdzY2VudGVyL2NvbW1lbnQvY25ycC8yMDI2MDMxNi90MjAyNjAzMTZfNTI3NTUzNDc5LnNodG1sIj6/xry8z/LJxiCx8MjDQUm8vMr1wtnOqs6lt6iw79DXPC9hPgoJCQkJCQkJCQkJCTxpIGNsYXNzPSJzb3VuZCI+PC9pPgoJCQkJCQkJCQkJPC9zcGFuPgoJCQkJCQkJCQk8L2xpPgoJCQkJCQkJCQkKCQkJCQkJCQk8L3VsPgoJCQkJCQkJPC9kaXY+CgkJCQkJCTwvZGl2PgoJCQkJCTwvZGl2PgoJCQkJCTxkaXYgY2xhc3M9ImFkIj4KCQkJCQkJPCEtLWEgaHJlZj0iIj48aW1nIHNyYz0iLy93d3cuY25yLmNuLzIwMjEvc2p5L2ltYWdlcy9wb3N0X0FEMS5wbmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIiBhbHQ9IiI+PC9hLS0+CgkJCQkJPC9kaXY+CgkJCQkJPGRpdiBjbGFzcz0iamluZ3Bpbmxhbm11Ij4KCQkJCQkJPGRpdiBjbGFzcz0iYm94Ij4KCQkJCQkJCTxkaXYgY2xhc3M9ImJveC1oZWFkIGNsZWFyZml4Ij4KCQkJCQkJCQk8ZGl2IGNsYXNzPSJsZWZ0Ij48YT6+q8a3wLjEvzwvYT48L2Rpdj4KCQkJCQkJCTwvZGl2PgoJCQkJCQkJPGRpdiBjbGFzcz0iYm94LWJvZHkiPgoJCQkJCQkJCQoJCQkJCQkJCTxkaXYgY2xhc3M9ImltZyI+CgkJCQkJCQkJCTxhIGhyZWY9Imh0dHBzOi8vbmV3cy5jbnIuY24vMjAyMnp0L3NkemcvIj48aW1nIHNyYz0iaHR0cHM6Ly93d3cuY25yLmNuL25ld3NjZW50ZXIvanBsbS8yMDIyMTAxMS9XMDIwMjIxMDExMzk0NzE3ODA1MzQ0LnBuZyIgYWx0PSIiPjwvYT4KCQkJCQkJCQk8L2Rpdj4KCQkJCQkJCQkKCQkJCQkJCQk8ZGl2IGNsYXNzPSJpbWciPgoJCQkJCQkJCQk8YSBocmVmPSJodHRwOi8vZmluYW5jZS5jbnIuY24vem1uL3ptbnRzLyI+PGltZyBzcmM9Imh0dHBzOi8vd3d3LmNuci5jbi9uZXdzY2VudGVyL2pwbG0vMjAyMTEyMDEvVzAyMDI0MTIwNTUxOTg5MjY1ODA5NC5qcGciIGFsdD0iIj48L2E+CgkJCQkJCQkJPC9kaXY+CgkJCQkJCQkJCgkJCQkJCQk8L2Rpdj4KCQkJCQkJPC9kaXY+CgkJCQkJPC9kaXY+CgkJCQkJPGRpdiBjbGFzcz0iYWQiPgoJCQkJCQk8IS0tYSBocmVmPSIiPjxpbWcgc3JjPSIvL3d3dy5jbnIuY24vMjAyMS9zankvaW1hZ2VzL3Bvc3RfQUQxLnBuZyIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMDAiIGFsdD0iIj48L2EtLT4KCQkJCQk8L2Rpdj4KCQkJCTwvZGl2PgoJCQk8L2Rpdj4KCQk8L2Rpdj4KCQk8IS0tIM2o08POsiAtLT4KCQk8c2NyaXB0IHR5cGU9InRleHQvamF2YXNjcmlwdCIgaWQ9Imdsb2JhbGZvb3RlciIgc3JjPSIvL3d3dy5jbnIuY24vMjAyMS9mb290ZXIuanMiIGNoYXJzZXQ9InV0Zi04Ij48L3NjcmlwdD4KCQk8IS0tIM2o08POsiAtLT4KCTwvZGl2PgoJPHNjcmlwdCBzcmM9Ii8vd3d3LmNuci5jbi9ib3dlcl9jb21wb25lbnRzL2pxdWVyeS0xLjExLjMvZGlzdC9qcXVlcnkubWluLmpzIj48L3NjcmlwdD4KCTxzY3JpcHQgc3JjPSIvL3d3dy5jbnIuY24vYm93ZXJfY29tcG9uZW50cy9tb2JpbGUtZGV0ZWN0L21vYmlsZS1kZXRlY3QubWluLmpzIj48L3NjcmlwdD4KCTxzY3JpcHQgdHlwZT0idGV4dC9qYXZhc2NyaXB0IiBzcmM9Ii8vanNjYWNoZS5jbnIuY24vcGxheWVyL2hpcmFkaW8ubWluLmpzPzIwMjAxMDE2IiBjaGFyc2V0PSJ1dGYtOCI+PC9zY3JpcHQ+Cgk8c2NyaXB0IHNyYz0iLy93d3cuY25yLmNuLzIwMjEvc2p5L2pzL3NoYXJlLTIwMjExMTI5LmpzIiBjaGFyc2V0PSJ1dGYtOCI+PC9zY3JpcHQ+Cgk8c2NyaXB0IHNyYz0iLy93d3cuY25yLmNuLzIwMjEvc2p5L2pzL3dha2VVcEFwcC5qcyIgY2hhcnNldD0idXRmLTgiPjwvc2NyaXB0PgoJPHNjcmlwdCB0eXBlPSJ0ZXh0L2phdmFzY3JpcHQiIHNyYz0iLy93d3cuY25yLmNuLzIwMjEvc2p5L2pzL3ZvaWNlLmpzIiBjaGFyc2V0PSJ1dGYtOCI+PC9zY3JpcHQ+Cgk8c2NyaXB0IHNyYz0iLy93d3cuY25yLmNuLzIwMjEvc2p5L2pzL3JlYWRtb3JlLmpzIj48L3NjcmlwdD4KCTxzY3JpcHQgc3JjPSIvL3d3dy5jbnIuY24vMjAyMS9zankvanMvcG9zdC5qcyI+PC9zY3JpcHQ+Cgk8c2NyaXB0IHR5cGU9InRleHQvamF2YXNjcmlwdCIgc3JjPSIvL3Jlcy53eC5xcS5jb20vb3Blbi9qcy9qd2VpeGluLTEuNi4wLmpzIj48L3NjcmlwdD4KCTxzdHlsZT4jdGl0bGVfZGVzYyB7ZGlzcGxheTogbm9uZTt9PC9zdHlsZT4KCTxkaXYgaWQ9InRpdGxlX2Rlc2MiPgoJCTxoMT4xMdTCMjXI1bn6xNrJzMa3xtq79crVxczX38rGt9a7ryC9ucO61cezrDUlPC9oMT4KCQk8cD48L3A+Cgk8L2Rpdj4KCTxzY3JpcHQ+CgkJdmFyIHRpdGxlID0gJCgiI3RpdGxlX2Rlc2MgaDEiKS50ZXh0KCk7CgkJdmFyIGRlc2MgPSAkKCIjdGl0bGVfZGVzYyBwIikudGV4dCgpOwoJCWRlc2MgPSBkZXNjLnJlcGxhY2UoLyZuYnNwOy9nLCAiICIpCgkJZGVzYyA9IGRlc2MucmVwbGFjZSgvJnF1b3Q7L2csICciJykKCQlkZXNjID0gZGVzYy5yZXBsYWNlKC88YnI+L2csICIiKQoJCXRpdGxlID0gdGl0bGUucmVwbGFjZSgiJm5ic3A7IiwgIiAiKQoJCXRpdGxlID0gdGl0bGUucmVwbGFjZSgvJnF1b3Q7L2csICciJykKCQl0aXRsZSA9IHRpdGxlLnJlcGxhY2UoLzxicj4vZywgIiIpCgkJdmFyIHd4RGF0YSA9IHsKCQkgICAgImltZ1VybCI6ICIvL3d3dy5jbnIuY24vMjAyMS9zaGFyZTIwMjEwNTIxLnBuZyIsIC8vIDIwMHgyMDAKCQkgICAgImxpbmsiOiB3aW5kb3cubG9jYXRpb24uaHJlZiwKCQkgICAgImRlc2MiOiAiIiArIGRlc2MgKyAiIiwKCQkgICAgInRpdGxlIjogIiIgKyB0aXRsZSArICIiCgkJfTsKCTwvc2NyaXB0PgoJPHNjcmlwdCB0eXBlPSJ0ZXh0L2phdmFzY3JpcHQiIHNyYz0iLy9tLmNuci5jbi93ZWl4aW4zLm1pbi5qcz92PTEiPjwvc2NyaXB0PgoJPHNjcmlwdD4KCiAgICAgICAgZG9jdW1lbnQuYWRkRXZlbnRMaXN0ZW5lcignRE9NQ29udGVudExvYWRlZCcsIGZ1bmN0aW9uICgpIHsKICAgICAgICAgICAgICAgIHZhciBzY3JpcHQxID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudCgic2NyaXB0Iik7CiAgICAgICAgICAgICAgICBzY3JpcHQxLnNyYyA9ICJodHRwczovL2dnZGF0YTEuY25yLmNuL3M/ej1jbnImYz0xMDQ1JmxhPSIgKyBsb2NhdGlvbi5ocmVmOwogICAgICAgICAgICAgICAgZG9jdW1lbnQuYm9keS5hcHBlbmRDaGlsZChzY3JpcHQxKTsKICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICBzY3JpcHQxLm9ubG9hZCA9IGZ1bmN0aW9uICgpIHsKICAgICAgICAgICAgICAgICAgICBpZiAoaHRtbCkgewogICAgICAgICAgICAgICAgICAgICAgICAkKCIueWFuZ2d1YW5nd2FuZ3BpbmciKS5iZWZvcmUoaHRtbCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgdmFyIHNjcmlwdDIgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KCJzY3JpcHQiKTsKICAgICAgICAgICAgICAgICAgICBzY3JpcHQyLnNyYyA9ICJodHRwczovL2dnZGF0YTEuY25yLmNuL3M/ej1jbnImYz0xMDM3JmxhPSIgKyBsb2NhdGlvbi5ocmVmOwogICAgICAgICAgICAgICAgICAgIGRvY3VtZW50LmJvZHkuYXBwZW5kQ2hpbGQoc2NyaXB0Mik7CiAgICAgICAgICAgICAgICAgICAgc2NyaXB0Mi5vbmxvYWQgPSBmdW5jdGlvbiAoKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGh0bWwgPyAkKCIueWFuZ2d1YW5nd2FuZ3BpbmciKS5iZWZvcmUoaHRtbCkgOiAnJzsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgdmFyIHNjcmlwdDMgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KCJzY3JpcHQiKTsKICAgICAgICAgICAgICAgICAgICBzY3JpcHQzLnNyYyA9ICJodHRwczovL2dnZGF0YTEuY25yLmNuL3M/ej1jbnImYz0xMDQ2JmxhPSIgKyBsb2NhdGlvbi5ocmVmOwogICAgICAgICAgICAgICAgICAgIGRvY3VtZW50LmJvZHkuYXBwZW5kQ2hpbGQoc2NyaXB0Myk7CiAgICAgICAgICAgICAgICAgICAgc2NyaXB0My5vbmxvYWQgPSBmdW5jdGlvbiAoKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGh0bWwgPyAkKCIuYnJlYWRjcnVtYiIpLmJlZm9yZShodG1sKSA6ICcnOwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB2YXIgc2NyaXB0NCA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoInNjcmlwdCIpOwogICAgICAgICAgICAgICAgICAgIHNjcmlwdDQuc3JjID0gImh0dHBzOi8vZ2dkYXRhMS5jbnIuY24vcz96PWNuciZjPTEwNDEmbGE9IiArIGxvY2F0aW9uLmhyZWY7CiAgICAgICAgICAgICAgICAgICAgZG9jdW1lbnQuYm9keS5hcHBlbmRDaGlsZChzY3JpcHQ0KTsKICAgICAgICAgICAgICAgICAgICBzY3JpcHQ0Lm9ubG9hZCA9IGZ1bmN0aW9uICgpIHsKICAgICAgICAgICAgICAgICAgICAgICAgaHRtbCA/ICQoIi5icmVhZGNydW1iIikuYmVmb3JlKGh0bWwpIDogJyc7CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHZhciBzY3JpcHQ1ID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudCgic2NyaXB0Iik7CiAgICAgICAgICAgICAgICAgICAgc2NyaXB0NS5zcmMgPSAiaHR0cHM6Ly9nZ2RhdGExLmNuci5jbi9zP3o9Y25yJmM9MTA0MiZsYT0iICsgbG9jYXRpb24uaHJlZjsKICAgICAgICAgICAgICAgICAgICBkb2N1bWVudC5ib2R5LmFwcGVuZENoaWxkKHNjcmlwdDUpOwogICAgICAgICAgICAgICAgICAgIHNjcmlwdDUub25sb2FkID0gZnVuY3Rpb24gKCkgewogICAgICAgICAgICAgICAgICAgICAgICBodG1sID8gJCgiLmhvdExpc3Qtd3JhcHBlciIpLmJlZm9yZShodG1sKSA6ICcnOwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgIHZhciBzY3JpcHQ2ID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudCgic2NyaXB0Iik7CiAgICAgICAgICAgICAgICAgICBzY3JpcHQ2LnNyYyA9ICJodHRwczovL2dnZGF0YTEuY25yLmNuL3M/ej1jbnImYz0xMDg2JmxhPSIgKyBsb2NhdGlvbi5ocmVmOwogICAgICAgICAgICAgICAgICAgIGRvY3VtZW50LmJvZHkuYXBwZW5kQ2hpbGQoc2NyaXB0Nik7CiAgICAgICAgICAgICAgICAgICAgc2NyaXB0Ni5vbmxvYWQgPSBmdW5jdGlvbiAoKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGh0bWwgPyAkKCJib2R5IikuYXBwZW5kKGh0bWwpIDogJyc7CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9KQoJCQkJCgkJCTwvc2NyaXB0PgoJPHNjcmlwdD4KCQkkKGRvY3VtZW50KS5vbignY2xpY2snLCAnLmFydGljbGUtbWFpbiBwJywgZnVuY3Rpb24gKCkgewogICAgICAgICAgICBpZiAoJCh0aGlzKS5oYXMoJ2EnKS5sZW5ndGggPT09IDApIHsKICAgICAgICAgICAgICAgIHZhciBzcmMgPSAkKHRoaXMpLmZpbmQoJ2ltZycpLmF0dHIoInNyYyIpOwogICAgICAgICAgICAgICAgaWYgKCQodGhpcykuZmluZCgnaW1nJykuaGFzQ2xhc3MoJ2FjdGluZycpKSB7CiAgICAgICAgICAgICAgICAgICAgJCgiI3Bvc3RlckF1ZGlvIilbMF0ucGF1c2UoKTsKICAgICAgICAgICAgICAgICAgICAkKHRoaXMpLmZpbmQoJ2ltZycpLmRhdGEoImltZyIpID8gJCh0aGlzKS5maW5kKCdpbWcnKS5hdHRyKCJzcmMiLCAkKHRoaXMpLmZpbmQoJ2ltZycpLmRhdGEoImltZyIpKS5kYXRhKCJpbWciLCBzcmMpLnJlbW92ZUNsYXNzKCdhY3RpbmcnKSA6ICQodGhpcykuZmluZCgnaW1nJykucmVtb3ZlQ2xhc3MoJ2FjdGluZycpOwogICAgICAgICAgICAgICAgfSBlbHNlIGlmICghJCh0aGlzKS5maW5kKCdpbWcnKS5kYXRhKCJhdWRpbyIpKSB7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIGZhbHNlCiAgICAgICAgICAgICAgICB9IGVsc2UgaWYgKCQodGhpcykuZmluZCgnaW1nJykuZGF0YSgiYXVkaW8iKSkgewogICAgICAgICAgICAgICAgICAgICQoIiNwb3N0ZXJBdWRpbyIpLmF0dHIoInNyYyIsICQodGhpcykuZmluZCgnaW1nJykuZGF0YSgiYXVkaW8iKSk7CiAgICAgICAgICAgICAgICAgICAgJCgiI3Bvc3RlckF1ZGlvIilbMF0ubG9hZCgpOwogICAgICAgICAgICAgICAgICAgICQoIiNwb3N0ZXJBdWRpbyIpWzBdLnBsYXkoKTsKICAgICAgICAgICAgICAgICAgICB2YXIgc3JjMiA9ICQoImltZy5hY3RpbmciKS5kYXRhKCJpbWciKTsKICAgICAgICAgICAgICAgICAgICBzcmMyID8gJCgiaW1nLmFjdGluZyIpLmRhdGEoImltZyIsICQoImltZy5hY3RpbmciKS5hdHRyKCJzcmMiKSkuYXR0cigic3JjIiwgc3JjMikucmVtb3ZlQ2xhc3MoJ2FjdGluZycpIDogJCgiaW1nLmFjdGluZyIpLnJlbW92ZUNsYXNzKCdhY3RpbmcnKTsKICAgICAgICAgICAgICAgICAgICAkKHRoaXMpLmZpbmQoJ2ltZycpLmRhdGEoImltZyIpID8gJCh0aGlzKS5maW5kKCdpbWcnKS5hZGRDbGFzcygiYWN0aW5nIikuYXR0cigic3JjIiwgJCh0aGlzKS5maW5kKCdpbWcnKS5kYXRhKCJpbWciKSkuZGF0YSgiaW1nIiwgc3JjKSA6ICQodGhpcykuZmluZCgnaW1nJykuYWRkQ2xhc3MoImFjdGluZyIpOwogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAkKHRoaXMpLmZpbmQoJ2ltZycpLmRhdGEoImltZyIpID8gJCh0aGlzKS5maW5kKCdpbWcnKS5hZGRDbGFzcygiYWN0aW5nIikuYXR0cigic3JjIiwgJCh0aGlzKS5maW5kKCdpbWcnKS5kYXRhKCJpbWciKSkuZGF0YSgiaW1nIiwgc3JjKSA6ICQodGhpcykuZmluZCgnaW1nJykuYWRkQ2xhc3MoImFjdGluZyIpOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfSkKCTwvc2NyaXB0PgoJPCEtLbXXsr/Ns7zGLS0+Cgk8c2NyaXB0PgoJCXdpdGggKGRvY3VtZW50KSB7CgkJCXdpdGggKGJvZHkpIHsKCQkJCXdpdGggKGluc2VydEJlZm9yZShjcmVhdGVFbGVtZW50KCJzY3JpcHQiKSwgZmlyc3RDaGlsZCkpIHsKCQkJCQlzZXRBdHRyaWJ1dGUoCgkJCQkJCSJleHBhcmFtcyIsCgkJCQkJCSJ2X2lkPSZhcGx1cyYiLAoJCQkJCQkoaWQgPSAidGItYmVhY29uLWFwbHVzIiksCgkJCQkJCShzcmMgPSAobG9jYXRpb24gPiAiaHR0cHMiID8gIi8vanMiIDogIi8vanMiKSArICIuZGF0YS5jY3R2LmNvbS9fX2FwbHVzX3BsdWdpbl9jY3R2LmpzLGFwbHVzX3BsdWdpbl9hcGx1c191LmpzIikKCQkgICAgICAgICAgICApOwoJCSAgICAgICAgfQoJCQl9CgkJfQoJPC9zY3JpcHQ+CQoJPGRpdiBzdHlsZT0iZGlzcGxheTpub25lIj4KCQk8c2NyaXB0IHNyYz0iLy93d3cuY25yLmNuLzIwMjEvd2ViZGlnLmpzIiBsYW5ndWFnZT0iamF2YXNjcmlwdCIgdHlwZT0idGV4dC9qYXZhc2NyaXB0IiBhc3luYz48L3NjcmlwdD4KCTwvZGl2Pgo8L2JvZHk+CjwvaHRtbD4=
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="gb2312">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests"> 
+	<!--新闻细览页-->
+	<META name="filetype" content="0">
+	<META name="publishedtype" content="1">
+	<META name="pagetype" content="1">
+	<META name="catalogs" content="504058905;504129825">
+	<META name="contentid" content="527882827">
+	<META name="publishdate" content="2026-11-25">
+	<META name="author" content="齐智颖">
+	<META name="source" content="央广网">
+	<META NAME="WT.cg_n" CONTENT="央广网原创·财经">
+	<meta name="description" content=""  />
+	<base target="_blank" />
+    <title>11月25日国内商品期货收盘走势分化 焦煤涨超5%_央广网</title>
+	<link rel="stylesheet" href="//www.cnr.cn/bower_components/typo/typo.css">
+	<link rel="stylesheet" href="//www.cnr.cn/2021/sjy/css/voice.css">
+	<link rel="stylesheet" href="//www.cnr.cn/2021/sjy/css/post.css">
+	<link rel="stylesheet" href="//www.cnr.cn/2021/sjy/css/post-mobile.css" media="screen and (max-width: 768px)">
+	<link rel="stylesheet" href="//www.cnr.cn/2021/sjy/css/footerheader.css">
+	<link rel="stylesheet" href="//www.cnr.cn/2021/sjy/css/footerheader-mobile.css" media="screen and (max-width: 768px)">
+    <link rel="stylesheet" href="//www.cnr.cn/2021/sjy/css/20211221.css">
+	<style>
+		#readmore .shade {    
+			background: url('//www.cnr.cn/2021/sjy/images/shade.png?v=2') repeat-x 0 0;			
+		}
+        .TRS_Editor img {max-width: 660px;}
+		em {font-style: italic;}
+        .article-content img {pointer-events: none;}
+		.article-main p a img {display: inline-block;}
+         .article-content p{word-break: break-all;word-wrap: break-word;}
+         .yanjian .box-body .item a img {
+		     display: block;
+		     width: 131px;
+		     height: 174.6px;
+		     object-fit: contain;
+		 }
+		 .yanjian .box-body .item {
+		     height: 174.6px;
+		 }
+		 .yanjian {
+		     height: 265px;
+		 }
+	</style>
+</head>
+<body>
+	<img style="display: none;" src="//www.cnr.cn/2021/share20210521.png" />
+	<div class="wrapper">
+		<!-- 通用头 -->
+		<script type="text/javascript" id="globalheader" data-logo="true" src="//www.cnr.cn/2021/header.js?v=11" charset="utf-8"></script>
+		<!-- 通用头 -->
+		<div id="perny-main">
+			<div class="row clearfix">
+				<div id="main">				
+					<div class="breadcrumb">
+						<a href="//www.cnr.cn/">首页</a>&nbsp;>&nbsp;<a href="../../" class="CurrChnlCls">央广网财经</a>&nbsp;&gt;&nbsp;<a href="../" class="CurrChnlCls">央广网原创·财经</a>
+					</div>
+					<div class="article">
+						<div class="article-header">
+							<h1>11月25日国内商品期货收盘走势分化 焦煤涨超5%</h1>
+							<div class="source"><span>2026-11-25 15:09:47</span><span>来源：央广网</span></div>
+						</div>
+						<div class="article-body clearfix">
+							<div class="article-comps" id="article-func">
+								<div class="fonts">
+									<div class="add"></div>
+									<div class="minus"></div>
+								</div>
+								<div class="app_download"><a href="//news.cnr.cn/special/newsapp/index.html"></a></div>
+								<div class="shares">
+									<div class="bdshare-buttons">
+										<a href="javascript: void(0);" target="_self" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a>
+										<a href="javascript: void(0);" target="_self" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a>
+										<a href="javascript: void(0);" target="_self" class="bds_qzone" data-cmd="qzone" title="分享到QQ空间"></a>
+									</div>
+								</div>
+								<div class="toTop" id="goTop"></div>
+							</div>
+							<div class="article-main">
+								<audio src="" id="posterAudio" style="display: none;"></audio>
+								<div class="article-content">
+									<!--content-->
+									<p style="text-indent:2em">11月25日，国内商品期货收盘走势分化，各品种涨跌不一。上涨品种方面，焦煤涨超5%，PVC涨超4%，焦炭涨近4%，集运欧线涨超3%，乙二醇、烧碱、瓶片、纯苯、甲醇涨超2%。下跌品种中，沪锡跌超9%，沪银、碳酸锂跌超8%，国际铜跌近7%，沪铜、钯跌超6%，铂、沪铝跌超4%，沪金、铝合金、沪锌、多晶硅跌超3%，生猪、液化气、沪镍跌超2%。（央广财经）</p>
+									<!--/content-->
+								</div>
+								<div class="article-editer">
+									<span>编辑:齐智颖</span>
+								</div>
+                                <div class="article-copyright" style="text-align:justify; font-weight: bold;text-indent:28px;">
+									<span>更多精彩资讯请在应用市场下载“央广网”客户端。欢迎提供新闻线索，24小时报料热线400-800-0088；消费者也可通过央广网“啄木鸟消费者投诉平台”线上投诉。版权声明：本文章版权归属央广网所有，未经授权不得转载。转载请联系：cnrbanquan@cnr.cn，不尊重原创的行为我们将追究责任。</span>
+								</div>
+								<div class="article-actions">
+									<span class="up">
+										<i class="icon"></i>
+									</span>
+								</div>
+								<div class="ad">
+									<!--a href=""><img src="//www.cnr.cn/2021/sjy/images/post_AD2.png" width="660" height="90" alt=""></a-->
+								</div>
+								<div class="hotList-wrapper">
+									<div class="hotList">
+										<div class="box">
+											<div class="box-head clearfix">
+												<div class="left"><a>热榜</a></div>
+												<div class="right">
+													<form action="//s.cnr.cn/index_sub.html" class="form" method="GET" accept-charset="utf-8">
+														<div class="input_wrapper">
+															<input type="text" name="key" id="" value="搜索" onfocus="if(this.value=='搜索')this.value='';">
+															<button type="submit"></button>
+														</div>
+													</form>
+												</div>
+											</div>
+											<div class="box-body">
+												<ul id="hot-top"></ul>
+											</div>
+										</div>
+										<div class="code">
+											<img src="//www.cnr.cn/2021/sjy/images/code.png" alt="">
+											<span>长按二维码<br>关注精彩内容</span>
+										</div>
+									</div>
+								</div>
+								<div class="special">
+									<div class="box">
+										<div class="box-head clearfix">
+											<div class="left"><a href="//www.cnr.cn/zhuanti/news/">专题</a></div>
+											<div class="right"><a class="more" href="//www.cnr.cn/zhuanti/news/">更多&gt;&gt;</a></div>
+										</div>
+										<div class="box-body clearfix">
+											
+											<div class="item">
+												<a href="https://news.cnr.cn/2026zt/cpc/"><img src="https://www.cnr.cn/zhuanti/news/20260607/W020260702544677577189.jpg" width="200" height="90" alt="庆祝中国共产党成立105周年"></a>
+											</div>
+											
+											<div class="item">
+												<a href="https://news.cnr.cn/2026zt/changzheng/"><img src="https://www.cnr.cn/zhuanti/news/20261021/W020261021660243048314.jpg" width="200" height="90" alt="赓续长征精神 奋进复兴征程"></a>
+											</div>
+											
+											<div class="item">
+												<a href="https://news.cnr.cn/2026zt/2026wzfh/"><img src="https://www.cnr.cn/zhuanti/news/20261101/W020261101427620310782.jpg" width="200" height="90" alt="2026年世界互联网大会乌镇峰会"></a>
+											</div>
+											
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div id="aside">
+					<div class="erwen">
+						<div class="box" style="margin-top: 0;">
+							
+							<a href="http://www.cnr.cn/erwen/"><img src="https://www.cnr.cn/erwen/ewtp/20211206/W020250402495151844326.jpg" width="300" height="461" alt=""></a>
+							
+						</div>
+					</div>
+					<div class="box">
+						<div class="yanjian">
+							<div class="box-head clearfix">
+								<div class="left"><a href="//www.cnr.cn/yanjian/"></a></div>
+								<div class="right"><a class="huanyihuan" href="javascript: void(0);"></a></div>
+							</div>
+							<div class="box-body clearfix" id="yanjian-list"></div>
+						</div>
+					</div>
+					<div class="ad">
+						<!--a href=""><img src="//www.cnr.cn/2021/sjy/images/post_AD1.png" width="300" height="200" alt=""></a-->
+					</div>
+					<div class="yangguangwangping">
+						<div class="box">
+							<div class="box-head clearfix">
+								<div class="left"><a href="//news.cnr.cn/comment/cnrp/">央广网评</a></div>
+								<div class="right"><a class="more" href="//news.cnr.cn/comment/cnrp/">更多>></a></div>
+							</div>
+							<div class="box-body">
+								<ul>
+									
+									<li>
+										<h3>
+											<span>
+												<a href="https://www.cnr.cn/newscenter/comment/cnrp/20260824/t20260824_527789926.shtml">守护舌尖上的安全容不得“慢半拍”</a>
+												<i class="sound"></i>
+											</span>
+										</h3>
+									</li>
+									
+									<li>
+										<h3>
+											<span>
+												<a href="https://www.cnr.cn/newscenter/comment/cnrp/20260425/t20260425_527600222.shtml">AI创作的“能”与“不能” 人始终是核心</a>
+												<i class="sound"></i>
+											</span>
+										</h3>
+									</li>
+									
+									
+									<li>
+										<span>
+											<a href="https://www.cnr.cn/newscenter/comment/cnrp/20260316/t20260316_527553479.shtml">科技向善 别让AI技术沦为违法帮凶</a>
+											<i class="sound"></i>
+										</span>
+									</li>
+									
+								</ul>
+							</div>
+						</div>
+					</div>
+					<div class="ad">
+						<!--a href=""><img src="//www.cnr.cn/2021/sjy/images/post_AD1.png" width="300" height="200" alt=""></a-->
+					</div>
+					<div class="jingpinlanmu">
+						<div class="box">
+							<div class="box-head clearfix">
+								<div class="left"><a>精品栏目</a></div>
+							</div>
+							<div class="box-body">
+								
+								<div class="img">
+									<a href="https://news.cnr.cn/2022zt/sdzg/"><img src="https://www.cnr.cn/newscenter/jplm/20221011/W020221011394717805344.png" alt=""></a>
+								</div>
+								
+								<div class="img">
+									<a href="http://finance.cnr.cn/zmn/zmnts/"><img src="https://www.cnr.cn/newscenter/jplm/20211201/W020241205519892658094.jpg" alt=""></a>
+								</div>
+								
+							</div>
+						</div>
+					</div>
+					<div class="ad">
+						<!--a href=""><img src="//www.cnr.cn/2021/sjy/images/post_AD1.png" width="300" height="200" alt=""></a-->
+					</div>
+				</div>
+			</div>
+		</div>
+		<!-- 通用尾 -->
+		<script type="text/javascript" id="globalfooter" src="//www.cnr.cn/2021/footer.js" charset="utf-8"></script>
+		<!-- 通用尾 -->
+	</div>
+	<script src="//www.cnr.cn/bower_components/jquery-1.11.3/dist/jquery.min.js"></script>
+	<script src="//www.cnr.cn/bower_components/mobile-detect/mobile-detect.min.js"></script>
+	<script type="text/javascript" src="//jscache.cnr.cn/player/hiradio.min.js?20201016" charset="utf-8"></script>
+	<script src="//www.cnr.cn/2021/sjy/js/share-20211129.js" charset="utf-8"></script>
+	<script src="//www.cnr.cn/2021/sjy/js/wakeUpApp.js" charset="utf-8"></script>
+	<script type="text/javascript" src="//www.cnr.cn/2021/sjy/js/voice.js" charset="utf-8"></script>
+	<script src="//www.cnr.cn/2021/sjy/js/readmore.js"></script>
+	<script src="//www.cnr.cn/2021/sjy/js/post.js"></script>
+	<script type="text/javascript" src="//res.wx.qq.com/open/js/jweixin-1.6.0.js"></script>
+	<style>#title_desc {display: none;}</style>
+	<div id="title_desc">
+		<h1>11月25日国内商品期货收盘走势分化 焦煤涨超5%</h1>
+		<p></p>
+	</div>
+	<script>
+		var title = $("#title_desc h1").text();
+		var desc = $("#title_desc p").text();
+		desc = desc.replace(/&nbsp;/g, " ")
+		desc = desc.replace(/&quot;/g, '"')
+		desc = desc.replace(/<br>/g, "")
+		title = title.replace("&nbsp;", " ")
+		title = title.replace(/&quot;/g, '"')
+		title = title.replace(/<br>/g, "")
+		var wxData = {
+		    "imgUrl": "//www.cnr.cn/2021/share20210521.png", // 200x200
+		    "link": window.location.href,
+		    "desc": "" + desc + "",
+		    "title": "" + title + ""
+		};
+	</script>
+	<script type="text/javascript" src="//m.cnr.cn/weixin3.min.js?v=1"></script>
+	<script>
+
+        document.addEventListener('DOMContentLoaded', function () {
+                var script1 = document.createElement("script");
+                script1.src = "https://ggdata1.cnr.cn/s?z=cnr&c=1045&la=" + location.href;
+                document.body.appendChild(script1);
+               
+                script1.onload = function () {
+                    if (html) {
+                        $(".yangguangwangping").before(html)
+                    }
+                    var script2 = document.createElement("script");
+                    script2.src = "https://ggdata1.cnr.cn/s?z=cnr&c=1037&la=" + location.href;
+                    document.body.appendChild(script2);
+                    script2.onload = function () {
+                        html ? $(".yangguangwangping").before(html) : '';
+                    }
+                    var script3 = document.createElement("script");
+                    script3.src = "https://ggdata1.cnr.cn/s?z=cnr&c=1046&la=" + location.href;
+                    document.body.appendChild(script3);
+                    script3.onload = function () {
+                        html ? $(".breadcrumb").before(html) : '';
+                    }
+                    var script4 = document.createElement("script");
+                    script4.src = "https://ggdata1.cnr.cn/s?z=cnr&c=1041&la=" + location.href;
+                    document.body.appendChild(script4);
+                    script4.onload = function () {
+                        html ? $(".breadcrumb").before(html) : '';
+                    }
+                    var script5 = document.createElement("script");
+                    script5.src = "https://ggdata1.cnr.cn/s?z=cnr&c=1042&la=" + location.href;
+                    document.body.appendChild(script5);
+                    script5.onload = function () {
+                        html ? $(".hotList-wrapper").before(html) : '';
+                    }
+                   var script6 = document.createElement("script");
+                   script6.src = "https://ggdata1.cnr.cn/s?z=cnr&c=1086&la=" + location.href;
+                    document.body.appendChild(script6);
+                    script6.onload = function () {
+                        html ? $("body").append(html) : '';
+                    }
+                    
+                }
+            })
+				
+			</script>
+	<script>
+		$(document).on('click', '.article-main p', function () {
+            if ($(this).has('a').length === 0) {
+                var src = $(this).find('img').attr("src");
+                if ($(this).find('img').hasClass('acting')) {
+                    $("#posterAudio")[0].pause();
+                    $(this).find('img').data("img") ? $(this).find('img').attr("src", $(this).find('img').data("img")).data("img", src).removeClass('acting') : $(this).find('img').removeClass('acting');
+                } else if (!$(this).find('img').data("audio")) {
+                    return false
+                } else if ($(this).find('img').data("audio")) {
+                    $("#posterAudio").attr("src", $(this).find('img').data("audio"));
+                    $("#posterAudio")[0].load();
+                    $("#posterAudio")[0].play();
+                    var src2 = $("img.acting").data("img");
+                    src2 ? $("img.acting").data("img", $("img.acting").attr("src")).attr("src", src2).removeClass('acting') : $("img.acting").removeClass('acting');
+                    $(this).find('img').data("img") ? $(this).find('img').addClass("acting").attr("src", $(this).find('img').data("img")).data("img", src) : $(this).find('img').addClass("acting");
+                } else {
+                    $(this).find('img').data("img") ? $(this).find('img').addClass("acting").attr("src", $(this).find('img').data("img")).data("img", src) : $(this).find('img').addClass("acting");
+                }
+            }
+        })
+	</script>
+	<!--底部统计-->
+	<script>
+		with (document) {
+			with (body) {
+				with (insertBefore(createElement("script"), firstChild)) {
+					setAttribute(
+						"exparams",
+						"v_id=&aplus&",
+						(id = "tb-beacon-aplus"),
+						(src = (location > "https" ? "//js" : "//js") + ".data.cctv.com/__aplus_plugin_cctv.js,aplus_plugin_aplus_u.js")
+		            );
+		        }
+			}
+		}
+	</script>	
+	<div style="display:none">
+		<script src="//www.cnr.cn/2021/webdig.js" language="javascript" type="text/javascript" async></script>
+	</div>
+</body>
+</html>

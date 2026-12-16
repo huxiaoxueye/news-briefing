@@ -1,1 +1,11 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnA9JzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+WNiOaKpV8yMDI2LTEyLTE0Lm1kJwpsaW5lcz1pby5vcGVuKHAsZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpLnNwbGl0KCdcbicpCm91dD1bXQpmb3IgbG4gaW4gbGluZXM6CiAgICBpZiBsbi5zdGFydHN3aXRoKCctICoq5Li95bCa5Zu95r2u6I635YWD5piO5o6n6IKh6KaB57qm5pS26LStJyk6CiAgICAgICAgbG49Jy0gKirkuL3msLTlm73otYTopoHnuqbmlLbotK3kuL3lsJrlm73mva7vvIzmnIDpq5jogJfotYQzLjE25Lq/5YWD44CB6KGo5Yaz5p2D5oiW5Y2H6IezNDUuNDYlKirvvJrmja7lt6jmva7miqvpnLLnmoTopoHnuqbmlLbotK3miqXlkYrkuabvvIzmtZnmsZ/lhYPmmI7mjqfogqHmi5/ku6U0LjE15YWDL+iCoeaUtui0reS4veWwmuWbvea9rjc2MTMuMzXkuIfogqHvvIjljaDmgLvogqHmnKwxMCXvvInjgILmlLbotK3liY3lhYPmmI7mjqfogqHnm7TmjqXmjIHogqEyNS4zMSXvvIzlj6DliqDnuqLmpbzpm4blm6Llp5TmiZjooajlhrPmnYPlkIjorqEzNS40NiXvvJvopoHnuqblrozmiJDlkI7mjIHogqHmr5TkvovmnIDpq5joh7MzNS4zMSXjgIHlr7nlupTooajlhrPmnYM0NS40NiXvvIzmnKzmrKHmlLbotK3mlrnog4zlkI7kuLrkuL3msLTlm73otYTjgILvvIjmnaXmupDvvJpb5beo5r2u6LWE6K6vXShodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMTQvMTIyNTcyMzIyOS5QREYp772c5Y+R5biD77yaMTLmnIgxNOaXpe+8iScKICAgIG91dC5hcHBlbmQobG4pCmlvLm9wZW4ocCwndycsZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUoJ1xuJy5qb2luKG91dCkpCnByaW50KCdkb25lJykK
+# -*- coding: utf-8 -*-
+import io
+p='05_归档/2026-12/新闻午报_2026-12-14.md'
+lines=io.open(p,encoding='utf-8').read().split('\n')
+out=[]
+for ln in lines:
+    if ln.startswith('- **丽尚国潮获元明控股要约收购'):
+        ln='- **丽水国资要约收购丽尚国潮，最高耗资3.16亿元、表决权或升至45.46%**：据巨潮披露的要约收购报告书，浙江元明控股拟以4.15元/股收购丽尚国潮7613.35万股（占总股本10%）。收购前元明控股直接持股25.31%，叠加红楼集团委托表决权合计35.46%；要约完成后持股比例最高至35.31%、对应表决权45.46%，本次收购方背后为丽水国资。（来源：[巨潮资讯](http://static.cninfo.com.cn/finalpage/2026-12-14/1225723229.PDF)｜发布：12月14日）'
+    out.append(ln)
+io.open(p,'w',encoding='utf-8').write('\n'.join(out))
+print('done')

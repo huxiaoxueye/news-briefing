@@ -1,1 +1,9 @@
-5Y+R5biD54q25oCB5qC45p+l44CA5paw6Ze75pep5oql44CAMjAyNi0xMi0wNeOAgOWHhueCuSAwODowMA0KPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQ0KICAxMDoxMjo0MiAgc3RhZ2UgICAgICAgICAgICAgICAgICAyLjNzDQogIDEwOjEzOjI4ICBmaW5pc2gtQkxPQ0tFRC1UUkFDRSAgIDBzDQogIDEwOjEzOjM5ICBmaW5pc2gtRkFJTEVEICAgICAgICAgIDBzDQotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tDQogIOKclyBmaW5pc2gg6KKr5oum5oiq77yaZmluaXNoLUJMT0NLRUQtVFJBQ0XjgIDnlZnnl5XljZUgNC4x44CM5b+F6YeH5riF5Y2V6YCQ5p2h6KeB5oql5qC45a+544CN5Lik5Liq5pWw5a2X5pyq5aGr77yI6aG75YaZ44CM5YWxIE4g5p2h44CN44CM5bey6KeB5oqlIE4g5p2h44CN77yM5LiN6IO955WZIF9fX1/vvJvov5nkuIDmraXkuI3og73nlLHjgIzlkb3kuK0gOS85IOexu+OAjeS7o+abv++8iQ0KICDinJcg5o6o6YCB5aSx6LSlIDEg5qyh77yM5pyA6L+R5LiA5qyhIDEwOjEzOjM577ya6K+76ICF5pyq5pS25Yiw44CCDQogIOKGkiDlpITnva7vvJrnoa7orqTlvq7kv6HpgJrpgZPvvIjmiYvmnLrnu5kgYm90IOWPkeS4gOadoea2iOaBr+a/gOa0u+S8muivne+8ie+8jOWGjei3kSAtLWZpbmlzaCDph43mjqjjgIINCg==
+发布状态核查　新闻早报　2026-12-05　准点 08:00
+================================================================
+  10:12:42  stage                  2.3s
+  10:13:28  finish-BLOCKED-TRACE   0s
+  10:13:39  finish-FAILED          0s
+----------------------------------------------------------------
+  ✗ finish 被拦截：finish-BLOCKED-TRACE　留痕单 4.1「必采清单逐条见报核对」两个数字未填（须写「共 N 条」「已见报 N 条」，不能留 ____；这一步不能由「命中 9/9 类」代替）
+  ✗ 推送失败 1 次，最近一次 10:13:39：读者未收到。
+  → 处置：确认微信通道（手机给 bot 发一条消息激活会话），再跑 --finish 重推。

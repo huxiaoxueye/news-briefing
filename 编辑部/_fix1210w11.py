@@ -1,1 +1,25 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gIjA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+aZmuaKpV8yMDI2LTEyLTEwLm1kIgpzID0gaW8ub3BlbihwLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKCiMg5q2j5paH77ya5pS55oyC6IW+6K6v5paw6Ze777yI5bmz5Y+w6Ieq6YeH77yM5YWo5paH6L2s6L295ZWG5Yqh6YOo562U6Zeu77yJ77yM5qCH5rOo5LiN5YaN5aOw56ew5a6Y5pa55py65p6ECm9sZCA9ICLvvIjmnaXmupDvvJpb5ZWG5Yqh6YOo572R56uZwrfkuJzmlrnotKLlr4xdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMTAzOTUyNTU5NDQ4Lmh0bWwp772cMTLmnIgxMOaXpTIwOjM477yJIgpuZXcgPSAi77yI5p2l5rqQ77yaW+iFvuiur+aWsOmXu10oaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjEyMTBBMEVCRDkwMCnvvZwxMuaciDEw5pelMjA6MzjvvIkiCmFzc2VydCBvbGQgaW4gcywgIuato+aWh+agh+azqOacquWMuemFjSIKcyA9IHMucmVwbGFjZShvbGQsIG5ldywgMSkKcHJpbnQoIuato+aWh+agh+azqOW3suaUuSIpCgojIOmAn+iniOesrDbmnaEKb2xkNiA9ICLvvIhb5ZWG5Yqh6YOo572R56uZwrfkuJzmlrnotKLlr4xdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMTAzOTUyNTU5NDQ4Lmh0bWwp772cMTLmnIgxMOaXpTIwOjM477yJIgpuZXc2ID0gIu+8iFvohb7orq/mlrDpl7tdKGh0dHBzOi8vbmV3cy5xcS5jb20vcmFpbi9hLzIwMjYxMjEwQTBFQkQ5MDAp772cMTLmnIgxMOaXpTIwOjM477yJIgphc3NlcnQgb2xkNiBpbiBzLCAi6YCf6KeI5qCH5rOo5pyq5Yy56YWNIgpzID0gcy5yZXBsYWNlKG9sZDYsIG5ldzYsIDEpCnByaW50KCLpgJ/op4jmoIfms6jlt7LmlLkiKQoKIyBB57qn77ya5aOw5piOIDUxIC0+IDUyCnMgPSBzLnJlcGxhY2UoIu+8iDUx5p2h5ZSv5LiA6ZO+5o6l5Z2H6L+U5ZueIDIwMO+8iSIsICLvvIg1MuadoeWUr+S4gOmTvuaOpeWdh+i/lOWbniAyMDDvvIkiKQpwcmludCgi5aOw5piO5pS5NTIiKQoKaW8ub3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMp
+# -*- coding: utf-8 -*-
+import io
+
+p = "05_归档/2026-12/新闻晚报_2026-12-10.md"
+s = io.open(p, encoding="utf-8").read()
+
+# 正文：改挂腾讯新闻（平台自采，全文转载商务部答问），标注不再声称官方机构
+old = "（来源：[商务部网站·东方财富](https://finance.eastmoney.com/a/202612103952559448.html)｜12月10日20:38）"
+new = "（来源：[腾讯新闻](https://news.qq.com/rain/a/20261210A0EBD900)｜12月10日20:38）"
+assert old in s, "正文标注未匹配"
+s = s.replace(old, new, 1)
+print("正文标注已改")
+
+# 速览第6条
+old6 = "（[商务部网站·东方财富](https://finance.eastmoney.com/a/202612103952559448.html)｜12月10日20:38）"
+new6 = "（[腾讯新闻](https://news.qq.com/rain/a/20261210A0EBD900)｜12月10日20:38）"
+assert old6 in s, "速览标注未匹配"
+s = s.replace(old6, new6, 1)
+print("速览标注已改")
+
+# A级：声明 51 -> 52
+s = s.replace("（51条唯一链接均返回 200）", "（52条唯一链接均返回 200）")
+print("声明改52")
+
+io.open(p, "w", encoding="utf-8").write(s)

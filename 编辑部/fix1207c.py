@@ -1,1 +1,14 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnAgPSByIkM6L1VzZXJzL0FkbWluaXN0cmF0b3IvV29ya0J1ZGR5L3NwYWNlcy8yMDI2XzExXzE5XzIxLTA5LTIxL+e8lui+kemDqC8wNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vmmZrmiqVfMjAyNi0xMi0wNy5tZCIKcyA9IGlvLm9wZW4ocCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCm9sZF9zayA9ICI3LiAqKuadsOaZrueJueS4juWMl+e+jkFJ5pWw5o2u6YCa5L+h5a6i5oi3562+5oiY55Wl5Y2P6K6u77yMMjAyN+W5tOmihOiuoemHh+i0reWFiei/nuaOpeS6p+WTgTXkur/nvo7lhYPjgIIqKiDlkIzml6XlhazlkYo1MDAw5LiH6IezNzAwMOS4h+WFg+Wbnui0reazqOmUgOOAgu+8iFvkuIrmtbfor4HliLjmiqVdKGh0dHBzOi8vd3d3LmNuc3RvY2suY29tL2NvbW1vbkRldGFpbC84MzkzNDIp772cMTLmnIg35pel77yJIgpuZXdfc2sgPSAiNy4gKirmnbDmma7nibnkuI7ljJfnvo5BSeaVsOaNrumAmuS/oeWuouaIt+etvuaImOeVpeWNj+iuru+8jDIwMjflubTpooTorqHph4fotK3lhYnov57mjqXkuqflk4E15Lq/576O5YWD44CCKiog5ZCM5pel5YWs5ZGKNTAwMOS4h+iHszcwMDDkuIflhYPlm57otK3ms6jplIDjgILvvIhb5beo5r2u6LWE6K6vXShodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDgvMTIyNTcxMTkxMS5QREYp772cMTLmnIg35pel77yJIgpvbGRfY29ycCA9ICLliY3kuInlraPluqbokKXmlLYyNi4z5Lq/5YWD44CB5ZCM5q+U5aKeNzQl44CC77yI5p2l5rqQ77yaW+S4reWbveivgeWIuOe9kV0oaHR0cHM6Ly93d3cuY25zdG9jay5jb20vY29tbW9uRGV0YWlsLzgzOTM0MinvvZwxMuaciDfml6XvvIkiCm5ld19jb3JwID0gIuWJjeS4ieWto+W6puiQpeaUtjI2LjPkur/lhYPjgIHlkIzmr5Tlop43NCXjgILvvIjmnaXmupDvvJpb5beo5r2u6LWE6K6vXShodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDgvMTIyNTcxMTkxMS5QREYp772cMTLmnIg35pel77yJIgpmb3IgYSwgYiBpbiBbKG9sZF9zaywgbmV3X3NrKSwgKG9sZF9jb3JwLCBuZXdfY29ycCldOgogICAgaWYgYSBub3QgaW4gczoKICAgICAgICBwcmludCgiTUlTUzoiLCBhWzo0MF0pCiAgICBzID0gcy5yZXBsYWNlKGEsIGIsIDEpCmlvLm9wZW4ocCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzKQpwcmludCgiZG9uZSIp
+# -*- coding: utf-8 -*-
+import io
+p = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻晚报_2026-12-07.md"
+s = io.open(p, encoding='utf-8').read()
+old_sk = "7. **杰普特与北美AI数据通信客户签战略协议，2027年预计采购光连接产品5亿美元。** 同日公告5000万至7000万元回购注销。（[上海证券报](https://www.cnstock.com/commonDetail/839342)｜12月7日）"
+new_sk = "7. **杰普特与北美AI数据通信客户签战略协议，2027年预计采购光连接产品5亿美元。** 同日公告5000万至7000万元回购注销。（[巨潮资讯](http://static.cninfo.com.cn/finalpage/2026-12-08/1225711911.PDF)｜12月7日）"
+old_corp = "前三季度营收26.3亿元、同比增74%。（来源：[中国证券网](https://www.cnstock.com/commonDetail/839342)｜12月7日）"
+new_corp = "前三季度营收26.3亿元、同比增74%。（来源：[巨潮资讯](http://static.cninfo.com.cn/finalpage/2026-12-08/1225711911.PDF)｜12月7日）"
+for a, b in [(old_sk, new_sk), (old_corp, new_corp)]:
+    if a not in s:
+        print("MISS:", a[:40])
+    s = s.replace(a, b, 1)
+io.open(p, 'w', encoding='utf-8').write(s)
+print("done")

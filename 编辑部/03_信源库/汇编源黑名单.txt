@@ -1,1 +1,16 @@
-IyDmsYfnvJbmupDpk77mjqXpu5HlkI3ljZUKIwojIOeUqOmAlO+8mnNlbGZjaGVjayA2ZCDnlKjjgILlkb3kuK3ljbPliKQgQu+8jOS4jeWGjeS+nei1luOAjOWNleevhyDiiaUzIOadoeWFseeUqOOAjeeahOiuoeaVsOOAggojCiMg5Li65LuA5LmI6ZyA6KaB77yaNmQg5Y6f5Yik5o2u5oyJ5Y2V56+H6K6h5pWw77yM5a6e5rWLIDI2IOadoeOAjOmZhuWutuWYtOi0oue7j+aXqemkkOOAjeaYr+WQjOS4gOS4qiBVUkzvvIwKIyDliIbluIMgMTEtMjgg5pep5oqlIDI1IOadoeOAgTExLTI4IOWNiOaKpSAxIOadoeOAgTExLTMwIOaXqeaKpSAxIOadoeKAlOKAlAojIOWQjuS4pOWkhOWNleevh+S4jei2syAzIOadoe+8jOiiq+aUvuihjOOAgum7keWQjeWNleWPquWKoOS4peS4jeaUvuWuveOAggojCiMg57u05oqk5pa55byP77ya5Y+R546w5paw55qE5rGH57yW5rqQ6ZO+5o6l77yI5LiA5p2h6ZO+5o6l5ZCr5Yeg5Y2B5p2h5raI5oGv44CB5peg5rOV5Li65Y2V5p2h5L2c6K+B77yJ77yMCiMg5oqKIFVSTCDov73liqDliLDmnKzmlofku7bvvIzkuIDooYzkuIDkuKrjgILkuI3lv4XmlLnku6PnoIHjgIIKIyDljLnphY3lt7LlvZLkuIDvvIjljrvljY/orq7jgIHljrsgd3d3LuOAgeWOu+afpeivouS4suOAgeWOu+WwvuaWnOadoO+8ie+8jOaVheWGmeazleS4jeWQjOS5n+iDveWRveS4reOAggojCiMg5qC85byP77ya5q+P6KGM5LiA5LiqIFVSTO+8myMg5byA5aS05Li65rOo6YeK44CCCgojIOmZhuWutuWYtOi0oue7j+aXqemkkO+8iOiFvuiur+aWsOmXu+i9rOi9veeJiO+8ieKAlOKAlOWunua1iyAyNiDmnaHlhbHnlKgKaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjExMjhBMDRORUYwMAo=
+# 汇编源链接黑名单
+#
+# 用途：selfcheck 6d 用。命中即判 B，不再依赖「单篇 ≥3 条共用」的计数。
+#
+# 为什么需要：6d 原判据按单篇计数，实测 26 条「陆家嘴财经早餐」是同一个 URL，
+# 分布 11-28 早报 25 条、11-28 午报 1 条、11-30 早报 1 条——
+# 后两处单篇不足 3 条，被放行。黑名单只加严不放宽。
+#
+# 维护方式：发现新的汇编源链接（一条链接含几十条消息、无法为单条作证），
+# 把 URL 追加到本文件，一行一个。不必改代码。
+# 匹配已归一（去协议、去 www.、去查询串、去尾斜杠），故写法不同也能命中。
+#
+# 格式：每行一个 URL；# 开头为注释。
+
+# 陆家嘴财经早餐（腾讯新闻转载版）——实测 26 条共用
+https://news.qq.com/rain/a/20261128A04NEF00

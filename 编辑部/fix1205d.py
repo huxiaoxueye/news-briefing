@@ -1,1 +1,20 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBzeXMKcCA9IHIiQzovVXNlcnMvQWRtaW5pc3RyYXRvci9Xb3JrQnVkZHkvc3BhY2VzLzIwMjZfMTFfMTlfMjEtMDktMjEv57yW6L6R6YOoLzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+WNiOaKpV8yMDI2LTEyLTA1Lm1kIgpzID0gaW8ub3BlbihwLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKb2xkX2FuY2hvciA9ICIqKuixquWogembhuWbouaLnzg0LjI55Lq/5YWD546w6YeR5pS26LSt6ZWt6Iqv5YWJ55S1IgpuZXdsaW5lID0gJy0gKirosarlqIHpm4blm6Lmi584NC4yOeS6v+WFg+eOsOmHkeaUtui0remVreiKr+WFieeUtTk5LjE2NzEl6IKh5Lu977yM6JGj5LqL5Lya5bey6YCa6L+HKirvvJoxMuaciDTml6Xlhazlj7jkuI5CRU3nrYk0OeWQjeiCoeS4nOetvue6pu+8jOS7pTEwLjE35YWDL+iCoeWPl+iuqTgyOCw4MTMsNDUw6IKh77yM5a+55Lu3ODQyLDkwMy4yNzg35LiH5YWD77yM5Zyo6JGj5LqL5Lya5p2D6ZmQ5YaF5peg6ZyA6IKh5Lic5Lya5a6h6K6u44CC5qCH55qE5Li65r+A5YWJ5Zmo6Iqv54mH5Y+K5YWJ5rqQ5qih57uESURN5Y6C5ZWG77yM5Li75LqnQ1ctREZC5r+A5YWJ5Zmo77yM5Y+v5ruh6LazODAwR+OAgTEuNlTlhYnmqKHlnZflhYnmupDpnIDmsYLjgILkuJzmtLLor4TkvLDmlLbnm4rms5Xnu5nlh7rogqHkuJzmnYPnm4o4OS41MuS6v+WFg++8jOWinuWAvOeOhzg3MS4yNSXjgILvvIjmnaXmupDvvJpb5LiK5rW36K+B5Yi45oqlXShodHRwczovL3BhcGVyLmNuc3RvY2suY29tL2h0bWwvMjAyNi0xMi8wNS9jb250ZW50XzIyOTgzOTIuaHRtKe+9nDEy5pyINeaXpeingeaKpe+8iScKb2xkX2FuY2hvcjIgPSAiKirnvo7ogqHkuInlpKfmjIfmlbDpm4bkvZPmlLbot4wiCm5ld2xpbmUyID0gJy0gKirnvo7ogqHkuInlpKfmjIfmlbDpm4bkvZPmlLbot4zvvIznurPmjIfot4wyLjM3JeOAgei0ueWfjuWNiuWvvOS9k+aMh+aVsOi3jDYuNCUqKu+8mue+juS4nDEy5pyINOaXpe+8jOmBk+aMh+i3jDAuNzcl5oqlNTA3NjAuNznngrnvvIzmoIfmma41MDDot4wxLjQ3JeaKpTcyOTcuMDfngrnvvIznurPmjIfot4wyLjM3JeaKpTI0MTg2Ljc454K544CC6Iux5Lyf6L6+6LeM6L+ROCXjgIFBUk3ot4zotoUxMCXjgIFBTUTot4zotoU4Je+8jOeUsumqqOaWhzXlubTmnJ9DRFPop6blj4rliJvnuqrlvZUzODXkuKrln7rngrnjgILkuK3mpoLogqHph5HpvpnmjIfmlbDot4wxLjA4JeOAgu+8iOadpea6kO+8mlvmr4/ml6Xnu4/mtY7mlrDpl7vCt+iFvuiur+aWsOmXu10oaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjEyMDVBMDVVUUEwMCnvvZwxMuaciDXml6XvvIknCgpsaW5lcyA9IHMuc3BsaXQoIlxuIikKZG9uZSA9IDAKZm9yIGksIGxuIGluIGVudW1lcmF0ZShsaW5lcyk6CiAgICBpZiBsbi5zdGFydHN3aXRoKCItICIpIGFuZCBvbGRfYW5jaG9yIGluIGxuOgogICAgICAgIGxpbmVzW2ldID0gbmV3bGluZTsgZG9uZSArPSAxCiAgICBlbGlmIGxuLnN0YXJ0c3dpdGgoIi0gIikgYW5kIG9sZF9hbmNob3IyIGluIGxuOgogICAgICAgIGxpbmVzW2ldID0gbmV3bGluZTI7IGRvbmUgKz0gMQppZiBkb25lICE9IDI6CiAgICBwcmludCgiTUlTUywgZG9uZT0iLCBkb25lKTsgc3lzLmV4aXQoMSkKaW8ub3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKCJcbiIuam9pbihsaW5lcykpCnByaW50KCJkb25lIik=
+# -*- coding: utf-8 -*-
+import io, sys
+p = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻午报_2026-12-05.md"
+s = io.open(p, encoding="utf-8").read()
+old_anchor = "**豪威集团拟84.29亿元现金收购镭芯光电"
+newline = '- **豪威集团拟84.29亿元现金收购镭芯光电99.1671%股份，董事会已通过**：12月4日公司与BEM等49名股东签约，以10.17元/股受让828,813,450股，对价842,903.2787万元，在董事会权限内无需股东会审议。标的为激光器芯片及光源模组IDM厂商，主产CW-DFB激光器，可满足800G、1.6T光模块光源需求。东洲评估收益法给出股东权益89.52亿元，增值率871.25%。（来源：[上海证券报](https://paper.cnstock.com/html/2026-12/05/content_2298392.htm)｜12月5日见报）'
+old_anchor2 = "**美股三大指数集体收跌"
+newline2 = '- **美股三大指数集体收跌，纳指跌2.37%、费城半导体指数跌6.4%**：美东12月4日，道指跌0.77%报50760.79点，标普500跌1.47%报7297.07点，纳指跌2.37%报24186.78点。英伟达跌近8%、ARM跌超10%、AMD跌超8%，甲骨文5年期CDS触及创纪录385个基点。中概股金龙指数跌1.08%。（来源：[每日经济新闻·腾讯新闻](https://news.qq.com/rain/a/20261205A05UQA00)｜12月5日）'
+
+lines = s.split("\n")
+done = 0
+for i, ln in enumerate(lines):
+    if ln.startswith("- ") and old_anchor in ln:
+        lines[i] = newline; done += 1
+    elif ln.startswith("- ") and old_anchor2 in ln:
+        lines[i] = newline2; done += 1
+if done != 2:
+    print("MISS, done=", done); sys.exit(1)
+io.open(p, "w", encoding="utf-8").write("\n".join(lines))
+print("done")

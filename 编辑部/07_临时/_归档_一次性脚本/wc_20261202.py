@@ -1,1 +1,23 @@
-aW1wb3J0IHJlLCBzeXMKCkxJTUlUX05PUk1BTCwgTElNSVRfRk9DVVMgPSAyMDAsIDI1MAoKcGF0aCA9IHN5cy5hcmd2WzFdCmxpbmVzID0gb3BlbihwYXRoLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkuc3BsaXQoIlxuIikKc2VjID0gIiIKZm9yIGksIGxuIGluIGVudW1lcmF0ZShsaW5lcywgMSk6CiAgICBpZiBsbi5zdGFydHN3aXRoKCIjIyAiKToKICAgICAgICBzZWMgPSBsblszOl0uc3RyaXAoKQogICAgICAgIGNvbnRpbnVlCiAgICBtbSA9IHJlLm1hdGNoKHIiXlxzKlstKl1ccysoLispJCIsIGxuKQogICAgaWYgbm90IG1tOgogICAgICAgIGNvbnRpbnVlCiAgICBpdCA9IG1tLmdyb3VwKDEpCiAgICBwbGFpbiA9IHJlLnN1YihyIlvvvIgoXVxzKlxbW15cXV0qXF1cKFteKV0qXClbXu+8iSldKlvvvIkpXSIsICIiLCBpdCkKICAgIHBsYWluID0gcmUuc3ViKHIiW++8iChdXHMqXFtbXlxdXSpcXVwoW14pXSpcKVxzKlvvvIkpXSIsICIiLCBwbGFpbikKICAgIHBsYWluID0gcmUuc3ViKHIiXFsoW15cXV0qKVxdXChbXildKlwpIiwgciJcMSIsIHBsYWluKQogICAgcGxhaW4gPSByZS5zdWIociJcKlwqfF9ffFsqYD5dIiwgIiIsIHBsYWluKQogICAgY2hhcnMgPSBsZW4ocmUuc3ViKHIiXHMiLCAiIiwgcGxhaW4pKQogICAgY2FwID0gTElNSVRfRk9DVVMgaWYgc2VjID09ICLnibnliKvlhbPms6giIGVsc2UgTElNSVRfTk9STUFMCiAgICBmbGFnID0gIk9WRVIiIGlmIGNoYXJzID4gY2FwIGVsc2UgKCJuZWFyIiBpZiBjaGFycyA+IGNhcCAqIDAuOSBlbHNlICJvayIpCiAgICBwcmludChmIntpfVx0e2NoYXJzfVx0e2ZsYWd9XHR7c2VjfVx0e2l0WzoyNl19Iik=
+import re, sys
+
+LIMIT_NORMAL, LIMIT_FOCUS = 200, 250
+
+path = sys.argv[1]
+lines = open(path, encoding="utf-8").read().split("\n")
+sec = ""
+for i, ln in enumerate(lines, 1):
+    if ln.startswith("## "):
+        sec = ln[3:].strip()
+        continue
+    mm = re.match(r"^\s*[-*]\s+(.+)$", ln)
+    if not mm:
+        continue
+    it = mm.group(1)
+    plain = re.sub(r"[（(]\s*\[[^\]]*\]\([^)]*\)[^）)]*[）)]", "", it)
+    plain = re.sub(r"[（(]\s*\[[^\]]*\]\([^)]*\)\s*[）)]", "", plain)
+    plain = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", plain)
+    plain = re.sub(r"\*\*|__|[*`>]", "", plain)
+    chars = len(re.sub(r"\s", "", plain))
+    cap = LIMIT_FOCUS if sec == "特别关注" else LIMIT_NORMAL
+    flag = "OVER" if chars > cap else ("near" if chars > cap * 0.9 else "ok")
+    print(f"{i}\t{chars}\t{flag}\t{sec}\t{it[:26]}")

@@ -1,1 +1,10 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnAgPSAnMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDgubWQnCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQpvbGQgPSAnLSAqKua4r+iCoeWNiOebmOaBkueUn+aMh+aVsOa2qOi2hTEl5oqlMjI1NzcuNjTngrnvvIzmgZLnlJ/np5HmioDmjIfmlbDmtqgxLjUlKirvvJrml6nnm5jmgZLmjIfpq5jlvIAwLjIxJeOAgeaBkuenkemrmOW8gDAuMzYl77yM6L2v5Lu25LiO5Yy76I2v55Sf54mp6LWw5by677yM5Y2K5a+85L2T5LiO54Wk54Kt5LiL6LeM44CC5pm66LCx5rao6LaFMTUl6aKG6LeR5aSn5qih5Z6L5qaC5b+177yM5bCP57Gz5rao6LaFNCXvvIznvZHmmJPjgIHnvo7lm6LjgIHohb7orq/jgIHogZTmg7Ppm4bkvZPkuIrmtqjjgILvvIjmnaXmupDvvJpb5Lic5pa56LSi5a+MXShodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjA4Mzk0OTg5NzA4OS5odG1sKe+9nDEy5pyIOOaXpTExOjQ077yJJwpuZXcgPSAnLSAqKua4r+iCoeWNiuaXpeaBkueUn+aMh+aVsOa2qDEuMDQl5oqlMjI1ODQuNDXngrnvvIzmgZLnlJ/np5HmioDmjIfmlbDmtqgxLjYxJSoq77ya5oGS5oyH6auY5byAMC4yMSXlkI7kuIDluqbkuIvmjqLvvIzkuIrljYjnm5jkuK3mi4nljYfnv7vnuqLvvIzljYrml6XmiJDkuqQ5MTQuNeS6v+a4r+WFg++8jOaBkuenkeaIkOS6pDM1NS425Lq/5riv5YWD44CC6IW+6K6v5rao6LaFMyXmiqUzNDkuNDDmuK/lhYPjgIHlsI/nsbPmtqgzLjE0JeaKpTI0Ljk25riv5YWD6aKG5rao5p2D6YeN77yM6YeR5bGx5LqR5rao6LaFNCXvvJvlsbHkuJzpu4Tph5HjgIHmi5vph5Hnn7/kuJrmtqjotoU0Jei3n+mHkeS7t+i1sOW8uuOAgu+8iOadpea6kO+8mlvohb7orq/nvZFdKGh0dHBzOi8vbmV3cy5xcS5jb20vcmFpbi9hLzIwMjYxMjA4QTA3N0tTMDAp772cMTLmnIg45pelMTI6MDDvvIknCmFzc2VydCBzLmNvdW50KG9sZCkgPT0gMQpzID0gcy5yZXBsYWNlKG9sZCwgbmV3KQppby5vcGVuKHAsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKcHJpbnQoJ3JlcGxhY2VkJykK
+# -*- coding: utf-8 -*-
+import io
+p = '05_归档/2026-12/新闻午报_2026-12-08.md'
+s = io.open(p, encoding='utf-8').read()
+old = '- **港股午盘恒生指数涨超1%报22577.64点，恒生科技指数涨1.5%**：早盘恒指高开0.21%、恒科高开0.36%，软件与医药生物走强，半导体与煤炭下跌。智谱涨超15%领跑大模型概念，小米涨超4%，网易、美团、腾讯、联想集体上涨。（来源：[东方财富](https://finance.eastmoney.com/a/202612083949897089.html)｜12月8日11:44）'
+new = '- **港股半日恒生指数涨1.04%报22584.45点，恒生科技指数涨1.61%**：恒指高开0.21%后一度下探，上午盘中拉升翻红，半日成交914.5亿港元，恒科成交355.6亿港元。腾讯涨超3%报349.40港元、小米涨3.14%报24.96港元领涨权重，金山云涨超4%；山东黄金、招金矿业涨超4%跟金价走强。（来源：[腾讯网](https://news.qq.com/rain/a/20261208A077KS00)｜12月8日12:00）'
+assert s.count(old) == 1
+s = s.replace(old, new)
+io.open(p, 'w', encoding='utf-8').write(s)
+print('replaced')

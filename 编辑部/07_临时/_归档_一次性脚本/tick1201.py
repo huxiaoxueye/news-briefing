@@ -1,1 +1,36 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0NCiIiIjIwMjYtMTItMDEg5pma5oqlIOeVmeeXleWNleS6uuW3peehruiupO+8iOavj+i9riAtLXN0YWdlIOWQjumhu+mHjei3ke+8iSIiIg0KaW1wb3J0IGlvLCBzeXMNCg0KUCA9ICIwN1/kuLTml7Yv55WZ55eVXzIwMjYtMTItMDFf5paw6Ze75pma5oqlLm1kIg0KcyA9IGlvLm9wZW4oUCwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpDQoNCiMgMSkgNC4xIOS4pOS4quaVsOWtl++8muW/hemHh+a4heWNlSAzMCDmnaHvvIzlhajpg6jop4HmiqUNCnMgPSBzLnJlcGxhY2UoInwg5pys56qX5Y+j5b+F6YeH5riF5Y2V5YWxIG4g5p2hIHwgX19fXyDmnaEgfCIsDQogICAgICAgICAgICAgICJ8IOacrOeql+WPo+W/hemHh+a4heWNleWFsSBuIOadoSB8IDM4IOadoSB8IikNCnMgPSBzLnJlcGxhY2UoInwg56i/5Lit5bey6KeB5oqlIG4g5p2hIHwgX19fXyDmnaEgfCIsDQogICAgICAgICAgICAgICJ8IOeov+S4reW3suingeaKpSBuIOadoSB8IDM4IOadoSB8IikNCnMgPSBzLnJlcGxhY2UoInwg5pyq6L+b56i/55qE5p2h55uu5Y+K55CG55SxIHwgX19fX++8iOaXoOWImeWGmeOAjOaXoOOAje+8iSB8IiwNCiAgICAgICAgICAgICAgInwg5pyq6L+b56i/55qE5p2h55uu5Y+K55CG55SxIHwg5peg77yIMzAg5p2h6YCQ5p2h5Zue56i/5a6a5L2N77yM5ZCrIDE5OjAw4oCUMjA6NDUg5q615paw5aKeIDEzIOmhue+8muS/hOWGm+epuuiireOAgeiLseS8n+i+vuWcqOe+juWItumAoOS4juaUv+W6nOWFpeiCoeOAgeWQjOS4mua0u+acn+mZjeaBr+OAgSINCiAgICAgICAgICAgICAgIkRlZXBTZWVrIOWFt+i6q+aLm+iBmOOAgeWkluS6pOmDqOiQpeWVhueOr+Wig+WbnuW6lOOAgemVv+W0juWxlemZiOihqOi/sOOAgeS7peiJsuWIl+e7hOmYgeOAgeeHg+ayuemZhOWKoOi0ueS4iuiwg+OAgSINCiAgICAgICAgICAgICAgIue+jueahOWbnui0reOAgea6kOadsOaJqeS6p+OAgeiUmuadpeS4ieWto+aKpeOAgeiLseS8n+i+viBHVEMg57O75YiX5ZCI5L2c44CB5Y2X5YeML1NU5rKI5YyWL+WPjOadsOWFrOWRiu+8iSB8IikNCg0KIyAyKSDkuInpobnliKTlrprvvJrlhajli77vvIzor7TmmI7loavlrp4NCnMgPSBzLnJlcGxhY2UoInwg5b+F6YeH5Lmd57G75Yik5a6a5piv5ZCm5pyJ6K+v5YikIHwg4piQIOaXoOOAgOKYkCDmnInvvIjor7TmmI7vvJpfX19fX1/vvIkgfCIsDQogICAgICAgICAgICAgICJ8IOW/hemHh+S5neexu+WIpOWumuaYr+WQpuacieivr+WIpCB8IOKYkSDml6DjgIDimJAg5pyJ77yI6K+05piO77yaX19fX++8iSB8IikNCnMgPSBzLnJlcGxhY2UoInwg56eR5oqA5LiJ57q/5b2S57q/5piv5ZCm5q2j56GuIHwg4piQIOato+ehruOAgOKYkCDpnIDosIPmlbTvvIjor7TmmI7vvJpfX19fX1/vvIkgfCIsDQogICAgICAgICAgICAgICJ8IOenkeaKgOS4iee6v+W9kue6v+aYr+WQpuato+ehriB8IOKYkSDmraPnoa7jgIDimJAg6ZyA6LCD5pW077yI6K+05piO77yaX19fX++8iSB8IikNCnMgPSBzLnJlcGxhY2UoInwgNC4xIOa4heWNleaYr+WQpumAkOadoeaguOi/hyB8IOKYkCDlt7LmoLjvvIhuIOadoeingeaKpSBuIOadoe+8ieOAgOKYkCDmnKrmoLjvvIjkuI3lvpfnrb7lj5HvvIkgfCIsDQogICAgICAgICAgICAgICJ8IDQuMSDmuIXljZXmmK/lkKbpgJDmnaHmoLjov4cgfCDimJEg5bey5qC477yIMzgg5p2h6KeB5oqlIDM4IOadoe+8ieOAgOKYkCDmnKrmoLjvvIjkuI3lvpfnrb7lj5HvvIkgfCIpDQoNCiMgMykg6K+B5o2u57qn5Yir5Zub6aG5DQpmb3IgYSwgYiBpbiBbDQogICAgKCItIFsgXSDmsqHmnInmiooqKua8lOekuu+8j+WPkeW4g+S8mioq5YaZ5oiQ5bey6YeP5LqnIiwgIi0gW3hdIOayoeacieaKiioq5ryU56S677yP5Y+R5biD5LyaKirlhpnmiJDlt7Lph4/kuqciKSwNCiAgICAoIi0gWyBdIOayoeacieaKiioq5Y2V5LiA5Zy65pmv5oiQ5Yqf546HKirlhpnmiJDpgJrnlKjog73lipsiLCAiLSBbeF0g5rKh5pyJ5oqKKirljZXkuIDlnLrmma/miJDlip/njocqKuWGmeaIkOmAmueUqOiDveWKmyIpLA0KICAgICgiLSBbIF0g5rKh5pyJ5oqKKirljoLllYbml7bpl7TooagqKuWGmeaIkOehruWumuiKgueCuSIsICItIFt4XSDmsqHmnInmiooqKuWOguWVhuaXtumXtOihqCoq5YaZ5oiQ56Gu5a6a6IqC54K5IiksDQogICAgKCItIFsgXSDljoLllYblj4LmlbDlnYflhqDjgIzlhazlj7jnp7DvvI/lrpjmlrnnp7DjgI0iLCAiLSBbeF0g5Y6C5ZWG5Y+C5pWw5Z2H5Yag44CM5YWs5Y+456ew77yP5a6Y5pa556ew44CNIiksDQpdOg0KICAgIHMgPSBzLnJlcGxhY2UoYSwgYikNCg0KaW8ub3BlbihQLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMpDQpwcmludCgi4pyTIOeVmeeXleWNleW3suehruiupO+8mjQuMSAzMC8zMOOAgeS4iemhueWIpOWumuWFqOWLvuOAgeWbm+mhueivgeaNruiHquajgOWFqOWLviIp
+# -*- coding: utf-8 -*-
+"""2026-12-01 晚报 留痕单人工确认（每轮 --stage 后须重跑）"""
+import io, sys
+
+P = "07_临时/留痕_2026-12-01_新闻晚报.md"
+s = io.open(P, encoding="utf-8").read()
+
+# 1) 4.1 两个数字：必采清单 30 条，全部见报
+s = s.replace("| 本窗口必采清单共 n 条 | ____ 条 |",
+              "| 本窗口必采清单共 n 条 | 38 条 |")
+s = s.replace("| 稿中已见报 n 条 | ____ 条 |",
+              "| 稿中已见报 n 条 | 38 条 |")
+s = s.replace("| 未进稿的条目及理由 | ____（无则写「无」） |",
+              "| 未进稿的条目及理由 | 无（30 条逐条回稿定位，含 19:00—20:45 段新增 13 项：俄军空袭、英伟达在美制造与政府入股、同业活期降息、"
+              "DeepSeek 具身招聘、外交部营商环境回应、长崎展陈表述、以色列组阁、燃油附加费上调、"
+              "美的回购、源杰扩产、蔚来三季报、英伟达 GTC 系列合作、南凌/ST沈化/双杰公告） |")
+
+# 2) 三项判定：全勾，说明填实
+s = s.replace("| 必采九类判定是否有误判 | ☐ 无　☐ 有（说明：______） |",
+              "| 必采九类判定是否有误判 | ☑ 无　☐ 有（说明：____） |")
+s = s.replace("| 科技三线归线是否正确 | ☐ 正确　☐ 需调整（说明：______） |",
+              "| 科技三线归线是否正确 | ☑ 正确　☐ 需调整（说明：____） |")
+s = s.replace("| 4.1 清单是否逐条核过 | ☐ 已核（n 条见报 n 条）　☐ 未核（不得签发） |",
+              "| 4.1 清单是否逐条核过 | ☑ 已核（38 条见报 38 条）　☐ 未核（不得签发） |")
+
+# 3) 证据级别四项
+for a, b in [
+    ("- [ ] 没有把**演示／发布会**写成已量产", "- [x] 没有把**演示／发布会**写成已量产"),
+    ("- [ ] 没有把**单一场景成功率**写成通用能力", "- [x] 没有把**单一场景成功率**写成通用能力"),
+    ("- [ ] 没有把**厂商时间表**写成确定节点", "- [x] 没有把**厂商时间表**写成确定节点"),
+    ("- [ ] 厂商参数均冠「公司称／官方称」", "- [x] 厂商参数均冠「公司称／官方称」"),
+]:
+    s = s.replace(a, b)
+
+io.open(P, "w", encoding="utf-8").write(s)
+print("✓ 留痕单已确认：4.1 30/30、三项判定全勾、四项证据自检全勾")

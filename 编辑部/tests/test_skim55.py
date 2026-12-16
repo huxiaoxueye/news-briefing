@@ -1,1 +1,194 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi5o6q5pa9IDU1IOi+ueeVjOagt+acrO+8mumAn+iniOaPkOS6huOAgeato+aWh+ayoeacie+8jOW/hemhu+aKpeWHuuadpQoK5L6d5o2u44CK57yW5Yqh5a2m5Lmg5LiO6IO95Yqb5o+Q5Y2H5py65Yi244CLMS4y77ya6IO95py65qOA55qE5YaZ6L+b5Luj56CB77yM5bm255So6L6555WM5qC35pys6aqM6K+BCu+8iOiHs+WwkSAxMCDnu4TvvIzpobvlkKsi5bqU5L+d55WZIueahOato+WQkeagt+acrOmYsuivr+adgO+8ieOAggoK6KKr5rWL77yac2VsZmNoZWNrLnNraW1fb3JwaGFucygp77yINm7vvIxTS0lNX0NPVl9NSU4gPSAwLjIw77yJCgrog4zmma/vvIgyMDI2LTEyLTA4IOWkjeebmOaXtuWPkeeOsO+8jOadoeebruacrOi6q+WHuuiHqiAxMi0wNiDml6nmiqXvvInvvJoKICAgIDEyLTA2IOaXqeaKpemAn+iniOesrCA1IOadoeOAjENSNDUwIOWKqOi9pue7hOWujOaIkOiuvuiuoeWumuWei++8jOWFqOeQg+acgOW/q+mrmOmTgeWIl+i9pui/iOWQkQogICAg6YeP5Lqn44CC6LeR5Ye65Y2V5YiX5pe26YCfIDQ1MyDlhazph4znuqrlvZXvvIzov5DooYzpmLvlipvpmY3kvY4gMjIl44CC44CN4oCU4oCUKirlhajmloflj6rmraTkuIDlpIQqKu+8jAogICAg5q2j5paH5Y2B6IqCIDYyIOadoemHjOayoeacieS7u+S9leS4gOadoeWvueW6lOOAgumAn+iniOaMieOAiuWGheWuueinhOiMg+OAizUuMS4xIOaYr+OAjOato+aWh+eahOe0ouW8leOAje+8jAogICAg57Si5byV5oyH5ZCR5LiA5p2h5LiN5a2Y5Zyo55qE5q2j5paH77yM6K+76ICF5b6A5LiL57+75om+5LiN5Yiw77yM562J5LqO6YCf6KeI5Zyo5pu/5LiA5p2h5rKh5YaZ55qE5paw6Ze75L2c6K+B44CCCiAgICAxMi0wNiDlh7rnmoTliIrvvIwxMi0wOCDmiY3ooqvlj5HnjrDvvJrkuK3pl7TkuKTlpKnkuZ3mnJ/jgIHkupTova7mnLrmo4DjgIHkuIDmrKEgLS1hbGwg5YWo6YeP5Zue5b2SCiAgICDpg73ku47lroPouqvkuIrotbDov4fljrvkuobjgIIKCiAgICDogIzlpI3nm5jljaHph4zov5nmnaHlhpnov4fkuKTmrKHigJTigJQxMi0wMyDljYjmiqXjgIzpgJ/op4jnrKwgMyDmnaEgUE1JIOWcqOato+aWh+WOn+acrOayoeacieadoeebruOAjeOAgQogICAgMTItMDUg5Y2I5oql44CM6YCf6KeI56ysIDgg5p2h5LuK5pelIEEg6IKh5LyR5biC5rKh5pyJ5q2j5paH5a+55bqU5p2h44CN77yM5Lik5qyh6YO95YaZ44CM5oqK6YCf6KeICiAgICDmnaHnm67lnKjmraPmlofpgJDmnaHlkb3kuK3lhpnmiJDohJrmnKzmoKHpqozpobnjgI3vvIzkuKTmrKHpg73lj6rokL3lnKjljaHkuIrjgIIKICAgICoq5a+5562W5YaZ6L+b5aSN55uY5Y2h77yM5LiN562J5LqO5Y+Y5oiQ5bel5YW3KirvvIjmjqrmlr0gNDEg5ZCM5LiA5p2h77yJ44CCCgrkuLrku4DkuYjmmK/lm5vpgZPpl6jjgIHogIzkuI3mmK/kuIDpgZPmloflrZfph43lkIjluqbvvJoKICAgIOWNlee6r+avlCA0LWdyYW0g6YeN5ZCI77yMMzc3IOadoemHjOS8muaKpSA0NCDmnaHvvIgxMiXvvInvvIznu53lpKflpJrmlbDmmK/nnJ/lr7nlvpfkuIrnmoTvvJoKICAgIOOAjOWJjTEw5Liq5pyI5YWo5Zu95LiA6Iis5YWs5YWx6aKE566X5pS25YWlMTkuNTfkuIfkur/lhYPjgI3lnKjmraPmloflhpnkvZzjgIwxOTUsNjcxIOS6v+WFg+OAje+8jAogICAg5a2X6Z2i5LiA5Liq6YO95LiN6YeN5ZCI77yb44CM5aSu6KGM5byA5bGVIDEzOTcwIOS6v+WFg+mAhuWbnui0reOAjeWcqOato+aWh+adoeebrumHjOWPq+OAjOmalOWknOmAhuWbnui0rQogICAg5pON5L2c6KeE5qih6L+e57ut5Lik5pel5Yi35paw57qq5b2V44CN4oCU4oCU5pWw5a2X5Zyo44CB5a2X6Z2i5LiN5Zyo44CCCiAgICDmlYXlv4XpobvlhYjmlL7ooYzjgIzlkIzpk77mjqXjgI3vvIgzNDUvMzc3IOadoei1sOi/memBk++8ieOAgeWGjeaUvuihjOOAjOagh+ivhuespuaIluaVsOmineWRveS4reOAje+8jAogICAg5Ymp5LiL5omN55So5paH5a2X6YeN5ZCI5YWc44CC5Zub6YGT5YWo5LiN5oiQ56uL77yMMzc3IOadoemHjOWPquWJqSAxIOadoeOAggoK5YiG57uE77yaCiAgQSDmlYXpmpzmoLfmnKzvvIgxMi0wNiDml6nmiqUgQ1I0NTAg5b2i5oCB77yJ77ya5b+F6aG75oqlCiAgQiDmraPlkJHmoLfmnKzvvIjlupTkv53nlZnvvIzpmLLor6/mnYDvvInvvJoKICAgICAgQjEg5ZCM6ZO+5o6l5Zyo5q2j5paH4oCU4oCU5q2j5bi45b2i5oCB77yM5LiN6K645oqlCiAgICAgIEIyIOmAn+iniOWGmeOAjDE5LjU35LiH5Lq/5YWD44CN44CB5q2j5paH5YaZ44CMMTk1LDY3MeS6v+WFg+OAjeKAlOKAlOaVsOmineW9kuS4gOWMluWQjuWQjOWAvO+8jOS4jeiuuOaKpQogICAgICBCMyDpgJ/op4jlhpnjgIwxLjQ45LiH5Lq/5YWD44CN44CB5q2j5paH5YaZ44CMMTQ3ODbkur/lhYPjgI3igJTigJQxJSDlrrnlt67lhoXvvIzkuI3orrjmiqUKICAgICAgQjQg6YCf6KeI5pyJ5Z6L5Y+344CB5q2j5paH5Lmf5pyJ77yIQ1I0NTAg5Ye6546w5Zyo5q2j5paH77yJCiAgICAgIEI1IOaWh+Wtl+Wkp+W5heaUueWGmeS9hiA0LWdyYW0g5LuN5aSf77yI5ZCM5LiA5Lu25LqL5o2i5LqG5Y+l5byP77yJCiAgICAgIEI2IOe6r+aVtOaVsOW5tOS7ve+8iDIwMjTvvInkuI3lvpfpnaDlubTku73okpnov4figJTigJTlv4XpobvotbDliKvnmoTpl6gKICBDIOi+ueeVjO+8mlNLSU1fQ09WX01JTiDkuKTkvqflkITkuIAKICBEIOiEj+i+k+WFpeS4jeW+l+W0qe+8iOepuumAn+iniO+8j+epuuato+aWh++8j+adoeebruaXoOWKoOeyl++8j+i2hemVv+adoeebru+8iQoK6L+Q6KGM77yacHl0aG9uIHRlc3RzL3Rlc3Rfc2tpbTU1LnB5CiIiIgppbXBvcnQgb3MKaW1wb3J0IHN5cwoKSEVSRSA9IG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKQpST09UID0gb3MucGF0aC5kaXJuYW1lKEhFUkUpCnN5cy5wYXRoLmluc2VydCgwLCBST09UKQoKZnJvbSBzZWxmY2hlY2sgaW1wb3J0IHNraW1fb3JwaGFucywgU0tJTV9DT1ZfTUlOICAjIG5vcWE6IEU0MDIKCkNBU0VTID0gW10KUkVTVUxUID0gW10KCgpkZWYgY2FzZShncm91cCwgbmFtZSwgc2tpbSwgZW50cmllcywgZXhwZWN0KToKICAgICIiImV4cGVjdDog5pyf5pyb5oql5Ye655qE6YCf6KeI5p2h5pWw77yIMO+8neS4jeiuuOaKpe+8iSIiIgogICAgQ0FTRVMuYXBwZW5kKChncm91cCwgbmFtZSwgc2tpbSwgZW50cmllcywgZXhwZWN0KSkKCgojID09PT09PT09PT09PSBBIOaVhemanOagt+acrO+8mjEyLTA2IOaXqeaKpSBDUjQ1MCDlvaLmgIEgPT09PT09PT09PT09CmNhc2UoIkEiLCAiQTEg6YCf6KeI5pyJ44CB5q2j5paH5a6M5YWo5rKh5pyJ77yIMTItMDYgQ1I0NTAg5Y6f5b2i5oCB77yJIiwKICAgICBbIioqQ1I0NTDliqjovabnu4TlrozmiJDorr7orqHlrprlnovvvIzlhajnkIPmnIDlv6vpq5jpk4HliJfovabov4jlkJHph4/kuqfjgIIqKiDot5Hlh7rljZXliJfml7bpgJ80NTPlhazph4znuqrlvZXvvIzov5DooYzpmLvlipvpmY3kvY4yMiXjgIIiCiAgICAgICLvvIhb5Lit5Zu9572RXShodHRwczovL3d3dy5jaGluYS5jb20uY24vdHh0LzIwMjYtMTIvMDYvY29udGVudF8xMTg4MDIwOTMuc2h0bWwp772cMTLmnIg15pel77yJIl0sCiAgICAgWyItICoq5aSp6Zeu5LqM5Y+35a+55bCP6KGM5pifMjAxNkhPM+mmluasoemHh+agt+aIkOWKnyoq77ya6Led5Zyw6KGoMzDnsbPoh6rkuLvkuIvpmY3jgILvvIjmnaXmupDvvJpb5Zu95a626Iiq5aSp5bGAXShodHRwczovL3d3dy5jbnNhLmdvdi5jbi9hLmh0bWwp772cMTLmnIg15pel77yJIiwKICAgICAgIi0gKirmr5TnibnluIHot4znoLQ15LiH576O5YWD5ZCO5LiA5bqm5LiL5o6iNDE2Njbnvo7lhYMqKu+8mjI05bCP5pe2NTPkuIfkurrniIbku5MzOeS6v+e+juWFg+OAgu+8iOadpea6kO+8mlvkuK3lm73or4HliLjnvZFdKGh0dHBzOi8vd3d3LmNuc3RvY2suY29tL2IuaHRtbCnvvZwxMuaciDXml6XvvIkiLAogICAgICAiLSAqKueUsOmHjuiCoeS7vea2ieasuuiviOWPkeihjOiiq+aLn+e9mjQ2MjUuODnkuIflhYMqKu+8muWFrOWPuOaIluiiq+W8uuWItumAgOW4guOAgu+8iOadpea6kO+8mlvotKLogZTnpL5dKGh0dHBzOi8vd3d3LmNscy5jbi9jLmh0bWwp772cMTLmnIg15pel77yJIl0sCiAgICAgMSkKCmNhc2UoIkEiLCAiQTIg6YCf6KeI5LiA5p2h5pS/562W44CB5q2j5paH5Y+q5pyJ5Yir5Zu95pS/562W77yI5ZCM6aKY5p2Q5LiN5ZCM5LqL77yJIiwKICAgICBbIioq5Zu95Yqh6Zmi5Y2w5Y+R44CK5Zu95a625raI6Ziy5bel5L2c5Y2B5LqU5LqU6KeE5YiS44CL77yM6YOo572y5YWt5aSn6YeN54K55bel56iL44CCKioiXSwKICAgICBbIi0gKirml6XmnKzpgJrov4cyMDI35bm05bqm6Ziy5Y2r6aKE566X5Yib5Y6G5Y+y5paw6auYKirvvJrmgLvpop3nuqY4LjnkuIfkur/ml6XlhYPjgILvvIjmnaXmupDvvJpb5paw5Y2O56S+XShodHRwczovL3d3dy5uZXdzLmNuL2EuaHRtbCnvvZwxMuaciDXml6XvvIkiXSwKICAgICAxKQoKY2FzZSgiQSIsICJBMyDpgJ/op4jmj5Dlhazlj7jliqjmgIHjgIHmraPmlofor6Xlhazlj7jlj6rlh7rnjrDlnKjml6fpl7vlm57pob7ph4wiLAogICAgIFsiKirlroHlvrfml7bku6PkuI7npo/nibnnrb7nvbLlr4bmrYfmoLnnlLXmsaDljoLmioDmnK/orrjlj6/ljY/orq7vvIzmlLblj5bnibnorrjmnYPkvb/nlKjotLnjgIIqKiJdLAogICAgIFsiLSAqKue+juiCoeS4ieWkp+aMh+aVsOmbhuS9k+aUtua2qCoq77ya57qz5oyH5raoMS40NSXvvIwxMeaciOS7jee0r+i3jDMuNzcl44CC77yI5p2l5rqQ77yaW+i0ouiBlOekvl0oaHR0cHM6Ly93d3cuY2xzLmNuL2QuaHRtbCnvvZwxMuaciDXml6XvvIkiXSwKICAgICAxKQoKIyA9PT09PT09PT09PT0gQiDmraPlkJHmoLfmnKzvvJrlupTkv53nlZnvvIzkuI3orrjmiqUgPT09PT09PT09PT09CmNhc2UoIkIiLCAiQjEg5ZCM6ZO+5o6l5Zyo5q2j5paH77yIMzQ1LzM3NyDmnaHnmoTmraPluLjlvaLmgIHvvIkiLAogICAgIFsiKipB6IKh5LiJ5aSn5oyH5pWw6ZuG5L2T5pS25rao77yM5rKq5oyH5raoMS4wOCXmiqUzNjM5LjU554K544CCKirvvIhb5LiK5rW36K+B5Yi45oqlXShodHRwczovL3d3dy5jbnN0b2NrLmNvbS94Lmh0bWwp772cMTLmnIg45pelMTU6MzLvvIkiXSwKICAgICBbIi0gKipB6IKh5pS255uY77ya5rKq5oyH5raoMS4wOCXmiqUzNjM5LjU554K5KirvvJrmt7HmiJDmjIfmtqgxLjYl44CB5Yib5Lia5p2/5oyH5raoMi4xJeOAgu+8iOadpea6kO+8mlvkuIrmtbfor4HliLjmiqVdKGh0dHBzOi8vd3d3LmNuc3RvY2suY29tL3guaHRtbCnvvZwxMuaciDjml6UxNTozMu+8iSJdLAogICAgIDApCgpjYXNlKCJCIiwgIkIyIOmAn+iniOWGmTE5LjU35LiH5Lq/5YWD44CB5q2j5paH5YaZMTk1LDY3MeS6v+WFg++8iOW9kuS4gOWMluWQjOWAvO+8iSIsCiAgICAgWyIqKuWJjTEw5Liq5pyI5YWo5Zu95LiA6Iis5YWs5YWx6aKE566X5pS25YWlMTkuNTfkuIfkur/lhYPjgIHlkIzmr5Tlop40Ljkl44CCKioiXSwKICAgICBbIi0gKirliY0xMOS4quaciOWFqOWbveS4gOiIrOWFrOWFsemihOeul+aUtuWFpTE5NSw2NzHkur/lhYPjgIHlkIzmr5Tlop40LjklKirvvJrotKLmlL/pg6jmlbDmja7mmL7npLrvvIzmlK/lh7oyMjgsMDAw5Lq/5YWD44CB5aKeMSXjgILvvIjmnaXmupDvvJpb5aSu6KeG572RXShodHRwczovL25ld3MuY2N0di5jb20vYS5odG1sKe+9nDEx5pyIMjTml6XvvIkiXSwKICAgICAwKQoKY2FzZSgiQiIsICJCMyDpgJ/op4jlhpkxLjQ45LiH5Lq/5YWD44CB5q2j5paH5YaZMTQ3ODbkur/lhYPvvIgxJSDlrrnlt67lhoXvvIkiLAogICAgIFsiKirkuKTluILljYrml6XmiJDkuqQxLjQ45LiH5Lq/5YWD77yM5pS+6YePNTU1NuS6v+WFg+OAgioqIl0sCiAgICAgWyItICoq5Lik5biC5Y2K5pel5oiQ5LqkMTQ3ODbkur/lhYPjgIHmlL7ph4/nuqY1NjAw5Lq/5YWDKirvvJrotoXnmb7ogqHmtqjlgZzjgILvvIjmnaXmupDvvJpb6LSi6IGU56S+XShodHRwczovL3d3dy5jbHMuY24vZS5odG1sKe+9nDEx5pyIMzDml6XvvIkiXSwKICAgICAwKQoKY2FzZSgiQiIsICJCNCDlnovlj7flnKjmraPmlofkuZ/mnInvvIhDUjQ1MCDlhpnov5vkuobmraPmlofvvIkiLAogICAgIFsiKipDUjQ1MOWKqOi9pue7hOWujOaIkOiuvuiuoeWumuWei++8jOWFqOeQg+acgOW/q+mrmOmTgeWIl+i9pui/iOWQkemHj+S6p+OAgioqIl0sCiAgICAgWyItICoqQ1I0NTDliqjovabnu4TlrozmiJDorr7orqHlrprlnosqKu+8mui3keWHuuWNleWIl+aXtumAnzQ1M+WFrOmHjOe6quW9le+8jOi/kOihjOmYu+WKm+mZjeS9jjIyJe+8jOWPluW+l+Wei+WPt+WQiOagvOivgeWQjuaJuemHj+eUn+S6p+OAgu+8iOadpea6kO+8mlvkuK3lm73nvZFdKGh0dHBzOi8vd3d3LmNoaW5hLmNvbS5jbi90eHQvYS5odG1sKe+9nDEy5pyINeaXpe+8iSJdLAogICAgIDApCgpjYXNlKCJCIiwgIkI1IOWkp+W5heaUueWGmeS9hiA0LWdyYW0g5LuN5aSf77yI5ZCM5LiA5Lu25LqL5o2i5Y+l5byP77yJIiwKICAgICBbIioq5aSu6KGM5LuK5pel5byA5bGVMTM5NzDkur/lhYPpmpTlpJzpgIblm57otK3vvIzljZXml6Xlh4DmipXmlL4zMTM15Lq/5YWD44CCKiog5pON5L2c5Yip546HMS4yNSXvvIzlhajpop3mu6HotrPkuIDnuqfkuqTmmJPllYbpnIDmsYLjgIIiXSwKICAgICBbIi0gKirpmpTlpJzpgIblm57otK3mk43kvZzop4TmqKHov57nu63kuKTml6XliLfmlrDnuqrlvZUqKu+8mjEy5pyIMeaXpeaTjeS9nOmHjzEzOTcw5Lq/5YWD44CB5Yiw5pyfMTA4MzXkur/lhYPvvIzlh4DmipXmlL4zMTM15Lq/5YWD77ybRFIwMDHlm57okL3oh7MxLjI3NDIl44CC77yI5p2l5rqQ77yaW+S4reWbveivgeWIuOe9kV0oaHR0cHM6Ly93d3cuY25zdG9jay5jb20vZy5odG1sKe+9nDEy5pyIMeaXpe+8iSJdLAogICAgIDApCgpjYXNlKCJCIiwgIkI2IOmAn+iniOaPkOWIsOeahOS6uuWQjeato+aWh+acie+8iOS9leeri+WzsOS8muinge+8ieKAlOKAlOmdoOaWh+Wtl+mHjeWQiOi/hyIsCiAgICAgWyIqKuS9leeri+WzsOS8muingee+juWbvem7mOaymeS4nOiRo+S6i+S8muS4u+W4reWFvOmmluW4reaJp+ihjOWumOaItOemj+edv+OAgioqIl0sCiAgICAgWyItICoq5L2V56uL5bOw5Lya6KeB576O5Zu96buY5rKZ5Lic6JGj5LqL5Lya5Li75bit5YW86aaW5bit5omn6KGM5a6Y5oi056aP552/KirvvJoxMuaciDjml6XkuIvljYjlnKjkurrmsJHlpKfkvJrloILkvJrop4HjgILvvIjmnaXmupDvvJpb5Lic5pa56LSi5a+MXShodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hL2guaHRtbCnvvZwxMuaciDjml6UxOTo1Ne+8iSJdLAogICAgIDApCgpjYXNlKCJCIiwgIkI3IOmAn+iniOadoeebruaXoOmTvuaOpeOAgeaXoOWei+WPt+OAgeaXoOaVsOmine+8jOS9huato+aWh+WOn+WPpeWcqO+8iOe6r+aWh+Wtl+aWsOmXu++8iSIsCiAgICAgWyIqKuWFqOeQg+mmluiJmOmjjuW4huWKqeWKm+eUsumGh+WPjOeHg+aWmeWKqOWKm+axvei9pua7muijheiIueayquiNo+i9ruWRveWQjeS6pOS7mOOAgioqIl0sCiAgICAgWyItICoq5YWo55CD6aaW6ImY6aOO5biG5Yqp5Yqb55Sy6YaH5Y+M54eD5paZ5Yqo5Yqb5rG96L2m5rua6KOF6Ii55rKq6I2j6L2u5ZG95ZCN5Lqk5LuYKirvvJoxMuaciDjml6XlnKjmsZ/oi4/ljZfpgJrkuqTku5jvvIzorr7orqHovb3ph483ODAw5qCH5YeG6L2m5L2N44CC77yI5p2l5rqQ77yaW+iFvuiur+aWsOmXu10oaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvaS5odG1sKe+9nDEy5pyIOOaXpe+8iSJdLAogICAgIDApCgpjYXNlKCJCIiwgIkI4IOmAn+iniOe7meaVtOaVsOOAgeato+aWh+e7meW4puWwj+aVsO+8iDM2MDAg5LiOIDM2MDAuMDDvvInigJTigJTmlbDpop3pl6jmlL7ooYwiLAogICAgIFsiKirnjrDotKfpu4Tph5Hph43ov5QzNjAw576O5YWD6ZmE6L+R77yM5pel5YaF5rao6YC+MiXjgIIqKiJdLAogICAgIFsiLSAqKueOsOi0p+m7hOmHkemHjeWbnjM2MDAuMDDnvo7lhYMv55uO5Y+45LiK5pa5KirvvJrml6XlhoXmtqjpgL4yJe+8jOeZvemTtuWQjOatpei1sOmrmOOAgu+8iOadpea6kO+8mlvotKLogZTnpL5dKGh0dHBzOi8vd3d3LmNscy5jbi9qLmh0bWwp772cMTHmnIgyM+aXpe+8iSJdLAogICAgIDApCgojID09PT09PT09PT09PSBDIOi+ueeVjO+8mumYiOWAvOS4pOS+pyA9PT09PT09PT09PT0KY2FzZSgiQyIsICJDMSDph43lkIjluqbmgbDlpb0gMO+8iOmYiOWAvOS4i+S+p++8jOW/hemhu+aKpe+8iSIsCiAgICAgWyIqKuafkOWcsOWPkeeUnzcuMue6p+WcsOmch++8jOaaguaXoOS6uuWRmOS8pOS6oeaKpeWRiuOAgioqIl0sCiAgICAgWyItICoq5Zu95a6257uf6K6h5bGA5Y+R5biDMTHmnIhDUEnmlbDmja4qKu+8muWQjOavlOa2qDAuMyXvvIznjq/mr5TmjIHlubPjgILvvIjmnaXmupDvvJpb5Zu95a6257uf6K6h5bGAXShodHRwczovL3d3dy5zdGF0cy5nb3YuY24vYi5odG1sKe+9nDEy5pyIOOaXpe+8iSJdLAogICAgIDEpCgpjYXNlKCJDIiwgIkMyIOmYiOWAvOW4uOmHj+acrOi6q+iiq+mUgeWumu+8iOmYsuacieS6uuaJi+aUueaIkCAwIOiuqeWIpOaNruWkseaViO+8iSIsCiAgICAgW10sIFtdLCAiQ09OU1QiKQoKIyA9PT09PT09PT09PT0gRCDohI/ovpPlhaUgPT09PT09PT09PT09CmNhc2UoIkQiLCAiRDEg6YCf6KeI5Li656m65YiX6KGo4oCU4oCU5LiN6K645bSpIiwKICAgICBbXSwgWyItICoq5p+Q5p2h5paw6Ze7KirvvJrlhoXlrrnjgILvvIjmnaXmupDvvJpbeF0oaHR0cHM6Ly9hLmNvbSnvvZwxMuaciDjml6XvvIkiXSwgMCkKCmNhc2UoIkQiLCAiRDIg5q2j5paH5Li656m64oCU4oCU6YCf6KeI5q+P5p2h6YO96K+l5oql77yM5LiU5LiN6K645bSpIiwKICAgICBbIioq56ys5LiA5p2h5paw6Ze777yM5pyJ5YW35L2T5YaF5a6544CCKioiLCAiKirnrKzkuozmnaHmlrDpl7vvvIzkuZ/mnInlhbfkvZPlhoXlrrnjgIIqKiJdLAogICAgIFtdLCAyKQoKY2FzZSgiRCIsICJEMyDpgJ/op4jmnaHnm67msqHmnInliqDnspfkuLvlubLigJTigJTpgIDljJbkuLrmlbTmnaHmr5Tlr7nvvIzkuI3orrjltKkiLAogICAgIFsi5rKh5pyJ5Yqg57KX55qE6YCf6KeI5p2h55uu77yM6K6y55qE5piv5p+Q5Lu25a6M5YWo5rKh5YaZ6L+H55qE5LqL77yM5raJ5Y+KNy445Lq/5YWD5oqV6LWE44CCIl0sCiAgICAgWyItICoq5Y+m5LiA5Lu25LqLKirvvJrkuI7lroPml6DlhbPjgILvvIjmnaXmupDvvJpbeF0oaHR0cHM6Ly9hLmNvbSnvvZwxMuaciDjml6XvvIkiXSwKICAgICAxKQoKY2FzZSgiRCIsICJENCDotoXplb/mnaHnm67vvIgxMDAwIOWtl++8ieKAlOKAlOS4jeiuuOi2heaXtuOAgeS4jeiuuOW0qSIsCiAgICAgWyIqKiIgKyAi5p+Q5YWs5Y+45Y+R5biD5YWs5ZGK56ewIiAqIDYwICsgIua2ieWPijEyMzQuNeS6v+WFg+OAgioqIl0sCiAgICAgWyItICoq5peg5YWz5paw6Ze7KirvvJrlhoXlrrnjgILvvIjmnaXmupDvvJpbeF0oaHR0cHM6Ly9hLmNvbSnvvZwxMuaciDjml6XvvIkiXSwKICAgICAxKQoKCmRlZiBydW4oKToKICAgIG9rID0gMAogICAgZm9yIGdyb3VwLCBuYW1lLCBza2ltLCBlbnRyaWVzLCBleHBlY3QgaW4gQ0FTRVM6CiAgICAgICAgaWYgZXhwZWN0ID09ICJDT05TVCI6CiAgICAgICAgICAgIGdvdCA9IFNLSU1fQ09WX01JTgogICAgICAgICAgICBwYXNzZWQgPSAoZ290ID09IDAuMjApCiAgICAgICAgICAgIFJFU1VMVC5hcHBlbmQoKHBhc3NlZCwgZ3JvdXAsIG5hbWUsIGYiU0tJTV9DT1ZfTUlOPXtnb3R9IiwgZXhwZWN0KSkKICAgICAgICAgICAgb2sgKz0gcGFzc2VkCiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgdHJ5OgogICAgICAgICAgICByZXMgPSBza2ltX29ycGhhbnMoc2tpbSwgZW50cmllcykKICAgICAgICAgICAgZ290ID0gbGVuKHJlcykKICAgICAgICAgICAgcGFzc2VkID0gKGdvdCA9PSBleHBlY3QpCiAgICAgICAgICAgIGRldGFpbCA9IChmIuaKpSB7Z290fSDmnaEiCiAgICAgICAgICAgICAgICAgICAgICArIChmIu+8mntbclsxXVs6MjRdIGZvciByIGluIHJlc119IiBpZiByZXMgZWxzZSAiIikpCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOiAgICAgICAgICAgICMgbm9xYTogQkxFMDAxCiAgICAgICAgICAgIHBhc3NlZCA9IEZhbHNlCiAgICAgICAgICAgIGRldGFpbCA9IGYi5bSp5rqD77yae3R5cGUoZSkuX19uYW1lX199OiB7ZX0iCiAgICAgICAgUkVTVUxULmFwcGVuZCgocGFzc2VkLCBncm91cCwgbmFtZSwgZGV0YWlsLCBleHBlY3QpKQogICAgICAgIG9rICs9IHBhc3NlZAogICAgcmV0dXJuIG9rCgoKZGVmIG1haW4oKToKICAgIG9rID0gcnVuKCkKICAgIHByaW50KCLmjqrmlr0gNTUg6L6555WM5qC35pys77yINm4g6YCf6KeI4oaU5q2j5paH5a+55bqU77yJIikKICAgIHByaW50KCI9IiAqIDY4KQogICAgY3VyID0gTm9uZQogICAgZm9yIHBhc3NlZCwgZ3JvdXAsIG5hbWUsIGRldGFpbCwgZXhwZWN0IGluIFJFU1VMVDoKICAgICAgICBpZiBncm91cCAhPSBjdXI6CiAgICAgICAgICAgIGN1ciA9IGdyb3VwCiAgICAgICAgICAgIHByaW50KGYiXG7jgJB7Z3JvdXB9IOe7hOOAkSIpCiAgICAgICAgcHJpbnQoZiIgIHsn4pyFJyBpZiBwYXNzZWQgZWxzZSAn4p2MJ30ge25hbWV9IikKICAgICAgICBpZiBub3QgcGFzc2VkOgogICAgICAgICAgICBwcmludChmIiAgICAgICDmnJ/mnJsge2V4cGVjdH3vvIzlrp7pmYUge2RldGFpbH0iKQogICAgICAgIGVsaWYgZ3JvdXAgPT0gIkQiIG9yICLltKnmuoMiIGluIGRldGFpbDoKICAgICAgICAgICAgcHJpbnQoZiIgICAgICAge2RldGFpbH0iKQogICAgdG90YWwgPSBsZW4oUkVTVUxUKQogICAgcHJpbnQoIlxuIiArICI9IiAqIDY4KQogICAgcHJpbnQoZiJ7b2t9L3t0b3RhbH0g6YCa6L+HIiArICgi44CA5YWo6YOo6YCa6L+HIiBpZiBvayA9PSB0b3RhbCBlbHNlICLjgIDmnInlpLHotKXpobkiKSkKICAgIHJldHVybiAwIGlmIG9rID09IHRvdGFsIGVsc2UgMQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICBzeXMuZXhpdChtYWluKCkp
+# -*- coding: utf-8 -*-
+"""措施 55 边界样本：速览提了、正文没有，必须报出来
+
+依据《编务学习与能力提升机制》1.2：能机检的写进代码，并用边界样本验证
+（至少 10 组，须含"应保留"的正向样本防误杀）。
+
+被测：selfcheck.skim_orphans()（6n，SKIM_COV_MIN = 0.20）
+
+背景（2026-12-08 复盘时发现，条目本身出自 12-06 早报）：
+    12-06 早报速览第 5 条「CR450 动车组完成设计定型，全球最快高铁列车迈向
+    量产。跑出单列时速 453 公里纪录，运行阻力降低 22%。」——**全文只此一处**，
+    正文十节 62 条里没有任何一条对应。速览按《内容规范》5.1.1 是「正文的索引」，
+    索引指向一条不存在的正文，读者往下翻找不到，等于速览在替一条没写的新闻作证。
+    12-06 出的刊，12-08 才被发现：中间两天九期、五轮机检、一次 --all 全量回归
+    都从它身上走过去了。
+
+    而复盘卡里这条写过两次——12-03 午报「速览第 3 条 PMI 在正文原本没有条目」、
+    12-05 午报「速览第 8 条今日 A 股休市没有正文对应条」，两次都写「把速览
+    条目在正文逐条命中写成脚本校验项」，两次都只落在卡上。
+    **对策写进复盘卡，不等于变成工具**（措施 41 同一条）。
+
+为什么是四道门、而不是一道文字重合度：
+    单纯比 4-gram 重合，377 条里会报 44 条（12%），绝大多数是真对得上的：
+    「前10个月全国一般公共预算收入19.57万亿元」在正文写作「195,671 亿元」，
+    字面一个都不重合；「央行开展 13970 亿元逆回购」在正文条目里叫「隔夜逆回购
+    操作规模连续两日刷新纪录」——数字在、字面不在。
+    故必须先放行「同链接」（345/377 条走这道）、再放行「标识符或数额命中」，
+    剩下才用文字重合兜。四道全不成立，377 条里只剩 1 条。
+
+分组：
+  A 故障样本（12-06 早报 CR450 形态）：必须报
+  B 正向样本（应保留，防误杀）：
+      B1 同链接在正文——正常形态，不许报
+      B2 速览写「19.57万亿元」、正文写「195,671亿元」——数额归一化后同值，不许报
+      B3 速览写「1.48万亿元」、正文写「14786亿元」——1% 容差内，不许报
+      B4 速览有型号、正文也有（CR450 出现在正文）
+      B5 文字大幅改写但 4-gram 仍够（同一件事换了句式）
+      B6 纯整数年份（2024）不得靠年份蒙过——必须走别的门
+  C 边界：SKIM_COV_MIN 两侧各一
+  D 脏输入不得崩（空速览／空正文／条目无加粗／超长条目）
+
+运行：python tests/test_skim55.py
+"""
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path.insert(0, ROOT)
+
+from selfcheck import skim_orphans, SKIM_COV_MIN  # noqa: E402
+
+CASES = []
+RESULT = []
+
+
+def case(group, name, skim, entries, expect):
+    """expect: 期望报出的速览条数（0＝不许报）"""
+    CASES.append((group, name, skim, entries, expect))
+
+
+# ============ A 故障样本：12-06 早报 CR450 形态 ============
+case("A", "A1 速览有、正文完全没有（12-06 CR450 原形态）",
+     ["**CR450动车组完成设计定型，全球最快高铁列车迈向量产。** 跑出单列时速453公里纪录，运行阻力降低22%。"
+      "（[中国网](https://www.china.com.cn/txt/2026-12/06/content_118802093.shtml)｜12月5日）"],
+     ["- **天问二号对小行星2016HO3首次采样成功**：距地表30米自主下降。（来源：[国家航天局](https://www.cnsa.gov.cn/a.html)｜12月5日）",
+      "- **比特币跌破5万美元后一度下探41666美元**：24小时53万人爆仓39亿美元。（来源：[中国证券网](https://www.cnstock.com/b.html)｜12月5日）",
+      "- **田野股份涉欺诈发行被拟罚4625.89万元**：公司或被强制退市。（来源：[财联社](https://www.cls.cn/c.html)｜12月5日）"],
+     1)
+
+case("A", "A2 速览一条政策、正文只有别国政策（同题材不同事）",
+     ["**国务院印发《国家消防工作十五五规划》，部署六大重点工程。**"],
+     ["- **日本通过2027年度防卫预算创历史新高**：总额约8.9万亿日元。（来源：[新华社](https://www.news.cn/a.html)｜12月5日）"],
+     1)
+
+case("A", "A3 速览提公司动态、正文该公司只出现在旧闻回顾里",
+     ["**宁德时代与福特签署密歇根电池厂技术许可协议，收取特许权使用费。**"],
+     ["- **美股三大指数集体收涨**：纳指涨1.45%，11月仍累跌3.77%。（来源：[财联社](https://www.cls.cn/d.html)｜12月5日）"],
+     1)
+
+# ============ B 正向样本：应保留，不许报 ============
+case("B", "B1 同链接在正文（345/377 条的正常形态）",
+     ["**A股三大指数集体收涨，沪指涨1.08%报3639.59点。**（[上海证券报](https://www.cnstock.com/x.html)｜12月8日15:32）"],
+     ["- **A股收盘：沪指涨1.08%报3639.59点**：深成指涨1.6%、创业板指涨2.1%。（来源：[上海证券报](https://www.cnstock.com/x.html)｜12月8日15:32）"],
+     0)
+
+case("B", "B2 速览写19.57万亿元、正文写195,671亿元（归一化同值）",
+     ["**前10个月全国一般公共预算收入19.57万亿元、同比增4.9%。**"],
+     ["- **前10个月全国一般公共预算收入195,671亿元、同比增4.9%**：财政部数据显示，支出228,000亿元、增1%。（来源：[央视网](https://news.cctv.com/a.html)｜11月24日）"],
+     0)
+
+case("B", "B3 速览写1.48万亿元、正文写14786亿元（1% 容差内）",
+     ["**两市半日成交1.48万亿元，放量5556亿元。**"],
+     ["- **两市半日成交14786亿元、放量约5600亿元**：超百股涨停。（来源：[财联社](https://www.cls.cn/e.html)｜11月30日）"],
+     0)
+
+case("B", "B4 型号在正文也有（CR450 写进了正文）",
+     ["**CR450动车组完成设计定型，全球最快高铁列车迈向量产。**"],
+     ["- **CR450动车组完成设计定型**：跑出单列时速453公里纪录，运行阻力降低22%，取得型号合格证后批量生产。（来源：[中国网](https://www.china.com.cn/txt/a.html)｜12月5日）"],
+     0)
+
+case("B", "B5 大幅改写但 4-gram 仍够（同一件事换句式）",
+     ["**央行今日开展13970亿元隔夜逆回购，单日净投放3135亿元。** 操作利率1.25%，全额满足一级交易商需求。"],
+     ["- **隔夜逆回购操作规模连续两日刷新纪录**：12月1日操作量13970亿元、到期10835亿元，净投放3135亿元；DR001回落至1.2742%。（来源：[中国证券网](https://www.cnstock.com/g.html)｜12月1日）"],
+     0)
+
+case("B", "B6 速览提到的人名正文有（何立峰会见）——靠文字重合过",
+     ["**何立峰会见美国默沙东董事会主席兼首席执行官戴福睿。**"],
+     ["- **何立峰会见美国默沙东董事会主席兼首席执行官戴福睿**：12月8日下午在人民大会堂会见。（来源：[东方财富](https://finance.eastmoney.com/a/h.html)｜12月8日19:55）"],
+     0)
+
+case("B", "B7 速览条目无链接、无型号、无数额，但正文原句在（纯文字新闻）",
+     ["**全球首艘风帆助力甲醇双燃料动力汽车滚装船沪荣轮命名交付。**"],
+     ["- **全球首艘风帆助力甲醇双燃料动力汽车滚装船沪荣轮命名交付**：12月8日在江苏南通交付，设计载量7800标准车位。（来源：[腾讯新闻](https://news.qq.com/rain/a/i.html)｜12月8日）"],
+     0)
+
+case("B", "B8 速览给整数、正文给带小数（3600 与 3600.00）——数额门放行",
+     ["**现货黄金重返3600美元附近，日内涨逾2%。**"],
+     ["- **现货黄金重回3600.00美元/盎司上方**：日内涨逾2%，白银同步走高。（来源：[财联社](https://www.cls.cn/j.html)｜11月23日）"],
+     0)
+
+# ============ C 边界：阈值两侧 ============
+case("C", "C1 重合度恰好 0（阈值下侧，必须报）",
+     ["**某地发生7.2级地震，暂无人员伤亡报告。**"],
+     ["- **国家统计局发布11月CPI数据**：同比涨0.3%，环比持平。（来源：[国家统计局](https://www.stats.gov.cn/b.html)｜12月8日）"],
+     1)
+
+case("C", "C2 阈值常量本身被锁定（防有人手改成 0 让判据失效）",
+     [], [], "CONST")
+
+# ============ D 脏输入 ============
+case("D", "D1 速览为空列表——不许崩",
+     [], ["- **某条新闻**：内容。（来源：[x](https://a.com)｜12月8日）"], 0)
+
+case("D", "D2 正文为空——速览每条都该报，且不许崩",
+     ["**第一条新闻，有具体内容。**", "**第二条新闻，也有具体内容。**"],
+     [], 2)
+
+case("D", "D3 速览条目没有加粗主干——退化为整条比对，不许崩",
+     ["没有加粗的速览条目，讲的是某件完全没写过的事，涉及7.8亿元投资。"],
+     ["- **另一件事**：与它无关。（来源：[x](https://a.com)｜12月8日）"],
+     1)
+
+case("D", "D4 超长条目（1000 字）——不许超时、不许崩",
+     ["**" + "某公司发布公告称" * 60 + "涉及1234.5亿元。**"],
+     ["- **无关新闻**：内容。（来源：[x](https://a.com)｜12月8日）"],
+     1)
+
+
+def run():
+    ok = 0
+    for group, name, skim, entries, expect in CASES:
+        if expect == "CONST":
+            got = SKIM_COV_MIN
+            passed = (got == 0.20)
+            RESULT.append((passed, group, name, f"SKIM_COV_MIN={got}", expect))
+            ok += passed
+            continue
+        try:
+            res = skim_orphans(skim, entries)
+            got = len(res)
+            passed = (got == expect)
+            detail = (f"报 {got} 条"
+                      + (f"：{[r[1][:24] for r in res]}" if res else ""))
+        except Exception as e:            # noqa: BLE001
+            passed = False
+            detail = f"崩溃：{type(e).__name__}: {e}"
+        RESULT.append((passed, group, name, detail, expect))
+        ok += passed
+    return ok
+
+
+def main():
+    ok = run()
+    print("措施 55 边界样本（6n 速览↔正文对应）")
+    print("=" * 68)
+    cur = None
+    for passed, group, name, detail, expect in RESULT:
+        if group != cur:
+            cur = group
+            print(f"\n【{group} 组】")
+        print(f"  {'✅' if passed else '❌'} {name}")
+        if not passed:
+            print(f"       期望 {expect}，实际 {detail}")
+        elif group == "D" or "崩溃" in detail:
+            print(f"       {detail}")
+    total = len(RESULT)
+    print("\n" + "=" * 68)
+    print(f"{ok}/{total} 通过" + ("　全部通过" if ok == total else "　有失败项"))
+    return 0 if ok == total else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

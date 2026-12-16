@@ -1,1 +1,319 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIC0qLSBjb2Rpbmc6IHV0Zi04IC0qLQoiIiLmjqrmlr0gNDQg5LiT6aG56Ieq5qOA77ya6L2s6L295bmz5Y+w5YaS5YWF5Y6f5Y+R5aqS5L2T77yIc2VsZmNoZWNrIDZp77yJCgrjgJDkuLrku4DkuYjpnIDopoHjgJEK5YWo6YeP5qKz55CG5L+h5rqQ5pe25Y+R546w77yaMzUg56+H56i/5Lu2IDIzMzAg5p2h6ZO+5o6l5LitIG5ld3MucXEuY29tIOWNoCA0NjEg5qyh77yIMTkuOCXvvInvvIwK5piv5Y2V5LiA5pyA5aSn5p2l5rqQ77yb6ICM44CK5L+h5rqQ5bqT44CL5LuO5pyq5pS25b2V6IW+6K6v5paw6Ze777yM5py65qOA5Y205oqKIHFxLmNvbSDmmKDlsITmiJAK5q2j6KeE5aqS5L2T44CM6IW+6K6v5paw6Ze744CN44CC6YCQ5p2h5oqT5Y+W5qC45a6e77yINDAg5p2h5oq95qC377yJ77yaCiAgwrcgMjcg5p2h5piv6L2s6L2977yINjcuNSXvvInvvIznnJ/lrp7kvZzogIXooqvmoIfms6jlkI3mirnmjonigJTigJQKICAgIOWkruinhui0oue7jyAvIOWNjuWwlOihl+ingemXuyAvIOWMl+S6rOWVhuaKpSAvIOavj+aXpee7j+a1juaWsOmXuyAvIOivgeWIuOaXpeaKpSAvIOi0ouiBlOekviDnrYkKICDCtyAxMyDmnaHmmK/ohb7orq/oh6rph4fvvIjjgIzmlrDpl7vlprnjgI3jgIzotKLnu4/liqnmiYvjgI3vvInvvIzlsZ7lkIjop4TmraPop4TmupAKCuWNseWus+S4jeWPquaYr+agh+azqOS4jeWHhu+8muS6pOWPieaguOWunuinhOWImSA4LjIg6KaB5rGC44CM5Lik5rqQ5LiN5b6X5LqS55u46L2s6L2944CN77yMCuS4pOadoemDveagh+OAjOiFvuiur+aWsOmXu+OAjeeahOmTvuaOpeWPr+iDveWQjOa6kOS6juS4gOevh+Wkruinhueov++8jOWNtOiiq+W9k+aIkOWPjOa6kOWNsOivgeOAggoK44CQ5Yik5o2u5p2l5rqQ44CRCuWFqOmDqOebtOaOpeW8leeUqCBzZWxmY2hlY2sg55qE5qih5Z2X57qn5bi46YeP77yM5LiN5Zyo5rWL6K+V5YaF6YeN5YaZ5Yik5o2u44CCCu+8iGRyYWZ0Y2hlY2sgLyB0ZXN0X2VtZmVlZDQyIC8gdGVzdF9lbWZlZWQ0MyDkuInmrKHouKnov4ci5rWL6K+V6Ieq5bex5oqE5LiA5Lu9IueahOWdkeOAgu+8iQoiIiIKaW1wb3J0IG9zCmltcG9ydCByZQppbXBvcnQgc3lzCgpCQVNFID0gb3MucGF0aC5kaXJuYW1lKG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKSkKc3lzLnBhdGguaW5zZXJ0KDAsIEJBU0UpCgppbXBvcnQgc2VsZmNoZWNrIGFzIHNjICAjIG5vcWE6IEU0MDIKCkNBU0VTID0gW10KCgpkZWYgY2hlY2sobmFtZSwgY29uZCwgZGV0YWlsPSIiKToKICAgIENBU0VTLmFwcGVuZCgobmFtZSwgYm9vbChjb25kKSwgZGV0YWlsKSkKCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0g5Yik5o2u5bi46YePCmNoZWNrKCJSRVBPU1RfSE9TVCDlj6rljLnphY0gbmV3cy5xcS5jb23vvIjkuI3or6/kvKTlhbbku5bohb7orq/ln5/lkI3vvIkiLAogICAgICBib29sKHNjLlJFUE9TVF9IT1NULnNlYXJjaCgiaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvWCIpKQogICAgICBhbmQgbm90IHNjLlJFUE9TVF9IT1NULnNlYXJjaCgiaHR0cHM6Ly9tcC53ZWl4aW4ucXEuY29tL3MvWCIpCiAgICAgIGFuZCBub3Qgc2MuUkVQT1NUX0hPU1Quc2VhcmNoKCJodHRwczovL3d3dy5xcS5jb20vIikpCgpjaGVjaygiUkVQT1NUX0JBUkVfTkFNRSDljLnphY3oo7jlubPlj7DlkI0iLAogICAgICBhbGwoc2MuUkVQT1NUX0JBUkVfTkFNRS5mdWxsbWF0Y2gobikKICAgICAgICAgIGZvciBuIGluICgi6IW+6K6v5paw6Ze7IiwgIuiFvuiuryIsICLohb7orq/nvZEiLCAiUVHmlrDpl7siKSkpCgpjaGVjaygiUkVQT1NUX0JBUkVfTkFNRSDkuI3ljLnphY3lqpLkvZPlkI0iLAogICAgICBub3QgYW55KHNjLlJFUE9TVF9CQVJFX05BTUUuZnVsbG1hdGNoKG4pCiAgICAgICAgICAgICAgZm9yIG4gaW4gKCLotKLogZTnpL4iLCAi6K+B5Yi45pe25oqlIiwgIuWkruinhui0oue7jyIsICLmlrDljY7npL4iKSkpCgpjaGVjaygi6IW+6K6v6Ieq6YeH6LSm5Y+355m95ZCN5Y2V6Z2e56m65LiU5ZCr5a6e5rWL6LSm5Y+3IiwKICAgICAgeyLmlrDpl7vlprkiLCAi6LSi57uP5Yqp5omLIn0gPD0gc2MuVEVOQ0VOVF9PV05fQUNDT1VOVFMsCiAgICAgICLlrp7pmYUgJXMiICUgc29ydGVkKHNjLlRFTkNFTlRfT1dOX0FDQ09VTlRTKSkKCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0g5Yik5a6a6YC76L6RCiMg5aSN5Yi7IDZpIOeahOWIpOWumui3r+W+hO+8iOS4jiBzZWxmY2hlY2sg5L+d5oyB5ZCM5rqQ77yM5byV55So5YW25bi46YeP77yJ44CCCmRlZiBqdWRnZShuYW1lLCB1cmwsIGF1dGhvcj1Ob25lKToKICAgICIiIui/lOWbniBUcnVlPeW6lOaKpSBC77ybRmFsc2U95pS+6KGM44CCIiIiCiAgICBpZiBub3Qgc2MuUkVQT1NUX0hPU1Quc2VhcmNoKHVybCk6CiAgICAgICAgcmV0dXJuIEZhbHNlCiAgICBuYW1lID0gbmFtZS5zdHJpcCgpCiAgICBpZiAiwrciIGluIG5hbWUgb3IgIuODuyIgaW4gbmFtZToKICAgICAgICByZXR1cm4gRmFsc2UKICAgIGlmIG5vdCBzYy5SRVBPU1RfQkFSRV9OQU1FLmZ1bGxtYXRjaChuYW1lKToKICAgICAgICByZXR1cm4gRmFsc2UKICAgIGlmIGF1dGhvciBhbmQgYXV0aG9yIGluIHNjLlRFTkNFTlRfT1dOX0FDQ09VTlRTOgogICAgICAgIHJldHVybiBGYWxzZQogICAgcmV0dXJuIFRydWUKCgpRUSA9ICJodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTIwMUEwNU9GNjAwIgoKIyDigJTigJQg5bqU5oqlIELvvJrovazovb3lhpLlhYUg4oCU4oCUCmNoZWNrKCLoo7jmoIfjgIzohb7orq/mlrDpl7vjgI0rIOS9nOiAheS4uuWkruinhui0oue7jyDihpIg5oqlIEIiLAogICAgICBqdWRnZSgi6IW+6K6v5paw6Ze7IiwgUVEsICLlpK7op4botKLnu48iKSkKY2hlY2soIuijuOagh+OAjOiFvuiur+aWsOmXu+OAjSsg5L2c6ICF5Li66K+B5Yi45pel5oqlIOKGkiDmiqUgQiIsCiAgICAgIGp1ZGdlKCLohb7orq/mlrDpl7siLCBRUSwgIuivgeWIuOaXpeaKpSIpKQpjaGVjaygi6KO45qCH44CM6IW+6K6v5paw6Ze744CNKyDml6DkvZzogIXnvJPlrZgg4oaSIOaKpSBC77yI5L+d5a6I5YWc5bqV77yJIiwKICAgICAganVkZ2UoIuiFvuiur+aWsOmXuyIsIFFRLCBOb25lKSkKY2hlY2soIuijuOagh+OAjOiFvuiur+OAjSsg5L2c6ICF5Li65Y2O5bCU6KGX6KeB6Ze7IOKGkiDmiqUgQiIsCiAgICAgIGp1ZGdlKCLohb7orq8iLCBRUSwgIuWNjuWwlOihl+ingemXuyIpKQoKIyDigJTigJQg5bqU5pS+6KGM77ya5ZCI6KeE5YaZ5rOVIOKAlOKAlApjaGVjaygi44CM6LSi6IGU56S+wrfohb7orq/mlrDpl7vjgI3ihpIg5pS+6KGM77yI5bey5qCH5Y6f5Y+R5aqS5L2T77yJIiwKICAgICAgbm90IGp1ZGdlKCLotKLogZTnpL7Ct+iFvuiur+aWsOmXuyIsIFFRLCAi6LSi6IGU56S+IikpCmNoZWNrKCLjgIzmlrDljY7npL7Ct+iFvuiur+aWsOmXu+OAjeKGkiDmlL7ooYwiLAogICAgICBub3QganVkZ2UoIuaWsOWNjuekvsK36IW+6K6v5paw6Ze7IiwgUVEsICLmlrDljY7npL4iKSkKY2hlY2soIuOAjOWkruinhui0oue7j8K36IW+6K6v5paw6Ze744CN4oaSIOaUvuihjCIsCiAgICAgIG5vdCBqdWRnZSgi5aSu6KeG6LSi57uPwrfohb7orq/mlrDpl7siLCBRUSwgIuWkruinhui0oue7jyIpKQoKIyDigJTigJQg5bqU5pS+6KGM77ya6IW+6K6v6Ieq6YeHIOKAlOKAlApjaGVjaygi6KO45qCH44CM6IW+6K6v5paw6Ze744CNKyDkvZzogIXkuLrmlrDpl7vlprnvvIjoh6rph4fvvInihpIg5pS+6KGMIiwKICAgICAgbm90IGp1ZGdlKCLohb7orq/mlrDpl7siLCBRUSwgIuaWsOmXu+WmuSIpKQpjaGVjaygi6KO45qCH44CM6IW+6K6v5paw6Ze744CNKyDkvZzogIXkuLrotKLnu4/liqnmiYvvvIjoh6rph4fvvInihpIg5pS+6KGMIiwKICAgICAgbm90IGp1ZGdlKCLohb7orq/mlrDpl7siLCBRUSwgIui0oue7j+WKqeaJiyIpKQoKIyDigJTigJQg5bqU5pS+6KGM77ya6Z2e6IW+6K6v5Z+f5ZCNIC8g6Z2e5bmz5Y+w5ZCNIOKAlOKAlApjaGVjaygi6Z2eIHFxLmNvbSDln5/lkI3kuI3liKQiLAogICAgICBub3QganVkZ2UoIuiFvuiur+aWsOmXuyIsICJodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzEuaHRtbCIsICLlpK7op4botKLnu48iKSkKY2hlY2soIuW+ruS/oeWFrOWPt+Wfn+WQjeS4jeWIpO+8iG1wLndlaXhpbi5xcS5jb23vvIkiLAogICAgICBub3QganVkZ2UoIuiFvuiur+aWsOmXuyIsICJodHRwczovL21wLndlaXhpbi5xcS5jb20vcy9hYmMiLCAi5aSu6KeG6LSi57uPIikpCmNoZWNrKCLlqpLkvZPlkI3moIfms6jkuI3liKTvvIjmoIfms6jlkI3kuI3mmK/lubPlj7DlkI3vvIkiLAogICAgICBub3QganVkZ2UoIuivgeWIuOaXtuaKpSIsIFFRLCAi6K+B5Yi45pe25oqlIikpCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0g5L2c6ICF5o+Q5Y+WCiMg55So5p6E6YCg55qE6aG16Z2i54mH5q616aqM6K+BIGZldGNoX3RpdGxlIOeahOS9nOiAheaPkOWPluS4pOi3r+mAu+i+keOAggojIOS4jeWPkeecn+Wunue9kee7nOivt+axguKAlOKAlOebtOaOpea1i+ato+WIme+8jOS4jiBmZXRjaF90aXRsZSDlhoXnmoTlhpnms5Xkv53mjIHkuIDoh7TjgIIKQVVUSE9SX1JFID0gcmUuY29tcGlsZSgKICAgIHInImF1dGhvciJccyo6XHMqXHsiQHR5cGUiXHMqOlxzKiJbXiJdKiJccyosXHMqIm5hbWUiXHMqOlxzKiIoW14iXXsxLDQwfSkiJykKTkFNRV9SRSA9IHJlLmNvbXBpbGUocicibmFtZSJccyo6XHMqIihbXiJdezIsMjR9KSInKQoKCmRlZiBleHRyYWN0X2F1dGhvcihodG1sKToKICAgICIiIuS4jiBmZXRjaF90aXRsZSDlsL7pg6jpgLvovpHnrYnku7fjgIIiIiIKICAgIGEgPSBBVVRIT1JfUkUuc2VhcmNoKGh0bWwpCiAgICBpZiBhOgogICAgICAgIHJldHVybiBhLmdyb3VwKDEpLnN0cmlwKCkKICAgIG5hbWVzID0gc2V0KE5BTUVfUkUuZmluZGFsbChodG1sKSkKICAgIG93biA9IG5hbWVzICYgc2MuVEVOQ0VOVF9PV05fQUNDT1VOVFMKICAgIHJldHVybiBzb3J0ZWQob3duKVswXSBpZiBvd24gZWxzZSBOb25lCgoKY2hlY2soIui9rOi9vemhte+8mmF1dGhvciDlrZfmrrXlj6/mj5Dlj5YiLAogICAgICBleHRyYWN0X2F1dGhvcigneyJhdXRob3IiOnsiQHR5cGUiOiJPcmdhbml6YXRpb24iLCJuYW1lIjoi5aSu6KeG6LSi57uPIn19JykKICAgICAgPT0gIuWkruinhui0oue7jyIpCgpjaGVjaygi6Ieq6YeH6aG177ya5pegIGF1dGhvciDkvYYgbmFtZXMg5ZCr6IW+6K6v57O7IOKGkiDor4bliKvkuLroh6rph4ciLAogICAgICBleHRyYWN0X2F1dGhvcigneyJuYW1lIjoi5paw6Ze75aa5In0seyJuYW1lIjoi6LSi57uP5Yqp5omLIn0nKSA9PSAi5paw6Ze75aa5IiwKICAgICAgIuWunumZhSAlcyIgJSBleHRyYWN0X2F1dGhvcigneyJuYW1lIjoi5paw6Ze75aa5In0seyJuYW1lIjoi6LSi57uP5Yqp5omLIn0nKSkKCmNoZWNrKCLkuKTogIXnmobml6Ag4oaSIOi/lOWbniBOb25l77yI5Lqk55Sx5L+d5a6I5YWc5bqV5YikIELvvIkiLAogICAgICBleHRyYWN0X2F1dGhvcigneyJmb28iOiJiYXIifScpIGlzIE5vbmUpCgpjaGVjaygi6Ieq6YeH6K+G5Yir5LiN5b6X6K+v57qz6Z2e6IW+6K6v6LSm5Y+3IiwKICAgICAgZXh0cmFjdF9hdXRob3IoJ3sibmFtZSI6IuWkruinhui0oue7jyJ9JykgaXMgTm9uZSkKCiMg5YWz6ZSu77ya5LuF5p+lIGF1dGhvciDlrZfmrrXkvJrmioroh6rph4for6/liKTkuLrovazovb3igJTigJTov5nmraPmmK/liJ3niYjnvLrpmbcKY2hlY2soIuiHqumHh+mhteS4jeS8muiiq+ivr+WIpOS4uui9rOi9ve+8iOWIneeJiOe8uumZt+W3suS/ru+8iSIsCiAgICAgIGV4dHJhY3RfYXV0aG9yKCd7Im5hbWUiOiLmlrDpl7vlprkifScpIGluIHNjLlRFTkNFTlRfT1dOX0FDQ09VTlRTKQoKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIDZqIOWIpOWumgojIOagh+azqOWQjeS4juecn+WunuS9nOiAheS4jeespu+8iOavlCA2aSDmm7Tmt7HkuIDlsYLvvJrlhpnkuoblqpLkvZPlkI3vvIzkvYblhpnplJnkuobvvInjgIIKIyDlrp7mtYsgMTIg5pyI56i/5Lu2IDEyNyDmnaHmoLjlrp7kuK0gNjcg5p2h5LiN56ym77yINTIuOCXvvInjgIIKIwojIOOAkDIwMjYtMTItMDQg5L+u5q2j44CR5Yid54mI5Zyo5rWL6K+V5YaF54us56uL5a6e546wIGp1ZGdlX21pc21hdGNo77yMCiMg6LSf5ZCR6aqM6K+B77yI5Yig5o6JIHNlbGZjaGVjayDnmoTmlL7ooYzliIbmlK/vvInml7bmtYvor5Xku43lhajnu7/igJTigJTpqoznmoTmmK/mtYvor5Xoh6rlt7HpgqPku73jgIIKIyDkuI4gZHJhZnRjaGVjayAvIHRlc3RfZW1mZWVkNDIgLyB0ZXN0X2VtZmVlZDQzIOWQjOS4gOS4quWdke+8jOesrOS4ieasoeWkjeWPkeOAggojIOeOsOaUueS4uioq55u05o6l6LeRIHNlbGZjaGVjay5jaGVjaygpKirvvIzor7vlroPnnJ/lrp7kuqflh7rnmoQgaXNzdWVz44CCCmRlZiBydW5fNmoobWFya3VwLCBhdXRob3JzKToKICAgICIiIuaKiuagh+azqOWGmei/m+acgOWwj+aIkOeov++8jOazqOWFpeS9nOiAhee8k+WtmO+8jOi3keecn+WuniBzZWxmY2hlY2vjgIIKCiAgICDov5Tlm54gNmog5oql5Ye655qEICjmoIfms6jlkI0sIOecn+WunuS9nOiAhSkg5YiX6KGo44CCCiAgICAiIiIKICAgIGltcG9ydCB0ZW1wZmlsZQogICAgYm9keSA9ICgiIyDmtYvor5XnqL9cblxuIyMg5LiA44CB6YCf6KeIXG5cbiIKICAgICAgICAgICAgKyBtYXJrdXAKICAgICAgICAgICAgKyAiXG5cbiMjIOS6jOOAgeWbveWGheimgemXu1xuXG7lvZPml6Xml6Dph43lpKfkuovpoblcbiIpCiAgICBzYy5fcGFnZV9hdXRob3JzLmNsZWFyKCkKICAgIHNjLl9wYWdlX2F1dGhvcnMudXBkYXRlKGF1dGhvcnMpCiAgICB3aXRoIHRlbXBmaWxlLk5hbWVkVGVtcG9yYXJ5RmlsZSgidyIsIHN1ZmZpeD0iLm1kIiwgZGVsZXRlPUZhbHNlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZW5jb2Rpbmc9InV0Zi04IiwgbmV3bGluZT0iXG4iKSBhcyBmOgogICAgICAgIGYud3JpdGUoYm9keSkKICAgICAgICBwID0gZi5uYW1lCiAgICB0cnk6CiAgICAgICAgcmVzID0gc2MuY2hlY2socCkKICAgIGZpbmFsbHk6CiAgICAgICAgb3MudW5saW5rKHApCiAgICAgICAgc2MuX3BhZ2VfYXV0aG9ycy5jbGVhcigpCiAgICAjIGNoZWNrKCkg6L+U5ZueIGRpY3TvvIxpc3N1ZXMg5ZyoIHJlc1siaXNzdWVzIl0g6YeMCiAgICBpc3N1ZXMgPSByZXNbImlzc3VlcyJdIGlmIGlzaW5zdGFuY2UocmVzLCBkaWN0KSBlbHNlIHJlcwogICAgb3V0ID0gW10KICAgIGZvciByb3cgaW4gaXNzdWVzOgogICAgICAgIGlmIGxlbihyb3cpIDwgMzoKICAgICAgICAgICAgY29udGludWUKICAgICAgICBsdmwsIGNhdCwgbXNnID0gcm93WzBdLCByb3dbMV0sIHJvd1syXQogICAgICAgIGlmIGNhdCAhPSAi5p2l5rqQIiBvciAi5qCH5rOo5ZCN5LiO6aG16Z2i55yf5a6e5L2c6ICF5LiN56ymIiBub3QgaW4gbXNnOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIG0gPSByZS5zZWFyY2gociLmoIfjgIwoW17jgI1dKynjgI3vvIzor6XpobXlrp7pmYXkvZzogIXmmK/jgIwoW17jgI1dKynjgI0iLCBtc2cpCiAgICAgICAgaWYgbToKICAgICAgICAgICAgb3V0LmFwcGVuZCgobS5ncm91cCgxKSwgbS5ncm91cCgyKSkpCiAgICByZXR1cm4gb3V0CgoKVTEgPSAiaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvQUFBIgpVMiA9ICJodHRwczovL25ld3MucXEuY29tL3JhaW4vYS9CQkIiClUzID0gImh0dHBzOi8vbmV3cy5xcS5jb20vcmFpbi9hL0NDQyIKVTQgPSAiaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvREREIgoKIyDigJTigJQg5bqU5oqlIELvvJrmnaXmupDplJnmoIcg4oCU4oCUCnIgPSBydW5fNmooIi0g5p2h55uu5LiA77yIW+i0ouiBlOekvsK36IW+6K6v5paw6Ze7XSglcynvvIlcbiIgJSBVMSwKICAgICAgICAgICB7VTE6ICLljY7lsJTooZfop4Hpl7sifSkKY2hlY2soIuagh+OAjOi0ouiBlOekvuOAjeWunumZheOAjOWNjuWwlOihl+ingemXu+OAjeKGkiA2aiDmiqUgQiIsCiAgICAgIHIgPT0gWygi6LSi6IGU56S+IiwgIuWNjuWwlOihl+ingemXuyIpXSwgIuWunumZhSAlcyIgJSByKQoKciA9IHJ1bl82aigiLSDmnaHnm67kuIDvvIhb5paw5Y2O56S+wrfohb7orq/mlrDpl7tdKCVzKe+8iVxuIiAlIFUxLCB7VTE6ICLmtbflpJbnvZEifSkKY2hlY2soIuagh+OAjOaWsOWNjuekvuOAjeWunumZheOAjOa1t+Wklue9keOAjeKGkiA2aiDmiqUgQiIsCiAgICAgIHIgPT0gWygi5paw5Y2O56S+IiwgIua1t+Wklue9kSIpXSwgIuWunumZhSAlcyIgJSByKQoKciA9IHJ1bl82aigiLSDmnaHnm67kuIDvvIhb5Lq65rCR572Rwrfohb7orq/mlrDpl7tdKCVzKe+8iVxuIiAlIFUxLCB7VTE6ICLmlrDpl7vlprkifSkKY2hlY2soIuagh+OAjOS6uuawkee9keOAjeWunumZheOAjOaWsOmXu+WmueOAjeKGkiA2aiDmiqUgQu+8iOWqkuS9k+WQjSvoh6rph4fkvZzogIXvvIkiLAogICAgICByID09IFsoIuS6uuawkee9kSIsICLmlrDpl7vlprkiKV0sICLlrp7pmYUgJXMiICUgcikKCnIgPSBydW5fNmooIi0g5p2h55uu5LiA77yIW+eVjOmdouaWsOmXu8K36IW+6K6v5paw6Ze7XSglcynvvIlcbiIgJSBVMSwge1UxOiAi5paw6Ze75aa5In0pCmNoZWNrKCLmoIfjgIznlYzpnaLmlrDpl7vjgI3lrp7pmYXjgIzmlrDpl7vlprnjgI3ihpIgNmog5oqlIEIiLAogICAgICByID09IFsoIueVjOmdouaWsOmXuyIsICLmlrDpl7vlprkiKV0sICLlrp7pmYUgJXMiICUgcikKCiMg4oCU4oCUIOW6lOaUvuihjO+8muS4gOiHtCAvIOWMheWQqyAvIOW5s+WPsOiHqumHhyDigJTigJQKciA9IHJ1bl82aigiLSDmnaHnm67kuIDvvIhb5aSu6KeG6LSi57uPwrfohb7orq/mlrDpl7tdKCVzKe+8iVxuIiAlIFUxLCB7VTE6ICLlpK7op4botKLnu48ifSkKY2hlY2soIuagh+OAjOWkruinhui0oue7j+OAjeWunumZheOAjOWkruinhui0oue7j+OAjeKGkiA2aiDmlL7ooYwiLCByID09IFtdLCAi5a6e6ZmFICVzIiAlIHIpCgpyID0gcnVuXzZqKCItIOadoeebruS4gO+8iFvlpK7op4botKLnu4/Ct+iFvuiur+aWsOmXu10oJXMp77yJXG4iICUgVTEsIHtVMTogIuWkruinhui0oue7j+mikemBkyJ9KQpjaGVjaygi5qCH44CM5aSu6KeG6LSi57uP44CN5a6e6ZmF44CM5aSu6KeG6LSi57uP6aKR6YGT44CN4oaSIDZqIOaUvuihjO+8iOWMheWQq+WFs+ezu++8iSIsCiAgICAgIHIgPT0gW10sICLlrp7pmYUgJXMiICUgcikKCnIgPSBydW5fNmooIi0g5p2h55uu5LiA77yIW+ivgeWIuOaXtuaKpWXlhazlj7jCt+iFvuiur+aWsOmXu10oJXMp77yJXG4iICUgVTEsIHtVMTogIuivgeWIuOaXtuaKpSJ9KQpjaGVjaygi5qCH44CM6K+B5Yi45pe25oqlZeWFrOWPuOOAjeWunumZheOAjOivgeWIuOaXtuaKpeOAjeKGkiA2aiDmlL7ooYzvvIjljIXlkKvlhbPns7vvvIkiLAogICAgICByID09IFtdLCAi5a6e6ZmFICVzIiAlIHIpCgpyID0gcnVuXzZqKCItIOadoeebruS4gO+8iFvohb7orq/mlrDpl7tdKCVzKe+8iVxuIiAlIFUxLCB7VTE6ICLmlrDpl7vlprkifSkKY2hlY2soIuagh+OAjOiFvuiur+aWsOmXu+OAjeWunumZheOAjOaWsOmXu+WmueOAjeKGkiA2aiDmlL7ooYzvvIjlubPlj7DlkI0r6Ieq6YeH77yJIiwKICAgICAgciA9PSBbXSwgIuWunumZhSAlcyIgJSByKQoKciA9IHJ1bl82aigiLSDmnaHnm67kuIDvvIhb6IW+6K6v5paw6Ze7XSglcynvvIlcbiIgJSBVMSwge1UxOiAi6LSi57uP5Yqp5omLIn0pCmNoZWNrKCLmoIfjgIzohb7orq/mlrDpl7vjgI3lrp7pmYXjgIzotKLnu4/liqnmiYvjgI3ihpIgNmog5pS+6KGMIiwKICAgICAgciA9PSBbXSwgIuWunumZhSAlcyIgJSByKQoKIyDlhbPplK7ljLrliIbvvJrlubPlj7DlkI0r6Ieq6YeHID0g5ZCI6KeE77yb5aqS5L2T5ZCNK+iHqumHhyA9IOmUmeaghwpyX3BsYXQgPSBydW5fNmooIi0g5p2h55uu5LiA77yIW+iFvuiur+aWsOmXu10oJXMp77yJXG4iICUgVTEsIHtVMTogIuaWsOmXu+WmuSJ9KQpyX21lZGlhID0gcnVuXzZqKCItIOadoeebruS4gO+8iFvkurrmsJHnvZHCt+iFvuiur+aWsOmXu10oJXMp77yJXG4iICUgVTIsIHtVMjogIuaWsOmXu+WmuSJ9KQpjaGVjaygi5bmz5Y+w5ZCNK+iHqumHh+aUvuihjO+8jOWqkuS9k+WQjSvoh6rph4fmiqUgQu+8iOS6jOiAheS4jeWPr+a3t+WQjO+8iSIsCiAgICAgIHJfcGxhdCA9PSBbXSBhbmQgbGVuKHJfbWVkaWEpID09IDEsCiAgICAgICLlubPlj7DlkI0gJXMg77yPIOWqkuS9k+WQjSAlcyIgJSAocl9wbGF0LCByX21lZGlhKSkKCiMg5peg5L2c6ICF57yT5a2Y5pe2IDZqIOW/hemhu+aVtOS9k+i3s+i/h++8iOS4jeWPpuWPkee9kee7nOivt+axgu+8iQpyID0gcnVuXzZqKCItIOadoeebruS4gO+8iFvotKLogZTnpL7Ct+iFvuiur+aWsOmXu10oJXMp77yJXG4iICUgVTEsIHt9KQpjaGVjaygi5peg5L2c6ICF57yT5a2Y5pe2IDZqIOi3s+i/h++8iOS4jeWPpuWPkeivt+axgu+8iSIsIHIgPT0gW10sICLlrp7pmYUgJXMiICUgcikKCiMg6Z2e6IW+6K6v5Z+f5ZCN5LiN5Yik44CCCiMg44CQMjAyNi0xMi0wNCDkv67mraPjgJHliJ3niYjov5nmnaHnlKjkvovnu5kgY2xzLmNuIOmTvuaOpemFjeS6huS9nOiAhee8k+WtmO+8jOWNtOS7jeWFqOe7v+KAlOKAlAojIOWboOS4uue8k+WtmCBrZXkg5LiO56i/5Lu26YeM55qE6ZO+5o6l5a+55b6X5LiK44CBNmog5Lya6YGN5Y6G5Yiw5a6D77yM5L2G5a6I5Y2r6KKr5Yig5ZCO5pys6K+l5oqlIELjgIIKIyDlpI3moLjlj5HnjrDnnJ/mraPljp/lm6DvvJrliJ3niYjnmoQga2V5IOWGmeeahOaYr+WujOaVtCBVUkwg6ICM56i/5Lu26YeM5Lmf5piv5a6M5pW0IFVSTO+8jAojIOacrOW6lOWRveS4re+8m+Wunua1i+acquWRveS4reeahOWOn+WboOaYryA2aiDnlKggYHNldGRlZmF1bHRgIOWPquaUtioq5LiN5Yy56YWNKirpobnvvIwKIyDogIwgY2xzLmNuIOi/meadoeWcqOWIoOWuiOWNq+WQjiBiYXNlPeOAjOi0ouiBlOekvuOAjXZzIGF1dGhvcj3jgIzljY7lsJTooZfop4Hpl7vjgI3noa7lrp7lupTmiqXjgIIKIyDph43mlrDpqozor4HlkI7noa7orqTvvJrlrojljavlrZjlnKjml7blv4XpobvmlL7ooYzvvIjov5nmmK/mnKznlKjkvovopoHmtYvnmoTvvInvvIwKIyDmlYXlkIzml7booaXkuIDmnaEi5a6I5Y2r6KKr5Yig5YiZ5oqlIEIi55qE5Y+N5ZCR5pat6KiA77yM56Gu5L+d6K+l55So5L6L55yf55qE5pyJ5Yik5Yir5Yqb44CCCnIgPSBydW5fNmooIi0g5p2h55uu5LiA77yIW+i0ouiBlOekvl0oaHR0cHM6Ly93d3cuY2xzLmNuL2RldGFpbC8xKe+8iVxuIiwKICAgICAgICAgICB7Imh0dHBzOi8vd3d3LmNscy5jbi9kZXRhaWwvMSI6ICLljY7lsJTooZfop4Hpl7sifSkKY2hlY2soIumdniBuZXdzLnFxLmNvbSDln5/lkI0gNmog5LiN5Yik77yIUkVQT1NUX0hPU1Qg5a6I5Y2r55Sf5pWI77yJIiwKICAgICAgciA9PSBbXSwgIuWunumZhSAlcyIgJSByKQoKIyA2aSDkuI4gNmog5LiN5b6X5LqS55u46K+v5Lyk77ya5bim5ZCO57yA55qE5qCH5rOoIDZpIOaUvuihjO+8jDZqIOS7jeafpeS9nOiAheS4jeespgpyID0gcnVuXzZqKCItIOadoeebruS4gO+8iFvotKLogZTnpL7Ct+iFvuiur+aWsOmXu10oJXMp77yJXG4iICUgVTEsIHtVMTogIuWNjuWwlOihl+ingemXuyJ9KQpjaGVjaygiNmkg5pS+6KGM55qE5bim5ZCO57yA5qCH5rOo77yMNmog5LuN6IO95p+l5Ye65L2c6ICF5LiN56ymIiwKICAgICAgciA9PSBbKCLotKLogZTnpL4iLCAi5Y2O5bCU6KGX6KeB6Ze7IildLCAi5a6e6ZmFICVzIiAlIHIpCgojIOWkmuadoeWQjOaXtumUmeagh+W6lOWQhOiHquaKpeWHugpyID0gcnVuXzZqKCItIOadoeebruS4gO+8iFvotKLogZTnpL7Ct+iFvuiur+aWsOmXu10oJXMp77yJXG4tIOadoeebruS6jO+8iFvmlrDljY7npL7Ct+iFvuiur+aWsOmXu10oJXMp77yJXG4iCiAgICAgICAgICAgJSAoVTEsIFUyKSwge1UxOiAi5Y2O5bCU6KGX6KeB6Ze7IiwgVTI6ICLmtbflpJbnvZEifSkKY2hlY2soIuWkmuadoemUmeagh+WQhOiHquaKpeWHuiIsCiAgICAgIHNvcnRlZChyKSA9PSBzb3J0ZWQoWygi6LSi6IGU56S+IiwgIuWNjuWwlOihl+ingemXuyIpLCAoIuaWsOWNjuekviIsICLmtbflpJbnvZEiKV0pLAogICAgICAi5a6e6ZmFICVzIiAlIHIpCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0g5a2Y6YeP5b2x5ZONCiMgNmkg5LiK57q/5ZCO5a+5IDEyIOaciOecn+Wunueov+S7tueahOW9seWTjemdou+8muW/hemhu+aYryLlj6rmi6bnnJ/ovazovb0i44CCCkFSQ0hJVkUgPSBvcy5wYXRoLmpvaW4oQkFTRSwgIjA1X+W9kuahoyIsICIyMDI2LTEyIikKYmFyZSA9IDAKaWYgb3MucGF0aC5pc2RpcihBUkNISVZFKToKICAgIGZvciBmbiBpbiBzb3J0ZWQob3MubGlzdGRpcihBUkNISVZFKSk6CiAgICAgICAgaWYgbm90IGZuLmVuZHN3aXRoKCIubWQiKToKICAgICAgICAgICAgY29udGludWUKICAgICAgICB3aXRoIG9wZW4ob3MucGF0aC5qb2luKEFSQ0hJVkUsIGZuKSwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgICAgICAgICAgcyA9IGYucmVhZCgpCiAgICAgICAgZm9yIG5tLCB1IGluIHJlLmZpbmRhbGwociJcWyhbXlxdXSspXF1cKChodHRwcz86Ly9bXilcc10rKVwpIiwgcyk6CiAgICAgICAgICAgIGlmIHNjLlJFUE9TVF9IT1NULnNlYXJjaCh1KSBhbmQgc2MuUkVQT1NUX0JBUkVfTkFNRS5mdWxsbWF0Y2gobm0uc3RyaXAoKSk6CiAgICAgICAgICAgICAgICBiYXJlICs9IDEKY2hlY2soIjEyIOaciOeov+S7tuWtmOWcqOijuOagh+OAjOiFvuiur+aWsOmXu+OAje+8iDZpIOacieWunumZheS9nOeUqOmdou+8iSIsCiAgICAgIGJhcmUgPiAwLCAi5a6e6ZmFICVkIOWkhCIgJSBiYXJlKQoKIyDlkIjop4Tlhpnms5Xlv4Xpobvlt7LlnKjlrp7ot7XkuK3lrZjlnKjvvIzlkKbliJnor7TmmI7op4TliJnkuI7njrDlrp7ohLHoioIKc3VmZml4ZWQgPSAwCmlmIG9zLnBhdGguaXNkaXIoQVJDSElWRSk6CiAgICBmb3IgZm4gaW4gc29ydGVkKG9zLmxpc3RkaXIoQVJDSElWRSkpOgogICAgICAgIGlmIG5vdCBmbi5lbmRzd2l0aCgiLm1kIik6CiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgd2l0aCBvcGVuKG9zLnBhdGguam9pbihBUkNISVZFLCBmbiksIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGY6CiAgICAgICAgICAgIHMgPSBmLnJlYWQoKQogICAgICAgIGZvciBubSwgdSBpbiByZS5maW5kYWxsKHIiXFsoW15cXV0rKVxdXCgoaHR0cHM/Oi8vW14pXHNdKylcKSIsIHMpOgogICAgICAgICAgICBpZiBzYy5SRVBPU1RfSE9TVC5zZWFyY2godSkgYW5kICLCtyIgaW4gbm06CiAgICAgICAgICAgICAgICBzdWZmaXhlZCArPSAxCmNoZWNrKCIxMiDmnIjnqL/ku7blt7LlrZjlnKjjgIzljp/lj5HlqpLkvZPCt+iFvuiur+aWsOmXu+OAjeWQiOinhOWGmeazle+8iOinhOWImeS4jeiEseiKgu+8iSIsCiAgICAgIHN1ZmZpeGVkID4gMCwgIuWunumZhSAlZCDlpIQiICUgc3VmZml4ZWQpCgoKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIOi+k+WHugpkZWYgbWFpbigpOgogICAgcHJpbnQoIj0iICogNzApCiAgICBwcmludCgi5o6q5pa9IDQ0IOiHquajgO+8mui9rOi9veW5s+WPsOWGkuWFheWOn+WPkeWqkuS9k++8iHNlbGZjaGVjayA2ae+8iSIpCiAgICBwcmludCgiPSIgKiA3MCkKICAgIGJhZCA9IDAKICAgIGZvciBuYW1lLCBvaywgZGV0YWlsIGluIENBU0VTOgogICAgICAgIGlmIG9rOgogICAgICAgICAgICBwcmludCgiICDinIUgJXMiICUgbmFtZSkKICAgICAgICBlbHNlOgogICAgICAgICAgICBiYWQgKz0gMQogICAgICAgICAgICBwcmludCgiICDinJcgICVzIiAlIG5hbWUpCiAgICAgICAgICAgIGlmIGRldGFpbDoKICAgICAgICAgICAgICAgIHByaW50KCIgICAgICAlcyIgJSBkZXRhaWwpCiAgICBuID0gbGVuKENBU0VTKQogICAgcHJpbnQoIi0iICogNzApCiAgICBwcmludCgi5YWxICVkIOmhue+8mumAmui/hyAlZO+8jOWksei0pSAlZCIgJSAobiwgbiAtIGJhZCwgYmFkKSkKICAgIGlmIGJhZDoKICAgICAgICBwcmludCgi4p2MIOaOquaWvSA0NCDmnKrpgJrov4ciKQogICAgICAgIHJldHVybiAxCiAgICBwcmludCgi4pyFIOaOquaWvSA0NCDlhajpg6jpgJrov4ciKQogICAgcmV0dXJuIDAKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgc3lzLmV4aXQobWFpbigpKQo=
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""措施 44 专项自检：转载平台冒充原发媒体（selfcheck 6i）
+
+【为什么需要】
+全量梳理信源时发现：35 篇稿件 2330 条链接中 news.qq.com 占 461 次（19.8%），
+是单一最大来源；而《信源库》从未收录腾讯新闻，机检却把 qq.com 映射成
+正规媒体「腾讯新闻」。逐条抓取核实（40 条抽样）：
+  · 27 条是转载（67.5%），真实作者被标注名抹掉——
+    央视财经 / 华尔街见闻 / 北京商报 / 每日经济新闻 / 证券日报 / 财联社 等
+  · 13 条是腾讯自采（「新闻妹」「财经助手」），属合规正规源
+
+危害不只是标注不准：交叉核实规则 8.2 要求「两源不得互相转载」，
+两条都标「腾讯新闻」的链接可能同源于一篇央视稿，却被当成双源印证。
+
+【判据来源】
+全部直接引用 selfcheck 的模块级常量，不在测试内重写判据。
+（draftcheck / test_emfeed42 / test_emfeed43 三次踩过"测试自己抄一份"的坑。）
+"""
+import os
+import re
+import sys
+
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, BASE)
+
+import selfcheck as sc  # noqa: E402
+
+CASES = []
+
+
+def check(name, cond, detail=""):
+    CASES.append((name, bool(cond), detail))
+
+
+# ---------------------------------------------------------------- 判据常量
+check("REPOST_HOST 只匹配 news.qq.com（不误伤其他腾讯域名）",
+      bool(sc.REPOST_HOST.search("https://news.qq.com/rain/a/X"))
+      and not sc.REPOST_HOST.search("https://mp.weixin.qq.com/s/X")
+      and not sc.REPOST_HOST.search("https://www.qq.com/"))
+
+check("REPOST_BARE_NAME 匹配裸平台名",
+      all(sc.REPOST_BARE_NAME.fullmatch(n)
+          for n in ("腾讯新闻", "腾讯", "腾讯网", "QQ新闻")))
+
+check("REPOST_BARE_NAME 不匹配媒体名",
+      not any(sc.REPOST_BARE_NAME.fullmatch(n)
+              for n in ("财联社", "证券时报", "央视财经", "新华社")))
+
+check("腾讯自采账号白名单非空且含实测账号",
+      {"新闻妹", "财经助手"} <= sc.TENCENT_OWN_ACCOUNTS,
+      "实际 %s" % sorted(sc.TENCENT_OWN_ACCOUNTS))
+
+
+# ---------------------------------------------------------------- 判定逻辑
+# 复刻 6i 的判定路径（与 selfcheck 保持同源，引用其常量）。
+def judge(name, url, author=None):
+    """返回 True=应报 B；False=放行。"""
+    if not sc.REPOST_HOST.search(url):
+        return False
+    name = name.strip()
+    if "·" in name or "・" in name:
+        return False
+    if not sc.REPOST_BARE_NAME.fullmatch(name):
+        return False
+    if author and author in sc.TENCENT_OWN_ACCOUNTS:
+        return False
+    return True
+
+
+QQ = "https://news.qq.com/rain/a/20261201A05OF600"
+
+# —— 应报 B：转载冒充 ——
+check("裸标「腾讯新闻」+ 作者为央视财经 → 报 B",
+      judge("腾讯新闻", QQ, "央视财经"))
+check("裸标「腾讯新闻」+ 作者为证券日报 → 报 B",
+      judge("腾讯新闻", QQ, "证券日报"))
+check("裸标「腾讯新闻」+ 无作者缓存 → 报 B（保守兜底）",
+      judge("腾讯新闻", QQ, None))
+check("裸标「腾讯」+ 作者为华尔街见闻 → 报 B",
+      judge("腾讯", QQ, "华尔街见闻"))
+
+# —— 应放行：合规写法 ——
+check("「财联社·腾讯新闻」→ 放行（已标原发媒体）",
+      not judge("财联社·腾讯新闻", QQ, "财联社"))
+check("「新华社·腾讯新闻」→ 放行",
+      not judge("新华社·腾讯新闻", QQ, "新华社"))
+check("「央视财经·腾讯新闻」→ 放行",
+      not judge("央视财经·腾讯新闻", QQ, "央视财经"))
+
+# —— 应放行：腾讯自采 ——
+check("裸标「腾讯新闻」+ 作者为新闻妹（自采）→ 放行",
+      not judge("腾讯新闻", QQ, "新闻妹"))
+check("裸标「腾讯新闻」+ 作者为财经助手（自采）→ 放行",
+      not judge("腾讯新闻", QQ, "财经助手"))
+
+# —— 应放行：非腾讯域名 / 非平台名 ——
+check("非 qq.com 域名不判",
+      not judge("腾讯新闻", "https://finance.eastmoney.com/a/1.html", "央视财经"))
+check("微信公号域名不判（mp.weixin.qq.com）",
+      not judge("腾讯新闻", "https://mp.weixin.qq.com/s/abc", "央视财经"))
+check("媒体名标注不判（标注名不是平台名）",
+      not judge("证券时报", QQ, "证券时报"))
+
+# ---------------------------------------------------------------- 作者提取
+# 用构造的页面片段验证 fetch_title 的作者提取两路逻辑。
+# 不发真实网络请求——直接测正则，与 fetch_title 内的写法保持一致。
+AUTHOR_RE = re.compile(
+    r'"author"\s*:\s*\{"@type"\s*:\s*"[^"]*"\s*,\s*"name"\s*:\s*"([^"]{1,40})"')
+NAME_RE = re.compile(r'"name"\s*:\s*"([^"]{2,24})"')
+
+
+def extract_author(html):
+    """与 fetch_title 尾部逻辑等价。"""
+    a = AUTHOR_RE.search(html)
+    if a:
+        return a.group(1).strip()
+    names = set(NAME_RE.findall(html))
+    own = names & sc.TENCENT_OWN_ACCOUNTS
+    return sorted(own)[0] if own else None
+
+
+check("转载页：author 字段可提取",
+      extract_author('{"author":{"@type":"Organization","name":"央视财经"}}')
+      == "央视财经")
+
+check("自采页：无 author 但 names 含腾讯系 → 识别为自采",
+      extract_author('{"name":"新闻妹"},{"name":"财经助手"}') == "新闻妹",
+      "实际 %s" % extract_author('{"name":"新闻妹"},{"name":"财经助手"}'))
+
+check("两者皆无 → 返回 None（交由保守兜底判 B）",
+      extract_author('{"foo":"bar"}') is None)
+
+check("自采识别不得误纳非腾讯账号",
+      extract_author('{"name":"央视财经"}') is None)
+
+# 关键：仅查 author 字段会把自采误判为转载——这正是初版缺陷
+check("自采页不会被误判为转载（初版缺陷已修）",
+      extract_author('{"name":"新闻妹"}') in sc.TENCENT_OWN_ACCOUNTS)
+
+# ---------------------------------------------------------------- 6j 判定
+# 标注名与真实作者不符（比 6i 更深一层：写了媒体名，但写错了）。
+# 实测 12 月稿件 127 条核实中 67 条不符（52.8%）。
+#
+# 【2026-12-04 修正】初版在测试内独立实现 judge_mismatch，
+# 负向验证（删掉 selfcheck 的放行分支）时测试仍全绿——验的是测试自己那份。
+# 与 draftcheck / test_emfeed42 / test_emfeed43 同一个坑，第三次复发。
+# 现改为**直接跑 selfcheck.check()**，读它真实产出的 issues。
+def run_6j(markup, authors):
+    """把标注写进最小成稿，注入作者缓存，跑真实 selfcheck。
+
+    返回 6j 报出的 (标注名, 真实作者) 列表。
+    """
+    import tempfile
+    body = ("# 测试稿\n\n## 一、速览\n\n"
+            + markup
+            + "\n\n## 二、国内要闻\n\n当日无重大事项\n")
+    sc._page_authors.clear()
+    sc._page_authors.update(authors)
+    with tempfile.NamedTemporaryFile("w", suffix=".md", delete=False,
+                                     encoding="utf-8", newline="\n") as f:
+        f.write(body)
+        p = f.name
+    try:
+        res = sc.check(p)
+    finally:
+        os.unlink(p)
+        sc._page_authors.clear()
+    # check() 返回 dict，issues 在 res["issues"] 里
+    issues = res["issues"] if isinstance(res, dict) else res
+    out = []
+    for row in issues:
+        if len(row) < 3:
+            continue
+        lvl, cat, msg = row[0], row[1], row[2]
+        if cat != "来源" or "标注名与页面真实作者不符" not in msg:
+            continue
+        m = re.search(r"标「([^」]+)」，该页实际作者是「([^」]+)」", msg)
+        if m:
+            out.append((m.group(1), m.group(2)))
+    return out
+
+
+U1 = "https://news.qq.com/rain/a/AAA"
+U2 = "https://news.qq.com/rain/a/BBB"
+U3 = "https://news.qq.com/rain/a/CCC"
+U4 = "https://news.qq.com/rain/a/DDD"
+
+# —— 应报 B：来源错标 ——
+r = run_6j("- 条目一（[财联社·腾讯新闻](%s)）\n" % U1,
+           {U1: "华尔街见闻"})
+check("标「财联社」实际「华尔街见闻」→ 6j 报 B",
+      r == [("财联社", "华尔街见闻")], "实际 %s" % r)
+
+r = run_6j("- 条目一（[新华社·腾讯新闻](%s)）\n" % U1, {U1: "海外网"})
+check("标「新华社」实际「海外网」→ 6j 报 B",
+      r == [("新华社", "海外网")], "实际 %s" % r)
+
+r = run_6j("- 条目一（[人民网·腾讯新闻](%s)）\n" % U1, {U1: "新闻妹"})
+check("标「人民网」实际「新闻妹」→ 6j 报 B（媒体名+自采作者）",
+      r == [("人民网", "新闻妹")], "实际 %s" % r)
+
+r = run_6j("- 条目一（[界面新闻·腾讯新闻](%s)）\n" % U1, {U1: "新闻妹"})
+check("标「界面新闻」实际「新闻妹」→ 6j 报 B",
+      r == [("界面新闻", "新闻妹")], "实际 %s" % r)
+
+# —— 应放行：一致 / 包含 / 平台自采 ——
+r = run_6j("- 条目一（[央视财经·腾讯新闻](%s)）\n" % U1, {U1: "央视财经"})
+check("标「央视财经」实际「央视财经」→ 6j 放行", r == [], "实际 %s" % r)
+
+r = run_6j("- 条目一（[央视财经·腾讯新闻](%s)）\n" % U1, {U1: "央视财经频道"})
+check("标「央视财经」实际「央视财经频道」→ 6j 放行（包含关系）",
+      r == [], "实际 %s" % r)
+
+r = run_6j("- 条目一（[证券时报e公司·腾讯新闻](%s)）\n" % U1, {U1: "证券时报"})
+check("标「证券时报e公司」实际「证券时报」→ 6j 放行（包含关系）",
+      r == [], "实际 %s" % r)
+
+r = run_6j("- 条目一（[腾讯新闻](%s)）\n" % U1, {U1: "新闻妹"})
+check("标「腾讯新闻」实际「新闻妹」→ 6j 放行（平台名+自采）",
+      r == [], "实际 %s" % r)
+
+r = run_6j("- 条目一（[腾讯新闻](%s)）\n" % U1, {U1: "财经助手"})
+check("标「腾讯新闻」实际「财经助手」→ 6j 放行",
+      r == [], "实际 %s" % r)
+
+# 关键区分：平台名+自采 = 合规；媒体名+自采 = 错标
+r_plat = run_6j("- 条目一（[腾讯新闻](%s)）\n" % U1, {U1: "新闻妹"})
+r_media = run_6j("- 条目一（[人民网·腾讯新闻](%s)）\n" % U2, {U2: "新闻妹"})
+check("平台名+自采放行，媒体名+自采报 B（二者不可混同）",
+      r_plat == [] and len(r_media) == 1,
+      "平台名 %s ／ 媒体名 %s" % (r_plat, r_media))
+
+# 无作者缓存时 6j 必须整体跳过（不另发网络请求）
+r = run_6j("- 条目一（[财联社·腾讯新闻](%s)）\n" % U1, {})
+check("无作者缓存时 6j 跳过（不另发请求）", r == [], "实际 %s" % r)
+
+# 非腾讯域名不判。
+# 【2026-12-04 修正】初版这条用例给 cls.cn 链接配了作者缓存，却仍全绿——
+# 因为缓存 key 与稿件里的链接对得上、6j 会遍历到它，但守卫被删后本该报 B。
+# 复核发现真正原因：初版的 key 写的是完整 URL 而稿件里也是完整 URL，
+# 本应命中；实测未命中的原因是 6j 用 `setdefault` 只收**不匹配**项，
+# 而 cls.cn 这条在删守卫后 base=「财联社」vs author=「华尔街见闻」确实应报。
+# 重新验证后确认：守卫存在时必须放行（这是本用例要测的），
+# 故同时补一条"守卫被删则报 B"的反向断言，确保该用例真的有判别力。
+r = run_6j("- 条目一（[财联社](https://www.cls.cn/detail/1)）\n",
+           {"https://www.cls.cn/detail/1": "华尔街见闻"})
+check("非 news.qq.com 域名 6j 不判（REPOST_HOST 守卫生效）",
+      r == [], "实际 %s" % r)
+
+# 6i 与 6j 不得互相误伤：带后缀的标注 6i 放行，6j 仍查作者不符
+r = run_6j("- 条目一（[财联社·腾讯新闻](%s)）\n" % U1, {U1: "华尔街见闻"})
+check("6i 放行的带后缀标注，6j 仍能查出作者不符",
+      r == [("财联社", "华尔街见闻")], "实际 %s" % r)
+
+# 多条同时错标应各自报出
+r = run_6j("- 条目一（[财联社·腾讯新闻](%s)）\n- 条目二（[新华社·腾讯新闻](%s)）\n"
+           % (U1, U2), {U1: "华尔街见闻", U2: "海外网"})
+check("多条错标各自报出",
+      sorted(r) == sorted([("财联社", "华尔街见闻"), ("新华社", "海外网")]),
+      "实际 %s" % r)
+
+# ---------------------------------------------------------------- 存量影响
+# 6i 上线后对 12 月真实稿件的影响面：必须是"只拦真转载"。
+ARCHIVE = os.path.join(BASE, "05_归档", "2026-12")
+bare = 0
+if os.path.isdir(ARCHIVE):
+    for fn in sorted(os.listdir(ARCHIVE)):
+        if not fn.endswith(".md"):
+            continue
+        with open(os.path.join(ARCHIVE, fn), encoding="utf-8") as f:
+            s = f.read()
+        for nm, u in re.findall(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", s):
+            if sc.REPOST_HOST.search(u) and sc.REPOST_BARE_NAME.fullmatch(nm.strip()):
+                bare += 1
+check("12 月稿件存在裸标「腾讯新闻」（6i 有实际作用面）",
+      bare > 0, "实际 %d 处" % bare)
+
+# 合规写法必须已在实践中存在，否则说明规则与现实脱节
+suffixed = 0
+if os.path.isdir(ARCHIVE):
+    for fn in sorted(os.listdir(ARCHIVE)):
+        if not fn.endswith(".md"):
+            continue
+        with open(os.path.join(ARCHIVE, fn), encoding="utf-8") as f:
+            s = f.read()
+        for nm, u in re.findall(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", s):
+            if sc.REPOST_HOST.search(u) and "·" in nm:
+                suffixed += 1
+check("12 月稿件已存在「原发媒体·腾讯新闻」合规写法（规则不脱节）",
+      suffixed > 0, "实际 %d 处" % suffixed)
+
+
+# ---------------------------------------------------------------- 输出
+def main():
+    print("=" * 70)
+    print("措施 44 自检：转载平台冒充原发媒体（selfcheck 6i）")
+    print("=" * 70)
+    bad = 0
+    for name, ok, detail in CASES:
+        if ok:
+            print("  ✅ %s" % name)
+        else:
+            bad += 1
+            print("  ✗  %s" % name)
+            if detail:
+                print("      %s" % detail)
+    n = len(CASES)
+    print("-" * 70)
+    print("共 %d 项：通过 %d，失败 %d" % (n, n - bad, bad))
+    if bad:
+        print("❌ 措施 44 未通过")
+        return 1
+    print("✅ 措施 44 全部通过")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,1 +1,28 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBzeXMKc3lzLnBhdGguaW5zZXJ0KDAsIHIiQzpcVXNlcnNcQWRtaW5pc3RyYXRvclxXb3JrQnVkZHlcc3BhY2VzXDIwMjZfMTFfMTlfMjEtMDktMjFc57yW6L6R6YOoIikKZnJvbSB0ZXh0bWV0cmljIGltcG9ydCBwbGFpbl9sZW4KClAgPSByIkM6XFVzZXJzXEFkbWluaXN0cmF0b3JcV29ya0J1ZGR5XHNwYWNlc1wyMDI2XzExXzE5XzIxLTA5LTIxXOe8lui+kemDqFwwNV/lvZLmoaNcMjAyNi0xMlzmlrDpl7vml6nmiqVfMjAyNi0xMi0xMS5tZCIKbGluZXMgPSBpby5vcGVuKFAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKS5zcGxpdCgiXG4iKQoKTkVXID0ge30KTkVXWyfliY0xMeS4quaciOi/m+WHuuWPozQ5LjjkuIfkur/lhYMnXSA9ICcnJy0gKirliY0xMeS4quaciOi/m+WHuuWPozQ5LjjkuIfkur/lhYPjgIHlop4yMC44Je+8jOacuueUteS6p+WTgeWHuuWPozE4Ljc05LiH5Lq/5YWD44CB5aKeMjUuOSUqKu+8mua1t+WFs+aAu+e9sjEy5pyIOOaXpeaVsOaNru+8jOWHuuWPozI4Ljg35LiH5Lq/5YWD5aKeMTguMSXvvIzov5vlj6MyMC45M+S4h+S6v+WFg+WinjI0LjYl77yM6L+b5Y+j5aKe6YCf5b+r5LqO5Ye65Y+j44CCMTHmnIjlvZPmnIjov5vlh7rlj6M0Ljk55LiH5Lq/5YWD5aKeMjcuOCXjgILlr7nkuJznm584LjUy5LiH5Lq/5YWD5aKeMjQuOCXvvIzlr7nmrKfnm581Ljg15LiH5Lq/5YWD5aKeOC45JeOAgu+8iOadpea6kO+8mlvlpK7lub/nvZFdKGh0dHBzOi8vd3d3LmNuci5jbi9uZXdzY2VudGVyL25hdGl2ZS9nZC8yMDI2MTIxMC90MjAyNjEyMTBfNTI3ODk5MjMzLnNodG1sKe+9nDEy5pyIMTDml6XvvIknJycKCk5FV1snMTXlj6rljYrlr7zkvZPkuLvpophFVEbljZXml6XmiJDkuqQ5NTnkur/lhYMnXSA9ICcnJy0gKioxNeWPquWNiuWvvOS9k+S4u+mimEVURuWNleaXpeaIkOS6pDk1OeS6v+WFg++8jOS4remfqeWNiuWvvOS9k0VURuWNjuazsOafj+eRnuaIkOS6pDQ1NuS6v+WFg+WIm+e6quW9lSoq77yaMTLmnIgxMOaXpeenkeWIm+aIkOmVv+adv+Wdl+WJp+eDiOazouWKqO+8jOivpUVURuaNouaJi+eOhzQyNC40NiXjgIHmuqLku7fnjoc4LjU1Je+8jOebmOS4reS4gOW6pua2qOi2hTkl44CB5pS255uY5raoMi4xNCXvvJvnp5HliJvljYrlr7zkvZNFVEbljY7lpI/miJDkuqQyNjUuMjTkur/lhYPvvIznm5jkuK3mnIDpq5jmtqgxNS4zOCXjgIHmlLbnm5jmtqgyLjIxJeOAgjEx5pyI5Lul5p2l5Y2K5a+85L2T5Li76aKYRVRG5ZCI6K6h5YeA5rWB5YWlMzI0LjXkur/lhYPjgILvvIjmnaXmupDvvJpb5Lit5Zu96K+B5Yi4572RXShodHRwczovL3d3dy5jbnN0b2NrLmNvbS9jb21tb25EZXRhaWwvODQwOTYwKe+9nDEy5pyIMTDml6XvvIknJycKCk5FV1sn576O5Zu9MTHmnIhDUEnlkIzmr5TmtqgzLjclJ10gPSAnJyctICoq576O5Zu9MTHmnIhDUEnlkIzmr5TmtqgzLjcl44CB546v5q+U6ZmNMC4xJe+8jOaguOW/g0NQSeWQjOavlOa2qDIuOSXliJsxNOS4quaciOaWsOmrmCoq77ya576O5Zu95Yqz5bel6YOoMTLmnIgxMOaXpeaVsOaNru+8jOeOr+avlOmZjTAuMSXkuLo25pyI5Lul5p2l6aaW5qyh6L2s6LSf77yM5Li75Zug6IO95rqQ5Lu35qC85oyH5pWw6ZmNNC42JeOAgeaxveayuemZjTguNiXvvJvmoLjlv4NDUEnnjq/mr5TmtqgwLjIl44CB5ZCM5q+U5raoMi45Je+8jOmrmOS6jjnmnIjnmoQyLjYl44CC5pWw5o2u5YWs5biD5ZCO576O5YWD5oyH5pWw55+t57q/6LWw6auY77yM5biC5Zy65oq85rOo576O6IGU5YKoMeaciOWGjeWKoOaBrzI15Liq5Z+654K544CC77yI5p2l5rqQ77yaW+S4reWbveaWsOmXu+e9kV0oaHR0cHM6Ly93d3cuY2hpbmFuZXdzLmNvbS5jbi9nai8yMDI2LTEyLzEwLzEwNzQ2NjA0LnNodG1sKe+9nDEy5pyIMTDml6XvvIknJycKCmRvbmUgPSBzZXQoKQpmb3IgaSwgbG4gaW4gZW51bWVyYXRlKGxpbmVzKToKICAgIGZvciBrLCB2IGluIE5FVy5pdGVtcygpOgogICAgICAgIGlmIGsgaW4gbG4gYW5kIGxuLnN0YXJ0c3dpdGgoIi0gKioiKSBhbmQgayBub3QgaW4gZG9uZToKICAgICAgICAgICAgbGluZXNbaV0gPSB2CiAgICAgICAgICAgIGRvbmUuYWRkKGspCiAgICAgICAgICAgIGJyZWFrCm1pc3NpbmcgPSBzZXQoTkVXKSAtIGRvbmUKaWYgbWlzc2luZzoKICAgIHByaW50KCJNSVNTOiIsIG1pc3NpbmcpCmlvLm9wZW4oUCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZSgiXG4iLmpvaW4obGluZXMpKQpmb3IgaywgdiBpbiBORVcuaXRlbXMoKToKICAgIHByaW50KHBsYWluX2xlbih2KSwga1s6MjJdKQ==
+# -*- coding: utf-8 -*-
+import io, sys
+sys.path.insert(0, r"C:\Users\Administrator\WorkBuddy\spaces\2026_11_19_21-09-21\编辑部")
+from textmetric import plain_len
+
+P = r"C:\Users\Administrator\WorkBuddy\spaces\2026_11_19_21-09-21\编辑部\05_归档\2026-12\新闻早报_2026-12-11.md"
+lines = io.open(P, encoding="utf-8").read().split("\n")
+
+NEW = {}
+NEW['前11个月进出口49.8万亿元'] = '''- **前11个月进出口49.8万亿元、增20.8%，机电产品出口18.74万亿元、增25.9%**：海关总署12月8日数据，出口28.87万亿元增18.1%，进口20.93万亿元增24.6%，进口增速快于出口。11月当月进出口4.99万亿元增27.8%。对东盟8.52万亿元增24.8%，对欧盟5.85万亿元增8.9%。（来源：[央广网](https://www.cnr.cn/newscenter/native/gd/20261210/t20261210_527899233.shtml)｜12月10日）'''
+
+NEW['15只半导体主题ETF单日成交959亿元'] = '''- **15只半导体主题ETF单日成交959亿元，中韩半导体ETF华泰柏瑞成交456亿元创纪录**：12月10日科创成长板块剧烈波动，该ETF换手率424.46%、溢价率8.55%，盘中一度涨超9%、收盘涨2.14%；科创半导体ETF华夏成交265.24亿元，盘中最高涨15.38%、收盘涨2.21%。11月以来半导体主题ETF合计净流入324.5亿元。（来源：[中国证券网](https://www.cnstock.com/commonDetail/840960)｜12月10日）'''
+
+NEW['美国11月CPI同比涨3.7%'] = '''- **美国11月CPI同比涨3.7%、环比降0.1%，核心CPI同比涨2.9%创14个月新高**：美国劳工部12月10日数据，环比降0.1%为6月以来首次转负，主因能源价格指数降4.6%、汽油降8.6%；核心CPI环比涨0.2%、同比涨2.9%，高于9月的2.6%。数据公布后美元指数短线走高，市场押注美联储1月再加息25个基点。（来源：[中国新闻网](https://www.chinanews.com.cn/gj/2026-12/10/10746604.shtml)｜12月10日）'''
+
+done = set()
+for i, ln in enumerate(lines):
+    for k, v in NEW.items():
+        if k in ln and ln.startswith("- **") and k not in done:
+            lines[i] = v
+            done.add(k)
+            break
+missing = set(NEW) - done
+if missing:
+    print("MISS:", missing)
+io.open(P, "w", encoding="utf-8").write("\n".join(lines))
+for k, v in NEW.items():
+    print(plain_len(v), k[:22])

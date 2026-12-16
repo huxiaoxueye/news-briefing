@@ -1,1 +1,25 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBzeXMKClAgPSAiMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDUubWQiCnMgPSBpby5vcGVuKFAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQpvcmlnID0gbGVuKHMpCgpvbGQgPSAoIi0gKirliqDlr4botKfluIHlhajnur/mmrTot4zvvIzmr5TnibnluIHkuIDluqbot4znoLQ0LjLkuIfnvo7lhYPjgIHlubTlhoXot4znuqY1MCXvvIwyNOWwj+aXtjUy5LiH5Lq654iG5LuTKirvvJoiCiAgICAgICAi5YyX5Lqs5pe26Ze0MTLmnIg15pel77yM5q+U54m55biB6LeM56C0NeS4h+e+juWFg+WQjuebtOe6v+i3s+awtO+8jOaKpTQzNzc5Ljnnvo7lhYPjgIHot4zov5ExNyXvvJvku6XlpKrlnYrjgIFTT0zjgIFYUlDjgIFCTkLjgIHni5fni5fluIHliIbliKvot4zotoUxNCXjgIExOSXjgIExNiXjgIExOCXjgIEyMSXjgIIiCiAgICAgICAiQ29pbkdsYXNz5pWw5o2u5pi+56S66L+RMjTlsI/ml7blhajnvZHov5E1MuS4h+S6uueIhuS7k++8jOeIhuS7k+aAu+mHkeminei/kTM45Lq/576O5YWD44CC6K+x5Zug5Li65oqV6LWE6ICF5ouF5b+n6YeP5a2Q6K6h566X5aiB6IOB546w5pyJ5Yqg5a+G5oqA5pyv77yMIgogICAgICAgIkdsYXNzbm9kZeensOe6pjcyMOS4h+aemuavlOeJueW4geWtmOS6juWFrOmSpeW3suaatOmcsuWcsOWdgOOAgeWNoOa1gemAmumHj+i/keS4ieWIhuS5i+S4gOOAgiIKICAgICAgICLvvIjmnaXmupDvvJpb5Lic5pa56LSi5a+MXShodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjA1Mzk0ODM5MDc2NC5odG1sKe+9nDEy5pyINeaXpTEwOjQ477yJIikKCm5ldyA9ICgiLSAqKuWKoOWvhui0p+W4geWFqOe6v+aatOi3jO+8jOavlOeJueW4gei3jOegtDQuMuS4h+e+juWFg+OAgeW5tOWGhei3jOe6pjUwJe+8jDI05bCP5pe2NTLkuIfkurrniIbku5MqKu+8miIKICAgICAgICLljJfkuqzml7bpl7QxMuaciDXml6XvvIzmr5TnibnluIHot4znoLQ15LiH576O5YWD5ZCO6Lez5rC06IezNDM3NzkuOee+juWFg+OAgei3jOi/kTE3Je+8jOS7peWkquWdiuOAgVNPTOOAgeeLl+eLl+W4geWIhuWIq+i3jOi2hTE0JeOAgTE5JeOAgTIxJeOAgiIKICAgICAgICJDb2luR2xhc3Pnp7Dov5EyNOWwj+aXtuWFqOe9kTUy5LiH5Lq654iG5LuT44CB6YeR6aKd6L+RMzjkur/nvo7lhYPjgILor7Hlm6DkuLrmi4Xlv6fph4/lrZDorqHnrpflqIHog4HnjrDmnInliqDlr4bmioDmnK/vvIwiCiAgICAgICAi57qmNzIw5LiH5p6a5q+U54m55biB5a2Y5LqO5YWs6ZKl5bey5pq06Zyy5Zyw5Z2A44CB5Y2g5rWB6YCa6YeP6L+R5LiJ5YiG5LmL5LiA44CCIgogICAgICAgIu+8iOadpea6kO+8mlvkuJzmlrnotKLlr4xdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMDUzOTQ4MzkwNzY0Lmh0bWwp772cMTLmnIg15pelMTA6NDjvvIkiKQoKaWYgb2xkIG5vdCBpbiBzOgogICAgcHJpbnQoIk1JU1MgY3J5cHRvIik7IHN5cy5leGl0KDEpCnMgPSBzLnJlcGxhY2Uob2xkLCBuZXcsIDEpCgppby5vcGVuKFAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUocykKcHJpbnQoIm9rIG9yaWc9JWQgbmV3PSVkIiAlIChvcmlnLCBsZW4ocykpKQ==
+# -*- coding: utf-8 -*-
+import io, sys
+
+P = "05_归档/2026-12/新闻午报_2026-12-05.md"
+s = io.open(P, encoding="utf-8").read()
+orig = len(s)
+
+old = ("- **加密货币全线暴跌，比特币一度跌破4.2万美元、年内跌约50%，24小时52万人爆仓**："
+       "北京时间12月5日，比特币跌破5万美元后直线跳水，报43779.9美元、跌近17%；以太坊、SOL、XRP、BNB、狗狗币分别跌超14%、19%、16%、18%、21%。"
+       "CoinGlass数据显示近24小时全网近52万人爆仓，爆仓总金额近38亿美元。诱因为投资者担忧量子计算威胁现有加密技术，"
+       "Glassnode称约720万枚比特币存于公钥已暴露地址、占流通量近三分之一。"
+       "（来源：[东方财富](https://finance.eastmoney.com/a/202612053948390764.html)｜12月5日10:48）")
+
+new = ("- **加密货币全线暴跌，比特币跌破4.2万美元、年内跌约50%，24小时52万人爆仓**："
+       "北京时间12月5日，比特币跌破5万美元后跳水至43779.9美元、跌近17%，以太坊、SOL、狗狗币分别跌超14%、19%、21%。"
+       "CoinGlass称近24小时全网52万人爆仓、金额近38亿美元。诱因为担忧量子计算威胁现有加密技术，"
+       "约720万枚比特币存于公钥已暴露地址、占流通量近三分之一。"
+       "（来源：[东方财富](https://finance.eastmoney.com/a/202612053948390764.html)｜12月5日10:48）")
+
+if old not in s:
+    print("MISS crypto"); sys.exit(1)
+s = s.replace(old, new, 1)
+
+io.open(P, "w", encoding="utf-8").write(s)
+print("ok orig=%d new=%d" % (orig, len(s)))

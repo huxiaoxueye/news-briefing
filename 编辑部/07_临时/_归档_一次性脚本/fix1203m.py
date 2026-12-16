@@ -1,1 +1,22 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IHJlLCBpbwpwID0gciJDOi9Vc2Vycy9BZG1pbmlzdHJhdG9yL1dvcmtCdWRkeS9zcGFjZXMvMjAyNl8xMV8xOV8yMS0wOS0yMS/nvJbovpHpg6gvMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDMubWQiCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQpiZWZvcmUgPSBsZW4ocykKCm9sZCA9ICgiLSAqKuWkruihjDEy5pyIM+aXpeW8gOWxlTQ1MTDkur/lhYPpmpTlpJzpgIblm57otK3vvIzliKnnjocxLjI1JSoq77ya5Lul5Zu65a6a5Yip546H44CB5pWw6YeP5oub5qCH5pa55byP5pON5L2c77yMIgogICAgICAgIuWFqOminea7oei2s+S4gOe6p+S6pOaYk+WVhumcgOaxguOAguW9k+aXpeS6uuawkeW4geWFkee+juWFg+S4remXtOS7t+aKpTYuNzA1Mu+8jOi+g+WJjeS4gOS6pOaYk+aXpeS4iuiwgzI35Liq5Z+654K577yMIgogICAgICAgIuS4uui/nue7reesrOS6jOS4quS6pOaYk+aXpeiwg+WNh+OAgu+8iOadpea6kO+8mlvkuK3lm73mlrDpl7vnvZFdKGh0dHBzOi8vd3d3LmNoaW5hbmV3cy5jb20uY24vY2ovMjAyNi8xMi0wMy8xMDc0MTc3Ny5zaHRtbCnvvZzlj5HluIPvvJoxMuaciDPml6XvvIkiKQpuZXcgPSAoIi0gKirlpK7ooYwxMuaciDPml6XlvIDlsZU0NTEw5Lq/5YWD6ZqU5aSc6YCG5Zue6LSt77yM5Yip546HMS4yNSXvvIzlvZPml6Xlh4Dlm57nrLwyNTUw5Lq/5YWDKirvvJoiCiAgICAgICAi5Lul5Zu65a6a5Yip546H44CB5pWw6YeP5oub5qCH5pa55byP5pON5L2c77yM5YWo6aKd5ruh6Laz5LiA57qn5Lqk5piT5ZWG6ZyA5rGC77yb5LuK5pel5pyJNzA2MOS6v+WFg+malOWknOmAhuWbnui0reWIsOacn+OAgiIKICAgICAgICLlvZPml6XkurrmsJHluIHlhZHnvo7lhYPkuK3pl7Tku7fmiqU2LjcwNTLvvIzovoPliY3kuIDkuqTmmJPml6XkuIrosIMyN+S4quWfuueCue+8jOS4uui/nue7reesrOS6jOS4quS6pOaYk+aXpeiwg+WNh+OAgiIKICAgICAgICLvvIjmnaXmupDvvJpb5Lit5Zu95paw6Ze7572RXShodHRwczovL3d3dy5jaGluYW5ld3MuY29tLmNuL2NqLzIwMjYvMTItMDMvMTA3NDE3Nzcuc2h0bWwp772c5Y+R5biD77yaMTLmnIgz5pel77ybIgogICAgICAgIuWHgOWbnuesvOaVsOaNruaNrlvkuJzmlrnotKLlr4znvZFdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMDMzOTQ2MzYxMzc4Lmh0bWwp77yJIikKYXNzZXJ0IG9sZCBpbiBzCnMgPSBzLnJlcGxhY2Uob2xkLCBuZXcpCgp1bmlxID0gbGVuKHNldChyZS5maW5kYWxsKHIiXF1cKChodHRwcz86Ly9bXlwpXSspXCkiLCBzKSkpCnMgPSByZS5zdWIociLvvIhcZCvmnaHllK/kuIDpk77mjqXlnYfov5Tlm54gMjAw77yJIiwgIu+8iCVk5p2h5ZSv5LiA6ZO+5o6l5Z2H6L+U5ZueIDIwMO+8iSIgJSB1bmlxLCBzKQppby5vcGVuKHAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUocykKcHJpbnQoImxlbiIsIGJlZm9yZSwgIi0+IiwgbGVuKHMpLCAifCB1bmlxIiwgdW5pcSkKcHJpbnQoImhhcyDlh4Dlm57nrLwiLCAi5YeA5Zue56y8MjU1MOS6vyIgaW4gcyk=
+# -*- coding: utf-8 -*-
+import re, io
+p = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻午报_2026-12-03.md"
+s = io.open(p, encoding="utf-8").read()
+before = len(s)
+
+old = ("- **央行12月3日开展4510亿元隔夜逆回购，利率1.25%**：以固定利率、数量招标方式操作，"
+       "全额满足一级交易商需求。当日人民币兑美元中间价报6.7052，较前一交易日上调27个基点，"
+       "为连续第二个交易日调升。（来源：[中国新闻网](https://www.chinanews.com.cn/cj/2026/12-03/10741777.shtml)｜发布：12月3日）")
+new = ("- **央行12月3日开展4510亿元隔夜逆回购，利率1.25%，当日净回笼2550亿元**："
+       "以固定利率、数量招标方式操作，全额满足一级交易商需求；今日有7060亿元隔夜逆回购到期。"
+       "当日人民币兑美元中间价报6.7052，较前一交易日上调27个基点，为连续第二个交易日调升。"
+       "（来源：[中国新闻网](https://www.chinanews.com.cn/cj/2026/12-03/10741777.shtml)｜发布：12月3日；"
+       "净回笼数据据[东方财富网](https://finance.eastmoney.com/a/202612033946361378.html)）")
+assert old in s
+s = s.replace(old, new)
+
+uniq = len(set(re.findall(r"\]\((https?://[^\)]+)\)", s)))
+s = re.sub(r"（\d+条唯一链接均返回 200）", "（%d条唯一链接均返回 200）" % uniq, s)
+io.open(p, "w", encoding="utf-8").write(s)
+print("len", before, "->", len(s), "| uniq", uniq)
+print("has 净回笼", "净回笼2550亿" in s)

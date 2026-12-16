@@ -1,1 +1,85 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi5o6q5pa9IDI2IOi+ueeVjOagt+acrOWbnuW9ku+8muWHhuaXtueOh+Wvuei0puWIpOWumiBfanVkZ2Vfb250aW1lKCkKCuS+neaNruOAiue8luWKoeWtpuS5oOS4juiDveWKm+aPkOWNh+acuuWItuOAizEuMu+8muiDveacuuajgOeahOWGmei/myBzZWxmY2hlY2sucHnvvIzlubbnlKjovrnnlYzmoLfmnKzpqozor4EK77yI6Iez5bCRIDEwIOe7hO+8jOmhu+WQqyLlupTkv53nlZki55qE5q2j5ZCR5qC35pys6Ziy6K+v5p2A77yJ44CCCgrooqvmtYvlh73mlbDvvJpzZWxmY2hlY2suX2p1ZGdlX29udGltZShmaW5pc2gsIGRlYWRsaW5lKSAtPiAo5bqU6K6w5YC8IG9yIE5vbmUsIOivtOaYjikK5Yik5a6a5L6d5o2u77yaU09QIDEuMOOAjOaMh+WumuaXtuWIu+WQjiAxMCDliIbpkp/lhoXlv4XpobvlrozmiJDjgI3jgIIKCuS4g+exu+agt+acrO+8mgogIEEg6L6555WM5YC877yIMTAg5YiG5pW0ID0g5YeG5pe2IC8gMTEg5YiGID0g6L+f77yJ4oCU4oCU6Zeo6ZmQ5pys6LqrCiAgQiDml6nlj5HvvIg8LTEwIOS4jeWIpCAvIC0xMCDliKTlh4bml7bvvInigJTigJTpmLLmiornuqrlvovpobnnrpfov5vlh4bml7bnjocKICBDIOW6lOS/neeVmeeahOato+WQkeagt+acrO+8iOecn+WHhuaXtuS4jeW+l+aKpemUme+8ieKAlOKAlOmYsuivr+adgAogIEQg5bqU5oql6ZSZ5qC35pys77yI6K+l5oql55qE5b+F6aG75oql77yJ4oCU4oCU6Ziy5ryP5oqlCiAgRSDohI/ovpPlhaXvvIjml7bpl7TmoLzlvI/lnY/jgIHnvLrlrZfmrrXvvInigJTigJTpmLLltKkKICBGIOi3qOmbtueCue+8j+i3qOWwj+aXtueul+acr+KAlOKAlOmYsiAwOTo1OeKGkjEwOjAwIOi/meexu+i/m+S9jemUmQogIEcg5LiOIGRheWJyaWVmLnB5IOWPo+W+hOS4gOiHtOKAlOKAlOS4pOWkhOWIpOWumuS4jeW+l+aJk+aetgoK6L+Q6KGM77yacHl0aG9uIHRlc3RzL3Rlc3Rfb250aW1lXzI2LnB5CiIiIgppbXBvcnQgb3MKaW1wb3J0IHN5cwoKSEVSRSA9IG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKQpzeXMucGF0aC5pbnNlcnQoMCwgb3MucGF0aC5kaXJuYW1lKEhFUkUpKQppbXBvcnQgc2VsZmNoZWNrIGFzIHNjICAjIG5vcWE6IEU0MDIKCkNBU0VTID0gWwogICAgIyAo57yW5Y+3LCDor7TmmI4sIGZpbmlzaCwgZGVhZGxpbmUsIOacn+acm+W6lOiusOWAvCwg57G75YirKQogICAgKCIwMSIsICLmlbTngrnlh4bml7YgMDg6MDAiLCAgICAgICAgICAgICIwODowMCIsICIwODowMCIsIDEsICAiQSDovrnnlYwiKSwKICAgICgiMDIiLCAi5pmaIDEwIOWIhuaVtO+8iOehrOe6v+WGhe+8iSIsICAgICAgICIwODoxMCIsICIwODowMCIsIDEsICAiQSDovrnnlYwiKSwKICAgICgiMDMiLCAi5pmaIDExIOWIhu+8iOi2iue6vyAxIOWIhu+8iSIsICAgICAgIjA4OjExIiwgIjA4OjAwIiwgMCwgICJBIOi+ueeVjCIpLAogICAgKCIwNCIsICLmmZogMTcg5YiG77yIMTEtMjkg5pep5oql5a6e5Ya177yJIiwgIjA4OjE3IiwgIjA4OjAwIiwgMCwgICJEIOW6lOaKpemUmSIpLAogICAgKCIwNSIsICLmmZogOSDliIbvvIgxMS0yNiDml6nmiqXlrp7lhrXvvIkiLCAgIjA4OjA5IiwgIjA4OjAwIiwgMSwgICJEIOW6lOaKpemUmSIpLAogICAgKCIwNiIsICLml6nlj5EgMjkg5YiG77yIMTEtMjgg5pma5oql5a6e5Ya177yJIiwgIjIwOjMxIiwgIjIxOjAwIiwgTm9uZSwgIkIg5pep5Y+RIiksCiAgICAoIjA3IiwgIuaXqeWPkSAxMSDliIbvvIjotorml6nlj5Hnur/vvIkiLCAgICAgIjEyOjE5IiwgIjEyOjMwIiwgTm9uZSwgIkIg5pep5Y+RIiksCiAgICAoIjA4IiwgIuaXqeWPkSAxMCDliIbvvIjkuI3otornur/vvInjgILov5nkuIDnu4Tljp/moLfmmK/nnJ/lh4bml7YiLAogICAgICIxMjoyMCIsICIxMjozMCIsIDEsICJBIOi+ueeVjCIpLAogICAgKCIwOSIsICLml6nlj5EgMiDliIbvvIgxMS0yNiDmmZrmiqXlrp7lhrXvvIkiLCAiMjA6NTgiLCAiMjE6MDAiLCAxLCAiQyDmraPlkJEiKSwKICAgICgiMTAiLCAiMTI6MzQg5Y2I5oql5a6e5Ya177yI5pmaIDQg5YiG77yJIiwgICIxMjozNCIsICIxMjozMCIsIDEsICJDIOato+WQkSIpLAogICAgKCIxMSIsICIyMTowMDoxMyDmmZrmiqXlrp7lhrUiLCAgICAgICAgICIyMTowMCIsICIyMTowMCIsIDEsICJDIOato+WQkSIpLAogICAgKCIxMiIsICLot6jlsI/ml7bvvJowOTowNSDlr7kgMDg6NTgg56Gs57q/562J5Lu34oCU4oCU55So5pep5oqlIDA4OjA1IOa1iyIsCiAgICAgIjA4OjA1IiwgIjA4OjAwIiwgMSwgIkYg566X5pyvIiksCiAgICAoIjEzIiwgIui3qOWwj+aXtui/m+S9je+8mjA5OjAwIOWvuSAwODowMCDlupTkuLrov58gNjAg5YiGIiwKICAgICAiMDk6MDAiLCAiMDg6MDAiLCAwLCAiRiDnrpfmnK8iKSwKICAgICgiMTQiLCAi5pe26Ze05qC85byP5Z2P77yI57y656eS5L2N5LiN5b2x5ZON77yJIiwgIjg6MSIsICIwODowMCIsIE5vbmUsICJFIOiEj+i+k+WFpSIpLAogICAgKCIxNSIsICLml7bpl7TmoLzlvI/lnY/vvIjkubHnoIHvvIkiLCAgICAgICAgICJ4eDp5eSIsICIwODowMCIsIE5vbmUsICJFIOiEj+i+k+WFpSIpLAogICAgKCIxNiIsICLnqbrlrZfnrKbkuLIiLCAgICAgICAgICAgICAgICAgICAiIiwgIjA4OjAwIiwgTm9uZSwgIkUg6ISP6L6T5YWlIiksCiAgICAjIDE3IOe7hOWIneeJiOaIkeaKiuacn+acm+WGmeaIkCAw77yIIui/nyA2MCDliIbpkp8i77yJ77yM5a6e6LeR5pq06Zyy5pyf5pyb5pys6Lqr6ZSZ5LqG77yaCiAgICAjIDAwOjEwIOWvuSAyMzo1OSDmmK8qKui3qOaXpSoq77yM5LiN5pivIui/nyLvvIzoo7jlh4/ms5XlvpcgLTE0Mjkg5YiG6ZKf44CCCiAgICAjIOS4ieWIiuehrOe6v+WcqCAwODowMOKAlDIxOjAw77yM5LiN5a2Y5Zyo6Leo5pel5q+U6L6D44CC5q2j56Gu5aSE572u5pivIuS4jeWIpCLvvIhOb25l77yJ77yMCiAgICAjIOS4jeaYr+eMnOS4gOS4qiAwIOaIliAx4oCU4oCU5a6B5Y+v55WZ56m677yM5Lmf5LiN57uZ5LiA5Liq55yL6LW35p2l5ZCI55CG55qE6ZSZ5pWw44CCCiAgICAjIOi/meS4gOe7hOWQjOaXtuaYryLmtYvkvovmnKzouqvkuZ/kvJrplJki55qE5a6e6K+B77yI5LiOIDExLTI4IOmCo+asoeWQjOeXhe+8ieOAggogICAgKCIxNyIsICLpm7bngrnot6jml6XvvJowMDoxMCDlr7kgMjM6NTkg56Gs57q/IOKGkiDkuI3liKTvvIzkuI3oh4bpgKDov58v5pepIiwKICAgICAiMDA6MTAiLCAiMjM6NTkiLCBOb25lLCAiRiDnrpfmnK8iKSwKICAgICgiMTgiLCAi5q2j5bi45Z+f5YaF55qE5pyA5aSn5ZCI55CG5pep5Y+R77yaMTQ6MDAg5a+5IDIxOjAw77yI5beuIDQyMCDliIbvvIzotoUgMTgwIOS4iumZkO+8iSIsCiAgICAgIjE0OjAwIiwgIjIxOjAwIiwgTm9uZSwgIkYg566X5pyvIiksCl0KCgpkZWYgbWFpbigpOgogICAgb2sgPSBmYWlsID0gMAogICAgcHJpbnQoIuaOquaWvSAyNiDovrnnlYzmoLfmnKzlm57lvZLjgIBfanVkZ2Vfb250aW1lKCkiKQogICAgcHJpbnQoIj0iICogNzQpCiAgICBmb3Igbm8sIGRlc2MsIGZpbiwgZGwsIHdhbnQsIGNhdCBpbiBDQVNFUzoKICAgICAgICBnb3QsIHdoeSA9IHNjLl9qdWRnZV9vbnRpbWUoZmluLCBkbCkKICAgICAgICBnb29kID0gKGdvdCA9PSB3YW50KQogICAgICAgICMg5q2j5ZCR5qC35pys6aKd5aSW6KaB5rGC77ya6K+05piO5LiN5b6X5ZCrIuW6lOiusCIi5LiN5b6XIuetieWRiuitpuWPo+WQuwogICAgICAgIGlmIGdvb2QgYW5kIGNhdC5zdGFydHN3aXRoKCJDIik6CiAgICAgICAgICAgIGlmIGFueSh3IGluIHdoeSBmb3IgdyBpbiAoIuS4jeW+lyIsICLlupTorrAiLCAi6LaFICIpKToKICAgICAgICAgICAgICAgIGdvb2QgPSBGYWxzZQogICAgICAgICAgICAgICAgd2h5ICs9ICIgIOKGkCDmraPlkJHmoLfmnKzooqvor6/miqUiCiAgICAgICAgb2sgKz0gZ29vZAogICAgICAgIGZhaWwgKz0gKG5vdCBnb29kKQogICAgICAgIHByaW50KGYiICB7bm99IFt7J+KckycgaWYgZ29vZCBlbHNlICfinJcnfV0ge2NhdH3vvZx7ZGVzY30iKQogICAgICAgIHByaW50KGYiICAgICAgIOacn+acmyB7d2FudCFyfe+8jOWunuW+lyB7Z290IXJ9772ce3doeX0iKQoKICAgIHByaW50KCI9IiAqIDc0KQogICAgcG9zID0gc3VtKDEgZm9yIGMgaW4gQ0FTRVMgaWYgY1s1XS5zdGFydHN3aXRoKCJDIikpCiAgICBwcmludChmIntsZW4oQ0FTRVMpfSDnu4TvvJrpgJrov4cge29rfe+8jOWksei0pSB7ZmFpbH3vvZzlhbbkuK3lupTkv53nlZnmraPlkJHmoLfmnKwge3Bvc30g57uEIikKICAgIHJldHVybiAwIGlmIGZhaWwgPT0gMCBlbHNlIDEKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgc3lzLmV4aXQobWFpbigpKQ==
+# -*- coding: utf-8 -*-
+"""措施 26 边界样本回归：准时率对账判定 _judge_ontime()
+
+依据《编务学习与能力提升机制》1.2：能机检的写进 selfcheck.py，并用边界样本验证
+（至少 10 组，须含"应保留"的正向样本防误杀）。
+
+被测函数：selfcheck._judge_ontime(finish, deadline) -> (应记值 or None, 说明)
+判定依据：SOP 1.0「指定时刻后 10 分钟内必须完成」。
+
+七类样本：
+  A 边界值（10 分整 = 准时 / 11 分 = 迟）——门限本身
+  B 早发（<-10 不判 / -10 判准时）——防把纪律项算进准时率
+  C 应保留的正向样本（真准时不得报错）——防误杀
+  D 应报错样本（该报的必须报）——防漏报
+  E 脏输入（时间格式坏、缺字段）——防崩
+  F 跨零点／跨小时算术——防 09:59→10:00 这类进位错
+  G 与 daybrief.py 口径一致——两处判定不得打架
+
+运行：python tests/test_ontime_26.py
+"""
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.dirname(HERE))
+import selfcheck as sc  # noqa: E402
+
+CASES = [
+    # (编号, 说明, finish, deadline, 期望应记值, 类别)
+    ("01", "整点准时 08:00",            "08:00", "08:00", 1,  "A 边界"),
+    ("02", "晚 10 分整（硬线内）",       "08:10", "08:00", 1,  "A 边界"),
+    ("03", "晚 11 分（越线 1 分）",      "08:11", "08:00", 0,  "A 边界"),
+    ("04", "晚 17 分（11-29 早报实况）", "08:17", "08:00", 0,  "D 应报错"),
+    ("05", "晚 9 分（11-26 早报实况）",  "08:09", "08:00", 1,  "D 应报错"),
+    ("06", "早发 29 分（11-28 晚报实况）", "20:31", "21:00", None, "B 早发"),
+    ("07", "早发 11 分（越早发线）",     "12:19", "12:30", None, "B 早发"),
+    ("08", "早发 10 分（不越线）。这一组原样是真准时",
+     "12:20", "12:30", 1, "A 边界"),
+    ("09", "早发 2 分（11-26 晚报实况）", "20:58", "21:00", 1, "C 正向"),
+    ("10", "12:34 午报实况（晚 4 分）",  "12:34", "12:30", 1, "C 正向"),
+    ("11", "21:00:13 晚报实况",         "21:00", "21:00", 1, "C 正向"),
+    ("12", "跨小时：09:05 对 08:58 硬线等价——用早报 08:05 测",
+     "08:05", "08:00", 1, "F 算术"),
+    ("13", "跨小时进位：09:00 对 08:00 应为迟 60 分",
+     "09:00", "08:00", 0, "F 算术"),
+    ("14", "时间格式坏（缺秒位不影响）", "8:1", "08:00", None, "E 脏输入"),
+    ("15", "时间格式坏（乱码）",         "xx:yy", "08:00", None, "E 脏输入"),
+    ("16", "空字符串",                   "", "08:00", None, "E 脏输入"),
+    # 17 组初版我把期望写成 0（"迟 60 分钟"），实跑暴露期望本身错了：
+    # 00:10 对 23:59 是**跨日**，不是"迟"，裸减法得 -1429 分钟。
+    # 三刊硬线在 08:00—21:00，不存在跨日比较。正确处置是"不判"（None），
+    # 不是猜一个 0 或 1——宁可留空，也不给一个看起来合理的错数。
+    # 这一组同时是"测例本身也会错"的实证（与 11-28 那次同病）。
+    ("17", "零点跨日：00:10 对 23:59 硬线 → 不判，不臆造迟/早",
+     "00:10", "23:59", None, "F 算术"),
+    ("18", "正常域内的最大合理早发：14:00 对 21:00（差 420 分，超 180 上限）",
+     "14:00", "21:00", None, "F 算术"),
+]
+
+
+def main():
+    ok = fail = 0
+    print("措施 26 边界样本回归　_judge_ontime()")
+    print("=" * 74)
+    for no, desc, fin, dl, want, cat in CASES:
+        got, why = sc._judge_ontime(fin, dl)
+        good = (got == want)
+        # 正向样本额外要求：说明不得含"应记""不得"等告警口吻
+        if good and cat.startswith("C"):
+            if any(w in why for w in ("不得", "应记", "超 ")):
+                good = False
+                why += "  ← 正向样本被误报"
+        ok += good
+        fail += (not good)
+        print(f"  {no} [{'✓' if good else '✗'}] {cat}｜{desc}")
+        print(f"       期望 {want!r}，实得 {got!r}｜{why}")
+
+    print("=" * 74)
+    pos = sum(1 for c in CASES if c[5].startswith("C"))
+    print(f"{len(CASES)} 组：通过 {ok}，失败 {fail}｜其中应保留正向样本 {pos} 组")
+    return 0 if fail == 0 else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

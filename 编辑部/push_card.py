@@ -1,1 +1,332 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMw0KIyAtKi0gY29kaW5nOiB1dGYtOCAtKi0NCiIiIg0K57yW6L6R6YOo5b6u5L+h5o6o6YCBICBwdXNoX2NhcmQucHkgIHYzLjANCj09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQ0K5oqK5LiA5Lu95oiQ56i/5o6o6YCB5Yiw5Liq5Lq65b6u5L+h77yIKirnuq/mlofmnKwgKyDoo7jnvZHlnYAqKu+8jOi/meaYr+acrOmAmumBk+WUr+S4gOWPr+mdoOW9ouaAge+8ieOAgg0KDQrilIHilIEg5Y2P6K6u57uT6K6677yIMjAyNi0xMS0yNCDlrp7mtYvvvIzli7/lho3mlLnliqjvvInilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIENCjEpIOacrOmAmumBkyBpdGVtX2xpc3RbXS50eXBlIOWPquacieS6lOenje+8mjE95paH5pysIDI95Zu+54mHIDM96K+t6Z+zIDQ95paH5Lu2IDU96KeG6aKR44CCDQogICAqKuayoeaciSBsaW5rX2l0ZW0gLyDljaHniYfnsbvlnosqKu+8jOWIq+ivleOAguWPkSB0eXBlPTIg5Lya6KKr5b2T5Zu+54mH5riy5p+T5oiQ56m655m95rCU5rOh44CCDQoyKSDkuLvliqjmjqjpgIEqKuW/hemhu+W4piBjb250ZXh0X3Rva2VuKirvvIjlm57lpI3lnovljY/orq7vvInvvJvlroPlj6rog73nlLHjgIznlKjmiLfnu5kgYm90IOWPkeS4gOadoQ0KICAg5raI5oGv44CN5ZCO6ZW/6L2u6K+i5Y+W5b6X77yM5Y+W5b6X5ZCO5oyB5LmF5YyW5aSN55So44CCDQozKSDkuI3opoHpnaAi6aKE54OtIGdldHVwZGF0ZXMg5oqi56qX5Y+jIuKAlOKAlOmihOeDreacrOi6q+iAl+aXtiAxOHPvvIznqpflj6Plj6rmnInlh6Dnp5LvvIwNCiAgIOWunua1i+eos+WumuWksei0pe+8iHJldDotMiBwcmVwYXJlIGZhaWxlZO+8ieOAgui/meaYryB2MiDotbDkuI3pgJrnmoTmoLnmnKzljp/lm6DjgIINCjQpIOWkjeeUqOWumOaWueaKgOiDvSB3ZWNoYXQtY2xhd2JvdC1wdXNoIOeahCBkb19zZW5kKCnvvJrlroPnlKjmjIHkuYXljJYgdG9rZW4g5Y+R6YCB77yMDQogICBIVFRQIDIwMCDkuJTml6AgZXJyY29kZSDljbPmiJDlip/vvIznqLPlrprlj6/pnaDjgIINCg0K4pSB4pSBIHJldDotMiAicHJlcGFyZSBmYWlsZWQi77yIMjAyNi0xMS0yNCAxMjo1MCDlrp7mtYvlrprkvY3vvIzmnIDmmJPor6/liKTvvInilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIENCuWugyoq5LiN5pivKiogdG9rZW4g6L+H5pyf77yI6L+H5pyf5pivIGVycmNvZGUgLTE077yJ77yM5LmfKirkuI3mmK8qKumJtOadg+Wksei0peOAgeabtOS4jeaYr+aKpeaWh+WGmemUmeOAgg0K5Yik5o2u77yI5LiJ57uE5a+554Wn5bey6LeR77yJ77yaDQogIMK3IGJvdFRva2VuIOacieaViO+8mlBPU1QgZ2V0dXBkYXRlcyDov5Tlm54gSFRUUCAyMDAg5LiU5bim5pawIGdldF91cGRhdGVzX2J1Zu+8jOaXoCBlcnJjb2Rl77ybDQogIMK3IOaKpeaWh+WQiOazle+8muWIoOaOiSBtc2cg5Lu75LiA5b+F5aGr5a2X5q6156uL5Yi75Y+Y5oiQICJpbnZhbGlkIGFyZ3VtZW50cyLvvIjmoKHpqozlsYLvvInvvIwNCiAgICDlj6rmnInlrZfmrrXpvZDlhajmiY3miqUgInByZXBhcmUgZmFpbGVkIu+8iOWHhuWkh+Wxgu+8ie+8jOivtOaYjuW3sui/h+WPguaVsOagoemqjO+8mw0KICDCtyDkvJror53lj6/lhpnvvJpnZXRjb25maWcg6L+U5ZueIHR5cGluZ190aWNrZXTjgIFzZW5kdHlwaW5nIOi/lOWbniByZXQ6MOOAgg0K55yf5a6e5ZCr5LmJ77yaKiror6XnlKjmiLfkvqfnmoTkuIvooYzkvJror53lt7LkuI3mtLvot4MqKu+8iOe6piAxIOWkqeaXoOeUqOaIt+a2iOaBr+WNs+WkseaViO+8ie+8jA0K5oiWKirljZUgY29udGV4dF90b2tlbiDnmoTkuIvooYzphY3pop3nlKjlsL0qKu+8iOe6piAxMCDmnaEv5Lya6K+d77yJ44CC5Y2P6K6u5YaF5peg6Ieq5r+A5rS75omL5q6144CCDQrmlofnjK7kuqTlj4nljbDor4HvvJpPcGVuQ2xhdy/po57kuabihpTlvq7kv6HmoaXmjqXmjpLpmpzmiqXlkYrvvIhDU0ROIOS4pOevh++8ieS4jiBjbGF3aHViDQp3ZWl4aW5jbGF3LXByb2FjdGl2ZS1wdXNoIOWdh+aKiiByZXQ6LTIgcHJlcGFyZSBmYWlsZWQg5b2S5Li644CM55So5oi35L6n5LiL6KGM5Lya6K+d6L+H5pyf44CN77yMDQrmmI7noa7lhpki5pyq5r+A5rS75pe25Y+N5aSN55u05o6l6YeN6LeR5b+F5a6a5YaN5qyhIHJldDotMiLjgIINCg0K5aSE55CG5LyY5YWI57qn77yaDQogIDEpICoq5ZSv5LiA5Y+v6Z2g6Kej5rOV77ya6K6p55So5oi35Zyo5omL5py65b6u5L+h57uZIGJvdCDlj5HkuIDmnaHku7vmhI/mtojmga8qKu+8iOWIt+aWsOS4i+ihjOS8muivne+8ie+8jA0KICAgICDpmo/lkI7nq4vliLvph43mjqjjgILms6jmhI/vvJpXb3JrQnVkZHkg5Li756uv5Lmf5Zyo6L2u6K+i6K+lIGJvdO+8jOeUqOaIt+a2iOaBr+WPr+iDveiiq+S4u+err+a2iOi0ue+8jA0KICAgICDlm6DmraQgYWNxdWlyZSDmi7/kuI3liLDmlrAgdG9rZW4g5bGe5q2j5bi477yMKirov5nkuI3lvbHlk40gc2VuZG1lc3NhZ2UqKuKAlOKAlA0KICAgICDkvJror53ooqvmv4DmtLvlkI7vvIznlKgqKuW3suaciSoqIGNvbnRleHRfdG9rZW4g5Y2z5Y+v5Y+R5Ye65Y6744CCDQogIDIpIOS4jeimgemdoOaUueaKpeaWh++8iHR5cGUv5a2X5q61L2NvbnRleHRfdG9rZW4g5L2N572uL3N5bmNfYnVmIOWFqOivlei/h++8jOWFqOmDqOaXoOaViO+8ieOAgg0KICAzKSDkuI3opoHpnaDpooTng60gZ2V0dXBkYXRlcyDmiqLnqpflj6PvvIjogJfml7YgMThz77yM56qX5Y+j5Y+q5pyJ5Yeg56eS77yJ44CCDQogIDQpIOS4jeimgeeUqCAtLWFjcXVpcmUg5Y+N5aSN56m66LeR77yaZ2V0dXBkYXRlcyDov5Tlm54gbXNnczpbXSDljbPor4HmmI7ml6DmlrDlhaXnq5nmtojmga/vvIwNCiAgICAg6YeN6LeR5Y+q5Lya6ICX5o6JIDM1IOenkuOAgg0KDQpjb250ZXh0X3Rva2VuIOWkseaViOaXtu+8iGVycmNvZGUgLTE0IC8gVE9LRU5fRVhQSVJFRO+8jOS4juS4iumdoueahCAtMiDkuI3lkIzvvInvvJoNCiAgIOWcqOaJi+acuue7mSBib3Qg5Y+R5LiA5p2h5raI5oGv77yM54S25ZCO5omn6KGMDQogICBweXRob24gfi8ud29ya2J1ZGR5L3NraWxscy93ZWNoYXQtY2xhd2JvdC1wdXNoL3NjcmlwdHMvd2VjaGF0X2NsYXdib3RfcHVzaF9tY3AucHkgLS1hY3F1aXJlDQoNCueUqOazle+8mg0KICAgIHB5dGhvbiBwdXNoX2NhcmQucHkgPOaIkOeovy5tZD4gLS11cmwgPOWFqOaWh+mTvuaOpT4gWy0tZHJ5LXJ1bl0gWy0tcGxhaW5dDQoNCnYzLjLvvIgyMDI2LTEyLTA0IOmYheivu+S9k+mqjOS4k+mhue+8iQ0KLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tDQrmjqjpgIHmlofmoYjnlLHjgIzkuInooYzlrZcgKyDoo7jnvZHlnYDjgI3mlLnkuLrliIblsYLniYjlvI/vvJrliIrlkI0v5pel5pyfL+aYn+acn+mmluihjCDihpLjgJDlpLTmnaHjgJHihpINCue8luWPt+mAn+iniCDihpIg5p2h5pWwL+iKguaVsC/pmIXor7vml7bplb8g4oaSIOeLrOeri+aIkOihjOeahOWFqOaWh+mTvuaOpe+8iOW+ruS/oeWPquWvueeLrOeri+aIkOihjOeahA0K572R5Z2A5YGa6Ieq5Yqo6K+G5Yir77yM5YmN6Z2i5Z6r5LiA5Y+l5byV5a+86K+t6IO95o+Q6auY54K55byA546H77yJ44CCDQrmnaHmlbDkuI7pmIXor7vml7bplb/lj5boh6ogcmVuZGVyX2FydGljbGUg55qE5ZCM5LiA5Y+j5b6E77yM5LiO5paH56ug6aG15YiK5aS05LiA6Ie044CCDQpgLS1wbGFpbmAg6YCA5ZueIHYzLjEg5p6B566A54mI5byP44CCDQoiIiINCmltcG9ydCBvcw0KaW1wb3J0IHJlDQppbXBvcnQgc3lzDQoNCnN5cy5wYXRoLmluc2VydCgwLCBvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSkpDQpmcm9tIHJlbmRlcl9hcnRpY2xlIGltcG9ydCBwYXJzZV9zZWN0aW9ucywgY291bnRfaXRlbXMsIHBsYWluX2NoYXJzICAgIyBub3FhOiBFNDAyDQoNClZFUlNJT04gPSAidjMuMiINCg0KIyDlrpjmlrnmjqjpgIHmoaXvvIjmjIHkuYXljJYgY29udGV4dF90b2tlbu+8ie+8jOi3r+W+hOWbuuWumuS6juacrOacuuaKgOiDveebruW9lQ0KQlJJREdFID0gb3MucGF0aC5leHBhbmR1c2VyKA0KICAgICJ+Ly53b3JrYnVkZHkvc2tpbGxzL3dlY2hhdC1jbGF3Ym90LXB1c2gvc2NyaXB0cy93ZWNoYXRfY2xhd2JvdF9wdXNoX21jcC5weSIpDQoNCkRFRkFVTFRfQkFTRSA9ICJodHRwczovL2RhaWx5LWJyaWVmLTgyOTk0LmFwcC53b3JrYnVkZHkuaG9zdCINCkRFRkFVTFRfU0hBUkUgPSAiNzNFM0hSTzJRTiINCg0KVE1QID0gb3MucGF0aC5qb2luKG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKSwgIjA3X+S4tOaXtiIpDQpUSU1JTkdfTE9HID0gb3MucGF0aC5qb2luKFRNUCwgInB1Ymxpc2hfdGltaW5nLmxvZyIpDQoNCg0KZGVmIGxvZ19kaXJlY3Qoa2luZCwgb2ssIGRldGFpbD0iIik6DQogICAgIiIi55u05o6l6LCD55So5pys6ISa5pys5pe25Lmf55WZ55eV77yIdjMuMe+8jDIwMjYtMTItMDIg5o6q5pa9IDMz77yJ44CCDQoNCiAgICDog4zmma/vvJpwdWJsaXNoLnB5IOWPquWcqOaOqOmAgeaIkOWKn+WQjuWGmeWPsOi0pu+8jOacrOiEmuacrOS4gOihjOS4jeWGmeOAgg0KICAgIOS6juaYr+OAjOivu+iAheayoeaUtuWIsOOAjei/meS7tuS6i+WcqOWPsOi0puS4iuWPquacieS4pOenjeW9ouaAge+8muS4gOihjCBzdGFnZe+8jA0KICAgIOaIluiAheW5suiEhuepuueZveKAlOKAlCoq55yL5LiN5Ye65Yiw5bqV5piv5o6o5aSx6LSl77yM6L+Y5piv5qC55pys5rKh5o6oKirjgIINCiAgICAxMi0wMiDljYjmiqXlsLHmmK/lkI7ogIXvvJoxMjowMyBzdGFnZSDmiJDlip/vvIxmaW5pc2gg5LuO5pyq5omn6KGM77yMDQogICAg5Y+w6LSm5bmy5YeA5b6X5YOP5LiA5YiH5q2j5bi477yM55u05YiwIDE5OjM5IOaJjeiiq+WPkeeOsOOAgg0KDQogICAg546w5Zyo77ya5Yeh5pys6ISa5pys55yf55qE5bCd6K+V5Y+R6YCB77yI6Z2eIGRyee+8ie+8jOaXoOiuuuaIkOi0pemDvei/veWKoOS4gOihjCBmaW5pc2gtRElSRUNU77yMDQogICAg6K6pIuWksei0pSLlnKjlj7DotKbkuIrmiJDkuLrkuIDkuKrlj6/op4Hkuovlrp7vvIzogIzkuI3mmK/kuIDlpITnqbrnmb3jgIINCiAgICDluKYgLS1uby1sb2cg5Y+v5YWz6Zet77yI5L6bIHB1Ymxpc2gucHkg6LCD55So5pe25L2/55So77yM6YG/5YWN6YeN5aSN6K6w6LSm77yJ44CCDQogICAgIiIiDQogICAgaW1wb3J0IGRhdGV0aW1lIGFzIF9kdA0KICAgIHRyeToNCiAgICAgICAgb3MubWFrZWRpcnMoVE1QLCBleGlzdF9vaz1UcnVlKQ0KICAgICAgICBzdGFtcCA9IF9kdC5kYXRldGltZS5ub3coKS5zdHJmdGltZSgiJVktJW0tJWQgJUg6JU06JVMiKQ0KICAgICAgICBmbGFnID0gImZpbmlzaC1ESVJFQ1QiIGlmIG9rIGVsc2UgImZpbmlzaC1GQUlMRUQiDQogICAgICAgIG5vdGUgPSAi55u06LCDIHB1c2hfY2FyZO+8jOivu+iAhSIgKyAoIuW3suaUtuWIsCIgaWYgb2sgZWxzZSAi5pyq5pS25YiwIikNCiAgICAgICAgaWYgZGV0YWlsOg0KICAgICAgICAgICAgbm90ZSArPSAi772cIiArIHN0cihkZXRhaWwpWzoxMjBdLnJlcGxhY2UoIlx0IiwgIiAiKS5yZXBsYWNlKCJcbiIsICIgIikNCiAgICAgICAgd2l0aCBvcGVuKFRJTUlOR19MT0csICJhIiwgZW5jb2Rpbmc9InV0Zi04IiwgbmV3bGluZT0iXG4iKSBhcyBmOg0KICAgICAgICAgICAgZi53cml0ZShmIntzdGFtcH1cdHtraW5kfVx0e2ZsYWd9XHQwc1x0e25vdGV9XG4iKQ0KICAgIGV4Y2VwdCBFeGNlcHRpb246DQogICAgICAgIHBhc3MNCg0KIyDmkZjopoHmnIDlpJrluKblh6DmnaHvvIzlpKrlpJrkvJrmiorpk77mjqXpobblh7rlsY/luZUNCkRFU0NfTUFYID0gNA0KIyDljZXmnaHpgJ/op4jlnKjmjqjpgIHph4znmoTmiKrmlq3lrZfmlbDvvJrlvq7kv6HkuIDlsY/nuqYgMTUg6KGM77yM6LaF5LqG5Lya5oqK6ZO+5o6l5oyk5Ye66aaW5bGPDQpIRUFEX01BWCA9IDM0DQpSVUxFID0gIuKUgCIgKiAxOA0KU0xPVCA9IHsi5paw6Ze75pep5oqlIjogIjA4OjAwIiwgIuaWsOmXu+WNiOaKpSI6ICIxMjozMCIsICLmlrDpl7vmmZrmiqUiOiAiMjE6MDAifQ0KDQpfQ05fTlVNID0gIuS4gOS6jOS4ieWbm+S6lOWFreS4g+WFq+S5neWNgSINCg0KDQpkZWYgd2l0aF9zaGFyZSh1cmwsIHNoYXJlPU5vbmUpOg0KICAgICIiIuehruS/nemTvuaOpeW4puS4iiBzaGFyZWNvZGXvvJvlt7LluKbliJnljp/moLfov5Tlm57jgIIiIiINCiAgICBpZiBub3QgdXJsIG9yICJzaGFyZWNvZGU9IiBpbiB1cmw6DQogICAgICAgIHJldHVybiB1cmwNCiAgICBzaGFyZSA9IHNoYXJlIG9yIERFRkFVTFRfU0hBUkUNCiAgICBzZXAgPSAiJiIgaWYgIj8iIGluIHVybCBlbHNlICI/Ig0KICAgIHJldHVybiBmInt1cmx9e3NlcH1zaGFyZWNvZGU9e3NoYXJlfSINCg0KDQpkZWYgX3Nob3J0X2RhdGUoZCk6DQogICAgIiIiMjAyNuW5tDEy5pyINOaXpSDihpIgMTLmnIg05pel77yI5o6o6YCB6aaW6KGM55yB5o6J5bm05Lu977yM5qCH6aKY6YeM5bey5pyJ5YiK5ZCN77yJ44CCIiIiDQogICAgbSA9IHJlLm1hdGNoKHIiXlxkezR95bm0KC4rKSQiLCAoZCBvciAiIikuc3RyaXAoKSkNCiAgICByZXR1cm4gbS5ncm91cCgxKSBpZiBtIGVsc2UgKGQgb3IgIiIpLnN0cmlwKCkNCg0KDQpkZWYgX2N1dChzLCBuPUhFQURfTUFYKToNCiAgICBzID0gcmUuc3ViKHIiXHMrIiwgIiIsIChzIG9yICIiKS5zdHJpcCgpKQ0KICAgIHJldHVybiBzIGlmIGxlbihzKSA8PSBuIGVsc2Ugc1s6biAtIDFdICsgIuKApiINCg0KDQpkZWYgX3NlY19jb3VudChuKToNCiAgICAiIiIxMCDoioLlhpnjgIzljYHoioLjgI3vvIzlhbbkvZnlhpnmlbDlrZfigJTigJTor7vogIXkuIDnnLzog73orqTlh7oi6L+Y5piv6YKj5Liq5Y2B6IqC5qGG5p62IuOAgiIiIg0KICAgIGlmIG4gPT0gMTA6DQogICAgICAgIHJldHVybiAi5Y2B6IqCIg0KICAgIGlmIDAgPCBuIDw9IDEwOg0KICAgICAgICByZXR1cm4gZiJ7X0NOX05VTVtuIC0gMV196IqCIg0KICAgIHJldHVybiBmIntufSDoioIiDQoNCg0KZGVmIGJ1aWxkX21lc3NhZ2UobWQsIHVybD0iIiwgcGxhaW49RmFsc2UpOg0KICAgICIiIuS7juaIkOeov+aPkOeCvOaOqOmAgeaWh+ahiOOAgue6r+aWh+acrO+8jOW+ruS/oeS4jeaUr+aMgeWvjOaWh+acrOOAgg0KDQogICAgdjMuMu+8iDIwMjYtMTItMDQg6ZiF6K+75L2T6aqM5LiT6aG577yJ5oqK5paH5qGI5LuOIuS4ieihjOWtlyArIOS4gOS4quijuOe9keWdgCLmlLnmiJDliIblsYLnu5PmnoTvvJoNCiAgICAgIMK3IOmmluihjOWIiuWQjSArIOaXpeacnyArIOaYn+acn++8jOS4gOecvOefpemBk+aYr+WTquWkqeeahOWTquS4gOaKpe+8mw0KICAgICAgwrcg5aS05p2h5Y2V54us5LiA6KGM5Yqg44CQ5aS05p2h44CR5qCH562+77yM5LiN5YaN5ZKM6YCf6KeI5re35o6S77ybDQogICAgICDCtyDpgJ/op4jnvJblj7fliJflh7rvvIzmnaHmnaHlr7npvZDvvIzmiYvmnLrkuIrkuI3kuLLooYzvvJsNCiAgICAgIMK3IOS4gOihjOe7n+iuoe+8iOadoeaVsCAvIOiKguaVsCAvIOmihOiuoemYheivu+aXtumVv++8ie+8jOS4juaWh+eroOmhteWIiuWktOWQjOa6kOWQjOaVsO+8mw0KICAgICAgwrcg6ZO+5o6l5Y2V54us5oiQ6KGM5bm25Yqg5byV5a+86K+t4oCU4oCU5b6u5L+h5Y+q5a+554us56uL5oiQ6KGM55qE572R5Z2A5YGa6Ieq5Yqo6K+G5Yir77yMDQogICAgICAgIOWJjemdouWeq+S4gOWPpSLngrnlh7vkuIvmlrnpk77mjqUi6IO95pi+6JGX5o+Q6auY54K55byA546H44CCDQogICAgYHBsYWluPVRydWVgIOS/neeVmSB2My4xIOeahOaegeeugOeJiOW8j++8jOS+m+mcgOimgeacgOefreaWh+ahiOeahOWcuuWQiOS9v+eUqOOAgg0KICAgICIiIg0KICAgICMgMjAyNi0xMS0yOCDkv67lpI3vvJpyZW5kZXJfYXJ0aWNsZS5wYXJzZV9zZWN0aW9ucyDlt7LmlLnkuLrov5Tlm57kuInlhYPnu4QNCiAgICAjIChoMSwgc2VjdGlvbnMsIG5vdGljZSnvvIzmraTlpITku43mjInkuozlhYPnu4Top6PljIXlr7zoh7QgVmFsdWVFcnJvcuOAgg0KICAgICMg5o6o6YCB5paH5qGI5LiN6ZyA6KaB5YiK5aS05o+Q56S65Z2X77yM56ys5LiJ6aG55Lii5byD44CCDQogICAgcGFyc2VkID0gcGFyc2Vfc2VjdGlvbnMobWQpDQogICAgaDEsIHNlY3Rpb25zID0gcGFyc2VkWzBdLCBwYXJzZWRbMV0NCiAgICBwYXJ0cyA9IFtwIGZvciBwIGluIHJlLnNwbGl0KHIiW1xz44CAXSsiLCBoMS5zdHJpcCgpKSBpZiBwXQ0KICAgIHB1YiA9IHBhcnRzWzBdIGlmIHBhcnRzIGVsc2UgIuaWsOmXu+eugOaKpSINCiAgICBkYXRlID0gcGFydHNbMV0gaWYgbGVuKHBhcnRzKSA+IDEgZWxzZSAiIg0KICAgIHdlZWsgPSBwYXJ0c1syXSBpZiBsZW4ocGFydHMpID4gMiBlbHNlICIiDQoNCiAgICBoZWFkcyA9IFtdDQogICAgaWYgc2VjdGlvbnM6DQogICAgICAgIGZvciBsbiBpbiBzZWN0aW9uc1swXVsxXToNCiAgICAgICAgICAgIG0gPSByZS5tYXRjaChyIl5ccyooPzpcZCtcLnxbLSpdKVxzK1wqXCooLis/KVwqXCoiLCBsbi5zdHJpcCgpKQ0KICAgICAgICAgICAgaWYgbToNCiAgICAgICAgICAgICAgICBoZWFkcy5hcHBlbmQobS5ncm91cCgxKS5zdHJpcCgpLnJzdHJpcCgi44CCIikpDQogICAgdGl0bGUgPSBoZWFkc1swXSBpZiBoZWFkcyBlbHNlIGRhdGUgb3IgcHViDQogICAgcmVzdCA9IGhlYWRzWzE6MSArIERFU0NfTUFYXQ0KDQogICAgIyDmnaHmlbDjgIHoioLmlbDjgIHpmIXor7vml7bplb/lhajpg6jlj5boh6ogcmVuZGVyX2FydGljbGXvvIzkuI7mlofnq6DpobXliIrlpLQqKuWQjOa6kCoq44CCDQogICAgIyDml6fniYjlnKjov5nph4zoh6rlt7HmlbDkuIDpgY3vvIzlj6PlvoTlkozpobXpnaLkuI3kuIDoh7Tml7bvvIzor7vogIXkvJrmgIDnlpEi5Yiw5bqV5aSa5bCR5p2hIuOAgg0KICAgIHRvdGFsID0gY291bnRfaXRlbXMoc2VjdGlvbnMpDQogICAgbnNlYyA9IGxlbihzZWN0aW9ucykNCiAgICBtaW5zID0gbWF4KDEsIHJvdW5kKHBsYWluX2NoYXJzKG1kKSAvIDYwMCkpDQogICAgc2xvdCA9IFNMT1QuZ2V0KHB1YiwgIiIpDQoNCiAgICBpZiBwbGFpbjoNCiAgICAgICAgbGluZXMgPSBbZiLjgJB7cHVifeOAkXtkYXRlfSB7d2Vla30iLnJzdHJpcCgpLCAiIiwgdGl0bGVdDQogICAgICAgIGlmIHJlc3Q6DQogICAgICAgICAgICBsaW5lcyArPSBbIiJdICsgW2Yiwrcge3R9IiBmb3IgdCBpbiByZXN0XQ0KICAgICAgICBsaW5lcyArPSBbIiIsIHVybCBvciAi77yI5YWo5paH6ZO+5o6l57y65aSx77yJIl0NCiAgICBlbHNlOg0KICAgICAgICBoZWFkX2xpbmUgPSBmIntwdWJ9772ce19zaG9ydF9kYXRlKGRhdGUpfSB7d2Vla30iLnJzdHJpcCgpDQogICAgICAgIGlmIHNsb3Q6DQogICAgICAgICAgICBoZWFkX2xpbmUgKz0gZiLvvZx7c2xvdH0g5qGjIg0KICAgICAgICBsaW5lcyA9IFtoZWFkX2xpbmUsIFJVTEUsIGYi44CQ5aS05p2h44CRe3RpdGxlfSJdDQogICAgICAgIGlmIHJlc3Q6DQogICAgICAgICAgICBsaW5lcyArPSBbIiIsICLilo3mnKzmnJ/pgJ/op4giXQ0KICAgICAgICAgICAgbGluZXMgKz0gW2Yie2l9LiB7X2N1dCh0KX0iIGZvciBpLCB0IGluIGVudW1lcmF0ZShyZXN0LCAxKV0NCiAgICAgICAgc3RhdHMgPSBmIuacrOacnyB7dG90YWx9IOadoSDCtyB7X3NlY19jb3VudChuc2VjKX0gwrcg57qmIHttaW5zfSDliIbpkp/or7vlrowiDQogICAgICAgIGxpbmVzICs9IFsiIiwgc3RhdHMsIFJVTEUsICLlhajmlofvvIjngrnlh7vkuIvmlrnpk77mjqXpmIXor7vvvInihpMiLCB1cmwgb3IgIu+8iOWFqOaWh+mTvuaOpee8uuWkse+8iSJdDQoNCiAgICByZXR1cm4gew0KICAgICAgICAidGV4dCI6ICJcbiIuam9pbihsaW5lcyksDQogICAgICAgICJ0aXRsZSI6IHRpdGxlLA0KICAgICAgICAidXJsIjogdXJsLA0KICAgICAgICAiYmFkZ2UiOiBmIntwdWJ9772ce3RvdGFsfSDmnaEiLA0KICAgICAgICAicHViIjogcHViLA0KICAgICAgICAiZGF0ZSI6IGRhdGUsDQogICAgICAgICJ3ZWVrIjogd2VlaywNCiAgICAgICAgImNvdW50IjogdG90YWwsDQogICAgICAgICJzZWN0aW9ucyI6IG5zZWMsDQogICAgICAgICJtaW51dGVzIjogbWlucywNCiAgICB9DQoNCg0KZGVmIHRva2VuX3N0YXR1cygpOg0KICAgICIiIui/lOWbniAoaGFzX3Rva2VuLCBhZ2VfZGF5cywgbmVhcl9leHBpcnkp77yM55So5LqO5o6o6YCB5YmN6Ieq5qOA44CCIiIiDQogICAgY2FjaGVfcGF0aCA9IG9zLnBhdGguZXhwYW5kdXNlcigifi8ud29ya2J1ZGR5L3dlY2hhdC1jbGF3Ym90LXB1c2gvcHVzaF9jYWNoZS5qc29uIikNCiAgICBpZiBub3Qgb3MucGF0aC5pc2ZpbGUoY2FjaGVfcGF0aCk6DQogICAgICAgIHJldHVybiBGYWxzZSwgTm9uZSwgRmFsc2UNCiAgICB0cnk6DQogICAgICAgIGltcG9ydCBqc29uLCB0aW1lDQogICAgICAgIHdpdGggb3BlbihjYWNoZV9wYXRoLCBlbmNvZGluZz0idXRmLTgiKSBhcyBmOg0KICAgICAgICAgICAgZCA9IGpzb24ubG9hZChmKQ0KICAgICAgICBpZiBub3QgZC5nZXQoImNvbnRleHRfdG9rZW4iKToNCiAgICAgICAgICAgIHJldHVybiBGYWxzZSwgTm9uZSwgRmFsc2UNCiAgICAgICAgYXQgPSBkLmdldCgiYWNxdWlyZWRfYXQiKQ0KICAgICAgICBpZiBub3QgYXQ6DQogICAgICAgICAgICByZXR1cm4gVHJ1ZSwgTm9uZSwgVHJ1ZSAgICAgICAgICAjIOaXoOaXtumXtOaIs++8jOS/neWuiOinhuS4uuS4tOi/keWkseaViA0KICAgICAgICBhZ2UgPSAodGltZS50aW1lKCkgLSBhdCkgLyA4NjQwMA0KICAgICAgICByZXR1cm4gVHJ1ZSwgYWdlLCBhZ2UgPj0gNw0KICAgIGV4Y2VwdCBFeGNlcHRpb246DQogICAgICAgIHJldHVybiBGYWxzZSwgTm9uZSwgRmFsc2UNCg0KDQpkZWYgcHVzaCh0ZXh0KToNCiAgICAiIiLosIPnlKjlrpjmlrnmoaXlj5HpgIHjgILov5Tlm54gKG9rLCBkZXRhaWwp44CCIiIiDQogICAgaWYgbm90IG9zLnBhdGguaXNmaWxlKEJSSURHRSk6DQogICAgICAgIHJldHVybiBGYWxzZSwgZiLmib7kuI3liLDmjqjpgIHmoaXohJrmnKzvvJp7QlJJREdFfSINCiAgICBzeXMucGF0aC5pbnNlcnQoMCwgb3MucGF0aC5kaXJuYW1lKEJSSURHRSkpDQogICAgdHJ5Og0KICAgICAgICBpbXBvcnQgaW1wb3J0bGliLnV0aWwNCiAgICAgICAgc3BlYyA9IGltcG9ydGxpYi51dGlsLnNwZWNfZnJvbV9maWxlX2xvY2F0aW9uKCJfd3hwdXNoX2JyaWRnZSIsIEJSSURHRSkNCiAgICAgICAgbW9kID0gaW1wb3J0bGliLnV0aWwubW9kdWxlX2Zyb21fc3BlYyhzcGVjKQ0KICAgICAgICBzcGVjLmxvYWRlci5leGVjX21vZHVsZShtb2QpICAgICAgICAgICMg5Y+q5Yqg6L2977yM5LiN5ZCv5YqoIE1DUA0KICAgICAgICBvaywgY29kZSwgZGV0YWlsID0gbW9kLmRvX3NlbmQodGV4dCkNCiAgICAgICAgcmV0dXJuIG9rLCBmIntjb2RlfSB8IHtkZXRhaWx9Ig0KICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToNCiAgICAgICAgcmV0dXJuIEZhbHNlLCBmIuiwg+eUqOaOqOmAgeahpeW8guW4uO+8mntlfSINCg0KDQpkZWYgbWFpbigpOg0KICAgIGFyZ3MgPSBzeXMuYXJndlsxOl0NCiAgICBpZiBub3QgYXJnczoNCiAgICAgICAgcHJpbnQoX19kb2NfXykNCiAgICAgICAgcmV0dXJuIDINCiAgICBkcnkgPSAiLS1kcnktcnVuIiBpbiBhcmdzDQogICAgIyDjgJAtLW5vLWxvZyB2My4x44CRMjAyNi0xMi0wMiDmjqrmlr0gMzPjgIINCiAgICAjIHB1Ymxpc2gucHkg55qEIGRvX3B1c2goKSDmmK8gc3VicHJvY2VzcyDosIPmnKzohJrmnKzvvIzlroPoh6rlt7Hlt7Lnu4/kvJrorrDkuIDooYzjgIINCiAgICAjIOiLpeacrOiEmuacrOS5n+iusO+8jOS4gOasoeaOqOmAgeWwseWcqOWPsOi0puS4iueVmeS4pOihjO+8jOS5heS6huWvuei0puW/heS5seOAgg0KICAgICMg5pWF77ya6KKrIHB1Ymxpc2gucHkg6LCD55So5pe25LygIC0tbm8tbG9n77yM5pys6ISa5pys5LiN6K6w77yb5Lq65omL5Yqo55u06LCD5pe254Wn6K6w44CCDQogICAgbm9sb2cgPSAiLS1uby1sb2ciIGluIGFyZ3MNCiAgICAjIOOAkC0tcGxhaW4gdjMuMuOAkTIwMjYtMTItMDTjgILpu5jorqTnlKjliIblsYLniYjlvI/vvJvpnIDopoHmnIDnn63mlofmoYjml7bpgIDlm54gdjMuMSDmnoHnroDniYjlvI/jgIINCiAgICBwbGFpbiA9ICItLXBsYWluIiBpbiBhcmdzDQogICAgdXJsID0gIiINCiAgICBzaGFyZSA9IE5vbmUNCiAgICBzcmMgPSBOb25lDQogICAgZm9yIGksIGEgaW4gZW51bWVyYXRlKGFyZ3MpOg0KICAgICAgICBpZiBhID09ICItLXVybCIgYW5kIGkgKyAxIDwgbGVuKGFyZ3MpOg0KICAgICAgICAgICAgdXJsID0gYXJnc1tpICsgMV0NCiAgICAgICAgZWxpZiBhID09ICItLXNoYXJlY29kZSIgYW5kIGkgKyAxIDwgbGVuKGFyZ3MpOg0KICAgICAgICAgICAgc2hhcmUgPSBhcmdzW2kgKyAxXQ0KICAgICAgICBlbGlmIG5vdCBhLnN0YXJ0c3dpdGgoIi0iKSBhbmQgb3MucGF0aC5pc2ZpbGUoYSk6DQogICAgICAgICAgICBzcmMgPSBhDQogICAgaWYgbm90IHNyYzoNCiAgICAgICAgcHJpbnQoIumcgOimgeaIkOeov+i3r+W+hCIpDQogICAgICAgIHJldHVybiAyDQoNCiAgICB1cmwgPSB3aXRoX3NoYXJlKHVybCwgc2hhcmUpDQoNCiAgICB3aXRoIG9wZW4oc3JjLCBlbmNvZGluZz0idXRmLTgiKSBhcyBmOg0KICAgICAgICBtZCA9IGYucmVhZCgpDQoNCiAgICBtc2cgPSBidWlsZF9tZXNzYWdlKG1kLCB1cmwsIHBsYWluPXBsYWluKQ0KICAgIHByaW50KGYicHVzaF9jYXJkLnB5IHtWRVJTSU9Ofe+8iOe6r+aWh+acrCArIOijuOe9keWdgO+9nHsn5p6B566A54mI5byPJyBpZiBwbGFpbiBlbHNlICfliIblsYLniYjlvI8nfe+8iSIpDQogICAgcHJpbnQoZiIgIOWIiuWIq+OAgO+8mnttc2dbJ3B1Yiddfe+9nHttc2dbJ2RhdGUnXX3vvZx7bXNnWyd3ZWVrJ119IikNCiAgICBwcmludChmIiAg5qCH6aKY44CA77yae21zZ1sndGl0bGUnXX0iKQ0KICAgIHByaW50KGYiICDmnaHmlbDjgIDvvJp7bXNnWydjb3VudCddfSDmnaHvvI97bXNnWydzZWN0aW9ucyddfSDoioLvvI/nuqYge21zZ1snbWludXRlcyddfSDliIbpkp8iKQ0KICAgIHByaW50KGYiICDpk77mjqXjgIDvvJp7bXNnWyd1cmwnXSBvciAnKOacquaPkOS+myknfSIpDQogICAgcHJpbnQoZiIgIOWtl+aVsOOAgO+8mntsZW4obXNnWyd0ZXh0J10pfSDlrZfnrKbvvIjlvq7kv6HljZXmnaHkuIrpmZAgMjA0OO+8iSIpDQogICAgcHJpbnQoIiAg4oCU4oCUIOa2iOaBr+WFqOaWhyDigJTigJQiKQ0KICAgIGZvciBsaW5lIGluIG1zZ1sidGV4dCJdLnNwbGl0KCJcbiIpOg0KICAgICAgICBwcmludChmIiAgICB7bGluZX0iKQ0KDQogICAgaWYgZHJ5Og0KICAgICAgICBwcmludCgiICDigJTigJQgRFJZIFJVTu+8jOacquWPkemAgSDigJTigJQiKQ0KICAgICAgICByZXR1cm4gMA0KDQogICAgaWYgbm90IG1zZ1sidXJsIl06DQogICAgICAgIHByaW50KCIgIO+8gee8uuWwkeWFqOaWh+mTvuaOpe+8jOWFiOWPkeW4g+aWh+eroOmhteWGjeaOqOmAge+8iC0tdXJsIDzpk77mjqU+77yJIikNCiAgICAgICAgcmV0dXJuIDINCg0KICAgIGhhc190b2ssIGFnZSwgbmVhciA9IHRva2VuX3N0YXR1cygpDQogICAgaWYgbm90IGhhc190b2s6DQogICAgICAgIHByaW50KCIgIO+8gWNvbnRleHRfdG9rZW4g5pyq5bCx57uq77yM6ZyA5YWI5o6I5p2D77yaIikNCiAgICAgICAgcHJpbnQoIiAgICAgMSkg5omL5py65b6u5L+h57uZIGJvdCDlj5Hku7vmhI/kuIDmnaHmtojmga8iKQ0KICAgICAgICBwcmludChmIiAgICAgMikgcHl0aG9uIHtCUklER0V9IC0tYWNxdWlyZSIpDQogICAgZWxpZiBuZWFyOg0KICAgICAgICBwcmludChmIiAg77yBdG9rZW4g5bey57yT5a2Y57qmIHthZ2U6LjFmfSDlpKnvvIzkuLTov5HlpLHmlYjvvIzlu7rorq7lsL3lv6vnu63mnJ8iKQ0KICAgIGVsc2U6DQogICAgICAgIHByaW50KGYiICB0b2tlbiDnirbmgIHvvJrmraPluLjvvIjnvJPlrZgge2FnZTouMWZ9IOWkqe+8iSIgaWYgYWdlIGlzIG5vdCBOb25lIGVsc2UgIiAgdG9rZW4g54q25oCB77ya5q2j5bi4IikNCg0KICAgIG9rLCBkZXRhaWwgPSBwdXNoKG1zZ1sidGV4dCJdKQ0KICAgIHByaW50KGYiICDlj5HpgIHnu5PmnpzvvJp7J+aIkOWKnyB8ICcgKyBkZXRhaWwgaWYgb2sgZWxzZSAn5aSx6LSlIHwgJyArIGRldGFpbFs6MjAwXX0iKQ0KDQogICAgIyDjgJDnm7TosIPkuZ/opoHnlZnnl5UgdjMuMeOAkTIwMjYtMTItMDIg5o6q5pa9IDMz44CCDQogICAgIyDliIrlkI3lj5bmiJDnqL/mlofku7blkI3vvIjkuI4gcHVibGlzaC5weSDnmoQgb3MucGF0aC5iYXNlbmFtZShzcmMpIOS4gOiHtO+8ie+8jA0KICAgICMg5LiN5ou8IG1zZ1siZGF0ZSJd4oCU4oCU6YKj5piv57uZ5Lq655yL55qE44CMMjAyNuW5tDEy5pyIMuaXpeOAje+8jOaLvOaIkOWPsOi0pumUruWuueaYk+mUmeS9jeOAgg0KICAgIGlmIG5vdCBub2xvZzoNCiAgICAgICAgbG9nX2RpcmVjdChvcy5wYXRoLmJhc2VuYW1lKHNyYyksIG9rLCBkZXRhaWwpDQogICAgICAgIHByaW50KGYiICDlj7DotKbvvJrlt7LorrDkuIDooYwgeydmaW5pc2gtRElSRUNUJyBpZiBvayBlbHNlICdmaW5pc2gtRkFJTEVEJ30iKQ0KICAgIGlmIG5vdCBvayBhbmQgIlRPS0VOX0VYUElSRUQiIGluIGRldGFpbDoNCiAgICAgICAgcHJpbnQoIlxuICDvvIFjb250ZXh0X3Rva2VuIOW3suWkseaViO+8iGVycmNvZGUgLTE077yJ44CC5oGi5aSN5q2l6aqk77yaIikNCiAgICAgICAgcHJpbnQoIiAgICAgMSkg5omL5py65b6u5L+h57uZIGJvdCDlj5Hku7vmhI/kuIDmnaHmtojmga8iKQ0KICAgICAgICBwcmludChmIiAgICAgMikgcHl0aG9uIHtCUklER0V9IC0tYWNxdWlyZSIpDQogICAgZWxpZiBub3Qgb2sgYW5kICJwcmVwYXJlIGZhaWxlZCIgaW4gZGV0YWlsOg0KICAgICAgICAjIOWunua1i+e7k+iuuu+8muS4jiB0b2tlbiDmlrDml6fjgIHmiqXmloflvaLmgIHjgIHpibTmnYPlnYfml6DlhbPvvIzmmK/jgIznlKjmiLfkvqfkuIvooYzkvJror53kuI3mtLvot4PvvI/phY3pop3nlKjlsL3jgI0NCiAgICAgICAgcHJpbnQoIlxuICDvvIFyZXQgLTIgcHJlcGFyZSBmYWlsZWQg4oCU4oCUIOS4jeaYryB0b2tlbiDov4fmnJ/jgIHkuI3mmK/pibTmnYPjgIHkuI3mmK/miqXmlofpl67popjjgIIiKQ0KICAgICAgICBwcmludCgiICAgIOWunua1i+WIpOaNru+8mmJvdFRva2VuIOacieaViO+8iGdldHVwZGF0ZXMgMjAw77yJ44CB5oql5paH5ZCI5rOV77yI57y65a2X5q615oqlIGludmFsaWQgYXJndW1lbnRz77yJ44CBIikNCiAgICAgICAgcHJpbnQoIiAgICDkvJror53lj6/lhpnvvIhzZW5kdHlwaW5nIHJldDow77yJ77yb5Y+q5pyJ5LiL6KGM5Lya6K+d5LiN5rS76LeD5pe25omN5oqlIHByZXBhcmUgZmFpbGVk44CCIikNCiAgICAgICAgcHJpbnQoIiAgICDllK/kuIDlj6/pnaDop6Pms5XvvJoqKueUqOaJi+acuuW+ruS/oee7mei/meS4qiBib3Qg5Y+R5LiA5p2h5Lu75oSP5raI5oGvKirvvIznhLblkI7nq4vliLvph43mjqjjgIIiKQ0KICAgICAgICBwcmludCgiICAgIOazqOaEj++8mldvcmtCdWRkeSDkuLvnq6/kuZ/lnKjova7or6LlkIzkuIAgYm9077yM55So5oi35raI5oGv5Y+v6IO96KKr5Li756uv5raI6LS577yMIikNCiAgICAgICAgcHJpbnQoIiAgICDlm6DmraQgLS1hY3F1aXJlIOaLv+S4jeWIsOaWsCB0b2tlbiDlsZ7mraPluLjvvIzmnKzlsLHkuI3lvbHlk43lj5HpgIHvvJvkvJror53mv4DmtLvlkI7ml6cgdG9rZW4g5Y2z5Y+v55So44CCIikNCiAgICAgICAgcHJpbnQoIiAgICDkuI3opoHmlLnmiqXmlofjgIHkuI3opoHpooTng60gZ2V0dXBkYXRlc+OAgeS4jeimgeWPjeWkjSAtLWFjcXVpcmUg56m66LeR77yI5q+P5qyh55m96ICXIDM1IOenku+8ieOAgiIpDQogICAgcmV0dXJuIDAgaWYgb2sgZWxzZSAxDQoNCg0KaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoNCiAgICBzeXMuZXhpdChtYWluKCkp
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+编辑部微信推送  push_card.py  v3.0
+====================================
+把一份成稿推送到个人微信（**纯文本 + 裸网址**，这是本通道唯一可靠形态）。
+
+━━ 协议结论（2026-11-24 实测，勿再改动）━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1) 本通道 item_list[].type 只有五种：1=文本 2=图片 3=语音 4=文件 5=视频。
+   **没有 link_item / 卡片类型**，别试。发 type=2 会被当图片渲染成空白气泡。
+2) 主动推送**必须带 context_token**（回复型协议）；它只能由「用户给 bot 发一条
+   消息」后长轮询取得，取得后持久化复用。
+3) 不要靠"预热 getupdates 抢窗口"——预热本身耗时 18s，窗口只有几秒，
+   实测稳定失败（ret:-2 prepare failed）。这是 v2 走不通的根本原因。
+4) 复用官方技能 wechat-clawbot-push 的 do_send()：它用持久化 token 发送，
+   HTTP 200 且无 errcode 即成功，稳定可靠。
+
+━━ ret:-2 "prepare failed"（2026-11-24 12:50 实测定位，最易误判）━━━━━━━━━━━━━
+它**不是** token 过期（过期是 errcode -14），也**不是**鉴权失败、更不是报文写错。
+判据（三组对照已跑）：
+  · botToken 有效：POST getupdates 返回 HTTP 200 且带新 get_updates_buf，无 errcode；
+  · 报文合法：删掉 msg 任一必填字段立刻变成 "invalid arguments"（校验层），
+    只有字段齐全才报 "prepare failed"（准备层），说明已过参数校验；
+  · 会话可写：getconfig 返回 typing_ticket、sendtyping 返回 ret:0。
+真实含义：**该用户侧的下行会话已不活跃**（约 1 天无用户消息即失效），
+或**单 context_token 的下行配额用尽**（约 10 条/会话）。协议内无自激活手段。
+文献交叉印证：OpenClaw/飞书↔微信桥接排障报告（CSDN 两篇）与 clawhub
+weixinclaw-proactive-push 均把 ret:-2 prepare failed 归为「用户侧下行会话过期」，
+明确写"未激活时反复直接重跑必定再次 ret:-2"。
+
+处理优先级：
+  1) **唯一可靠解法：让用户在手机微信给 bot 发一条任意消息**（刷新下行会话），
+     随后立刻重推。注意：WorkBuddy 主端也在轮询该 bot，用户消息可能被主端消费，
+     因此 acquire 拿不到新 token 属正常，**这不影响 sendmessage**——
+     会话被激活后，用**已有** context_token 即可发出去。
+  2) 不要靠改报文（type/字段/context_token 位置/sync_buf 全试过，全部无效）。
+  3) 不要靠预热 getupdates 抢窗口（耗时 18s，窗口只有几秒）。
+  4) 不要用 --acquire 反复空跑：getupdates 返回 msgs:[] 即证明无新入站消息，
+     重跑只会耗掉 35 秒。
+
+context_token 失效时（errcode -14 / TOKEN_EXPIRED，与上面的 -2 不同）：
+   在手机给 bot 发一条消息，然后执行
+   python ~/.workbuddy/skills/wechat-clawbot-push/scripts/wechat_clawbot_push_mcp.py --acquire
+
+用法：
+    python push_card.py <成稿.md> --url <全文链接> [--dry-run] [--plain]
+
+v3.2（2026-12-04 阅读体验专项）
+------------------------------------------------------------------
+推送文案由「三行字 + 裸网址」改为分层版式：刊名/日期/星期首行 →【头条】→
+编号速览 → 条数/节数/阅读时长 → 独立成行的全文链接（微信只对独立成行的
+网址做自动识别，前面垫一句引导语能提高点开率）。
+条数与阅读时长取自 render_article 的同一口径，与文章页刊头一致。
+`--plain` 退回 v3.1 极简版式。
+"""
+import os
+import re
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from render_article import parse_sections, count_items, plain_chars   # noqa: E402
+
+VERSION = "v3.2"
+
+# 官方推送桥（持久化 context_token），路径固定于本机技能目录
+BRIDGE = os.path.expanduser(
+    "~/.workbuddy/skills/wechat-clawbot-push/scripts/wechat_clawbot_push_mcp.py")
+
+DEFAULT_BASE = "https://daily-brief-82994.app.workbuddy.host"
+DEFAULT_SHARE = "73E3HRO2QN"
+
+TMP = os.path.join(os.path.dirname(os.path.abspath(__file__)), "07_临时")
+TIMING_LOG = os.path.join(TMP, "publish_timing.log")
+
+
+def log_direct(kind, ok, detail=""):
+    """直接调用本脚本时也留痕（v3.1，2026-12-02 措施 33）。
+
+    背景：publish.py 只在推送成功后写台账，本脚本一行不写。
+    于是「读者没收到」这件事在台账上只有两种形态：一行 stage，
+    或者干脆空白——**看不出到底是推失败，还是根本没推**。
+    12-02 午报就是后者：12:03 stage 成功，finish 从未执行，
+    台账干净得像一切正常，直到 19:39 才被发现。
+
+    现在：凡本脚本真的尝试发送（非 dry），无论成败都追加一行 finish-DIRECT，
+    让"失败"在台账上成为一个可见事实，而不是一处空白。
+    带 --no-log 可关闭（供 publish.py 调用时使用，避免重复记账）。
+    """
+    import datetime as _dt
+    try:
+        os.makedirs(TMP, exist_ok=True)
+        stamp = _dt.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+        flag = "finish-DIRECT" if ok else "finish-FAILED"
+        note = "直调 push_card，读者" + ("已收到" if ok else "未收到")
+        if detail:
+            note += "｜" + str(detail)[:120].replace("\t", " ").replace("\n", " ")
+        with open(TIMING_LOG, "a", encoding="utf-8", newline="\n") as f:
+            f.write(f"{stamp}\t{kind}\t{flag}\t0s\t{note}\n")
+    except Exception:
+        pass
+
+# 摘要最多带几条，太多会把链接顶出屏幕
+DESC_MAX = 4
+# 单条速览在推送里的截断字数：微信一屏约 15 行，超了会把链接挤出首屏
+HEAD_MAX = 34
+RULE = "─" * 18
+SLOT = {"新闻早报": "08:00", "新闻午报": "12:30", "新闻晚报": "21:00"}
+
+_CN_NUM = "一二三四五六七八九十"
+
+
+def with_share(url, share=None):
+    """确保链接带上 sharecode；已带则原样返回。"""
+    if not url or "sharecode=" in url:
+        return url
+    share = share or DEFAULT_SHARE
+    sep = "&" if "?" in url else "?"
+    return f"{url}{sep}sharecode={share}"
+
+
+def _short_date(d):
+    """2026年12月4日 → 12月4日（推送首行省掉年份，标题里已有刊名）。"""
+    m = re.match(r"^\d{4}年(.+)$", (d or "").strip())
+    return m.group(1) if m else (d or "").strip()
+
+
+def _cut(s, n=HEAD_MAX):
+    s = re.sub(r"\s+", "", (s or "").strip())
+    return s if len(s) <= n else s[:n - 1] + "…"
+
+
+def _sec_count(n):
+    """10 节写「十节」，其余写数字——读者一眼能认出"还是那个十节框架"。"""
+    if n == 10:
+        return "十节"
+    if 0 < n <= 10:
+        return f"{_CN_NUM[n - 1]}节"
+    return f"{n} 节"
+
+
+def build_message(md, url="", plain=False):
+    """从成稿提炼推送文案。纯文本，微信不支持富文本。
+
+    v3.2（2026-12-04 阅读体验专项）把文案从"三行字 + 一个裸网址"改成分层结构：
+      · 首行刊名 + 日期 + 星期，一眼知道是哪天的哪一报；
+      · 头条单独一行加【头条】标签，不再和速览混排；
+      · 速览编号列出，条条对齐，手机上不串行；
+      · 一行统计（条数 / 节数 / 预计阅读时长），与文章页刊头同源同数；
+      · 链接单独成行并加引导语——微信只对独立成行的网址做自动识别，
+        前面垫一句"点击下方链接"能显著提高点开率。
+    `plain=True` 保留 v3.1 的极简版式，供需要最短文案的场合使用。
+    """
+    # 2026-11-28 修复：render_article.parse_sections 已改为返回三元组
+    # (h1, sections, notice)，此处仍按二元组解包导致 ValueError。
+    # 推送文案不需要刊头提示块，第三项丢弃。
+    parsed = parse_sections(md)
+    h1, sections = parsed[0], parsed[1]
+    parts = [p for p in re.split(r"[\s　]+", h1.strip()) if p]
+    pub = parts[0] if parts else "新闻简报"
+    date = parts[1] if len(parts) > 1 else ""
+    week = parts[2] if len(parts) > 2 else ""
+
+    heads = []
+    if sections:
+        for ln in sections[0][1]:
+            m = re.match(r"^\s*(?:\d+\.|[-*])\s+\*\*(.+?)\*\*", ln.strip())
+            if m:
+                heads.append(m.group(1).strip().rstrip("。"))
+    title = heads[0] if heads else date or pub
+    rest = heads[1:1 + DESC_MAX]
+
+    # 条数、节数、阅读时长全部取自 render_article，与文章页刊头**同源**。
+    # 旧版在这里自己数一遍，口径和页面不一致时，读者会怀疑"到底多少条"。
+    total = count_items(sections)
+    nsec = len(sections)
+    mins = max(1, round(plain_chars(md) / 600))
+    slot = SLOT.get(pub, "")
+
+    if plain:
+        lines = [f"【{pub}】{date} {week}".rstrip(), "", title]
+        if rest:
+            lines += [""] + [f"· {t}" for t in rest]
+        lines += ["", url or "（全文链接缺失）"]
+    else:
+        head_line = f"{pub}｜{_short_date(date)} {week}".rstrip()
+        if slot:
+            head_line += f"｜{slot} 档"
+        lines = [head_line, RULE, f"【头条】{title}"]
+        if rest:
+            lines += ["", "▍本期速览"]
+            lines += [f"{i}. {_cut(t)}" for i, t in enumerate(rest, 1)]
+        stats = f"本期 {total} 条 · {_sec_count(nsec)} · 约 {mins} 分钟读完"
+        lines += ["", stats, RULE, "全文（点击下方链接阅读）↓", url or "（全文链接缺失）"]
+
+    return {
+        "text": "\n".join(lines),
+        "title": title,
+        "url": url,
+        "badge": f"{pub}｜{total} 条",
+        "pub": pub,
+        "date": date,
+        "week": week,
+        "count": total,
+        "sections": nsec,
+        "minutes": mins,
+    }
+
+
+def token_status():
+    """返回 (has_token, age_days, near_expiry)，用于推送前自检。"""
+    cache_path = os.path.expanduser("~/.workbuddy/wechat-clawbot-push/push_cache.json")
+    if not os.path.isfile(cache_path):
+        return False, None, False
+    try:
+        import json, time
+        with open(cache_path, encoding="utf-8") as f:
+            d = json.load(f)
+        if not d.get("context_token"):
+            return False, None, False
+        at = d.get("acquired_at")
+        if not at:
+            return True, None, True          # 无时间戳，保守视为临近失效
+        age = (time.time() - at) / 86400
+        return True, age, age >= 7
+    except Exception:
+        return False, None, False
+
+
+def push(text):
+    """调用官方桥发送。返回 (ok, detail)。"""
+    if not os.path.isfile(BRIDGE):
+        return False, f"找不到推送桥脚本：{BRIDGE}"
+    sys.path.insert(0, os.path.dirname(BRIDGE))
+    try:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("_wxpush_bridge", BRIDGE)
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)          # 只加载，不启动 MCP
+        ok, code, detail = mod.do_send(text)
+        return ok, f"{code} | {detail}"
+    except Exception as e:
+        return False, f"调用推送桥异常：{e}"
+
+
+def main():
+    args = sys.argv[1:]
+    if not args:
+        print(__doc__)
+        return 2
+    dry = "--dry-run" in args
+    # 【--no-log v3.1】2026-12-02 措施 33。
+    # publish.py 的 do_push() 是 subprocess 调本脚本，它自己已经会记一行。
+    # 若本脚本也记，一次推送就在台账上留两行，久了对账必乱。
+    # 故：被 publish.py 调用时传 --no-log，本脚本不记；人手动直调时照记。
+    nolog = "--no-log" in args
+    # 【--plain v3.2】2026-12-04。默认用分层版式；需要最短文案时退回 v3.1 极简版式。
+    plain = "--plain" in args
+    url = ""
+    share = None
+    src = None
+    for i, a in enumerate(args):
+        if a == "--url" and i + 1 < len(args):
+            url = args[i + 1]
+        elif a == "--sharecode" and i + 1 < len(args):
+            share = args[i + 1]
+        elif not a.startswith("-") and os.path.isfile(a):
+            src = a
+    if not src:
+        print("需要成稿路径")
+        return 2
+
+    url = with_share(url, share)
+
+    with open(src, encoding="utf-8") as f:
+        md = f.read()
+
+    msg = build_message(md, url, plain=plain)
+    print(f"push_card.py {VERSION}（纯文本 + 裸网址｜{'极简版式' if plain else '分层版式'}）")
+    print(f"  刊别　：{msg['pub']}｜{msg['date']}｜{msg['week']}")
+    print(f"  标题　：{msg['title']}")
+    print(f"  条数　：{msg['count']} 条／{msg['sections']} 节／约 {msg['minutes']} 分钟")
+    print(f"  链接　：{msg['url'] or '(未提供)'}")
+    print(f"  字数　：{len(msg['text'])} 字符（微信单条上限 2048）")
+    print("  —— 消息全文 ——")
+    for line in msg["text"].split("\n"):
+        print(f"    {line}")
+
+    if dry:
+        print("  —— DRY RUN，未发送 ——")
+        return 0
+
+    if not msg["url"]:
+        print("  ！缺少全文链接，先发布文章页再推送（--url <链接>）")
+        return 2
+
+    has_tok, age, near = token_status()
+    if not has_tok:
+        print("  ！context_token 未就绪，需先授权：")
+        print("     1) 手机微信给 bot 发任意一条消息")
+        print(f"     2) python {BRIDGE} --acquire")
+    elif near:
+        print(f"  ！token 已缓存约 {age:.1f} 天，临近失效，建议尽快续期")
+    else:
+        print(f"  token 状态：正常（缓存 {age:.1f} 天）" if age is not None else "  token 状态：正常")
+
+    ok, detail = push(msg["text"])
+    print(f"  发送结果：{'成功 | ' + detail if ok else '失败 | ' + detail[:200]}")
+
+    # 【直调也要留痕 v3.1】2026-12-02 措施 33。
+    # 刊名取成稿文件名（与 publish.py 的 os.path.basename(src) 一致），
+    # 不拼 msg["date"]——那是给人看的「2026年12月2日」，拼成台账键容易错位。
+    if not nolog:
+        log_direct(os.path.basename(src), ok, detail)
+        print(f"  台账：已记一行 {'finish-DIRECT' if ok else 'finish-FAILED'}")
+    if not ok and "TOKEN_EXPIRED" in detail:
+        print("\n  ！context_token 已失效（errcode -14）。恢复步骤：")
+        print("     1) 手机微信给 bot 发任意一条消息")
+        print(f"     2) python {BRIDGE} --acquire")
+    elif not ok and "prepare failed" in detail:
+        # 实测结论：与 token 新旧、报文形态、鉴权均无关，是「用户侧下行会话不活跃／配额用尽」
+        print("\n  ！ret -2 prepare failed —— 不是 token 过期、不是鉴权、不是报文问题。")
+        print("    实测判据：botToken 有效（getupdates 200）、报文合法（缺字段报 invalid arguments）、")
+        print("    会话可写（sendtyping ret:0）；只有下行会话不活跃时才报 prepare failed。")
+        print("    唯一可靠解法：**用手机微信给这个 bot 发一条任意消息**，然后立刻重推。")
+        print("    注意：WorkBuddy 主端也在轮询同一 bot，用户消息可能被主端消费，")
+        print("    因此 --acquire 拿不到新 token 属正常，本就不影响发送；会话激活后旧 token 即可用。")
+        print("    不要改报文、不要预热 getupdates、不要反复 --acquire 空跑（每次白耗 35 秒）。")
+    return 0 if ok else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

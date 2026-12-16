@@ -1,1 +1,19 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gIjA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+aZmuaKpV8yMDI2LTEyLTExLm1kIgpzID0gaW8ub3BlbihwLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKCmRlZiByZXAobywgbik6CiAgICBnbG9iYWwgcwogICAgYXNzZXJ0IHMuY291bnQobykgPT0gMSwgKHMuY291bnQobyksIG9bOjQwXSkKICAgIHMgPSBzLnJlcGxhY2UobywgbikKCmFuY2hvciA9ICLvvIjmnaXmupDvvJpb5beo5r2u6LWE6K6vXShodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMTIvMTIyNTcyMjkyOS5QREYp772c5Y+R5biD77yaMTLmnIgxMeaXpe+8iVxuIgphZGQgPSBhbmNob3IgKyAiIiIKLSAqKue+jueahOmbhuWbojEyMS4wNuS6v+WFg+Wbnui0reazqOmUgOWujOaIkO+8jOaAu+iCoeacrOeUsTc2LjMx5Lq/6IKh6ZmN6IezNzQuODLkur/ogqEqKu+8muazqOmUgOWbnui0rUHogqExLjQ45Lq/6IKh44CB5Y2g5rOo6ZSA5YmN5oC76IKh5pysMS45NSXvvIzkuK3nmbvmt7HlnLPliIblhazlj7gxMuaciDEw5pel5Yqe55CG5a6M5q+V44CC5Zue6LSt5Z2H5Lu3ODEuNTLlhYMv6IKh77yM5pyA6auYOTMuOTnlhYPjgIHmnIDkvY43My42NuWFg+OAguivpeaWueahiOWOn+eUqOS6juiCoeadg+a/gOWKse+8jDTmnIgyOeaXpeiRo+S6i+S8muaUueS4uuS+neazleazqOmUgOWHj+WwkeazqOWGjOi1hOacrO+8jDbmnIg15pel6IKh5Lic5Lya6YCa6L+H44CC55yf6YeR55m96ZO25YeP6LWE5ZyoQeiCoeS7jeWxnuWwkeaVsO+8jOWvueavj+iCoeaUtuebiuacieebtOaOpeWinuWOmuOAgu+8iOadpea6kO+8mlvlt6jmva7otYTorq9dKGh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0xMi8xMjI1NzIxMDU2LlBERinvvZzlj5HluIPvvJoxMuaciDEx5pel77yJCiIiIgpyZXAoYW5jaG9yLCBhZGQpCgppby5vcGVuKHAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUocykKcHJpbnQoImRvbmUiKQ==
+# -*- coding: utf-8 -*-
+import io
+
+p = "05_归档/2026-12/新闻晚报_2026-12-11.md"
+s = io.open(p, encoding="utf-8").read()
+
+def rep(o, n):
+    global s
+    assert s.count(o) == 1, (s.count(o), o[:40])
+    s = s.replace(o, n)
+
+anchor = "（来源：[巨潮资讯](http://static.cninfo.com.cn/finalpage/2026-12-12/1225722929.PDF)｜发布：12月11日）\n"
+add = anchor + """
+- **美的集团121.06亿元回购注销完成，总股本由76.31亿股降至74.82亿股**：注销回购A股1.48亿股、占注销前总股本1.95%，中登深圳分公司12月10日办理完毕。回购均价81.52元/股，最高93.99元、最低73.66元。该方案原用于股权激励，4月29日董事会改为依法注销减少注册资本，6月5日股东会通过。真金白银减资在A股仍属少数，对每股收益有直接增厚。（来源：[巨潮资讯](http://static.cninfo.com.cn/finalpage/2026-12-12/1225721056.PDF)｜发布：12月11日）
+"""
+rep(anchor, add)
+
+io.open(p, "w", encoding="utf-8").write(s)
+print("done")

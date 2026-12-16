@@ -1,1 +1,23 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KcCA9IHIiMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75pep5oqlXzIwMjYtMTItMDEubWQiCnMgPSBvcGVuKHAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQoKIyDkuprmtLLogqHluILmlLnmjIIgSlBYIOeLrOeri+eov++8iOmBv+WFjSA2OTg5ODkg5LiJ5aSEICYgMDRFWEUwMCDkuKTlpITvvIkKcmVwID0gWwogKCctICoq5Lqa5rSy6IKh5biCKirvvJoxMeaciDMw5pel5pel57uPMjI15oyH5pWw5pS25raoMi4zMiXmiqU2MDA3MC43NeeCue+8jOmfqeWbvUtPU1BJ5oyH5pWw5pS25raoNi4yMSXmiqU1MjIxLjE354K577yb5pel5pys5Lqk5piT5omA6ZuG5Zui5q2j56CU56m25bu26ZW/5Lqk5piT5pe26Ze044CC77yI5p2l5rqQ77yaW+S4reaWsOe7j+e6rF0oaHR0cHM6Ly93d3cuand2aWV3LmNvbS9qaW5nd2VpL2h0bWwvMTItMDEvNjk4OTg5LnNodG1sKe+9nOingeaKpe+8mjEy5pyIMeaXpe+8iScsCiAgJy0gKirkuprmtLLogqHluIIqKu+8mjEx5pyIMzDml6Xml6Xnu48yMjXmjIfmlbDmlLbmtqgyLjMyJeaKpTYwMDcwLjc154K577yM6Z+p5Zu9S09TUEnmjIfmlbDmlLbmtqg2LjIxJeaKpTUyMjEuMTfngrnjgILvvIjmnaXmupDvvJpb5paw5rWq6LSi57uPXShodHRwczovL2ZpbmFuY2Uuc2luYS5jb20uY24vc3RvY2svY3BiZC8yMDI2LTEyLTAxL2RvYy1pbmthcXJrbjMwODE4MDQuc2h0bWwp772c6KeB5oql77yaMTLmnIgx5pel77yJJyksCiAjIOenkeiTnei9r+S7tiDihpIg5paw5rWq77yI5ZCI5bm26L+bIuWBnOeJjCLmnaHvvIzpgb/lhY3ph43lpI3vvIkKICgnLSAqKuenkeiTnei9r+S7tjEy5pyIMuaXpeWkjeeJjOW5tuWPmOabtOS4ulNU56eR6JOdKirvvJrlhazlj7jlj4rnm7jlhbPlvZPkuovkurrmlLbliLDljJfkuqzor4Hnm5HlsYDooYzmlL/lpITnvZrkuovlhYjlkYrnn6XkuabvvIzorqTlrpoyMDIw5bm044CBMjAyMuW5tOW5tOaKpeWtmOWcqOiZmuWBh+iusOi9ve+8jDEy5pyIMeaXpeWBnOeJjOS4gOWkqeOAgu+8iOadpea6kO+8mlvohb7orq/mlrDpl7tdKGh0dHBzOi8vbmV3cy5xcS5jb20vcmFpbi9hLzIwMjYxMjAxQTA0RVhFMDAp772c5Y+R5biD77yaMTLmnIgx5pel77yJXG5cbicsCiAgJycpLAogIyDmiornp5Hok53lubblhaXlhajnrZHpgqPmnaEKICgn5YWs5Y+45a2Y5Zyo6YeN5aSn6YCA5biC6aOO6Zmp44CC77yI5p2l5rqQ77yaW+aWsOa1qui0oue7j10oaHR0cHM6Ly9maW5hbmNlLnNpbmEuY29tLmNuL3N0b2NrL2NwYmQvMjAyNi0xMi0wMS9kb2MtaW5rYXFya24zMDgxODA0LnNodG1sKe+9nOWPkeW4g++8mjEy5pyIMeaXpe+8iScsCiAgJ+WFrOWPuOWtmOWcqOmHjeWkp+mAgOW4gumjjumZqeOAguWQjOaXpe+8jOenkeiTnei9r+S7tuWFrOWRijIwMjDlubTjgIEyMDIy5bm05bm05oql5a2Y5Zyo6Jma5YGH6K6w6L2977yMMTLmnIgx5pel5YGc54mM5LiA5aSp44CBMTLmnIgy5pel5aSN54mM5bm25Y+Y5pu05Li6U1Tnp5Hok53jgILvvIjmnaXmupDvvJpb5paw5rWq6LSi57uPXShodHRwczovL2ZpbmFuY2Uuc2luYS5jb20uY24vc3RvY2svY3BiZC8yMDI2LTEyLTAxL2RvYy1pbmthcXJrbjMwODE4MDQuc2h0bWwp772c5Y+R5biD77yaMTLmnIgx5pel77yJJyksCiAjIOaXpeacrOWkruihjOadoeaUueaMgiBKUFgg56i/PyDkuI3lkKvmpI3nlLDjgILnlKggMDRFWEUwMO+8iOeOsOS7hTHlpITvvIkKICgn77yI5p2l5rqQ77yaW+iFvuiur+aWsOmXu10oaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjEyMDFBMDRFWEUwMCnvvZzop4HmiqXvvJoxMuaciDHml6XvvIknLAogICfvvIjmnaXmupDvvJpb6IW+6K6v5paw6Ze7XShodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTIwMUEwNEVYRTAwKe+9nOingeaKpe+8mjEy5pyIMeaXpe+8iScpLApdCmZvciBhLGIgaW4gcmVwOgogICAgaWYgYSBub3QgaW4gczogcHJpbnQoIk1JU1M6IiwgYVs6NTBdKQogICAgcyA9IHMucmVwbGFjZShhLGIpCm9wZW4ocCwndycsZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKcHJpbnQoIm9rIik=
+# -*- coding: utf-8 -*-
+p = r"05_归档/2026-12/新闻早报_2026-12-01.md"
+s = open(p, encoding="utf-8").read()
+
+# 亚洲股市改挂 JPX 独立稿（避免 698989 三处 & 04EXE00 两处）
+rep = [
+ ('- **亚洲股市**：11月30日日经225指数收涨2.32%报60070.75点，韩国KOSPI指数收涨6.21%报5221.17点；日本交易所集团正研究延长交易时间。（来源：[中新经纬](https://www.jwview.com/jingwei/html/12-01/698989.shtml)｜见报：12月1日）',
+  '- **亚洲股市**：11月30日日经225指数收涨2.32%报60070.75点，韩国KOSPI指数收涨6.21%报5221.17点。（来源：[新浪财经](https://finance.sina.com.cn/stock/cpbd/2026-12-01/doc-inkaqrkn3081804.shtml)｜见报：12月1日）'),
+ # 科蓝软件 → 新浪（合并进"停牌"条，避免重复）
+ ('- **科蓝软件12月2日复牌并变更为ST科蓝**：公司及相关当事人收到北京证监局行政处罚事先告知书，认定2020年、2022年年报存在虚假记载，12月1日停牌一天。（来源：[腾讯新闻](https://news.qq.com/rain/a/20261201A04EXE00)｜发布：12月1日）\n\n',
+  ''),
+ # 把科蓝并入全筑那条
+ ('公司存在重大退市风险。（来源：[新浪财经](https://finance.sina.com.cn/stock/cpbd/2026-12-01/doc-inkaqrkn3081804.shtml)｜发布：12月1日）',
+  '公司存在重大退市风险。同日，科蓝软件公告2020年、2022年年报存在虚假记载，12月1日停牌一天、12月2日复牌并变更为ST科蓝。（来源：[新浪财经](https://finance.sina.com.cn/stock/cpbd/2026-12-01/doc-inkaqrkn3081804.shtml)｜发布：12月1日）'),
+ # 日本央行条改挂 JPX 稿? 不含植田。用 04EXE00（现仅1处）
+ ('（来源：[腾讯新闻](https://news.qq.com/rain/a/20261201A04EXE00)｜见报：12月1日）',
+  '（来源：[腾讯新闻](https://news.qq.com/rain/a/20261201A04EXE00)｜见报：12月1日）'),
+]
+for a,b in rep:
+    if a not in s: print("MISS:", a[:50])
+    s = s.replace(a,b)
+open(p,'w',encoding='utf-8').write(s)
+print("ok")

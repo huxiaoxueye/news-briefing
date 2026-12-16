@@ -1,1 +1,10 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnAgPSAnMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDgubWQnCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQpvbGQgPSAnLSAqKua4r+iCoeWNiOebmOaBkueUn+aMh+aVsOa2qOi2hTEl5oqlMjI1NzcuNjTngrnvvIzmgZLnlJ/np5HmioDmjIfmlbDmtqgxLjUlKirvvJrml6nnm5jmgZLmjIfpq5jlvIAwLjIxJeOAgeaBkuenkemrmOW8gDAuMzYl77yM6L2v5Lu25LiO5Yy76I2v55Sf54mp6LWw5by677yM5Y2K5a+85L2T5LiO54Wk54Kt5LiL6LeM44CC5pm66LCx5rao6LaFMTUl6aKG6LeR5aSn5qih5Z6L5qaC5b+177yM5bCP57Gz5rao6LaFNCXvvIznvZHmmJPjgIHnvo7lm6LjgIHohb7orq/jgIHogZTmg7Ppm4bkvZPkuIrmtqjjgILvvIjmnaXmupDvvJpb5Lic5pa56LSi5a+MXShodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjA4Mzk0OTg5NzA4OS5odG1sKe+9nDEy5pyIOOaXpTExOjQ077yJJwpuZXcgPSAnLSAqKua4r+iCoeWNiOebmOaBkueUn+aMh+aVsOa2qDEuMDQl5oqlMjI1ODQuNDXngrnvvIzmgZLnlJ/np5HmioDmjIfmlbDmtqgxLjYxJeaKpTM1NTguNjnngrkqKu+8muaBkuaMh+WNiuaXpea2qDIzMi41OeeCueOAgeaBkuenkea2qDU2LjUy54K577yM5pep55uY6auY5byAMC4yMSXlkI7kuIDluqbnv7vnu7/vvIznm5jkuK3mi4nljYfotbDpq5jjgILmgZLmjIfmiJDliIbogqHkuK3oja/mmI7nlJ/nianjgIHoja/mmI7lurflvrfjgIHpvpnmuZbpm4blm6LmtqjluYXlsYXliY3vvIzlroHlvrfml7bku6PjgIHokpnniZvkubPkuJrjgIHnkIbmg7Pmsb3ovaYtV+i3jOW5hemdoOWJje+8m+aBkuenkeaIkOWIhuiCoeS4reaZuuiwseOAgea+nOi1t+enkeaKgOOAgeiLseivuui1m+enkemihua2qOOAgu+8iOadpea6kO+8mlvkuJzmlrnotKLlr4xdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMDgzOTQ5OTAyNzk3Lmh0bWwp772cMTLmnIg45pelMTI6MTDvvIknCmFzc2VydCBzLmNvdW50KG9sZCkgPT0gMQpzID0gcy5yZXBsYWNlKG9sZCwgbmV3KQppby5vcGVuKHAsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKcHJpbnQoJ3JlcGxhY2VkIHdpdGggb2ZmaWNpYWwgbm9vbiBjbG9zZScpCg==
+# -*- coding: utf-8 -*-
+import io
+p = '05_归档/2026-12/新闻午报_2026-12-08.md'
+s = io.open(p, encoding='utf-8').read()
+old = '- **港股午盘恒生指数涨超1%报22577.64点，恒生科技指数涨1.5%**：早盘恒指高开0.21%、恒科高开0.36%，软件与医药生物走强，半导体与煤炭下跌。智谱涨超15%领跑大模型概念，小米涨超4%，网易、美团、腾讯、联想集体上涨。（来源：[东方财富](https://finance.eastmoney.com/a/202612083949897089.html)｜12月8日11:44）'
+new = '- **港股午盘恒生指数涨1.04%报22584.45点，恒生科技指数涨1.61%报3558.69点**：恒指半日涨232.59点、恒科涨56.52点，早盘高开0.21%后一度翻绿，盘中拉升走高。恒指成分股中药明生物、药明康德、龙湖集团涨幅居前，宁德时代、蒙牛乳业、理想汽车-W跌幅靠前；恒科成分股中智谱、澜起科技、英诺赛科领涨。（来源：[东方财富](https://finance.eastmoney.com/a/202612083949902797.html)｜12月8日12:10）'
+assert s.count(old) == 1
+s = s.replace(old, new)
+io.open(p, 'w', encoding='utf-8').write(s)
+print('replaced with official noon close')

@@ -1,1 +1,266 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi5o6q5pa9IDUzIOi+ueeVjOagt+acrO+8muWkjeebmOWNoeOAjOW6lOiusOacn+asoeOAjeeahOWIhuavjeW/hemhu+eLrOeri+S6juWIhuWtkAoK5L6d5o2u44CK57yW5Yqh5a2m5Lmg5LiO6IO95Yqb5o+Q5Y2H5py65Yi244CLMS4y77ya6IO95py65qOA55qE5YaZ6L+b5Luj56CB77yM5bm255So6L6555WM5qC35pys6aqM6K+BCu+8iOiHs+WwkSAxMCDnu4TvvIzpobvlkKsi5bqU5L+d55WZIueahOato+WQkeagt+acrOmYsuivr+adgO+8ieOAggoK6KKr5rWL5Ye95pWw77yaZGF5YnJpZWYuX3Nob3VsZF9yZWNvcmQoZGF5KSAtPiBsaXN0W3N0cl0KICAgICAgICAgIGRheWJyaWVmLnJldmlld19jb3ZlcmVkKGRheSkgLT4gZGljdO+8iOWQq+OAjOWkmuiusOOAjeS4jue7k+aehOWuiOWNq++8iQoK6IOM5pmv77yIMjAyNi0xMi0wNu+8ie+8mgogICAgZGF5YnJpZWYucHkg56ys5Zub5q615b2T5aSp5Y2w5Ye677yaCgogICAgICAgIOKchSDmjIfmoIfooaggMi8xIOacn+m9kO+8iOaXqeaKpeOAgeaZmuaKpe+8iQoKICAgIOWIhuWtkCAy44CB5YiG5q+NIDHvvIzmr5TlgLzlpKfkuo4gMe+8jOi/mOaJk+S6hiDinIXjgILov5nkuI3mmK/nrpfplJnvvIzmmK8qKuWIhuavjeeahOWumuS5iQogICAg6K6p5pyA6K+l6KKr6K6w55qE6YKj5LiA5pyf5LuO57uf6K6h6IyD5Zu06YeM5raI5aSx5LqGKirvvJoKCiAgICAgIOaXp+WPo+W+hCDlupTlh7rliIogPSDlvZPml6Xml6Xlv5fph4zlh7rnjrDov4cgYWN0aW9uID09ICJmaW5pc2giIOeahOWIiuWIqwogICAgICDlvZPml6Xlrp7lhrUg5pma5oqlIDIxOjAwOjEx44CBMjE6MDA6MTkg5Lik56yUIGZpbmlzaC1GQUlMRUTvvIjor7vogIXpm7bmlLbliLDvvInvvIwKICAgICAgICAgICAgICAg4oCUIOWug+S4jeaYryLmsqHlh7rliIoi77yM5pivIuWHuuS6huOAgeayoemAgeWIsCLvvIzmgbDmgbDmnIDor6XmnInkuIDooYzorrDlvZXvvJsKICAgICAgICAgICAgICAg5Y205Zug5Li65rKh5pyJKirmiJDlip8qKiBmaW5pc2gg6ICM5o6J5Ye65YiG5q+N44CCCiAgICAgICAgICAgICAgIOiAjOaMh+agh+ihqOmHjOaYjuaYjuWGmeedgOWugyDihpIgMi8x44CCCgogICAg5LiO5YmN5Yeg5pel5LiJ5p2h5o6q5pa95piv5ZCM5LiA5qC55Zug55qE56ys5Zub5q6177yM5pa55ZCR6LaK5p2l6LaK6ZqQ6JS977yaCiAgICAgIDQ5IOOAjOivpeacieeahOihjOayoei/m+ajgOafpeiMg+WbtOOAjeKAlOKAlOmbhuWQiOayoeWSjOWFqOmbhuWvuei0pgogICAgICA1MSDjgIzliKvlpITnmoTooYzooqvlvZPmiJDmnKzlpITnmoTooYzjgI3igJTigJTkuKTlvKDooajliqDmiJDkuIDkuKrmlbAKICAgICAgNTMg44CM5oqK5YiG5q+N57yp5Yiw5YiG5a2Q6YKj5LmI5aSn44CN4oCU4oCU57y65LuA5LmI6YO95LiN5Lya6KKr566X5Ye65p2lCiAgICDlhbHlkIzngrnlj6rmnInkuIDlj6Xor53vvJoqKuajgOafpeiMg+WbtOeahOi+ueeVjOeUseiiq+ajgOafpeeahOS4nOilv+iHquW3seWGs+WumuOAgioqCgrliIbnu4TvvJoKICBBIOW9k+aXpeWunuWGte+8iOaZmuaKpeaOqOmAgeWksei0peW/hemhu+eul+OAjOivpeiusOOAje+8ieKAlOKAlOacrOadoeimgemYsueahOWwseaYr+WugwogIEIg5q2j5ZCR6Ziy6K+v5p2A77ya5LiJ5YiK6b2Q77yP5Y+q5Ye65Lik5YiK77yP5Y+q5Ye65LiA5YiK77yM5LiN6K645Lmx5oql57y6CiAgQyDliIblrZDlpKfkuo7liIbmr43vvJrlv4XpobvliKTjgIzlpJrorrDjgI3vvIzkuI3orrjliKTpvZAKICBEIOWIhuavjeeLrOeri+aAp+eahOebtOaOpemqjOivge+8ml9zaG91bGRfcmVjb3JkIOS4jeeci+aOqOmAgeaIkOWKn+S4juWQpgogIEUg6ISP6L6T5YWl5LiN5b6X5bSpCiAgRiDnnJ/lrp7ku5PlupPlm57mlL4KCui/kOihjO+8mnB5dGhvbiB0ZXN0cy90ZXN0X2Rlbm9tNTMucHkKIiIiCmltcG9ydCBvcwppbXBvcnQgcmUKaW1wb3J0IHNodXRpbAppbXBvcnQgc3lzCmltcG9ydCB0ZW1wZmlsZQoKSEVSRSA9IG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKQpST09UID0gb3MucGF0aC5kaXJuYW1lKEhFUkUpCnN5cy5wYXRoLmluc2VydCgwLCBST09UKQppbXBvcnQgZGF5YnJpZWYgYXMgZGIgICMgbm9xYTogRTQwMgoKREFZID0gIjIwMjYtMTItMDYiCklORF9IRFIgPSAoIiMjIOS4gOOAgeacrOacn+S4ieS4quinguWvn+aMh+agh++8iOavj+acn+abtOaWsOmmluihjO+8iVxuXG4iCiAgICAgICAgICAgInwg5pyf5qyhIHwg5YeG5pe25Y+R5biD546HIHwg5aSN55uY55WZ55eV546HIHwgQSDnuqflt67plJkgfFxufC0tLXwtLS18LS0tfC0tLXxcbiIpCkFTS19IRFIgPSAoIiMjIOS6jOOAgeS4iemXruiusOW9lVxuXG4iCiAgICAgICAgICAgInwg5pel5pyfIHwg5YiK5qyhIHwg5pyA6LS55pe2546v6IqCIHwg5L6l5bm46Lqy6L+H55qE5beu6ZSZIHwg5paw5a2m5Yiw55qE5Lic6KW/IHwg5piO5pel5pS56L+b5Yqo5L2cIHxcbiIKICAgICAgICAgICAifC0tLXwtLS18LS0tfC0tLXwtLS18LS0tfFxuIikKVEFJTCA9ICJcbi0tLVxuXG4jIyDkuInjgIHmnKzljaHoh6rouqvnmoTkvb/nlKjnuqbmnZ9cblxufCDnuqbmnZ8gfCDor7TmmI4gfFxufC0tLXwtLS18XG4iCgojIOWQhOWIiuWIq+WcqOW9kuaho+mHjOeahOecn+WunuaWh+S7tuWQje+8iGZpbmRfcGFwZXIg5oyJIDA1X+W9kuahoy88eW0+LzxraW5kPl88ZGF5Pi5tZCDmib7vvIkKQVJDSElWRV9OQU1FID0geyLml6nmiqUiOiAi5paw6Ze75pep5oqlIiwgIuWNiOaKpSI6ICLmlrDpl7vljYjmiqUiLCAi5pma5oqlIjogIuaWsOmXu+aZmuaKpSJ9CgoKZGVmIGluZF9yb3coa2luZCwgY2xhaW09IjEvMSIpOgogICAgcmV0dXJuIGYifCB7REFZfSB7a2luZH0gfCAqKntjbGFpbX0qKiB8IDEvMSB8IDDvvI8wIHwiCgoKZGVmIGFza19yb3coa2luZCk6CiAgICByZXR1cm4gZiJ8IHtEQVl9IHwge2tpbmR9IHwgMjA6MzAg6JC96aaW56i/IHwg5pegIHwg5a2m5Yiw5LqGIHwg5Yqo5L2cIHwiCgoKZGVmIGxvZ19saW5lKGtpbmQsIGFjdGlvbiwgaGhtbT0iMjE6MDA6MTEiKToKICAgICIiImFjdGlvbiDljp/moLflhpnvvJpmaW5pc2ggLyBmaW5pc2gtRkFJTEVEIC8gc3RhZ2UgLyBmaW5pc2gtQkxPQ0tFRCDigKbigKYiIiIKICAgIHJldHVybiAoZiJ7REFZfSB7aGhtbX1cdOaWsOmXu3traW5kfV97REFZfS5tZFx0e2FjdGlvbn1cdDMuN3NcdCIKICAgICAgICAgICAgZiJodHRwczovL3gveS5odG1sIikKCgpkZWYgYnVpbGQodG1wLCBsb2dzLCBpbmRfa2luZHMsIGFza19raW5kcywgZmlsZXM9KCksIGV4dHJhX2luZD0oKSwgbm9fY2FyZD1GYWxzZSk6CiAgICAiIiLmkK3mnIDlsI/ku5PlupPvvJpwdWJsaXNoX3RpbWluZy5sb2cgKyDlpI3nm5jljaEgKyDlj6/pgInlvZLmoaPmiJDnqL/jgIIKCiAgICBsb2dzICAgICAgWyjliIrliKssIGFjdGlvbild77yM5oyJ6aG65bqP5YaZ5YWl5pel5b+XCiAgICBmaWxlcyAgICAg5b2S5qGj6YeM5a6e6ZmF5a2Y5Zyo55qE5oiQ56i/5YiK5Yir77yI5qih5oufIGZpbmRfcGFwZXIg5ZG95Lit77yJCiAgICBub19jYXJkICAgVHJ1ZSDml7bkuI3lhpnlpI3nm5jljaHigJTigJTjgIzljaHnvLrlpLHjgI3lv4XpobvnnJ/nmoTkuI3lhpnmiY3mnInmhI/kuYkKICAgICIiIgogICAgdCA9IG9zLnBhdGguam9pbih0bXAsICIwN1/kuLTml7YiKQogICAgYXJjID0gb3MucGF0aC5qb2luKHRtcCwgIjA1X+W9kuahoyIsIERBWVs6N10pCiAgICBvcy5tYWtlZGlycyh0LCBleGlzdF9vaz1UcnVlKQogICAgb3MubWFrZWRpcnMoYXJjLCBleGlzdF9vaz1UcnVlKQogICAgd2l0aCBvcGVuKG9zLnBhdGguam9pbih0LCAicHVibGlzaF90aW1pbmcubG9nIiksICJ3IiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgICAgICBmb3IgaywgYSBpbiBsb2dzOgogICAgICAgICAgICBmLndyaXRlKGxvZ19saW5lKGssIGEpICsgIlxuIikKICAgIGZvciBrIGluIGZpbGVzOgogICAgICAgIHdpdGggb3Blbihvcy5wYXRoLmpvaW4oYXJjLCBmIntBUkNISVZFX05BTUVba119X3tEQVl9Lm1kIiksICJ3IiwKICAgICAgICAgICAgICAgICAgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgICAgICAgICAgZi53cml0ZSgiIyDnqL9cbiIpCiAgICBpZiBub19jYXJkOgogICAgICAgIHJldHVybiB0LCBhcmMKICAgIHJvd3MgPSAiIi5qb2luKGluZF9yb3coaykgKyAiXG4iIGZvciBrIGluIGluZF9raW5kcykKICAgIHJvd3MgKz0gIiIuam9pbihyICsgIlxuIiBmb3IgciBpbiBleHRyYV9pbmQpCiAgICBib2R5ID0gSU5EX0hEUiArIHJvd3MgKyAiXG4tLS1cblxuIgogICAgYm9keSArPSBBU0tfSERSICsgIiIuam9pbihhc2tfcm93KGspICsgIlxuIiBmb3IgayBpbiBhc2tfa2luZHMpICsgVEFJTAogICAgd2l0aCBvcGVuKG9zLnBhdGguam9pbih0LCBmIuaXpeWkjeebmOWNoV97REFZWzo3XX0ubWQiKSwgInciLCBlbmNvZGluZz0idXRmLTgiKSBhcyBmOgogICAgICAgIGYud3JpdGUoYm9keSkKICAgIHJldHVybiB0LCBhcmMKCgpkZWYgY2xlYW4odG1wKToKICAgIGZvciBmbiBpbiBvcy5saXN0ZGlyKHRtcCk6CiAgICAgICAgcCA9IG9zLnBhdGguam9pbih0bXAsIGZuKQogICAgICAgIHNodXRpbC5ybXRyZWUocCkgaWYgb3MucGF0aC5pc2RpcihwKSBlbHNlIG9zLnJlbW92ZShwKQoKCmRlZiBydW4obmFtZSwgbG9ncywgaW5kX2tpbmRzLCBhc2tfa2luZHMsIHdhbnRfc2hvdWxkLCB3YW50X21pc3MsIHdhbnRfb3ZlciwKICAgICAgICBub3RlLCB0bXAsIGZpbGVzPSgpLCAqKmt3KToKICAgIGNsZWFuKHRtcCkKICAgIF8sIGFyYyA9IGJ1aWxkKHRtcCwgbG9ncywgaW5kX2tpbmRzLCBhc2tfa2luZHMsIGZpbGVzPWZpbGVzLCAqKmt3KQogICAgb3JpZ190bXAsIG9yaWdfYXJjID0gZGIuVE1QLCBkYi5BUkNISVZFCiAgICBkYi5UTVAsIGRiLkFSQ0hJVkUgPSBvcy5wYXRoLmpvaW4odG1wLCAiMDdf5Li05pe2IiksIG9zLnBhdGguZGlybmFtZShhcmMpCiAgICB0cnk6CiAgICAgICAgciA9IGRiLnJldmlld19jb3ZlcmVkKERBWSkKICAgIGZpbmFsbHk6CiAgICAgICAgZGIuVE1QLCBkYi5BUkNISVZFID0gb3JpZ190bXAsIG9yaWdfYXJjCiAgICBnb3Rfc2hvdWxkID0gc29ydGVkKHNldChyWyLlupTlh7rliIoiXSkpCiAgICBnb3RfbWlzcyA9IHNvcnRlZChzZXQoclsi57y65pyfIl0pKQogICAgZ290X292ZXIgPSBzb3J0ZWQoc2V0KHIuZ2V0KCLlpJrorrAiLCBbXSkpKQogICAgb2sgPSAoZ290X3Nob3VsZCA9PSBzb3J0ZWQoc2V0KHdhbnRfc2hvdWxkKSkKICAgICAgICAgIGFuZCBnb3RfbWlzcyA9PSBzb3J0ZWQoc2V0KHdhbnRfbWlzcykpCiAgICAgICAgICBhbmQgZ290X292ZXIgPT0gc29ydGVkKHNldCh3YW50X292ZXIpKSkKICAgIGZsYWcgPSAi4pyFIiBpZiBvayBlbHNlICLinYwiCiAgICBwcmludChmIiAge2ZsYWd9IHtuYW1lfe+9nHtub3RlfSIpCiAgICBpZiBub3Qgb2s6CiAgICAgICAgcHJpbnQoZiIgICAgICDmnJ/mnJsg5bqU6K6wPXtzb3J0ZWQod2FudF9zaG91bGQpfSDnvLo9e3NvcnRlZCh3YW50X21pc3MpfSAiCiAgICAgICAgICAgICAgZiLlpJrorrA9e3NvcnRlZCh3YW50X292ZXIpfSIpCiAgICAgICAgcHJpbnQoZiIgICAgICDlrp7lvpcg5bqU6K6wPXtnb3Rfc2hvdWxkfSDnvLo9e2dvdF9taXNzfSDlpJrorrA9e2dvdF9vdmVyfSIpCiAgICByZXR1cm4gb2sKCgpkZWYgbWFpbigpOgogICAgdG1wID0gdGVtcGZpbGUubWtkdGVtcChwcmVmaXg9ImQ1M18iKQogICAgcmVzID0gW10KICAgIEEgPSByZXMuYXBwZW5kCgogICAgIyDilIDilIAgQSDlvZPml6Xlrp7lhrXvvJrmmZrmiqXkuKTnrJQgZmluaXNoLUZBSUxFRO+8jOaMh+agh+ihqOiusOS6huaXqeaKpeS4juaZmuaKpSDilIDilIAKICAgIEEocnVuKCJBMSDlvZPml6Xlrp7lhrXvvIjmmZrmiqXmjqjpgIHlpLHotKXjgIHmjIfmoIfooaggMiDooYzvvIkiLAogICAgICAgICAgWygi5pep5oqlIiwgImZpbmlzaCIpLCAoIuaZmuaKpSIsICJmaW5pc2gtRkFJTEVEIiksCiAgICAgICAgICAgKCLmmZrmiqUiLCAiZmluaXNoLUZBSUxFRCIpXSwKICAgICAgICAgIFsi5pep5oqlIiwgIuaZmuaKpSJdLCBbIuaXqeaKpSIsICLmmZrmiqUiXSwKICAgICAgICAgIFsi5pep5oqlIiwgIuaZmuaKpSJdLCBbXSwgW10sCiAgICAgICAgICAi5pen5Y+j5b6E5YiG5q+N5Y+q5pyJ5pep5oqlIOKGkiDljbDlh7rjgIwyLzEg5pyf6b2QIOKcheOAjSIsIHRtcCkpCgogICAgIyBBMiDmmZrmiqXlj6rmnIkgc3RhZ2XjgIHml6Dku7vkvZUgZmluaXNo77ya5Ye65YiK5LqG5L2G5rKh5Y+R77yM5LuN6K+l6K6wCiAgICBBKHJ1bigiQTIg5pma5oql5LuFIHN0YWdl77yI6aG16Z2i5bey5LiK57q/44CB5pyq5o6o6YCB77yJIiwKICAgICAgICAgIFsoIuaXqeaKpSIsICJmaW5pc2giKSwgKCLmmZrmiqUiLCAic3RhZ2UiKV0sCiAgICAgICAgICBbIuaXqeaKpSIsICLmmZrmiqUiXSwgWyLml6nmiqUiLCAi5pma5oqlIl0sCiAgICAgICAgICBbIuaXqeaKpSIsICLmmZrmiqUiXSwgW10sIFtdLAogICAgICAgICAgIuaciSBzdGFnZSDlsLHor7TmmI7ov5nkuIDmnJ/lnKjnlJ/kuqfvvIzkuI3og73ku47liIbmr43mtojlpLEiLCB0bXApKQoKICAgICMgQTMg5pyJ5b2S5qGj5oiQ56i/5L2G5pel5b+X5LiA54mH56m655m977yI5pel5b+X5Lii5LqG77yP5o2i5py65Zmo77yJCiAgICBBKHJ1bigiQTMg5pyJ56i/5peg5pel5b+X77yI5b2S5qGj5Zyo44CB5pel5b+X56m677yJIiwKICAgICAgICAgIFtdLCBbIuaXqeaKpSJdLCBbIuaXqeaKpSJdLCBbIuaXqeaKpSJdLCBbXSwgW10sCiAgICAgICAgICAi5oiQ56i/6YO95Ye65p2l5LqG77yM5oyH5qCH6KGo5bCx6K+l5pyJ5a6D5LiA6KGMIiwgdG1wLCBmaWxlcz1bIuaXqeaKpSJdKSkKCiAgICAjIOKUgOKUgCBCIOato+WQkemYsuivr+adgCDilIDilIAKICAgIEEocnVuKCJCMSDkuInliIrpvZDvvIjmraPlkJHvvIkiLAogICAgICAgICAgWygi5pep5oqlIiwgImZpbmlzaCIpLCAoIuWNiOaKpSIsICJmaW5pc2giKSwgKCLmmZrmiqUiLCAiZmluaXNoIildLAogICAgICAgICAgWyLml6nmiqUiLCAi5Y2I5oqlIiwgIuaZmuaKpSJdLCBbIuaXqeaKpSIsICLljYjmiqUiLCAi5pma5oqlIl0sCiAgICAgICAgICBbIuaXqeaKpSIsICLljYjmiqUiLCAi5pma5oqlIl0sIFtdLCBbXSwKICAgICAgICAgICLlrozmlbTorrDlvZXkuI3lvpfor6/miqUiLCB0bXApKQogICAgQShydW4oIkIyIOWPquWHuuS4pOWIiuOAgeaMh+agh+m9kO+8iOato+WQke+8iSIsCiAgICAgICAgICBbKCLml6nmiqUiLCAiZmluaXNoIiksICgi5pma5oqlIiwgImZpbmlzaCIpXSwKICAgICAgICAgIFsi5pep5oqlIiwgIuaZmuaKpSJdLCBbIuaXqeaKpSIsICLmmZrmiqUiXSwKICAgICAgICAgIFsi5pep5oqlIiwgIuaZmuaKpSJdLCBbXSwgW10sCiAgICAgICAgICAi5Y2I5oql5pyq5Ye65YiK5pe25LiN6K+l6KaB5rGC5a6D5pyJ5LiA6KGMIiwgdG1wKSkKICAgIEEocnVuKCJCMyDlj6rlh7rmmZrmiqXvvIjmraPlkJHvvIkiLAogICAgICAgICAgWygi5pma5oqlIiwgImZpbmlzaCIpXSwgWyLmmZrmiqUiXSwgWyLmmZrmiqUiXSwKICAgICAgICAgIFsi5pma5oqlIl0sIFtdLCBbXSwKICAgICAgICAgICLmnIDlsI/op4TmqKHmraPluLjml6UiLCB0bXApKQogICAgQShydW4oIkI0IOS4ieWIium9kO+8i+ihpee8luihjO+8iOato+WQke+8iSIsCiAgICAgICAgICBbKCLml6nmiqUiLCAiZmluaXNoIiksICgi5Y2I5oqlIiwgImZpbmlzaCIpLCAoIuaZmuaKpSIsICJmaW5pc2giKV0sCiAgICAgICAgICBbIuaXqeaKpSIsICLljYjmiqUiLCAi5pma5oqlIl0sIFsi5pep5oqlIiwgIuWNiOaKpSIsICLmmZrmiqUiXSwKICAgICAgICAgIFsi5pep5oqlIiwgIuWNiOaKpSIsICLmmZrmiqUiXSwgW10sIFtdLAogICAgICAgICAgIuWQjOWIiuWIq+WkmuS4gOihjO+8iOihpee8lu+8ieS4jeW+l+eul+aIkOWkmuiusCIsIHRtcCwKICAgICAgICAgIGV4dHJhX2luZD1baW5kX3Jvdygi5pep5oqlIiwgIjAvMSIpXSkpCiAgICBBKHJ1bigiQjUg5pyJ56i/5L2G5oyH5qCH6KGo5Lmf6K6w6b2Q5LqG77yI5q2j5ZCR77yJIiwKICAgICAgICAgIFsoIuaXqeaKpSIsICJmaW5pc2giKSwgKCLmmZrmiqUiLCAiZmluaXNoLUZBSUxFRCIpXSwKICAgICAgICAgIFsi5pep5oqlIiwgIuaZmuaKpSJdLCBbIuaXqeaKpSIsICLmmZrmiqUiXSwKICAgICAgICAgIFsi5pep5oqlIiwgIuaZmuaKpSJdLCBbXSwgW10sCiAgICAgICAgICAi5o6o6YCB5aSx6LSl55qE5pyf5qyh6K6w5LqG6KGM77yM5bCx5piv6b2Q4oCU4oCU5LiN6IO95Zug5Li65a6D5aSx6LSl5bCx5oql57y6IiwgdG1wLAogICAgICAgICAgZmlsZXM9WyLml6nmiqUiLCAi5pma5oqlIl0pKQoKICAgICMg4pSA4pSAIEMg5YiG5a2Q5aSn5LqO5YiG5q+N77ya5b+F6aG75oql44CM5aSa6K6w44CN77yM5LiN6K645Yik6b2QIOKUgOKUgAogICAgQShydW4oIkMxIOaMh+agh+ihqOiusOS6huS4jeivpeiusOeahOWIiu+8iOe7k+aehOWuiOWNq++8iSIsCiAgICAgICAgICBbKCLml6nmiqUiLCAiZmluaXNoIildLCBbIuaXqeaKpSIsICLljYjmiqUiXSwgWyLml6nmiqUiXSwKICAgICAgICAgIFsi5pep5oqlIl0sIFtdLCBbIuWNiOaKpSJdLAogICAgICAgICAgIuWNiOaKpeaXouaXoOaIkOeov+S5n+aXoOaXpeW/l++8jOmCo+S4gOihjOaYr+S7juWIq+WkhOaMquadpeeahCIsIHRtcCkpCiAgICBBKHJ1bigiQzIg5YWo6YO95rKh5pyJ44CB5oyH5qCH6KGo5Y205pyJ6KGMIiwKICAgICAgICAgIFtdLCBbIuaXqeaKpSIsICLmmZrmiqUiXSwgWyLml6nmiqUiXSwKICAgICAgICAgIFtdLCBbXSwgWyLml6nmiqUiLCAi5pma5oqlIl0sCiAgICAgICAgICAi5b2T5pel5LuA5LmI6YO95rKh5Y+R55Sf5pe277yM5Lu75L2V5LiA6KGM6YO96K+l6KKr6LSo55aRIiwgdG1wKSkKCiAgICAjIOKUgOKUgCBEIOWIhuavjeeLrOeri+aAp+eahOebtOaOpemqjOivgSDilIDilIAKICAgIGNsZWFuKHRtcCkKICAgIGJ1aWxkKHRtcCwgWygi5pep5oqlIiwgImZpbmlzaCIpLCAoIuaZmuaKpSIsICJmaW5pc2gtRkFJTEVEIildLAogICAgICAgICAgWyLml6nmiqUiLCAi5pma5oqlIl0sIFsi5pep5oqlIiwgIuaZmuaKpSJdKQogICAgb3JpZ190bXAsIG9yaWdfYXJjID0gZGIuVE1QLCBkYi5BUkNISVZFCiAgICBkYi5UTVAgPSBvcy5wYXRoLmpvaW4odG1wLCAiMDdf5Li05pe2IikKICAgIGRiLkFSQ0hJVkUgPSBvcy5wYXRoLmpvaW4odG1wLCAiMDVf5b2S5qGjIikKICAgIHRyeToKICAgICAgICBzciA9IGRiLl9zaG91bGRfcmVjb3JkKERBWSkKICAgIGZpbmFsbHk6CiAgICAgICAgZGIuVE1QLCBkYi5BUkNISVZFID0gb3JpZ190bXAsIG9yaWdfYXJjCiAgICBvayA9IHNvcnRlZChzcikgPT0gWyLml6nmiqUiLCAi5pma5oqlIl0KICAgIHByaW50KGYiICB7J+KchScgaWYgb2sgZWxzZSAn4p2MJ30gRDEgX3Nob3VsZF9yZWNvcmQg5LiN55yL5o6o6YCB5oiQ5Yqf5LiO5ZCm772cIgogICAgICAgICAgZiLlrp7lvpc9e3NvcnRlZChzcil9IikKICAgIGlmIG5vdCBvazoKICAgICAgICBwcmludChmIiAgICAgIOacn+acmyBbJ+WNiOaKpScg5LiN5Zyo5YaFXSDlupTkuLogWyfml6nmiqUnLCAn5pma5oqlJ10iKQogICAgcmVzLmFwcGVuZChvaykKCiAgICAjIEQyIOe7k+aehOWuiOWNq+eahOato+mdou+8muWIhuWtkOKJpOWIhuavjeaXtuS4jeW+l+aKpeOAjOWkmuiusOOAje+8iOmYsui/h+W6puaKpemUme+8iQogICAgQShydW4oIkQyIOWIhuWtkOetieS6juWIhuavje+8iOato+WQke+8iSIsCiAgICAgICAgICBbKCLml6nmiqUiLCAiZmluaXNoIildLCBbIuaXqeaKpSJdLCBbIuaXqeaKpSJdLAogICAgICAgICAgWyLml6nmiqUiXSwgW10sIFtdLAogICAgICAgICAgIuWIhuWtkOWIhuavjeebuOetie+8jOS4jeW+l+aKpeWkmuiusCIsIHRtcCkpCgogICAgIyDilIDilIAgRSDohI/ovpPlhaXkuI3lvpfltKkg4pSA4pSACiAgICBBKHJ1bigiRTEg5aSN55uY5Y2h57y65aSxIiwKICAgICAgICAgIFsoIuaXqeaKpSIsICJmaW5pc2giKV0sIFtdLCBbXSwgWyLml6nmiqUiXSwgWyLml6nmiqUiXSwgW10sCiAgICAgICAgICAi5Y2h5LiN5Zyo5pe25LiN5bqU5bSp77yM6K+l6K6w55qE5pyf5qyh5YWo6YOo5oql57y6IiwgdG1wLCBub19jYXJkPVRydWUpKQogICAgQShydW4oIkUyIOaMh+agh+ihqOmmluWIl+aXoOWIiuWIqyIsCiAgICAgICAgICBbKCLml6nmiqUiLCAiZmluaXNoIildLCBbXSwgWyLml6nmiqUiXSwgWyLml6nmiqUiXSwgWyLml6nmiqUiXSwgW10sCiAgICAgICAgICAi6aaW5YiX6K6k5LiN5Ye65YiK5Yir77yM5LiN566X6KaG55uWIiwgdG1wLAogICAgICAgICAgZXh0cmFfaW5kPVsifCAyMDI2LTEyLTA2IHwgKioxLzEqKiB8IDEvMSB8IDDvvI8wIHwiXSkpCiAgICBBKHJ1bigiRTMgZmluaXNoLUJMT0NLRUQg5Lmf566X6K+l6K6wIiwKICAgICAgICAgIFsoIuaXqeaKpSIsICJmaW5pc2giKSwgKCLmmZrmiqUiLCAiZmluaXNoLUJMT0NLRUQtVFJBQ0UiKV0sCiAgICAgICAgICBbIuaXqeaKpSIsICLmmZrmiqUiXSwgWyLml6nmiqUiLCAi5pma5oqlIl0sCiAgICAgICAgICBbIuaXqeaKpSIsICLmmZrmiqUiXSwgW10sIFtdLAogICAgICAgICAgIuiiq+mXqOemgeaLpuS4i+ivtOaYjui/meS4gOacn+WcqOeUn+S6p++8jOW/hemhu+i/m+WIhuavjSIsIHRtcCkpCiAgICBBKHJ1bigiRTQgZmluaXNoLURSWSDkuI3nrpfor6XorrAiLAogICAgICAgICAgWygi5pep5oqlIiwgImZpbmlzaCIpLCAoIuaZmuaKpSIsICJzdGFnZSIpLCAoIuWNiOaKpSIsICJmaW5pc2gtRFJZIildLAogICAgICAgICAgWyLml6nmiqUiLCAi5pma5oqlIl0sIFsi5pep5oqlIiwgIuaZmuaKpSJdLAogICAgICAgICAgWyLml6nmiqUiLCAi5pma5oqlIl0sIFtdLCBbXSwKICAgICAgICAgICItLWRyeS1ydW4g5piv6aqM6K+B5Yqo5L2c77yI5o6q5pa9IDMx77yJ77yM5LiN5b6X5oqK5Y2I5oql5ouJ6L+b5YiG5q+N77ybIgogICAgICAgICAgIuWNiOaKpeWPquaciSBkcnnjgIHml6Agc3RhZ2XjgIHml6DmiJDnqL8g4oaSIOS4jei/myIsIHRtcCkpCgogICAgIyDilIDilIAgRiDnnJ/lrp7ku5PlupPlm57mlL4g4pSA4pSACiAgICBjbGVhbih0bXApCiAgICByZWFsID0gZGIucmV2aWV3X2NvdmVyZWQoREFZKQogICAgIyAxMi0wNiDnnJ/lrp7vvJrml6nmiqXlh7rjgIHljYjmiqXmnKrlh7rjgIHmmZrmiqXmjqjpgIHlpLHotKXjgILkuInliIrph4zlj6rmnInkuKTliIror6XorrDjgIIKICAgIG9rID0gKHNvcnRlZChyZWFsWyLlupTlh7rliIoiXSkgPT0gWyLml6nmiqUiLCAi5pma5oqlIl0KICAgICAgICAgIGFuZCBzb3J0ZWQocmVhbFsi5oyH5qCH6KGo5pyfIl0pID09IFsi5pep5oqlIiwgIuaZmuaKpSJdCiAgICAgICAgICBhbmQgcmVhbFsi57y65pyfIl0gPT0gW10gYW5kIHJlYWxbIuWkmuiusCJdID09IFtdCiAgICAgICAgICBhbmQgcmVhbFsi6b2QIl0gaXMgVHJ1ZSkKICAgIHByaW50KGYiICB7J+KchScgaWYgb2sgZWxzZSAn4p2MJ30gRjEg55yf5a6e5LuT5bqT5Zue5pS+772c5bqU6K6wPSIKICAgICAgICAgIGYieyfjgIEnLmpvaW4ocmVhbFsn5bqU5Ye65YiKJ10pfSDmjIfmoIfooag9eyfjgIEnLmpvaW4ocmVhbFsn5oyH5qCH6KGo5pyfJ10pfSAiCiAgICAgICAgICBmIue8uj17cmVhbFsn57y65pyfJ10gb3IgJ+aXoCd9IOWkmuiusD17cmVhbFsn5aSa6K6wJ10gb3IgJ+aXoCd9IOm9kD17cmVhbFsn6b2QJ119IikKICAgIGlmIG5vdCBvazoKICAgICAgICBwcmludCgiICAgICAg5pyf5pybIOW6lOiusD1bJ+aXqeaKpScsJ+aZmuaKpSddIOaMh+agh+ihqOWQjCDnvLo9W10g5aSa6K6wPVtdIOm9kD1UcnVlIikKICAgIHJlcy5hcHBlbmQob2spCgogICAgc2h1dGlsLnJtdHJlZSh0bXAsIGlnbm9yZV9lcnJvcnM9VHJ1ZSkKICAgIG5fb2sgPSBzdW0oMSBmb3IgeCBpbiByZXMgaWYgeCkKICAgIHByaW50KGYiXG57Jy0nKjYwfVxu5YWxIHtsZW4ocmVzKX0g57uE77ya6YCa6L+HIHtuX29rfe+8jOWksei0pSB7bGVuKHJlcyktbl9va30iKQogICAgcmV0dXJuIDAgaWYgbl9vayA9PSBsZW4ocmVzKSBlbHNlIDEKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgc3lzLmV4aXQobWFpbigpKQ==
+# -*- coding: utf-8 -*-
+"""措施 53 边界样本：复盘卡「应记期次」的分母必须独立于分子
+
+依据《编务学习与能力提升机制》1.2：能机检的写进代码，并用边界样本验证
+（至少 10 组，须含"应保留"的正向样本防误杀）。
+
+被测函数：daybrief._should_record(day) -> list[str]
+          daybrief.review_covered(day) -> dict（含「多记」与结构守卫）
+
+背景（2026-12-06）：
+    daybrief.py 第四段当天印出：
+
+        ✅ 指标表 2/1 期齐（早报、晚报）
+
+    分子 2、分母 1，比值大于 1，还打了 ✅。这不是算错，是**分母的定义
+    让最该被记的那一期从统计范围里消失了**：
+
+      旧口径 应出刊 = 当日日志里出现过 action == "finish" 的刊别
+      当日实况 晚报 21:00:11、21:00:19 两笔 finish-FAILED（读者零收到），
+               — 它不是"没出刊"，是"出了、没送到"，恰恰最该有一行记录；
+               却因为没有**成功** finish 而掉出分母。
+               而指标表里明明写着它 → 2/1。
+
+    与前几日三条措施是同一根因的第四段，方向越来越隐蔽：
+      49 「该有的行没进检查范围」——集合没和全集对账
+      51 「别处的行被当成本处的行」——两张表加成一个数
+      53 「把分母缩到分子那么大」——缺什么都不会被算出来
+    共同点只有一句话：**检查范围的边界由被检查的东西自己决定。**
+
+分组：
+  A 当日实况（晚报推送失败必须算「该记」）——本条要防的就是它
+  B 正向防误杀：三刊齐／只出两刊／只出一刊，不许乱报缺
+  C 分子大于分母：必须判「多记」，不许判齐
+  D 分母独立性的直接验证：_should_record 不看推送成功与否
+  E 脏输入不得崩
+  F 真实仓库回放
+
+运行：python tests/test_denom53.py
+"""
+import os
+import re
+import shutil
+import sys
+import tempfile
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path.insert(0, ROOT)
+import daybrief as db  # noqa: E402
+
+DAY = "2026-12-06"
+IND_HDR = ("## 一、本期三个观察指标（每期更新首行）\n\n"
+           "| 期次 | 准时发布率 | 复盘留痕率 | A 级差错 |\n|---|---|---|---|\n")
+ASK_HDR = ("## 二、三问记录\n\n"
+           "| 日期 | 刊次 | 最费时环节 | 侥幸躲过的差错 | 新学到的东西 | 明日改进动作 |\n"
+           "|---|---|---|---|---|---|\n")
+TAIL = "\n---\n\n## 三、本卡自身的使用约束\n\n| 约束 | 说明 |\n|---|---|\n"
+
+# 各刊别在归档里的真实文件名（find_paper 按 05_归档/<ym>/<kind>_<day>.md 找）
+ARCHIVE_NAME = {"早报": "新闻早报", "午报": "新闻午报", "晚报": "新闻晚报"}
+
+
+def ind_row(kind, claim="1/1"):
+    return f"| {DAY} {kind} | **{claim}** | 1/1 | 0／0 |"
+
+
+def ask_row(kind):
+    return f"| {DAY} | {kind} | 20:30 落首稿 | 无 | 学到了 | 动作 |"
+
+
+def log_line(kind, action, hhmm="21:00:11"):
+    """action 原样写：finish / finish-FAILED / stage / finish-BLOCKED ……"""
+    return (f"{DAY} {hhmm}\t新闻{kind}_{DAY}.md\t{action}\t3.7s\t"
+            f"https://x/y.html")
+
+
+def build(tmp, logs, ind_kinds, ask_kinds, files=(), extra_ind=(), no_card=False):
+    """搭最小仓库：publish_timing.log + 复盘卡 + 可选归档成稿。
+
+    logs      [(刊别, action)]，按顺序写入日志
+    files     归档里实际存在的成稿刊别（模拟 find_paper 命中）
+    no_card   True 时不写复盘卡——「卡缺失」必须真的不写才有意义
+    """
+    t = os.path.join(tmp, "07_临时")
+    arc = os.path.join(tmp, "05_归档", DAY[:7])
+    os.makedirs(t, exist_ok=True)
+    os.makedirs(arc, exist_ok=True)
+    with open(os.path.join(t, "publish_timing.log"), "w", encoding="utf-8") as f:
+        for k, a in logs:
+            f.write(log_line(k, a) + "\n")
+    for k in files:
+        with open(os.path.join(arc, f"{ARCHIVE_NAME[k]}_{DAY}.md"), "w",
+                  encoding="utf-8") as f:
+            f.write("# 稿\n")
+    if no_card:
+        return t, arc
+    rows = "".join(ind_row(k) + "\n" for k in ind_kinds)
+    rows += "".join(r + "\n" for r in extra_ind)
+    body = IND_HDR + rows + "\n---\n\n"
+    body += ASK_HDR + "".join(ask_row(k) + "\n" for k in ask_kinds) + TAIL
+    with open(os.path.join(t, f"日复盘卡_{DAY[:7]}.md"), "w", encoding="utf-8") as f:
+        f.write(body)
+    return t, arc
+
+
+def clean(tmp):
+    for fn in os.listdir(tmp):
+        p = os.path.join(tmp, fn)
+        shutil.rmtree(p) if os.path.isdir(p) else os.remove(p)
+
+
+def run(name, logs, ind_kinds, ask_kinds, want_should, want_miss, want_over,
+        note, tmp, files=(), **kw):
+    clean(tmp)
+    _, arc = build(tmp, logs, ind_kinds, ask_kinds, files=files, **kw)
+    orig_tmp, orig_arc = db.TMP, db.ARCHIVE
+    db.TMP, db.ARCHIVE = os.path.join(tmp, "07_临时"), os.path.dirname(arc)
+    try:
+        r = db.review_covered(DAY)
+    finally:
+        db.TMP, db.ARCHIVE = orig_tmp, orig_arc
+    got_should = sorted(set(r["应出刊"]))
+    got_miss = sorted(set(r["缺期"]))
+    got_over = sorted(set(r.get("多记", [])))
+    ok = (got_should == sorted(set(want_should))
+          and got_miss == sorted(set(want_miss))
+          and got_over == sorted(set(want_over)))
+    flag = "✅" if ok else "❌"
+    print(f"  {flag} {name}｜{note}")
+    if not ok:
+        print(f"      期望 应记={sorted(want_should)} 缺={sorted(want_miss)} "
+              f"多记={sorted(want_over)}")
+        print(f"      实得 应记={got_should} 缺={got_miss} 多记={got_over}")
+    return ok
+
+
+def main():
+    tmp = tempfile.mkdtemp(prefix="d53_")
+    res = []
+    A = res.append
+
+    # ── A 当日实况：晚报两笔 finish-FAILED，指标表记了早报与晚报 ──
+    A(run("A1 当日实况（晚报推送失败、指标表 2 行）",
+          [("早报", "finish"), ("晚报", "finish-FAILED"),
+           ("晚报", "finish-FAILED")],
+          ["早报", "晚报"], ["早报", "晚报"],
+          ["早报", "晚报"], [], [],
+          "旧口径分母只有早报 → 印出「2/1 期齐 ✅」", tmp))
+
+    # A2 晚报只有 stage、无任何 finish：出刊了但没发，仍该记
+    A(run("A2 晚报仅 stage（页面已上线、未推送）",
+          [("早报", "finish"), ("晚报", "stage")],
+          ["早报", "晚报"], ["早报", "晚报"],
+          ["早报", "晚报"], [], [],
+          "有 stage 就说明这一期在生产，不能从分母消失", tmp))
+
+    # A3 有归档成稿但日志一片空白（日志丢了／换机器）
+    A(run("A3 有稿无日志（归档在、日志空）",
+          [], ["早报"], ["早报"], ["早报"], [], [],
+          "成稿都出来了，指标表就该有它一行", tmp, files=["早报"]))
+
+    # ── B 正向防误杀 ──
+    A(run("B1 三刊齐（正向）",
+          [("早报", "finish"), ("午报", "finish"), ("晚报", "finish")],
+          ["早报", "午报", "晚报"], ["早报", "午报", "晚报"],
+          ["早报", "午报", "晚报"], [], [],
+          "完整记录不得误报", tmp))
+    A(run("B2 只出两刊、指标齐（正向）",
+          [("早报", "finish"), ("晚报", "finish")],
+          ["早报", "晚报"], ["早报", "晚报"],
+          ["早报", "晚报"], [], [],
+          "午报未出刊时不该要求它有一行", tmp))
+    A(run("B3 只出晚报（正向）",
+          [("晚报", "finish")], ["晚报"], ["晚报"],
+          ["晚报"], [], [],
+          "最小规模正常日", tmp))
+    A(run("B4 三刊齐＋补编行（正向）",
+          [("早报", "finish"), ("午报", "finish"), ("晚报", "finish")],
+          ["早报", "午报", "晚报"], ["早报", "午报", "晚报"],
+          ["早报", "午报", "晚报"], [], [],
+          "同刊别多一行（补编）不得算成多记", tmp,
+          extra_ind=[ind_row("早报", "0/1")]))
+    A(run("B5 有稿但指标表也记齐了（正向）",
+          [("早报", "finish"), ("晚报", "finish-FAILED")],
+          ["早报", "晚报"], ["早报", "晚报"],
+          ["早报", "晚报"], [], [],
+          "推送失败的期次记了行，就是齐——不能因为它失败就报缺", tmp,
+          files=["早报", "晚报"]))
+
+    # ── C 分子大于分母：必须报「多记」，不许判齐 ──
+    A(run("C1 指标表记了不该记的刊（结构守卫）",
+          [("早报", "finish")], ["早报", "午报"], ["早报"],
+          ["早报"], [], ["午报"],
+          "午报既无成稿也无日志，那一行是从别处挪来的", tmp))
+    A(run("C2 全都没有、指标表却有行",
+          [], ["早报", "晚报"], ["早报"],
+          [], [], ["早报", "晚报"],
+          "当日什么都没发生时，任何一行都该被质疑", tmp))
+
+    # ── D 分母独立性的直接验证 ──
+    clean(tmp)
+    build(tmp, [("早报", "finish"), ("晚报", "finish-FAILED")],
+          ["早报", "晚报"], ["早报", "晚报"])
+    orig_tmp, orig_arc = db.TMP, db.ARCHIVE
+    db.TMP = os.path.join(tmp, "07_临时")
+    db.ARCHIVE = os.path.join(tmp, "05_归档")
+    try:
+        sr = db._should_record(DAY)
+    finally:
+        db.TMP, db.ARCHIVE = orig_tmp, orig_arc
+    ok = sorted(sr) == ["早报", "晚报"]
+    print(f"  {'✅' if ok else '❌'} D1 _should_record 不看推送成功与否｜"
+          f"实得={sorted(sr)}")
+    if not ok:
+        print(f"      期望 ['午报' 不在内] 应为 ['早报', '晚报']")
+    res.append(ok)
+
+    # D2 结构守卫的正面：分子≤分母时不得报「多记」（防过度报错）
+    A(run("D2 分子等于分母（正向）",
+          [("早报", "finish")], ["早报"], ["早报"],
+          ["早报"], [], [],
+          "分子分母相等，不得报多记", tmp))
+
+    # ── E 脏输入不得崩 ──
+    A(run("E1 复盘卡缺失",
+          [("早报", "finish")], [], [], ["早报"], ["早报"], [],
+          "卡不在时不应崩，该记的期次全部报缺", tmp, no_card=True))
+    A(run("E2 指标表首列无刊别",
+          [("早报", "finish")], [], ["早报"], ["早报"], ["早报"], [],
+          "首列认不出刊别，不算覆盖", tmp,
+          extra_ind=["| 2026-12-06 | **1/1** | 1/1 | 0／0 |"]))
+    A(run("E3 finish-BLOCKED 也算该记",
+          [("早报", "finish"), ("晚报", "finish-BLOCKED-TRACE")],
+          ["早报", "晚报"], ["早报", "晚报"],
+          ["早报", "晚报"], [], [],
+          "被门禁拦下说明这一期在生产，必须进分母", tmp))
+    A(run("E4 finish-DRY 不算该记",
+          [("早报", "finish"), ("晚报", "stage"), ("午报", "finish-DRY")],
+          ["早报", "晚报"], ["早报", "晚报"],
+          ["早报", "晚报"], [], [],
+          "--dry-run 是验证动作（措施 31），不得把午报拉进分母；"
+          "午报只有 dry、无 stage、无成稿 → 不进", tmp))
+
+    # ── F 真实仓库回放 ──
+    clean(tmp)
+    real = db.review_covered(DAY)
+    # 12-06 真实：早报出、午报未出、晚报推送失败。三刊里只有两刊该记。
+    ok = (sorted(real["应出刊"]) == ["早报", "晚报"]
+          and sorted(real["指标表期"]) == ["早报", "晚报"]
+          and real["缺期"] == [] and real["多记"] == []
+          and real["齐"] is True)
+    print(f"  {'✅' if ok else '❌'} F1 真实仓库回放｜应记="
+          f"{'、'.join(real['应出刊'])} 指标表={'、'.join(real['指标表期'])} "
+          f"缺={real['缺期'] or '无'} 多记={real['多记'] or '无'} 齐={real['齐']}")
+    if not ok:
+        print("      期望 应记=['早报','晚报'] 指标表同 缺=[] 多记=[] 齐=True")
+    res.append(ok)
+
+    shutil.rmtree(tmp, ignore_errors=True)
+    n_ok = sum(1 for x in res if x)
+    print(f"\n{'-'*60}\n共 {len(res)} 组：通过 {n_ok}，失败 {len(res)-n_ok}")
+    return 0 if n_ok == len(res) else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

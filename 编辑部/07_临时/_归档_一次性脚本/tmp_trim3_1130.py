@@ -1,1 +1,68 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gJzA1X+W9kuahoy8yMDI2LTExL+aWsOmXu+aXqeaKpV8yMDI2LTExLTMwLm1kJwp0ID0gaW8ub3BlbihwLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKUSA9ICciJwoKCmRlZiByZXAoYSwgYik6CiAgICBnbG9iYWwgdAogICAgaWYgYSBub3QgaW4gdDoKICAgICAgICBwcmludCgnTUlTUzonLCBhWzozNl0pCiAgICAgICAgcmV0dXJuCiAgICB0ID0gdC5yZXBsYWNlKGEsIGIsIDEpCgoKIyAxIOelnuiInyAyMTggLT4gfjE5OQpyZXAoJ+mYv+mHjOi6q+S9k+eKtuaAgeiJr+WlvScsICfpmL/ph4zouqvkvZPoia/lpb0nKQpyZXAoJ+WNh+epuuW5tuWvueaOpeWkqeWSjOaguOW/g+iIseW+hOWQkeerr+WPoycsICfljYfnqbrlubblr7nmjqXlpKnlkozmoLjlv4PoiLEnKQpyZXAoJ+W8gOWxlee7v+iJsuW+ruWei+W3peWOguetieS4reW3tOWQiOS9nOWunumqjCcsICflvIDlsZXnu7/oibLlvq7lnovlt6XljoLnrYnkuK3lt7Tlrp7pqownKQpyZXAoJ+iBlOWQiOmjnuihjOmhuuWIqeWujOaIkOOAgicsICfogZTlkIjpo57ooYzlrozmiJDjgIInKQpyZXAoJ+adpeiHqummmea4r+eJueWMuueahOm7juWutuebiOaLheS7uycsICfpppnmuK/nibnljLrpu47lrrbnm4jmi4Xku7snKQpyZXAoJ+WcqOi9qOmpu+eVmTE4OeWkqeOAgeWujOaIkDHmrKHlh7roiLHmtLvliqgnLCAn5Zyo6L2o6am755WZMTg55aSp44CB5Ye66IixMeasoScpCnJlcCgn6Zi/6YeM5Zyo6L2o6am755WZNeWkqScsICfpmL/ph4zpqbvnlZk15aSpJykKCiMgMiDono3otYTkv53or4Hph5EgMjA1IC0+IH4xOTkKcmVwKCfmipXotYTogIXono3otYTkubDlhaXor4HliLjnmoTmnIDkvY7kv53or4Hph5Hmr5TkvosnLCAn5oqV6LWE6ICF6J6N6LWE5Lmw5YWl55qE5pyA5L2O5L+d6K+B6YeR5q+U5L6LJykKcmVwKCfkuJrlhoXmtYvnrpfnkIborrrkuIrlj6/luKbmnaUnLCAn5Lia5YaF5rWL566X55CG6K665Y+v5bim5p2lJykKcmVwKCfmk43kvZwxMDAw5Lq/5YWD77yM5a6e6ZmF5oqV5pS+5bey6LaF5LiJ5YiG5LmL5LiAJywgJ+aTjeS9nDEwMDDkur/lhYPvvIzmipXmlL7lt7LotoXkuInliIbkuYvkuIAnKQpyZXAoJ+iwg+aVtOWJjeacquS6hue7k+eahOWtmOmHj+WQiOe6puS4gOW5tue6s+WFpScsICfosIPmlbTliY3mnKrkuobnu5PlrZjph4/lkIjnuqbkuIDlubbnurPlhaUnKQoKIyAzIFBNSSAyMTEgLT4gfjE5OApyZXAoJznml7YzMOWIhuWFrOW4gzEx5pyI6YeH6LSt57uP55CG5oyH5pWwJywgJznml7YzMOWIhuWFrOW4gzEx5pyIUE1JJykKcmVwKCfpnZ7liLbpgKDkuJo0OS4277yI5YmN5YC8NDkuN++8iScsICfpnZ7liLbpgKDkuJo0OS4277yINDkuN++8iScpCnJlcCgn6auY55ub6aKE6K6h5Yi26YCg5LiaNDkuNScsICfpq5jnm5vpooTorqE0OS41JykKcmVwKCfotKLmlrDliLbpgKDkuJpQTUkgMTLmnIgx5pel5YWs5biDJywgJ+i0ouaWsFBNSSAxMuaciDHml6XlhazluIMnKQpyZXAoJ+iLpeiQveWcqOmihOacn+WMuumXtO+8jOWItumAoOS4muWwhicsICfoi6XokL3pooTmnJ/ljLrpl7TvvIzliLbpgKDkuJrlsIYnKQoKIyA0IOS5mOeUqOi9piAyMDMgLT4gfjE5OApyZXAoJzMw5aSn5Lit5Z+O5biC5ZWG5ZOB5oi/5oiQ5Lqk6Z2i56ev5ZCM5q+U6ZmNMzAuNiUnLCAnMzDln47llYblk4HmiL/miJDkuqTpnaLnp6/lkIzmr5TpmY0zMC42JScpCnJlcCgn546v5q+U5Zue5Y2HMi41N+S4queZvuWIhueCuScsICfnjq/mr5TljYcyLjU35Liq55m+5YiG54K5JykKCiMgNSDplb/lvoHlha3lj7fkuJkgMjEwIC0+IH4xOTkKcmVwKCcxMeaXtjUz5YiG5Zyo5aSq5Y6f5LiA566t5Zub5pifJywgJzEx5pe2NTPliIblpKrljp/kuIDnrq3lm5vmmJ8nKQpyZXAoJ+acgOmrmOWIhui+qOeOh+S6muexs+e6pycsICfliIbovqjnjofkuprnsbPnuqcnKQpyZXAoJ+eJueW+geaPkOWPluS4juWOi+e8qee8lueggeWFqOmTvui3r+WkhOeQhicsICfnibnlvoHmj5Dlj5bkuI7ljovnvKnnvJbnoIEnKQpyZXAoJ+S4pOmil+WNq+aYn+S4uuS4reenkemZouepuuWkqemZoicsICfkuKTmmJ/kuLrkuK3np5HpmaLnqbrlpKnpmaInKQpyZXAoJ+e0r+iuoei+vjIw6aKXJywgJ+e0r+iuoTIw6aKXJykKCiMgNiDoi7HkvJ/ovr4gMjAzIC0+IH4xOTkKcmVwKCfljp/lrpoxMuaciDHml6XnmoTkuLvpopjmvJTorrLmlLnnlLEnLCAn5Y6f5a6aMTLmnIgx5pel5ryU6K6y5pS555SxJykKcmVwKCflvIDmlL7mqKHlnovjgIHniannkIZBSeWbm+S4quaWueWQkScsICflvIDmlL7mqKHlnovjgIHniannkIZBSeWbm+aWueWQkScpCgojIDcg5ZWG5rGkIDIxMyAtPiB+MTk5CnJlcCgn5YW36Lqr5aSn6ISRU2Vuc2VOb3ZhLVJvYm9SU0ktMjdC5bey5YWs5byA5Y+v5LiL6L29JywgJ+WFt+i6q+Wkp+iEkVNlbnNlTm92YS1Sb2JvUlNJLTI3QuW3suWPr+S4i+i9vScpCnJlcCgn6Ze05YiH5o2i5bm25oyJ5Y+N6aaI5L+u5q2jJywgJ+mXtOWIh+aNoicpCnJlcCgn6auY5LqOR1BULTYtQXN0cmHnmoQyNy425YiGJywgJ+mrmOS6jkdQVC02LUFzdHJhIDI3LjbliIYnKQpyZXAoJ+S4ulByZXZpZXfniYgxMC4w55qEMy40N+WAjScsICfmmK9QcmV2aWV354mIMTAuMOeahDMuNDflgI0nKQpyZXAoJ+WFrOWPuOensOiuree7g+mbtuecn+acuuaVsOaNru+8jOWQjOS4gOadg+mHjei/geiHsycsICflhazlj7jnp7Dorq3nu4Ppm7bnnJ/mnLrmlbDmja7vvIzmnYPph43ov4Hoh7MnKQoKIyA4IEFueTJBY3QgMjA4IC0+IH4xOTkKcmVwKCfogZTlkIjlj5HluIPlhbfouqvkuIrkuIvmloflrabkuaDmqKHlnotBbnkyQWN0JywgJ+WPkeW4g+WFt+i6q+S4iuS4i+aWh+WtpuS5oOaooeWei0FueTJBY3QnKQpyZXAoJyLop4bpopHmj5DnpLror40i5pS+6L+b5LiK5LiL5paHJywgUSArICfop4bpopHmj5DnpLror40nICsgUSArICflhaXkuIrkuIvmlocnKQpyZXAoJ+mdouWvueacquingei/h+eahOS7u+WKoee7hOWQiCcsICfpnaLlr7nmnKrop4Hku7vliqHnu4TlkIgnKQpyZXAoJ+mbtuW+ruiwg+WQjuaIkOWKn+eOhzU3LjUlJywgJ+mbtuW+ruiwg+aIkOWKn+eOhzU3LjUlJykKCmlvLm9wZW4ocCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZSh0KQpwcmludCgnV1JPVEUnLCBsZW4odCkp
+# -*- coding: utf-8 -*-
+import io
+
+p = '05_归档/2026-11/新闻早报_2026-11-30.md'
+t = io.open(p, encoding='utf-8').read()
+Q = '"'
+
+
+def rep(a, b):
+    global t
+    if a not in t:
+        print('MISS:', a[:36])
+        return
+    t = t.replace(a, b, 1)
+
+
+# 1 神舟 218 -> ~199
+rep('阿里身体状态良好', '阿里身体良好')
+rep('升空并对接天和核心舱径向端口', '升空并对接天和核心舱')
+rep('开展绿色微型工厂等中巴合作实验', '开展绿色微型工厂等中巴实验')
+rep('联合飞行顺利完成。', '联合飞行完成。')
+rep('来自香港特区的黎家盈担任', '香港特区黎家盈担任')
+rep('在轨驻留189天、完成1次出舱活动', '在轨驻留189天、出舱1次')
+rep('阿里在轨驻留5天', '阿里驻留5天')
+
+# 2 融资保证金 205 -> ~199
+rep('投资者融资买入证券的最低保证金比例', '投资者融资买入的最低保证金比例')
+rep('业内测算理论上可带来', '业内测算理论可带来')
+rep('操作1000亿元，实际投放已超三分之一', '操作1000亿元，投放已超三分之一')
+rep('调整前未了结的存量合约一并纳入', '调整前未了结存量合约一并纳入')
+
+# 3 PMI 211 -> ~198
+rep('9时30分公布11月采购经理指数', '9时30分公布11月PMI')
+rep('非制造业49.6（前值49.7）', '非制造业49.6（49.7）')
+rep('高盛预计制造业49.5', '高盛预计49.5')
+rep('财新制造业PMI 12月1日公布', '财新PMI 12月1日公布')
+rep('若落在预期区间，制造业将', '若落预期区间，制造业将')
+
+# 4 乘用车 203 -> ~198
+rep('30大中城市商品房成交面积同比降30.6%', '30城商品房成交面积同比降30.6%')
+rep('环比回升2.57个百分点', '环比升2.57个百分点')
+
+# 5 长征六号丙 210 -> ~199
+rep('11时53分在太原一箭四星', '11时53分太原一箭四星')
+rep('最高分辨率亚米级', '分辨率亚米级')
+rep('特征提取与压缩编码全链路处理', '特征提取与压缩编码')
+rep('两颗卫星为中科院空天院', '两星为中科院空天院')
+rep('累计达20颗', '累计20颗')
+
+# 6 英伟达 203 -> ~199
+rep('原定12月1日的主题演讲改由', '原定12月1日演讲改由')
+rep('开放模型、物理AI四个方向', '开放模型、物理AI四方向')
+
+# 7 商汤 213 -> ~199
+rep('具身大脑SenseNova-RoboRSI-27B已公开可下载', '具身大脑SenseNova-RoboRSI-27B已可下载')
+rep('间切换并按反馈修正', '间切换')
+rep('高于GPT-6-Astra的27.6分', '高于GPT-6-Astra 27.6分')
+rep('为Preview版10.0的3.47倍', '是Preview版10.0的3.47倍')
+rep('公司称训练零真机数据，同一权重迁至', '公司称训练零真机数据，权重迁至')
+
+# 8 Any2Act 208 -> ~199
+rep('联合发布具身上下文学习模型Any2Act', '发布具身上下文学习模型Any2Act')
+rep('"视频提示词"放进上下文', Q + '视频提示词' + Q + '入上下文')
+rep('面对未见过的任务组合', '面对未见任务组合')
+rep('零微调后成功率57.5%', '零微调成功率57.5%')
+
+io.open(p, 'w', encoding='utf-8').write(t)
+print('WROTE', len(t))

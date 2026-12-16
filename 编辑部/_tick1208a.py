@@ -1,1 +1,24 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnAgPSAnMDdf5Li05pe2L+eVmeeXlV8yMDI2LTEyLTA4X+aWsOmXu+WNiOaKpS5tZCcKcyA9IGlvLm9wZW4ocCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCnBhaXJzID0gWwogKCd8IOacrOeql+WPo+W/hemHh+a4heWNleWFsSBuIOadoSB8IF9fX18g5p2hIHwnLCAnfCDmnKznqpflj6Plv4Xph4fmuIXljZXlhbEgbiDmnaEgfCAzNCDmnaEgfCcpLAogKCd8IOeov+S4reW3suingeaKpSBuIOadoSB8IF9fX18g5p2hIHwnLCAnfCDnqL/kuK3lt7Lop4HmiqUgbiDmnaEgfCAzNCDmnaEgfCcpLAogKCd8IOacqui/m+eov+eahOadoeebruWPiueQhueUsSB8IF9fX1/vvIjml6DliJnlhpnjgIzml6DjgI3vvIkgfCcsICd8IOacqui/m+eov+eahOadoeebruWPiueQhueUsSB8IOaXoO+8iDM0IOadoeWFqOmDqOingeaKpe+8iSB8JyksCiAoJ3wg5b+F6YeH5Lmd57G75Yik5a6a5piv5ZCm5pyJ6K+v5YikIHwg4piQIOaXoOOAgOKYkCDmnInvvIjor7TmmI7vvJpfX19fX1/vvIkgfCcsICd8IOW/hemHh+S5neexu+WIpOWumuaYr+WQpuacieivr+WIpCB8IOKYkSDml6DjgIDimJAg5pyJ77yI6K+05piO77yaX19fX19f77yJIHwnKSwKICgnfCDnp5HmioDkuInnur/lvZLnur/mmK/lkKbmraPnoa4gfCDimJAg5q2j56Gu44CA4piQIOmcgOiwg+aVtO+8iOivtOaYju+8ml9fX19fX++8iSB8JywgJ3wg56eR5oqA5LiJ57q/5b2S57q/5piv5ZCm5q2j56GuIHwg4piRIOato+ehruOAgOKYkCDpnIDosIPmlbTvvIjor7TmmI7vvJpfX19fX1/vvIkgfCcpLAogKCd8IDQuMSDmuIXljZXmmK/lkKbpgJDmnaHmoLjov4cgfCDimJAg5bey5qC477yIbiDmnaHop4HmiqUgbiDmnaHvvInjgIDimJAg5pyq5qC477yI5LiN5b6X562+5Y+R77yJIHwnLCAnfCA0LjEg5riF5Y2V5piv5ZCm6YCQ5p2h5qC46L+HIHwg4piRIOW3suaguO+8iDM0IOadoeingeaKpSAzNCDmnaHvvInjgIDimJAg5pyq5qC477yI5LiN5b6X562+5Y+R77yJIHwnKSwKICgnLSBbIF0g5rKh5pyJ5oqKKirmvJTnpLrvvI/lj5HluIPkvJoqKuWGmeaIkOW3sumHj+S6pycsICctIFt4XSDmsqHmnInmiooqKua8lOekuu+8j+WPkeW4g+S8mioq5YaZ5oiQ5bey6YeP5LqnJyksCiAoJy0gWyBdIOayoeacieaKiioq5Y2V5LiA5Zy65pmv5oiQ5Yqf546HKirlhpnmiJDpgJrnlKjog73lipsnLCAnLSBbeF0g5rKh5pyJ5oqKKirljZXkuIDlnLrmma/miJDlip/njocqKuWGmeaIkOmAmueUqOiDveWKmycpLAogKCctIFsgXSDmsqHmnInmiooqKuWOguWVhuaXtumXtOihqCoq5YaZ5oiQ56Gu5a6a6IqC54K5JywgJy0gW3hdIOayoeacieaKiioq5Y6C5ZWG5pe26Ze06KGoKirlhpnmiJDnoa7lrproioLngrknKSwKICgnLSBbIF0g5Y6C5ZWG5Y+C5pWw5Z2H5Yag44CM5YWs5Y+456ew77yP5a6Y5pa556ew44CNJywgJy0gW3hdIOWOguWVhuWPguaVsOWdh+WGoOOAjOWFrOWPuOensO+8j+WumOaWueensOOAjScpLApdCm9rID0gMApmb3IgYSwgYiBpbiBwYWlyczoKICAgIGlmIGEgaW4gczoKICAgICAgICBzID0gcy5yZXBsYWNlKGEsIGIpOyBvayArPSAxCiAgICBlbHNlOgogICAgICAgIHByaW50KCdNSVNTOicsIGFbOjQwXSkKaW8ub3BlbihwLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMpCnByaW50KCdoaXQnLCBvaywgJy8nLCBsZW4ocGFpcnMpKQo=
+# -*- coding: utf-8 -*-
+import io
+p = '07_临时/留痕_2026-12-08_新闻午报.md'
+s = io.open(p, encoding='utf-8').read()
+pairs = [
+ ('| 本窗口必采清单共 n 条 | ____ 条 |', '| 本窗口必采清单共 n 条 | 34 条 |'),
+ ('| 稿中已见报 n 条 | ____ 条 |', '| 稿中已见报 n 条 | 34 条 |'),
+ ('| 未进稿的条目及理由 | ____（无则写「无」） |', '| 未进稿的条目及理由 | 无（34 条全部见报） |'),
+ ('| 必采九类判定是否有误判 | ☐ 无　☐ 有（说明：______） |', '| 必采九类判定是否有误判 | ☑ 无　☐ 有（说明：______） |'),
+ ('| 科技三线归线是否正确 | ☐ 正确　☐ 需调整（说明：______） |', '| 科技三线归线是否正确 | ☑ 正确　☐ 需调整（说明：______） |'),
+ ('| 4.1 清单是否逐条核过 | ☐ 已核（n 条见报 n 条）　☐ 未核（不得签发） |', '| 4.1 清单是否逐条核过 | ☑ 已核（34 条见报 34 条）　☐ 未核（不得签发） |'),
+ ('- [ ] 没有把**演示／发布会**写成已量产', '- [x] 没有把**演示／发布会**写成已量产'),
+ ('- [ ] 没有把**单一场景成功率**写成通用能力', '- [x] 没有把**单一场景成功率**写成通用能力'),
+ ('- [ ] 没有把**厂商时间表**写成确定节点', '- [x] 没有把**厂商时间表**写成确定节点'),
+ ('- [ ] 厂商参数均冠「公司称／官方称」', '- [x] 厂商参数均冠「公司称／官方称」'),
+]
+ok = 0
+for a, b in pairs:
+    if a in s:
+        s = s.replace(a, b); ok += 1
+    else:
+        print('MISS:', a[:40])
+io.open(p, 'w', encoding='utf-8').write(s)
+print('hit', ok, '/', len(pairs))

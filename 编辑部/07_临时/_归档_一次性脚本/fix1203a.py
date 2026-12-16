@@ -1,1 +1,48 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBvcwpwID0gb3MucGF0aC5qb2luKG9zLnBhdGguZGlybmFtZShfX2ZpbGVfXyksICcuLicsICcwNV/lvZLmoaMnLCAnMjAyNi0xMicsICfmlrDpl7vljYjmiqVfMjAyNi0xMi0wMy5tZCcpCnAgPSBvcy5wYXRoLmFic3BhdGgocCkKcyA9IGlvLm9wZW4ocCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCgoKZGVmIGN1dChzdGFydF9tYXJrZXIsIG5ld190ZXh0KToKICAgIGdsb2JhbCBzCiAgICBpID0gcy5maW5kKHN0YXJ0X21hcmtlcikKICAgIGlmIGkgPCAwOgogICAgICAgIHByaW50KCdNSVNTJywgc3RhcnRfbWFya2VyWzoyMF0pCiAgICAgICAgcmV0dXJuCiAgICBqID0gcy5maW5kKCdcblxuJywgaSkKICAgIHMgPSBzWzppXSArIG5ld190ZXh0ICsgc1tqOl0KCgpkZWYgcmVtb3ZlKHN0YXJ0X21hcmtlcik6CiAgICBnbG9iYWwgcwogICAgaSA9IHMuZmluZChzdGFydF9tYXJrZXIpCiAgICBpZiBpIDwgMDoKICAgICAgICBwcmludCgnTUlTUy1ERUwnLCBzdGFydF9tYXJrZXJbOjIwXSkKICAgICAgICByZXR1cm4KICAgIGogPSBzLmZpbmQoJ1xuXG4nLCBpKQogICAgcyA9IHNbOmldICsgc1tqICsgMjpdCgoKY3V0KCctICoq5bCP57Gz5Y+R5biDWGlhb21pLVJvYm90aWNzLVUxJywKICAgICctICoq5bCP57Gz5Y+R5biDWGlhb21pLVJvYm90aWNzLVUx77yM5YW36Lqr6aKG5Z+f6aaW5Liq6YCa55So5aSa6KeG6KeS55Sf5oiQ5LiO57yW6L6R5qih5Z6LKirvvJrlsIbln7rkuo7mnLrlmajkurrnirbmgIHnmoTlpJrop4bop5LlnLrmma/nlJ/miJDjgIHln7rkuo7mjIfku6TnmoTpgJrnlKjlpJrop4bop5LnvJbovpHnu5/kuIDlnKjlkIzkuIDmqKHlnovvvIzmlK/mjIHov4Hnp7vjgIHmm7/mjaLjgIHmt7vliqDjgIHnp7vpmaTjgIHnp7vliqjkupTnsbvmk43kvZzvvIzkuIDlj6XmjIfku6Tlj6/lkIzml7bmlLnlhpnlpLTpg6jkuI7lj4zohZXop4LmtYvjgILkupTpobnku7vliqExMjDmrKHnnJ/mnLror5XpqozkuK3vvIzliqDlhaXnvJbovpHmlbDmja7lkI7vvIzmnKrop4Hnjq/looPlubPlnYfku7vliqHmiJDlip/njofku44xMS4xJeWNh+iHszgyLjIl44CC77yI5p2l5rqQ77yaWzIx5LiW57qq57uP5rWO5oql6YGTXShodHRwczovL3d3dy4yMWppbmdqaS5jb20vYXJ0aWNsZS8yMDI2MTIwMy9oZXJhbGQvYjViMTdlMWJlOWFhNjJiNDcyNTdkZmQxYWUwODkwZmEuaHRtbCnvvZzlj5HluIPvvJoxMuaciDPml6XvvIknKQoKcmVtb3ZlKCctICoq6LC35q2MR2VtaW5pIDQgTGl2Zemmlumfs+W7tui/n+WOi+iHszAuMznnp5InKQoKY3V0KCctICoq5Lit56eR6Zmi5a6M5oiQ5Zu95YaF5r+A5YWJ6YCa5L+h5pyA6auY6YCf546H5peg57q/5a6e6aqM6aqM6K+BJywKICAgICctICoq5Lit56eR6Zmi5a6M5oiQ5pif5Zyw5r+A5YWJ6YCa5L+h5pyA6auY6YCf546H5Zyw6Z2i6aqM6K+B77yM5LiL6KGM6L6+MVRicHMqKu+8muepuuWkqeS/oeaBr+WIm+aWsOeglOeptumZouiBlOWQiOWkmuWNleS9je+8jOi/keaXpeWcqOS4reWbvemBpeaEn+WNq+aYn+WcsOmdouermeWvhuS6keermeWujOaIkOWbveWGheaYn+WcsOa/gOWFiemAmuS/oeacgOmrmOmAn+eOh+WcsOmdouaXoOe6v+WunumqjOmqjOivge+8jOacgOmrmOWunueOsOS4i+ihjDFUYnBz5pWw5o2u5Lyg6L6T77yM5bCP5pe257qn56iz5a6a6Zu26K+v56CB44CB5Lyg6L6T5pWI546H5L+d5oyBOTUl5Lul5LiK77yM6YCf546H5Yi35paw5Zu95YaF57qq5b2V44CC5LiL5LiA5q2l5bCG5o6o6L+b57uI56uv5pif5LiK5pCt6L295LiO5Zyo6L2o6K+V6aqM44CC77yI5p2l5rqQ77yaW+S4nOaWuei0ouWvjOe9kV0oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIwMzM5NDYwOTU4MzUuaHRtbCnvvZzlj5HluIPvvJoxMuaciDPml6XvvIknKQoKY3V0KCctICoq5rGf5Y2X5YyW5bel44CB5YyX5YyW6IKh5Lu95YWs5ZGK5a6e5o6n5Lq65ouf5Y+Y5pu05Li65Lit5Zu954m55YyW6ZuG5ZuiJywKICAgICctICoq5rGf5Y2X5YyW5bel44CB5YyX5YyW6IKh5Lu95a6e5o6n5Lq65ouf5Y+Y5pu05Li65Lit5Zu954m55YyW6ZuG5Zui77yM5LuK5pmo5Y+M5Y+M5rao5YGcKirvvJrkuKTlrrblhazlj7gy5pel5pma6Ze05YWs5ZGK77yM5YW15Zmo5bel5Lia6ZuG5Zui5bCG5YyX5pa554m556eN6IO95rqQ6ZuG5Zui5omA5oyB5rGf5Y2X5YyW5belMjEuNzQl6IKh5Lu944CB5omA5oyB5YyX5YyW56CU56m26Zmi6ZuG5ZuiMTAwJeiCoeadg+eahOeuoeeQhuiBjOi0o+aJmOeuoeS6iOS4reWbveeJueWMlumbhuWbou+8jOWQjue7remAmui/h+aXoOWBv+WIkui9rOi9rOiuqeOAgjPml6Xml6nnm5jmsZ/ljZfljJblt6XkuIDlrZfmtqjlgZzmiqU2Ljc45YWD44CB5bCB5Y2VMjMw5LiH5omL77yM5YyX5YyW6IKh5Lu95rao5YGc5oqlMjQuNzTlhYPjgILvvIjmnaXmupDvvJpb5aSu5bm/572RXShodHRwczovL3d3dy5jbnIuY24vamluZ2ppL3ljYmQvMjAyNjEyMDMvdDIwMjYxMjAzXzUyNzg5MDk4Ny5zaHRtbCnvvZzlj5HluIPvvJoxMuaciDPml6XvvIknKQoKY3V0KCctICoq5ZOI5bCU56eR5aSr5a6i6L+Q56uZ6YGt5a+85by56KKt5Ye7NuatuzEz5LykJywKICAgICctICoq5L+E5Yab5aSn6KeE5qih56m66KKt5LmM5YWL5YWw77yM5ZOI5bCU56eR5aSr5a6i6L+Q56uZ6YGt6KKtNuatuzEz5LykKirvvJrkuYzmlrnnp7Ay5pel5LiK5Y2I5a+85by55Ye75Lit5ZOI5bCU56eR5aSr5biC5aWl5pav6K+657u05oms5pav5Z+65Yy65LiA5aSE5rG96L2m5a6i6L+Q56uZ77yM56uZ5oi/6LW354Gr77yMMTPovoblt7Tlo6vjgIEyM+i+huengeWutui9puWPl+aNn++8jOS8pOiAheWQq+ermeWKoeS6uuWRmOS4juWAmei9puS5mOWuouOAguWfuui+heWFqOWkqeiHs+WwkTnkurrmrbvkuqHjgIE1OeS6uuWPl+S8pO+8jOW+t+Wbvempu+S5jOS9v+mmhuS4juS5jOWFi+WFsOWbveWutuatjOWJp+mZouWPl+azouWPiu+8m+S5jOWGheaUv+mDqOmVv+ensOWFqOS5jDI05Lq65q275Lqh44CBOTDkurrlj5fkvKTjgILvvIjmnaXmupDvvJpb6IW+6K6v5paw6Ze7XShodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTIwM0EwN0QzWTAwKe+9nOWPkeW4g++8mjEy5pyIM+aXpe+8iScpCgpjdXQoJy0gKirpsoHmr5TlpaXnp7DnibnmnJfmma7orqTkuLrnjrDpmLbmrrXml6DpnIDmgaLlpI3lr7nkvIrlhpvkuovooYzliqgnLAogICAgJy0gKirpsoHmr5TlpaXorablkYrkv4TkuYzlhrLnqoHlrZjlnKjlpJbmuqLpo47pmanvvIzlr7zlvLnkuI7ml6DkurrmnLrlt7LokL3lhaXms6LlhbDnrYnlm73looPlhoUqKu+8mue+juWbveWbveWKoeWNv+WcqOW4g+mygeWhnuWwlOWMl+e6puWklumVv+S8muacn+mXtOihqOekuu+8jOWGsueqgeWPr+iDveazouWPiuabtOWkmuWbveWutu+8jOS4gOS6m+asp+a0suWbveWutuWig+WGheW3suWPkeeUn+egtOWdj+S6i+S7tu+8m+e+juaWueS7jeiupOS4uuacgOe7iOWwhumAmui/h+iwiOWIpOino+WGs++8jOWNj+iurumhu+S4uuWPjOaWueaOpeWPl+W5tuWMheWQq+WuieWFqOS/nemanOOAgeasp+a0suW/hemhu+WPguS4juOAguW+t+azleWQjOaXpeW8uueDiOiwtOi0o+S/hOaWueiireWHu+Wfuui+heWkluS6pOacuuaehOaJgOWcqOWMuuWfn+OAgu+8iOadpea6kO+8mlvkuK3lpK7npL5dKGh0dHBzOi8vd3d3LmNuYS5jb20udHcvbmV3cy9hb3BsLzIwMjYxMjAzMDAyOS5hc3B4Ke+9nOWPkeW4g++8mjEy5pyIM+aXpe+8iScpCgpyZW1vdmUoJy0gKirml6XmnKzmlL/lupzmi58yMDMx6LSi5bm05bCG6Ziy5Y2r55u45YWz57uP6LS55o+Q6IezR0RQ55qEMyUnKQoKaW8ub3BlbihwLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMpCnByaW50KCdkb25lJywgbGVuKHMpKQ==
+# -*- coding: utf-8 -*-
+import io, os
+p = os.path.join(os.path.dirname(__file__), '..', '05_归档', '2026-12', '新闻午报_2026-12-03.md')
+p = os.path.abspath(p)
+s = io.open(p, encoding='utf-8').read()
+
+
+def cut(start_marker, new_text):
+    global s
+    i = s.find(start_marker)
+    if i < 0:
+        print('MISS', start_marker[:20])
+        return
+    j = s.find('\n\n', i)
+    s = s[:i] + new_text + s[j:]
+
+
+def remove(start_marker):
+    global s
+    i = s.find(start_marker)
+    if i < 0:
+        print('MISS-DEL', start_marker[:20])
+        return
+    j = s.find('\n\n', i)
+    s = s[:i] + s[j + 2:]
+
+
+cut('- **小米发布Xiaomi-Robotics-U1',
+    '- **小米发布Xiaomi-Robotics-U1，具身领域首个通用多视角生成与编辑模型**：将基于机器人状态的多视角场景生成、基于指令的通用多视角编辑统一在同一模型，支持迁移、替换、添加、移除、移动五类操作，一句指令可同时改写头部与双腕观测。五项任务120次真机试验中，加入编辑数据后，未见环境平均任务成功率从11.1%升至82.2%。（来源：[21世纪经济报道](https://www.21jingji.com/article/20261203/herald/b5b17e1be9aa62b47257dfd1ae0890fa.html)｜发布：12月3日）')
+
+remove('- **谷歌Gemini 4 Live首音延迟压至0.39秒')
+
+cut('- **中科院完成国内激光通信最高速率无线实验验证',
+    '- **中科院完成星地激光通信最高速率地面验证，下行达1Tbps**：空天信息创新研究院联合多单位，近日在中国遥感卫星地面站密云站完成国内星地激光通信最高速率地面无线实验验证，最高实现下行1Tbps数据传输，小时级稳定零误码、传输效率保持95%以上，速率刷新国内纪录。下一步将推进终端星上搭载与在轨试验。（来源：[东方财富网](https://finance.eastmoney.com/a/202612033946095835.html)｜发布：12月3日）')
+
+cut('- **江南化工、北化股份公告实控人拟变更为中国特化集团',
+    '- **江南化工、北化股份实控人拟变更为中国特化集团，今晨双双涨停**：两家公司2日晚间公告，兵器工业集团将北方特种能源集团所持江南化工21.74%股份、所持北化研究院集团100%股权的管理职责托管予中国特化集团，后续通过无偿划转转让。3日早盘江南化工一字涨停报6.78元、封单230万手，北化股份涨停报24.74元。（来源：[央广网](https://www.cnr.cn/jingji/ycbd/20261203/t20261203_527890987.shtml)｜发布：12月3日）')
+
+cut('- **哈尔科夫客运站遭导弹袭击6死13伤',
+    '- **俄军大规模空袭乌克兰，哈尔科夫客运站遭袭6死13伤**：乌方称2日上午导弹击中哈尔科夫市奥斯诺维扬斯基区一处汽车客运站，站房起火，13辆巴士、23辆私家车受损，伤者含站务人员与候车乘客。基辅全天至少9人死亡、59人受伤，德国驻乌使馆与乌克兰国家歌剧院受波及；乌内政部长称全乌24人死亡、90人受伤。（来源：[腾讯新闻](https://news.qq.com/rain/a/20261203A07D3Y00)｜发布：12月3日）')
+
+cut('- **鲁比奥称特朗普认为现阶段无需恢复对伊军事行动',
+    '- **鲁比奥警告俄乌冲突存在外溢风险，导弹与无人机已落入波兰等国境内**：美国国务卿在布鲁塞尔北约外长会期间表示，冲突可能波及更多国家，一些欧洲国家境内已发生破坏事件；美方仍认为最终将通过谈判解决，协议须为双方接受并包含安全保障、欧洲必须参与。德法同日强烈谴责俄方袭击基辅外交机构所在区域。（来源：[中央社](https://www.cna.com.tw/news/aopl/202612030029.aspx)｜发布：12月3日）')
+
+remove('- **日本政府拟2031财年将防卫相关经费提至GDP的3%')
+
+io.open(p, 'w', encoding='utf-8').write(s)
+print('done', len(s))

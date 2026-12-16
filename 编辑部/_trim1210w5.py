@@ -1,1 +1,22 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gIjA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+aZmuaKpV8yMDI2LTEyLTEwLm1kIgpzID0gaW8ub3BlbihwLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKCm9sZCA9ICgKICAgICIqKuWVhuWKoemDqOWwsee+juWwhua2ieWNjua2iOaegeazleahiOe6s+WFpTIwMjfotKLlubTlm73pmLLmjojmnYPms5XmoYjnrZTorrDogIXpl67vvJrlvLrng4jkuI3mu6HjgIHlnZrlhrPlj43lr7kqKu+8miIKICAgICIxMuaciDEw5pelMjA6MzjvvIzllYbliqHpg6jmlrDpl7vlj5HoqIDkurrnp7DvvIznvo7mlrnlrqHorq7mlofmnKznurPlhaXjgIrnoazku7bmioDmnK/mjqfliLblpJrovrnljY/lkIzms5XmoYjjgIvjgIrkurrlt6Xmmbrog73nm5HnrqHms5XmoYjjgIsiCiAgICAi44CK6Iqv54mH5a6J5YWo5rOV5qGI44CL562J5raJ5Y2O5raI5p6B5rOV5qGI5Li76KaB5YaF5a6577yM5Y+v6IO95Zyo5bm05bqV5YmN5q2j5byP5oiQ5rOV77yM5ouf6L+b5LiA5q2l5Yqg5Lil6Iqv54mH5ZKM566X5Yqb5a+55Y2O5Ye65Y+j566h5Yi244CBIgogICAgIuiDgei/q+esrOS4ieaWuemFjeWQiOiuvumZkOOAguWPkeiogOS6uuihqOekuuWwhuWvhuWIh+WFs+azqOeri+azlei/m+Wxle+8jOWmgue+juaWueS4gOaEj+WtpOihjOW/heWwhuWdmuWGs+mHh+WPluaOquaWveS6iOS7peWPjeWItuOAgiIKKQpuZXcgPSAoCiAgICAiKirllYbliqHpg6jlsLHnvo7lsIbmtonljY7mtojmnoHms5XmoYjnurPlhaUyMDI36LSi5bm05Zu96Ziy5o6I5p2D5rOV5qGI562U6K6w6ICF6Zeu77ya5by654OI5LiN5ruh44CB5Z2a5Yaz5Y+N5a+5KirvvJoiCiAgICAiMTLmnIgxMOaXpTIwOjM477yM5ZWG5Yqh6YOo5paw6Ze75Y+R6KiA5Lq656ew77yM576O5pa55a6h6K6u5paH5pys57qz5YWl44CK56Gs5Lu25oqA5pyv5o6n5Yi25aSa6L655Y2P5ZCM5rOV5qGI44CL44CK5Lq65bel5pm66IO955uR566h5rOV5qGI44CLIgogICAgIuOAiuiKr+eJh+WuieWFqOazleahiOOAi+etiea2ieWNjua2iOaegeazleahiO+8jOWPr+iDveWcqOW5tOW6leWJjeaIkOazle+8jOaLn+i/m+S4gOatpeWKoOS4peiKr+eJh+WSjOeul+WKm+WvueWNjuWHuuWPo+euoeWItuOAgeiDgei/q+esrOS4ieaWuemFjeWQiOiuvumZkOOAgiIKICAgICLlj5HoqIDkurrooajnpLrlpoLnvo7mlrnkuIDmhI/lraTooYzvvIzlv4XlsIblnZrlhrPph4flj5bmjqrmlr3kuojku6Xlj43liLbjgIIiCikKYXNzZXJ0IG9sZCBpbiBzCnMgPSBzLnJlcGxhY2Uob2xkLCBuZXcsIDEpCmlvLm9wZW4ocCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZShzKQpwcmludCgi5bey5Y6LIik=
+# -*- coding: utf-8 -*-
+import io
+
+p = "05_归档/2026-12/新闻晚报_2026-12-10.md"
+s = io.open(p, encoding="utf-8").read()
+
+old = (
+    "**商务部就美将涉华消极法案纳入2027财年国防授权法案答记者问：强烈不满、坚决反对**："
+    "12月10日20:38，商务部新闻发言人称，美方审议文本纳入《硬件技术控制多边协同法案》《人工智能监管法案》"
+    "《芯片安全法案》等涉华消极法案主要内容，可能在年底前正式成法，拟进一步加严芯片和算力对华出口管制、"
+    "胁迫第三方配合设限。发言人表示将密切关注立法进展，如美方一意孤行必将坚决采取措施予以反制。"
+)
+new = (
+    "**商务部就美将涉华消极法案纳入2027财年国防授权法案答记者问：强烈不满、坚决反对**："
+    "12月10日20:38，商务部新闻发言人称，美方审议文本纳入《硬件技术控制多边协同法案》《人工智能监管法案》"
+    "《芯片安全法案》等涉华消极法案，可能在年底前成法，拟进一步加严芯片和算力对华出口管制、胁迫第三方配合设限。"
+    "发言人表示如美方一意孤行，必将坚决采取措施予以反制。"
+)
+assert old in s
+s = s.replace(old, new, 1)
+io.open(p, "w", encoding="utf-8").write(s)
+print("已压")

@@ -1,1 +1,20 @@
-aW1wb3J0IHVybGxpYi5yZXF1ZXN0LCB1cmxsaWIucGFyc2UsIGpzb24sIGRhdGV0aW1lCgpkZWYgcShrZXkpOgogICAgYmFzZSA9ICgnaHR0cDovL3d3dy5jbmluZm8uY29tLmNuL25ldy9mdWxsdGV4dFNlYXJjaC9mdWxsP3NlYXJjaGtleT0nICsgdXJsbGliLnBhcnNlLnF1b3RlKGtleSkgKwogICAgICAgICAgICAnJnNkYXRlPTIwMjYtMTItMTAmZWRhdGU9MjAyNi0xMi0xMSZpc2Z1bGx0ZXh0PWZhbHNlJnNvcnROYW1lPW5vdGhpbmcmc29ydFR5cGU9ZGVzYyZwYWdlTnVtPTEmcGFnZVNpemU9MjAnKQogICAgcmVxID0gdXJsbGliLnJlcXVlc3QuUmVxdWVzdChiYXNlLCBoZWFkZXJzPXsnVXNlci1BZ2VudCc6ICdNb3ppbGxhLzUuMCcsICdBY2NlcHQnOiAnYXBwbGljYXRpb24vanNvbicsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICdSZWZlcmVyJzogJ2h0dHA6Ly93d3cuY25pbmZvLmNvbS5jbi8nfSkKICAgIGQgPSBqc29uLmxvYWRzKHVybGxpYi5yZXF1ZXN0LnVybG9wZW4ocmVxLCB0aW1lb3V0PTMwKS5yZWFkKCkuZGVjb2RlKCd1dGYtOCcsICdpZ25vcmUnKSkKICAgIHByaW50KCc9PScsIGtleSwgZC5nZXQoJ3RvdGFsQW5ub3VuY2VtZW50JykpCiAgICBmb3IgYSBpbiAoZC5nZXQoJ2Fubm91bmNlbWVudHMnKSBvciBbXSlbOjhdOgogICAgICAgIHR0ID0gYVsnYW5ub3VuY2VtZW50VGl0bGUnXS5yZXBsYWNlKCc8ZW0+JywgJycpLnJlcGxhY2UoJzwvZW0+JywgJycpCiAgICAgICAgdCA9IGRhdGV0aW1lLmRhdGV0aW1lLmZyb210aW1lc3RhbXAoYVsnYW5ub3VuY2VtZW50VGltZSddIC8gMTAwMCkKICAgICAgICBwcmludCgnICAnLCB0LnN0cmZ0aW1lKCclbS0lZCAlSDolTScpLCBhWydzZWNDb2RlJ10sIHR0Wzo1Nl0sICd8JywKICAgICAgICAgICAgICAnaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8lcy8lcy5QREYnICUgKHQuc3RyZnRpbWUoJyVZLSVtLSVkJyksIGFbJ2FkanVuY3RVcmwnXS5zcGxpdCgnLycpWy0xXS5yZXBsYWNlKCcuUERGJywgJycpKSkKCmZvciBrIGluIFsnNjAwODg2JywgJzYwMDM3MCcsICflm73mipXnlLXlipsnLCAn5LiJ5oi/5be3J106CiAgICB0cnk6CiAgICAgICAgcShrKQogICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOgogICAgICAgIHByaW50KCdFUlInLCBlKQ==
+import urllib.request, urllib.parse, json, datetime
+
+def q(key):
+    base = ('http://www.cninfo.com.cn/new/fulltextSearch/full?searchkey=' + urllib.parse.quote(key) +
+            '&sdate=2026-12-10&edate=2026-12-11&isfulltext=false&sortName=nothing&sortType=desc&pageNum=1&pageSize=20')
+    req = urllib.request.Request(base, headers={'User-Agent': 'Mozilla/5.0', 'Accept': 'application/json',
+                                                'Referer': 'http://www.cninfo.com.cn/'})
+    d = json.loads(urllib.request.urlopen(req, timeout=30).read().decode('utf-8', 'ignore'))
+    print('==', key, d.get('totalAnnouncement'))
+    for a in (d.get('announcements') or [])[:8]:
+        tt = a['announcementTitle'].replace('<em>', '').replace('</em>', '')
+        t = datetime.datetime.fromtimestamp(a['announcementTime'] / 1000)
+        print('  ', t.strftime('%m-%d %H:%M'), a['secCode'], tt[:56], '|',
+              'http://static.cninfo.com.cn/finalpage/%s/%s.PDF' % (t.strftime('%Y-%m-%d'), a['adjunctUrl'].split('/')[-1].replace('.PDF', '')))
+
+for k in ['600886', '600370', '国投电力', '三房巷']:
+    try:
+        q(k)
+    except Exception as e:
+        print('ERR', e)

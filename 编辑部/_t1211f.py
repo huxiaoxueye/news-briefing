@@ -1,1 +1,18 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBzeXMKc3lzLnBhdGguaW5zZXJ0KDAsIHIiQzpcVXNlcnNcQWRtaW5pc3RyYXRvclxXb3JrQnVkZHlcc3BhY2VzXDIwMjZfMTFfMTlfMjEtMDktMjFc57yW6L6R6YOoIikKZnJvbSB0ZXh0bWV0cmljIGltcG9ydCBwbGFpbl9sZW4KClAgPSByIkM6XFVzZXJzXEFkbWluaXN0cmF0b3JcV29ya0J1ZGR5XHNwYWNlc1wyMDI2XzExXzE5XzIxLTA5LTIxXOe8lui+kemDqFwwNV/lvZLmoaNcMjAyNi0xMlzmlrDpl7vml6nmiqVfMjAyNi0xMi0xMS5tZCIKbGluZXMgPSBpby5vcGVuKFAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKS5zcGxpdCgiXG4iKQpORVcgPSBbCiAiLSAqKuiKr+eJh+WFg+WZqOS7tui/juadpeaWsOS4gOi9rua2qOS7t++8mlBJ44CBQWx0ZXJh44CBU2VtdGVjaOebuOe7p+WPkeWHve+8jDEw5pyI5Lul5p2l5bey5Y2B5L2Z5a62KirvvJpQb3dlciBJbnRlZ3JhdGlvbnPpgJrnn6XlrqLmiLfoh6oyMDI35bm05LiA5a2j5bqm5a+56YOo5YiG5Lqn5ZOB57q/5o+Q5Lu377ybRlBHQeWOguWVhkFsdGVyYeiHqjIwMjflubQx5pyIMTfml6XotbfosIPku7fvvJtTZW10ZWNo5bey5LqOMjAyNuW5tDEy5pyIMeaXpeeOh+WFiOiQveWcsOOAguS4ieWutuWFrOWPuOWdh+aPkOWPiuiDvea6kOOAgeWOn+adkOaWmeWPiuWFg+WZqOS7tuaIkOacrOS4iuWNh++8jFNlbXRlY2jlj6bnp7DmiYDmnInkuqflk4Hnur/kvpvlupTku43nhLblj5fpmZDjgILvvIjmnaXmupDvvJpb5LiK5rW36K+B5Yi45oqlwrfohb7orq/mlrDpl7tdKGh0dHBzOi8vbmV3cy5xcS5jb20vcmFpbi9hLzIwMjYxMjExQTA0UzJFMDAp772cMTLmnIgxMeaXpe+8iSIsCl0KZm9yIGl0ZW0gaW4gTkVXOgogICAgcHJpbnQocGxhaW5fbGVuKGl0ZW0pKQpmb3IgaSwgbG4gaW4gZW51bWVyYXRlKGxpbmVzKToKICAgIGlmIGxuLnN0YXJ0c3dpdGgoIi0gKiroiq/niYflhYPlmajku7bov47mnaXmlrDkuIDova7mtqjku7ciKToKICAgICAgICBsaW5lc1tpXSA9IE5FV1swXQogICAgICAgIGJyZWFrCmlvLm9wZW4oUCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZSgiXG4iLmpvaW4obGluZXMpKQpwcmludCgib2siKQ==
+# -*- coding: utf-8 -*-
+import io, sys
+sys.path.insert(0, r"C:\Users\Administrator\WorkBuddy\spaces\2026_11_19_21-09-21\编辑部")
+from textmetric import plain_len
+
+P = r"C:\Users\Administrator\WorkBuddy\spaces\2026_11_19_21-09-21\编辑部\05_归档\2026-12\新闻早报_2026-12-11.md"
+lines = io.open(P, encoding="utf-8").read().split("\n")
+NEW = [
+ "- **芯片元器件迎来新一轮涨价：PI、Altera、Semtech相继发函，10月以来已十余家**：Power Integrations通知客户自2027年一季度对部分产品线提价；FPGA厂商Altera自2027年1月17日起调价；Semtech已于2026年12月1日率先落地。三家公司均提及能源、原材料及元器件成本上升，Semtech另称所有产品线供应仍然受限。（来源：[上海证券报·腾讯新闻](https://news.qq.com/rain/a/20261211A04S2E00)｜12月11日）",
+]
+for item in NEW:
+    print(plain_len(item))
+for i, ln in enumerate(lines):
+    if ln.startswith("- **芯片元器件迎来新一轮涨价"):
+        lines[i] = NEW[0]
+        break
+io.open(P, "w", encoding="utf-8").write("\n".join(lines))
+print("ok")

@@ -1,1 +1,13 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZQpwID0gcidDOi9Vc2Vycy9BZG1pbmlzdHJhdG9yL1dvcmtCdWRkeS9zcGFjZXMvMjAyNl8xMV8xOV8yMS0wOS0yMS/nvJbovpHpg6gvMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDEubWQnCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQpmb3IgbGluZSBpbiBzLnNwbGl0KCdcbicpOgogICAgbSA9IHJlLm1hdGNoKHInLSBcKlwqKC4rPylcKlwqW++8mjpdKC4qKSQnLCBsaW5lKQogICAgaWYgbSBhbmQgJ++8iOadpea6kCcgaW4gbGluZToKICAgICAgICBiID0gbS5ncm91cCgyKS5zcGxpdCgn77yI5p2l5rqQJylbMF0KICAgICAgICB0b3QgPSBsZW4obS5ncm91cCgxKSkgKyBsZW4oYikKICAgICAgICBpZiB0b3QgPiAyMDA6CiAgICAgICAgICAgIHNlbnRzID0gW3ggZm9yIHggaW4gcmUuc3BsaXQocicoPzw944CCKScsIGIpIGlmIHguc3RyaXAoKV0KICAgICAgICAgICAgcHJpbnQodG90LCAnfCcsIG0uZ3JvdXAoMSlbOjI0XSkKICAgICAgICAgICAgcHJpbnQoJyAgIOacq+WPpTonLCBzZW50c1stMV1bOjcwXSk=
+# -*- coding: utf-8 -*-
+import io, re
+p = r'C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻午报_2026-12-01.md'
+s = io.open(p, encoding='utf-8').read()
+for line in s.split('\n'):
+    m = re.match(r'- \*\*(.+?)\*\*[：:](.*)$', line)
+    if m and '（来源' in line:
+        b = m.group(2).split('（来源')[0]
+        tot = len(m.group(1)) + len(b)
+        if tot > 200:
+            sents = [x for x in re.split(r'(?<=。)', b) if x.strip()]
+            print(tot, '|', m.group(1)[:24])
+            print('   末句:', sents[-1][:70])

@@ -1,1 +1,14 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZSwgdXJsbGliLnJlcXVlc3QKCnUgPSAiaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIwNzM5NDg3ODc0MzkuaHRtbCIKcnEgPSB1cmxsaWIucmVxdWVzdC5SZXF1ZXN0KHUsIGhlYWRlcnM9eyJVc2VyLUFnZW50IjogIk1vemlsbGEvNS4wIn0pCmggPSB1cmxsaWIucmVxdWVzdC51cmxvcGVuKHJxLCB0aW1lb3V0PTI1KS5yZWFkKCkuZGVjb2RlKCJ1dGYtOCIsICJpZ25vcmUiKQp0ID0gcmUuc2VhcmNoKHIiPHRpdGxlPiguKj8pPC90aXRsZT4iLCBoLCByZS5TKQpwcmludCgiVElUTEU6IiwgdC5ncm91cCgxKS5zdHJpcCgpIGlmIHQgZWxzZSAiTk8gVElUTEUiKQptID0gcmUuZmluZGFsbChyIu+8iOaWh+eroOadpea6kO+8mihbXu+8iV17MiwzMH0p77yJIiwgaCkKbTIgPSByZS5maW5kYWxsKHInIm1lZGlhIlxzKjpccyoiKFteIl17MSwzMH0pIicsIGgpCnByaW50KCLkvZzogIU6Iiwgc2V0KG0pIG9yIHNldChtMikgb3IgIuacquagh+azqCIpCnBzID0gcmUuZmluZGFsbChyIjxwW14+XSo+KC4qPyk8L3A+IiwgaCwgcmUuUykKYm9keSA9ICIiLmpvaW4ocmUuc3ViKHIiPFtePl0rPiIsICIiLCBwKSBmb3IgcCBpbiBwcyBpZiBsZW4ocCkgPiAyMCkKcHJpbnQocmUuc3ViKHIiXHMrIiwgIiAiLCBib2R5KVs6NjAwXSk=
+# -*- coding: utf-8 -*-
+import io, re, urllib.request
+
+u = "https://finance.eastmoney.com/a/202612073948787439.html"
+rq = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"})
+h = urllib.request.urlopen(rq, timeout=25).read().decode("utf-8", "ignore")
+t = re.search(r"<title>(.*?)</title>", h, re.S)
+print("TITLE:", t.group(1).strip() if t else "NO TITLE")
+m = re.findall(r"（文章来源：([^）]{2,30})）", h)
+m2 = re.findall(r'"media"\s*:\s*"([^"]{1,30})"', h)
+print("作者:", set(m) or set(m2) or "未标注")
+ps = re.findall(r"<p[^>]*>(.*?)</p>", h, re.S)
+body = "".join(re.sub(r"<[^>]+>", "", p) for p in ps if len(p) > 20)
+print(re.sub(r"\s+", " ", body)[:600])

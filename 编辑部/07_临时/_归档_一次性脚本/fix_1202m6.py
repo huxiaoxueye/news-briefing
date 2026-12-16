@@ -1,1 +1,18 @@
-aW1wb3J0IHJlCnAgPSAiQzovVXNlcnMvQWRtaW5pc3RyYXRvci9Xb3JrQnVkZHkvc3BhY2VzLzIwMjZfMTFfMTlfMjEtMDktMjEv57yW6L6R6YOoLzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+WNiOaKpV8yMDI2LTEyLTAyLm1kIgpzID0gb3BlbihwLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKCmEgPSAiNy4gKirml6Xpn6nogqHluILlpKfmtqjvvIzml6Xnu48yMjXmtqgyJeOAgemfqeWbvee7vOaMh+a2qDIuNzMl44CCKiog5a2Y5YKo5LiO5YWI6L+b5bCB6KOF6aKG5rao77yM6Z+p5Zu9MTHmnIhDUEnlkIzmr5QyLjcl5L2O5LqO6aKE5pyf44CCIgpiID0gIjcuICoq5pel6Z+p6IKh5biC5aSn5rao77yM5pel57uPMjI155uY5Lit5rao6LaFMiXjgIHpn6nlm73nu7zmjIfmtqgyLjczJeOAgioqIOWtmOWCqOS4juWFiOi/m+Wwgeijhemihua2qO+8jOmfqeWbvTEx5pyIQ1BJ5ZCM5q+UMi43JeOAgiIKYXNzZXJ0IGEgaW4gcwpzID0gcy5yZXBsYWNlKGEsIGIpCgpvcGVuKHAsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKCiMg6YCf6KeI5a2X5pWw5aSN5qC4CmJvZHkgPSBzLnNwbGl0KCIjIyDkuIDjgIHljYjmiqXpgJ/op4giKVsxXS5zcGxpdCgiXG4tLS0iKVswXQpmb3IgaSwgaXQgaW4gZW51bWVyYXRlKHJlLmZpbmRhbGwociJeXGQrXC5ccysoLispJCIsIGJvZHksIHJlLk0pLCAxKToKICAgIHBsYWluID0gcmUuc3ViKHIi77yIXFtbXlxdXSpcXVwoW14pXSpcKVte77yJXSrvvIkiLCAiIiwgaXQpCiAgICBwbGFpbiA9IHJlLnN1YihyIlwqXCp8WypgXSIsICIiLCBwbGFpbikKICAgIHBsYWluID0gcmUuc3ViKHIiXHMiLCAiIiwgcGxhaW4pCiAgICBwcmludChpLCBsZW4ocGxhaW4pKQ==
+import re
+p = "C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻午报_2026-12-02.md"
+s = open(p, encoding='utf-8').read()
+
+a = "7. **日韩股市大涨，日经225涨2%、韩国综指涨2.73%。** 存储与先进封装领涨，韩国11月CPI同比2.7%低于预期。"
+b = "7. **日韩股市大涨，日经225盘中涨超2%、韩国综指涨2.73%。** 存储与先进封装领涨，韩国11月CPI同比2.7%。"
+assert a in s
+s = s.replace(a, b)
+
+open(p, 'w', encoding='utf-8').write(s)
+
+# 速览字数复核
+body = s.split("## 一、午报速览")[1].split("\n---")[0]
+for i, it in enumerate(re.findall(r"^\d+\.\s+(.+)$", body, re.M), 1):
+    plain = re.sub(r"（\[[^\]]*\]\([^)]*\)[^）]*）", "", it)
+    plain = re.sub(r"\*\*|[*`]", "", plain)
+    plain = re.sub(r"\s", "", plain)
+    print(i, len(plain))

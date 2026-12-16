@@ -1,1 +1,28 @@
-aW1wb3J0IHN5cywganNvbiwgdGltZSwgdXJsbGliLnBhcnNlLCB1cmxsaWIucmVxdWVzdAoKQVBJID0gImh0dHA6Ly93d3cuY25pbmZvLmNvbS5jbi9uZXcvaGlzQW5ub3VuY2VtZW50L3F1ZXJ5IgpVQSA9ICgiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2ICIKICAgICAgIihLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzEyMC4wIFNhZmFyaS81MzcuMzYiKQpSRUYgPSAiaHR0cDovL3d3dy5jbmluZm8uY29tLmNuL25ldy9jb21tb25Vcmw/dXJsPWRpc2Nsb3N1cmUvbGlzdC9ub3RpY2UiCgoKZGVmIHBvc3QoZXh0cmEpOgogICAgYm9keSA9IHsicGFnZU51bSI6IDEsICJwYWdlU2l6ZSI6IDUwLCAiY29sdW1uIjogInN6c2UiLAogICAgICAgICAgICAidGFiTmFtZSI6ICJmdWxsdGV4dCIsICJzb3J0TmFtZSI6ICIiLCAic29ydFR5cGUiOiAiIiwKICAgICAgICAgICAgImlzSEx0aXRsZSI6ICJ0cnVlIn0KICAgIGJvZHkudXBkYXRlKGV4dHJhKQogICAgZGF0YSA9IHVybGxpYi5wYXJzZS51cmxlbmNvZGUoYm9keSkuZW5jb2RlKCkKICAgIHJlcSA9IHVybGxpYi5yZXF1ZXN0LlJlcXVlc3QoQVBJLCBkYXRhPWRhdGEsIGhlYWRlcnM9ewogICAgICAgICJVc2VyLUFnZW50IjogVUEsICJSZWZlcmVyIjogUkVGLAogICAgICAgICJDb250ZW50LVR5cGUiOiAiYXBwbGljYXRpb24veC13d3ctZm9ybS11cmxlbmNvZGVkOyBjaGFyc2V0PVVURi04IiwKICAgICAgICAiWC1SZXF1ZXN0ZWQtV2l0aCI6ICJYTUxIdHRwUmVxdWVzdCIsICJBY2NlcHQiOiAiKi8qIn0pCiAgICB3aXRoIHVybGxpYi5yZXF1ZXN0LnVybG9wZW4ocmVxLCB0aW1lb3V0PTMwKSBhcyByOgogICAgICAgIHJldHVybiBqc29uLmxvYWRzKHIucmVhZCgpLmRlY29kZSgidXRmLTgiLCAiaWdub3JlIikpCgoKZCA9IHBvc3QoeyJzZURhdGUiOiAiMjAyNi0xMi0wNH4yMDI2LTEyLTA1IiwgInNlYXJjaGtleSI6ICLotK3kubDotYTkuqcifSkKcHJpbnQoInRvdGFsIiwgZC5nZXQoInRvdGFsUmVjb3JkTnVtIikpCmZvciBhIGluIChkLmdldCgiYW5ub3VuY2VtZW50cyIpIG9yIFtdKVs6NTBdOgogICAgdCA9IGEuZ2V0KCJhbm5vdW5jZW1lbnRUaXRsZSIsICIiKQogICAgaWYgIuWNjumUkCIgaW4gdCBvciAi5piO5ZKMIiBpbiB0OgogICAgICAgIHByaW50KHQsICJodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vIiArIGFbImFkanVuY3RVcmwiXSk=
+import sys, json, time, urllib.parse, urllib.request
+
+API = "http://www.cninfo.com.cn/new/hisAnnouncement/query"
+UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+      "(KHTML, like Gecko) Chrome/120.0 Safari/537.36")
+REF = "http://www.cninfo.com.cn/new/commonUrl?url=disclosure/list/notice"
+
+
+def post(extra):
+    body = {"pageNum": 1, "pageSize": 50, "column": "szse",
+            "tabName": "fulltext", "sortName": "", "sortType": "",
+            "isHLtitle": "true"}
+    body.update(extra)
+    data = urllib.parse.urlencode(body).encode()
+    req = urllib.request.Request(API, data=data, headers={
+        "User-Agent": UA, "Referer": REF,
+        "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
+        "X-Requested-With": "XMLHttpRequest", "Accept": "*/*"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.loads(r.read().decode("utf-8", "ignore"))
+
+
+d = post({"seDate": "2026-12-04~2026-12-05", "searchkey": "购买资产"})
+print("total", d.get("totalRecordNum"))
+for a in (d.get("announcements") or [])[:50]:
+    t = a.get("announcementTitle", "")
+    if "华锐" in t or "明和" in t:
+        print(t, "http://static.cninfo.com.cn/" + a["adjunctUrl"])

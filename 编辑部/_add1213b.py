@@ -1,1 +1,29 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KcCA9ICIwNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vml6nmiqVfMjAyNi0xMi0xMy5tZCIKcyA9IG9wZW4ocCwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpCml0ZW0gPSAiLSAqKuS8iuacl+ensOWcqOW4g+S7gOWwlOS7peWNl+WHu+iQveS4gOaetue+juWGm01RLTnml6DkurrmnLoqKu+8muW9k+WcsOaXtumXtDEy5pel77yM5LyK5pyX5LyK5pav5YWw6Z2p5ZG95Y2r6Zif5a6j5biD5LiA5p62576O5YabTVEtOeaXoOS6uuacuuiiq+ivhuWIq+OAgeaLpuaIquW5tuWHu+iQve+8jOS6i+S7tuWPkeeUn+aXtuivpeaXoOS6uuacuuS+teWFpeS8iuacl+W4g+S7gOWwlOS7peWNl+mihuepuuOAguS8iuaWueitpuWRiumihuepuuaYr+atpuijheWKm+mHj1wi57qi57q/XCLvvIzku7vkvZXkvrXniq/lsIbpga3pmLLnqbrlj43lh7vjgILvvIjmnaXmupDvvJpb5aSu6KeG5paw6Ze7XShodHRwczovL3lzeHcuY2N0di5jbi9hcnRpY2xlLmh0bWw/dG9jX3N0eWxlX2lkPWZlZWRzX2RlZmF1bHQmaXRlbV9pZD0xNDAyMDY3NDEyNDkwNjE0MDUyMCZjaGFubmVsSWQ9MTExOSnvvZzlj5HluIPvvJoxMuaciDEz5pelMDA6MzjvvIlcbiIKYW5jaG9yID0gIi0gKirnibnmnJfmma7kuI7ms73ov57mlq/ln7rpgJror53pgL41MOWIhumSnyIKbGluZXMgPSBzLnNwbGl0KCJcbiIpCm91dCA9IFtdCmluc2VydGVkID0gRmFsc2UKZm9yIGksIGxuIGluIGVudW1lcmF0ZShsaW5lcyk6CiAgICBvdXQuYXBwZW5kKGxuKQogICAgaWYgKG5vdCBpbnNlcnRlZCkgYW5kIGxuLnN0YXJ0c3dpdGgoYW5jaG9yKToKICAgICAgICAjIOaPkuWIsOivpeadoeS5i+WQju+8iOS4i+S4gOadoeS5i+WJje+8ie+8m+atpOWkhCBsbiDmmK/mnKzmnaHvvIzlkI7pnaLpgJrluLjot5/nqbrooYwKICAgICAgICBwYXNzCiMg5a6a5L2N6ZSa54K55ZCO5LiA5Liq56m66KGM5aSE5o+S5YWlCmlkeCA9IE5vbmUKZm9yIGksIGxuIGluIGVudW1lcmF0ZShvdXQpOgogICAgaWYgbG4uc3RhcnRzd2l0aChhbmNob3IpOgogICAgICAgIGlkeCA9IGkgKyAxCiAgICAgICAgYnJlYWsKaWYgaWR4IGlzIG5vdCBOb25lOgogICAgIyDot7Pov4fntKfpmo/nmoTnqbrooYzvvIzmj5LlnKjnqbrooYzkuYvlkI7kv53mjIHmoLzlvI8KICAgIHdoaWxlIGlkeCA8IGxlbihvdXQpIGFuZCBvdXRbaWR4XS5zdHJpcCgpID09ICIiOgogICAgICAgIGlkeCArPSAxCiAgICBvdXQuaW5zZXJ0KGlkeCwgaXRlbS5yc3RyaXAoIlxuIikpCiAgICBzID0gIlxuIi5qb2luKG91dCkKICAgIG9wZW4ocCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZShzKQogICAgcHJpbnQoImluc2VydGVkIGF0IiwgaWR4KQplbHNlOgogICAgcHJpbnQoIkFOQ0hPUiBOT1QgRk9VTkQiKQo=
+# -*- coding: utf-8 -*-
+p = "05_归档/2026-12/新闻早报_2026-12-13.md"
+s = open(p, encoding="utf-8").read()
+item = "- **伊朗称在布什尔以南击落一架美军MQ-9无人机**：当地时间12日，伊朗伊斯兰革命卫队宣布一架美军MQ-9无人机被识别、拦截并击落，事件发生时该无人机侵入伊朗布什尔以南领空。伊方警告领空是武装力量\"红线\"，任何侵犯将遭防空反击。（来源：[央视新闻](https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=14020674124906140520&channelId=1119)｜发布：12月13日00:38）\n"
+anchor = "- **特朗普与泽连斯基通话逾50分钟"
+lines = s.split("\n")
+out = []
+inserted = False
+for i, ln in enumerate(lines):
+    out.append(ln)
+    if (not inserted) and ln.startswith(anchor):
+        # 插到该条之后（下一条之前）；此处 ln 是本条，后面通常跟空行
+        pass
+# 定位锚点后一个空行处插入
+idx = None
+for i, ln in enumerate(out):
+    if ln.startswith(anchor):
+        idx = i + 1
+        break
+if idx is not None:
+    # 跳过紧随的空行，插在空行之后保持格式
+    while idx < len(out) and out[idx].strip() == "":
+        idx += 1
+    out.insert(idx, item.rstrip("\n"))
+    s = "\n".join(out)
+    open(p, "w", encoding="utf-8").write(s)
+    print("inserted at", idx)
+else:
+    print("ANCHOR NOT FOUND")

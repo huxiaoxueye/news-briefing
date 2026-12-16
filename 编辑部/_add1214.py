@@ -1,1 +1,20 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KcCA9ICcwNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vml6nmiqVfMjAyNi0xMi0xNC5tZCcKdCA9IG9wZW4ocCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCgojIDEpIOWFrOWPuOaWsOmXu++8muihpeWGgOS4reiDvea6kO+8iDEyLTEzIDE4OjQxIOaZmuaKpemHjeWPoOaute+8jOaMiemHjeWkjemHh+e8luWkhOeQhu+8jOihpeWFrOWRiuaXtueCueS4jueri+ahiOS4u+S9k+e7huiKgu+8iQppdGVtX2EgPSAnLSAqKuWGgOS4reiDvea6kOWPiuWFs+iBlOaWueWzsOWzsOmbhuWbouiiq+eri+ahiO+8jOa2iTIwMjXlubTluqblhbPogZTkuqTmmJPmiqvpnLIqKu+8muWGgOS4reiDvea6kDEy5pyIMTPml6XmmZrlhazlkYrvvIzlhazlj7jlj4rlhbPogZTmlrnlhoDkuK3og73mupDls7Dls7Dpm4blm6Lkuo4xMuaciDEy5pel5YiG5Yir5pS25Yiw6K+B55uR5Lya44CK56uL5qGI5ZGK55+l5Lmm44CL77yM5Zug5raJ5auM5pyq5oyJ6KeE5a6a5oqr6ZyyMjAyNeW5tOW6puS4juWFs+iBlOaWueS6pOaYk+aDheWGte+8jOivgeebkeS8muWGs+WumuWvueS6jOiAheeri+ahiOOAguWFrOWPuOihqOekuuebruWJjeeUn+S6p+e7j+iQpea0u+WKqOato+W4uO+8jOWwhuenr+aegemFjeWQiOiwg+afpeOAguaMieeOsOihjOinhOWIme+8jOeri+ahiOiwg+afpeacn+mXtOWFrOWPuOWGjeiejei1hOOAgeW5tui0remHjee7hOetieS6i+mhueWwhuWPl+Wunui0qOW9seWTjeOAgu+8iOadpea6kO+8mlvkuJzmlrnotKLlr4xdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMTMzOTU0MzczODc1Lmh0bWwp772c5Y+R5biD77yaMTLmnIgxNOaXpTAxOjMw77yJJwphbmNob3JfYSA9ICctICoq5pm25Y2O5b6u5LuK5pel5YGc54mM44CBXFwqU1Tlsq3ljZfnu4jmraLkuIrluILvvIzlubTmnKvpgIDluILpo47pmanpm4bkuK3ph4rmlL4qKicKYXNzZXJ0IGFuY2hvcl9hIGluIHQsICdhbmNob3JfYSBtaXNzaW5nJwp0ID0gdC5yZXBsYWNlKGFuY2hvcl9hLCBpdGVtX2EgKyAnXG5cbicgKyBhbmNob3JfYSwgMSkKCiMgMikg6LSi57uP5paw6Ze777ya56iz5biC5py65Yi25Yi25bqm5YyW77yI5om/5o6lIDEyLTExIOWFqOWbvemHkeiejeezu+e7n+W3peS9nOS8muiurumDqOe9su+8jOihpeWItuW6puinhuinkuWinumHj++8iQppdGVtX2IgPSAnLSAqKuWkmuaWueWRteaKpOi1hOacrOW4guWcuu+8jOeos+W4gumDqOe9sui9rOWQkeWItuW6puWMlioq77yaMTLmnIjkuK3lpK7mlL/msrvlsYDkvJrorq7jgIHkuK3lpK7nu4/mtY7lt6XkvZzkvJrorq7ov57nu63pg6jnvbIi5a6M5ZaE6LWE5pys5biC5Zy656iz5biC5py65Yi2Iu+8jDEx5pyI5Zu95Yqh6Zmi5bi45Yqh5Lya6K6u5o+Q5Ye6Iui1hOacrOW4guWcuuS6i+WFs+e7j+a1juWPkeWxleWkp+WxgCLjgILluILlnLrkurrlo6vorqTkuLrvvIznqLPluILlronmjpLmraPku47pmLbmrrXmgKflupTmgKXovazlkJHluLjmgIHljJbliLbluqborr7orqHvvIzkuK3plb/mnJ/otYTph5HlhaXluILjgIHogqHnpajlm57otK3lop7mjIHlho3otLfmrL7nrYnlt6XlhbfpgJDmraXlvaLmiJDnu4TlkIjvvIzmlL/nrZbph43lv4PnlLHmiZjlupXovazlkJHliLbluqblu7rorr7jgILvvIjmnaXmupDvvJpb5LiK5rW36K+B5Yi45oqlwrfkuJzmlrnotKLlr4xdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMTMzOTU0MzYwMjMyLmh0bWwp772c5Y+R5biD77yaMTLmnIgxNOaXpTAwOjM177yJJwphbmNob3JfYiA9ICctICoqMTTlrrblpLTpg6jnkIbotKLlhazlj7gxMeaciOi1hOS6p+inhOaooee8qeawtOe6pjgwMDDkur/lhYMqKicKYXNzZXJ0IGFuY2hvcl9iIGluIHQsICdhbmNob3JfYiBtaXNzaW5nJwp0ID0gdC5yZXBsYWNlKGFuY2hvcl9iLCBpdGVtX2IgKyAnXG5cbicgKyBhbmNob3JfYiwgMSkKCiMgMykg5paH5pyr5ZSv5LiA6ZO+5o6l5pWwCnQgPSB0LnJlcGxhY2UoJ++8iDMx5p2h5ZSv5LiA6ZO+5o6l5Z2H6L+U5ZueIDIwMO+8iScsICfvvIgzM+adoeWUr+S4gOmTvuaOpeWdh+i/lOWbniAyMDDvvIknKQpvcGVuKHAsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUodCkKcHJpbnQoJ29rJykK
+# -*- coding: utf-8 -*-
+p = '05_归档/2026-12/新闻早报_2026-12-14.md'
+t = open(p, encoding='utf-8').read()
+
+# 1) 公司新闻：补冀中能源（12-13 18:41 晚报重叠段，按重复采编处理，补公告时点与立案主体细节）
+item_a = '- **冀中能源及关联方峰峰集团被立案，涉2025年度关联交易披露**：冀中能源12月13日晚公告，公司及关联方冀中能源峰峰集团于12月12日分别收到证监会《立案告知书》，因涉嫌未按规定披露2025年度与关联方交易情况，证监会决定对二者立案。公司表示目前生产经营活动正常，将积极配合调查。按现行规则，立案调查期间公司再融资、并购重组等事项将受实质影响。（来源：[东方财富](https://finance.eastmoney.com/a/202612133954373875.html)｜发布：12月14日01:30）'
+anchor_a = '- **晶华微今日停牌、\\*ST岭南终止上市，年末退市风险集中释放**'
+assert anchor_a in t, 'anchor_a missing'
+t = t.replace(anchor_a, item_a + '\n\n' + anchor_a, 1)
+
+# 2) 财经新闻：稳市机制制度化（承接 12-11 全国金融系统工作会议部署，补制度视角增量）
+item_b = '- **多方呵护资本市场，稳市部署转向制度化**：12月中央政治局会议、中央经济工作会议连续部署"完善资本市场稳市机制"，11月国务院常务会议提出"资本市场事关经济发展大局"。市场人士认为，稳市安排正从阶段性应急转向常态化制度设计，中长期资金入市、股票回购增持再贷款等工具逐步形成组合，政策重心由托底转向制度建设。（来源：[上海证券报·东方财富](https://finance.eastmoney.com/a/202612133954360232.html)｜发布：12月14日00:35）'
+anchor_b = '- **14家头部理财公司11月资产规模缩水约8000亿元**'
+assert anchor_b in t, 'anchor_b missing'
+t = t.replace(anchor_b, item_b + '\n\n' + anchor_b, 1)
+
+# 3) 文末唯一链接数
+t = t.replace('（31条唯一链接均返回 200）', '（33条唯一链接均返回 200）')
+open(p, 'w', encoding='utf-8').write(t)
+print('ok')

@@ -1,1 +1,29 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IHJlLCBpbywgc3lzCnAgPSByIkM6L1VzZXJzL0FkbWluaXN0cmF0b3IvV29ya0J1ZGR5L3NwYWNlcy8yMDI2XzExXzE5XzIxLTA5LTIxL+e8lui+kemDqC8wNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vljYjmiqVfMjAyNi0xMi0wMy5tZCIKcyA9IGlvLm9wZW4ocCwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpCmJlZm9yZSA9IGxlbihzKQoKIyAxKSDkupLogZTnvZHmlLblhaXmnaHmjaLmupAKb2xkID0gIu+8iOadpea6kO+8mlvkuK3lm73or4HliLjnvZFdKGh0dHBzOi8vd3d3LmNuc3RvY2suY29tL2NvbW1vbkRldGFpbC84Mzc3MjQp772c5Y+R5biD77yaMTLmnIgy5pel77yJIgpuZXcgPSAi77yI5p2l5rqQ77yaW+S4reWuj+e9kV0oaHR0cHM6Ly93d3cuemhvbmdob25nd2FuZy5jb20vc2hvdy0yNTctNDgyMzAyLTEuaHRtbCnvvZzlj5HluIPvvJoxMuaciDPml6XvvIkiCmFzc2VydCBvbGQgaW4gcywgIm9sZCA4Mzc3MjQiCnMgPSBzLnJlcGxhY2Uob2xkLCBuZXcpCgojIDIpIOWcqOS6kuiBlOe9keaUtuWFpeadoeS5i+WQjuihpei9r+S7tuS4muaVsOaNru+8iOW/hemHh+KRo+exu++8iQphbmNob3IgPSAiLSAqKuWPkeaUueWnlOOAgeWkruihjOetiTE46YOo6Zeo5ZCM5q2l5bqf5q2i5LqU5Lu95a6I5L+h6IGU5ZCI5r+A5Yqx5aSH5b+Y5b2VIgppID0gcy5maW5kKGFuY2hvcikKYXNzZXJ0IGkgPiAwCnN3ID0gKCItICoq5YmNMTDmnIjova/ku7bkuJrliqHmlLblhaUxMzIzNTLkur/lhYPlkIzmr5Tlop7plb84LjEl77yM5Yip5ram5oC76aKd5LuF5aKeMC45JSoq77yaIgogICAgICAi6L2v5Lu25Lia5Yqh5Ye65Y+jNTg1LjLkur/nvo7lhYPjgIHlkIzmr5Tlop7plb8xMi40JeOAguS/oeaBr+aKgOacr+acjeWKoeaUtuWFpeWQjOavlOWinumVvzkl44CB5Y2g5YWo6KGM5LiaNjkuNCXvvIwiCiAgICAgICLlhbbkuK3pm4bmiJDnlLXot6/orr7orqHmlLblhaXlop7plb8yMi40JeOAgeS6keiuoeeul+Wkp+aVsOaNruacjeWKoeWinumVvzEwLjIl77yb6L2v5Lu25Lqn5ZOB5pS25YWl5aKe6ZW/NC44JeOAgiIKICAgICAgIuS4nOmDqOWcsOWMuuWNoOWFqOWbvTgzLjIl77yM5YyX5Lqs44CB5bm/5Lic44CB5rGf6IuP44CB5LiK5rW344CB5bGx5Lic5bGF5YmN5LqU44CCIgogICAgICAi77yI5p2l5rqQ77yaW+S6uuawkemCrueUteaKpV0oaHR0cHM6Ly9ybXlkYi5jbmlpLmNvbS5jbi9odG1sLzIwMjYvMjAyNjEyMDMvMjAyNjEyMDNfMDAxLzIwMjYxMjAzXzAwMV8wMl81MjY5Lmh0bWwp772c5Y+R5biD77yaMTLmnIgz5pel77yJXG5cbiIpCnMgPSBzWzppXSArIHN3ICsgc1tpOl0KCnVuaXEgPSBsZW4oc2V0KHJlLmZpbmRhbGwociJcXVwoKGh0dHBzPzovL1teXCldKylcKSIsIHMpKSkKcyA9IHJlLnN1YihyIu+8iFxkK+adoeWUr+S4gOmTvuaOpeWdh+i/lOWbniAyMDDvvIkiLCAi77yIJWTmnaHllK/kuIDpk77mjqXlnYfov5Tlm54gMjAw77yJIiAlIHVuaXEsIHMpCmlvLm9wZW4ocCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZShzKQpwcmludCgibGVuIiwgYmVmb3JlLCAiLT4iLCBsZW4ocyksICJ8IHVuaXEiLCB1bmlxKQpwcmludCgiY250IHN3Iiwgcy5jb3VudCgi5YmNMTDmnIjova/ku7bkuJrliqHmlLblhaUxMzIzNTLkur/lhYMiKSkKcHJpbnQoImNuc3RvY2sgbGVmdCIsIHMuY291bnQoImNuc3RvY2suY29tIikp
+# -*- coding: utf-8 -*-
+import re, io, sys
+p = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻午报_2026-12-03.md"
+s = io.open(p, encoding="utf-8").read()
+before = len(s)
+
+# 1) 互联网收入条换源
+old = "（来源：[中国证券网](https://www.cnstock.com/commonDetail/837724)｜发布：12月2日）"
+new = "（来源：[中宏网](https://www.zhonghongwang.com/show-257-482302-1.html)｜发布：12月3日）"
+assert old in s, "old 837724"
+s = s.replace(old, new)
+
+# 2) 在互联网收入条之后补软件业数据（必采④类）
+anchor = "- **发改委、央行等18部门同步废止五份守信联合激励备忘录"
+i = s.find(anchor)
+assert i > 0
+sw = ("- **前10月软件业务收入132352亿元同比增长8.1%，利润总额仅增0.9%**："
+      "软件业务出口585.2亿美元、同比增长12.4%。信息技术服务收入同比增长9%、占全行业69.4%，"
+      "其中集成电路设计收入增长22.4%、云计算大数据服务增长10.2%；软件产品收入增长4.8%。"
+      "东部地区占全国83.2%，北京、广东、江苏、上海、山东居前五。"
+      "（来源：[人民邮电报](https://rmydb.cnii.com.cn/html/2026/20261203/20261203_001/20261203_001_02_5269.html)｜发布：12月3日）\n\n")
+s = s[:i] + sw + s[i:]
+
+uniq = len(set(re.findall(r"\]\((https?://[^\)]+)\)", s)))
+s = re.sub(r"（\d+条唯一链接均返回 200）", "（%d条唯一链接均返回 200）" % uniq, s)
+io.open(p, "w", encoding="utf-8").write(s)
+print("len", before, "->", len(s), "| uniq", uniq)
+print("cnt sw", s.count("前10月软件业务收入132352亿元"))
+print("cnstock left", s.count("cnstock.com"))

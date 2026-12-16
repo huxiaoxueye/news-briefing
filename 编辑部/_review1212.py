@@ -1,1 +1,62 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi5aGr5pel5aSN55uY5Y2h77yaMjAyNi0xMi0xMiDml6nmiqUg5Li76KGMICsg5LiJ6Zeu6KGMICsg57Sv6K6h6YeN566XIiIiCmltcG9ydCBpbwoKUCA9IHIiQzovVXNlcnMvQWRtaW5pc3RyYXRvci9Xb3JrQnVkZHkvc3BhY2VzLzIwMjZfMTFfMTlfMjEtMDktMjEv57yW6L6R6YOoLzA3X+S4tOaXti/ml6XlpI3nm5jljaFfMjAyNi0xMi5tZCIKTCA9IGlvLm9wZW4oUCwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpLnNwbGl0KCJcbiIpCgpNQUlOID0gKAoifCAyMDI2LTEyLTEyIOaXqeaKpSB8ICoqMS8x77yIMDg6MDA6NDYgZmluaXNoIOaOqOmAgeaIkOWKnyBIVFRQIDIwMO+8jOi/nyA0NiDnp5LvvIzlnKggMTAg5YiG6ZKf56Gs57q/5YaF77ybYC0tc3RhdHVzYCDov5Tlm57noIEgMOOAgiIKIuS4pOasoSBzdGFnZe+8iDA3OjQ2OjE277yPMDc6NTU6NTnvvInvvIvkuKTmrKHnq5nngrnpg6jnvbLvvIzlnYfml6nkuo7lh4bngrnvvJswODowMDoxOCDkuIDmrKEgYGZpbmlzaC1CTE9DS0VELVRSQUNFYCAiCiLmiqXnlZnnl5UgNC4xIOS4pOaVsOWtl+acquWhq++8jOacque7lei/h++8jOS/ruagvOW8j+WQjumHjeaOqOaIkOWKn++8iSoqIHwgMS8xIHwgIgoiMO+8jzDvvIjmnLrmo4AgQTAvQjDvvJsqKjEwNC8xMDQg5ZSv5LiA6ZO+5o6l5YWoIDIwMCoq44CB5YaF5a6556Gu6K6kIDk2LzEwNO+8jDgg5p2h5beo5r2uIFBERiDlt7LpgJDku73nlKggYF9wZGZ0ZXh0LnB5YCDor7vljp/mlofmoLjph5Hpop3ogqHmlbDvvJsiCiLmraPmlocgOTkg5p2h44CB6YCf6KeIIDgg5p2h44CB5p2l5rqQ5qCH5rOoIDk5IOWkhOOAgemTvuaOpSAxMDfvvIjllK/kuIAgMTA077yJ44CBMjIsMjE1IOWtl+OAgiIKIioq562J5b6F5pyf5beu6ZuG6KGl5YWlIDYg5p2h56Gs5ryP6YeHKirvvJpDOTE5IOi9veWuouegtCAxMDAwIOS4h+S6uuasoeOAgeS5nemDqOmXqOOAiuaZuuiDvee9keiBlOaWsOiDvea6kOaxvei9plwi5Y2B5LqU5LqUXCLop4TliJLjgIvjgIEiCiLkuK3lpK7lrprosINcIuWbveihpVwi5LiN5Lya5YGc5LiO5bGF5rCR5aKe5pS25o6q5pa944CBOCDlrrbph5Hnp5/lhazlj7jlop7otYTjgIHmuK/ogqEgSVBPIOWLn+i1hOminei/keS6lOW5tOaWsOmrmOOAgeW6lOeUqOadkOaWmSAyMDI2IOi0ouW5tOW5tOaKpe+8iSB8IgopCgpUSFJFRSA9ICgKInwgMjAyNi0xMi0xMiB8IOaXqeaKpSB8IOacgOi0ueaXtu+8mioq562J5b6F5pyf55qE5beu6ZuG5pa55rOV6L+U5belKirvvIgwNzo0OeKAlDA3OjU277yM57qmIDcg5YiG6ZKf77yJ44CCIgoi6aaW6L2u5beu6ZuG5oyJIFVSTCDliKTph43miqXlh7ogOTQg5p2h44CM5pyq6L+b56i/44CN77yM5YWo5piv5YGH6Ziz5oCn4oCU4oCU5q2j5paH55So55qE5piv5ZCM6aKY5Y+m5LiA56+H5LiT5paH77ybIgoi5pS55oyJ5qCH6aKY5pW05q615YWz6ZSu6K+N5q+U5a+55Y+I5YWoIDAg5ZG95Lit77yI5pS55YaZ5ZCO5peg6L+e57ut6ZW/54mH5q615Y+v5ZG95Lit77yJ77ybIgoi56ys5LiJ6L2u5pS5IDItZ3JhbSDopobnm5bnjofmiY3mlLbmlZvliLAgNzIg5p2h55aR5Ly877yM6YCQ5p2h5oyJ5b+F6YeH5Lmd57G75Yik5a6M5YmpIDYg5p2h55yf5ryP6YeH77yM6KGl5YWl5ZCOIDUg5p2h6LaF6ZmQ44CB5LiA6L2u5Y6L5YiwIDE5MCDlrZfku6XlhoXjgIIiCiIwNzo1NTo0NyDmnKvova7mnLrmo4AgQTAvQjDvvIwwNzo1NTo1OSDkuozmrKEgc3RhZ2XvvIvpg6jnvbLvvIwwODowMDo0NiBmaW5pc2gg5oiQ5Yqf44CCIHwgIgoi4pGgKipgZmluaXNoLUJMT0NLRUQtVFJBQ0VgIOaLpuWcqCAwODowMDoxOCoq77ya55WZ55eV5Y2VIDQuMSDlt7LloavjgIwqKjI0IOadoSoq44CN77yM5L2G5qCh6aqM5q2j5YiZIGBfKlxccyooXFxkKylcXHMq5p2hYCDkuI3orqQgYCoqYCDliqDnspfvvIwiCiLliKTkuLrmnKrloavjgIIqKui/meaYr+agvOW8j+mXrumimOS4jeaYr+WGheWuuemXrumimO+8jOWNtOato+WlveWNoeWcqOWHhueCuemCoyAyOCDnp5Lph4wqKuKAlOKAlOi/nyA0NiDnp5Llhajpg6jnlLHlroPpgKDmiJDjgIIiCiLikaEqKumAn+iniOesrCAzIOadoeOAjOeyrumjn+S6p+mHj+OAjeWcqOato+aWh+W3suihpem9kO+8jOS9huWQjOmimOeahOWPpuS4pOadoe+8iDA3OjAw44CM5YWo5Zu957Ku6aOf5Y2V5Lqn6aaW5qyh56qB56C0NDAw5YWs5pak44CN5LiOIDA2OjAw44CM57Ku6aOf5a6e546w5aKe5Lqn5Liw5pS244CN77yJ5LuN5Zyo5beu6ZuG6YeM5oql5pyq6L+b56i/KirvvIwiCiLpnaAgMi1ncmFtIOimhueblueOh+aJjeivhuWIq+S4uuW3suimhuebluKAlOKAlFVSTCDliKTph43kuI7lhbPplK7or43liKTph43pg73liKTkuI3lh7rmnaXvvIzlj6rmnIkgbi1ncmFtIOiDveOAgiIKIuKRoioq5beu6ZuGIDcyIOadoemHjOecn+ato+ivpemHh+eahOWPquaciSA2IOadoSoq77ya5YW25L2ZIDYwIOS9meadoeaYr+ivhOiuuu+8iDIx56S+6K6677yP6KeC6KeB77yP5LulXCLnqLNcIuWumuiwg++8ieOAgeWcsOaWueekvuS8muaWsOmXu++8iOWugeWkj+iRoeiQhOmFkuOAgeeUmOiCg+iEiuWFveOAgeWfjumZheWkp+W3tO+8ieOAgSIKIue+juiCoemrmOeuoeS+i+ihjOWHj+aMge+8iOmAmueUqOWKqOWKm++8j+i2heWoge+8j+S6muW+t+ivuu+8j+aAneenke+8j1BhbG8gQWx0byDlhbEgNyDmnaHvvInvvIzmjIkgMi4yLjEg5LiO44CM5LiN5b2i5oiQ5Y+v6YeP5YyW5b2x5ZON5LiN6YeH44CN5YWo6YOo5o6S6Zmk44CCIHwgIgoi4pGgKirlt67pm4bkuI3og73lj6rmjIkgVVJMIOWIpOmHjSoq77ya5oiQ56i/5LiO5b+r6K6v5rGg5a+55ZCM5LiA5LqL5a6e5bi45oyC5LiN5ZCM5LiT5paH77yMVVJMIOWIpOmHjeWBh+mYs+aAp+eOh+aegemrmO+8iOacrOacnyA5NCDmnaHph4wgMCDmnaHnnJ/mvI/ph4fvvInvvJsiCiIqKuS5n+S4jeiDveaMieagh+mimOaVtOauteWFs+mUruivjeWIpOmHjSoq77yI5pS55YaZ5ZCO5peg6ZW/54mH5q615ZG95Lit77yM5YWoIDAg5ZG95Lit562J5LqO5rKh562b77yJ44CCKirlj6rmnIkgMi1ncmFtIOimhueblueOh+WcqOS4pOiAheS5i+mXtOWPr+eUqCoq4oCU4oCUIgoi5pys5pyfIDAuNTUg6ZiI5YC85LiLIDExMyDmnaHmoLfmnKzmiqUgNzIg5p2h77yM55yf5ryP6YeHIDYg5p2h5YWo6YOo6JC95Zyo6L+ZIDcyIOadoemHjO+8jOaXoOS4gOa8j+e9keOAgiIKIuKRoSoq55WZ55eV5Y2VIDQuMSDnmoTmlbDlrZfkuI3og73liqDnspcqKu+8mmBwdWJsaXNoLnB5YCDnmoTmraPliJnlrrnlvpfkuIsgYF9fX2Ag5LiOIGBuYO+8jOWuueS4jeS4iyBgKipg77yMIgoi6ICM5Yqg57KX5piv5YaZIE1hcmtkb3duIOihqOagvOaXtueahOiHqueEtuS5oOaDr+KAlOKAlCoqMDg6MDA6MTgg6YKj5qyh5oum5oiq5piv5qC85byP5Lmg5oOv5LiO5qCh6aqM5q2j5YiZ55qE5Yay56qB77yM5LiN5piv57qq5b6L6Zeu6aKYKirjgIIiCiLikaIqKkM5MTkg6L295a6i56C05Y2D5LiH5piv5b2T5pel5pyA56Gs55qE5Zu95YaF6KaB6Ze75LmL5LiA77yMMDc6NDYg6aaW56i/5a6M5YWo5rKh5pyJKirvvJrlroMgMDY6MDAg5bCx5Y+R5biD5LqG77yMIgoi5b+r6K6v5rGg6YeM5LiA55u06YO95Zyo77yM5Y+q5Zug6aaW56i/6YeH57yW5pe25oyJ44CM5LqL5Lu26YeN6KaB5bqm44CN5o6S5bqP6ICM5rKh5omr5YiwIDA2OjAwIOauteOAgiIKIioq5ryP6YeH5LiN5Y+q5Y+R55Sf5Zyo5bC+6YOo77yM562J5b6F5pyf5b6A5Zue5omr5ZCM5qC36IO95o2e5Yiw56qX5Y+j5Lit5q6155qE5ryP6aG544CCKiogfCAiCiLikaDlt67pm4bohJrmnKznu5/kuIDnlKggMi1ncmFtIOimhueblueOh++8iOmYiOWAvCAwLjU177yJ77yM5oqKIGBfZGVsdGExMjEyYy5weWAg5Zu65YyW5Li65bi46K6+5bel5YW377yMIgoi5q+P5qyh562J5b6F5pyf6LeR5LiA5qyh77yM5LiN5YaN5Li05pe25pS55Yik6YeN5Y+j5b6E77ybIgoi4pGh55WZ55eV5Y2VIDQuMSDkuIDlvovlhpnoo7jmlbDlrZfvvIhgMjQg5p2hYO+8ie+8jOS4jeWKoOeyl+OAgeS4jeWKoOaLrOWPt+ivtOaYjuKAlOKAlOivtOaYjuWGmeWcqOOAjOacqui/m+eov+eahOadoeebruWPiueQhueUseOAjeihjO+8myIKIuKRoummlueov+mHh+e8luWQjuWbuuWumuW+gOWbnuaJqyAwNjowMOKAlDA3OjAwIOauteS4gOasoe+8jOS4jeWPqueci+WwvumDqOacgOaWsCAyMCDmnaHigJTigJTmnKzmnJ8gQzkxOeOAgeS5nemDqOmXqOinhOWIkuOAgea4r+iCoSBJUE8g5LiJ5p2h6YO95ZyoIDA2OjAwIOaute+8myIKIuKRo+etieW+heacn+ihpeadoeWQjueri+WIu+i3kSBkcmFmdGNoZWNrIC0tcGxhbu+8jOacrOacnyA2IOadoemHjCA1IOadoei2hemZkO+8iOacgOmVv+eahCAyNTEg5a2X77yJ77yM5LiA6L2u5Y6L5Yiw5L2N5omN5rKh5ouW5YiwIDA4OjAwIOS5i+WQjiB8IgopCgojIOS4u+ihjOaPkuWIsCAyMDI2LTEyLTExIOaZmuaKpeihjOS5i+WQjgppZHggPSBOb25lCmZvciBpLCBsbiBpbiBlbnVtZXJhdGUoTCk6CiAgICBpZiBsbi5zdGFydHN3aXRoKCJ8IDIwMjYtMTItMTEg5pma5oqlIHwiKToKICAgICAgICBpZHggPSBpICsgMQogICAgICAgIGJyZWFrCkwuaW5zZXJ0KGlkeCwgTUFJTikKCiMg5LiJ6Zeu6KGM5o+S5YiwIDIwMjYtMTItMTEg5pep5oql6KGM5LmL5ZCOCmlkeDIgPSBOb25lCmZvciBpLCBsbiBpbiBlbnVtZXJhdGUoTCk6CiAgICBpZiBsbi5zdGFydHN3aXRoKCJ8IDIwMjYtMTItMTEgfCDml6nmiqUgfCIpOgogICAgICAgIGlkeDIgPSBpICsgMQogICAgICAgIGJyZWFrCkwuaW5zZXJ0KGlkeDIsIFRIUkVFKQoKaW8ub3BlbihQLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKCJcbiIuam9pbihMKSkKcHJpbnQoIuWkjeebmOWNoeW3suWhq++8muS4u+ihjCArIOS4iemXruihjCIpCg==
+# -*- coding: utf-8 -*-
+"""填日复盘卡：2026-12-12 早报 主行 + 三问行 + 累计重算"""
+import io
+
+P = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/07_临时/日复盘卡_2026-12.md"
+L = io.open(P, encoding="utf-8").read().split("\n")
+
+MAIN = (
+"| 2026-12-12 早报 | **1/1（08:00:46 finish 推送成功 HTTP 200，迟 46 秒，在 10 分钟硬线内；`--status` 返回码 0。"
+"两次 stage（07:46:16／07:55:59）＋两次站点部署，均早于准点；08:00:18 一次 `finish-BLOCKED-TRACE` "
+"报留痕 4.1 两数字未填，未绕过，修格式后重推成功）** | 1/1 | "
+"0／0（机检 A0/B0；**104/104 唯一链接全 200**、内容确认 96/104，8 条巨潮 PDF 已逐份用 `_pdftext.py` 读原文核金额股数；"
+"正文 99 条、速览 8 条、来源标注 99 处、链接 107（唯一 104）、22,215 字。"
+"**等待期差集补入 6 条硬漏采**：C919 载客破 1000 万人次、九部门《智能网联新能源汽车\"十五五\"规划》、"
+"中央定调\"国补\"不会停与居民增收措施、8 家金租公司增资、港股 IPO 募资额近五年新高、应用材料 2026 财年年报） |"
+)
+
+THREE = (
+"| 2026-12-12 | 早报 | 最费时：**等待期的差集方法返工**（07:49—07:56，约 7 分钟）。"
+"首轮差集按 URL 判重报出 94 条「未进稿」，全是假阳性——正文用的是同题另一篇专文；"
+"改按标题整段关键词比对又全 0 命中（改写后无连续长片段可命中）；"
+"第三轮改 2-gram 覆盖率才收敛到 72 条疑似，逐条按必采九类判完剩 6 条真漏采，补入后 5 条超限、一轮压到 190 字以内。"
+"07:55:47 末轮机检 A0/B0，07:55:59 二次 stage＋部署，08:00:46 finish 成功。 | "
+"①**`finish-BLOCKED-TRACE` 拦在 08:00:18**：留痕单 4.1 已填「**24 条**」，但校验正则 `_*\\s*(\\d+)\\s*条` 不认 `**` 加粗，"
+"判为未填。**这是格式问题不是内容问题，却正好卡在准点那 28 秒里**——迟 46 秒全部由它造成。"
+"②**速览第 3 条「粮食产量」在正文已补齐，但同题的另两条（07:00「全国粮食单产首次突破400公斤」与 06:00「粮食实现增产丰收」）仍在差集里报未进稿**，"
+"靠 2-gram 覆盖率才识别为已覆盖——URL 判重与关键词判重都判不出来，只有 n-gram 能。"
+"③**差集 72 条里真正该采的只有 6 条**：其余 60 余条是评论（21社论／观见／以\"稳\"定调）、地方社会新闻（宁夏葡萄酒、甘肃脊兽、城际大巴）、"
+"美股高管例行减持（通用动力／超威／亚德诺／思科／Palo Alto 共 7 条），按 2.2.1 与「不形成可量化影响不采」全部排除。 | "
+"①**差集不能只按 URL 判重**：成稿与快讯池对同一事实常挂不同专文，URL 判重假阳性率极高（本期 94 条里 0 条真漏采）；"
+"**也不能按标题整段关键词判重**（改写后无长片段命中，全 0 命中等于没筛）。**只有 2-gram 覆盖率在两者之间可用**——"
+"本期 0.55 阈值下 113 条样本报 72 条，真漏采 6 条全部落在这 72 条里，无一漏网。"
+"②**留痕单 4.1 的数字不能加粗**：`publish.py` 的正则容得下 `___` 与 `n`，容不下 `**`，"
+"而加粗是写 Markdown 表格时的自然习惯——**08:00:18 那次拦截是格式习惯与校验正则的冲突，不是纪律问题**。"
+"③**C919 载客破千万是当日最硬的国内要闻之一，07:46 首稿完全没有**：它 06:00 就发布了，"
+"快讯池里一直都在，只因首稿采编时按「事件重要度」排序而没扫到 06:00 段。"
+"**漏采不只发生在尾部，等待期往回扫同样能捞到窗口中段的漏项。** | "
+"①差集脚本统一用 2-gram 覆盖率（阈值 0.55），把 `_delta1212c.py` 固化为常设工具，"
+"每次等待期跑一次，不再临时改判重口径；"
+"②留痕单 4.1 一律写裸数字（`24 条`），不加粗、不加括号说明——说明写在「未进稿的条目及理由」行；"
+"③首稿采编后固定往回扫 06:00—07:00 段一次，不只看尾部最新 20 条——本期 C919、九部门规划、港股 IPO 三条都在 06:00 段；"
+"④等待期补条后立刻跑 draftcheck --plan，本期 6 条里 5 条超限（最长的 251 字），一轮压到位才没拖到 08:00 之后 |"
+)
+
+# 主行插到 2026-12-11 晚报行之后
+idx = None
+for i, ln in enumerate(L):
+    if ln.startswith("| 2026-12-11 晚报 |"):
+        idx = i + 1
+        break
+L.insert(idx, MAIN)
+
+# 三问行插到 2026-12-11 早报行之后
+idx2 = None
+for i, ln in enumerate(L):
+    if ln.startswith("| 2026-12-11 | 早报 |"):
+        idx2 = i + 1
+        break
+L.insert(idx2, THREE)
+
+io.open(P, "w", encoding="utf-8").write("\n".join(L))
+print("复盘卡已填：主行 + 三问行")

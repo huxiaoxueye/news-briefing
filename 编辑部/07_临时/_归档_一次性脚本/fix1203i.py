@@ -1,1 +1,16 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IHJlLCBpbwpwID0gciJDOi9Vc2Vycy9BZG1pbmlzdHJhdG9yL1dvcmtCdWRkeS9zcGFjZXMvMjAyNl8xMV8xOV8yMS0wOS0yMS/nvJbovpHpg6gvMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDMubWQiCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQpiZWZvcmUgPSBsZW4ocykKCm9sZCA9ICLvvIjmnaXmupDvvJpb5Lit5Zu9572RXShodHRwczovL25ld3MuY2hpbmEuY29tLmNuLzIwMjYtMTIvMDMvY29udGVudF8xMTg3OTg1NDguc2h0bWwp772c6KeB5oql77yaMTLmnIgz5pel77yJIgpuZXcgPSAi77yI5p2l5rqQ77yaW+S6uuawkee9kV0oaHR0cHM6Ly9wb2xpdGljcy5wZW9wbGUuY29tLmNuL24xLzIwMjYvMTIwMy9jMTAyNC00MDg0NDY2NS5odG1sKe+9nOingeaKpe+8mjEy5pyIM+aXpe+8iSIKYXNzZXJ0IG9sZCBpbiBzCnMgPSBzLnJlcGxhY2Uob2xkLCBuZXcpCgp1bmlxID0gbGVuKHNldChyZS5maW5kYWxsKHIiXF1cKChodHRwcz86Ly9bXlwpXSspXCkiLCBzKSkpCnMgPSByZS5zdWIociLvvIhcZCvmnaHllK/kuIDpk77mjqXlnYfov5Tlm54gMjAw77yJIiwgIu+8iCVk5p2h5ZSv5LiA6ZO+5o6l5Z2H6L+U5ZueIDIwMO+8iSIgJSB1bmlxLCBzKQppby5vcGVuKHAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUocykKcHJpbnQoImxlbiIsIGJlZm9yZSwgIi0+IiwgbGVuKHMpLCAifCB1bmlxIiwgdW5pcSkKcHJpbnQoIm9rIiwgInBvbGl0aWNzLnBlb3BsZS5jb20uY24vbjEvMjAyNi8xMjAzIiBpbiBzKQ==
+# -*- coding: utf-8 -*-
+import re, io
+p = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻午报_2026-12-03.md"
+s = io.open(p, encoding="utf-8").read()
+before = len(s)
+
+old = "（来源：[中国网](https://news.china.com.cn/2026-12/03/content_118798548.shtml)｜见报：12月3日）"
+new = "（来源：[人民网](https://politics.people.com.cn/n1/2026/1203/c1024-40844665.html)｜见报：12月3日）"
+assert old in s
+s = s.replace(old, new)
+
+uniq = len(set(re.findall(r"\]\((https?://[^\)]+)\)", s)))
+s = re.sub(r"（\d+条唯一链接均返回 200）", "（%d条唯一链接均返回 200）" % uniq, s)
+io.open(p, "w", encoding="utf-8").write(s)
+print("len", before, "->", len(s), "| uniq", uniq)
+print("ok", "politics.people.com.cn/n1/2026/1203" in s)

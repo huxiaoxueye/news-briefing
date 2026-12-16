@@ -1,1 +1,33 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBzeXMKClAgPSAiMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDUubWQiCnMgPSBpby5vcGVuKFAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQpvcmlnID0gbGVuKHMpCgojIDEpIOWbm+iKguihjOS4muWKqOaAge+8muaPkuWcqOeJp+aYn+aZuuiDveadoeS5i+WQjgphbmNob3I0ID0gIu+8iOadpea6kO+8mlvnp5HliJvmnb/ml6XmiqVdKGh0dHBzOi8vd3d3LmNoaW5hc3Rhcm1hcmtldC5jbi9kZXRhaWwvMjU1Mzc0NinvvZwxMuaciDXml6XvvIlcbiIKYWRkNCA9ICgiXG4tICoq5LmY6IGU5YiG5Lya5bSU5Lic5qCR77yaMeKAlDEw5pyI5Lit5Zu96Ieq5Li75ZOB54mM5rW35aSW5Y+v57uf6K6h6ZSA6YePNDgx5LiH5Y+w44CB5ZCM5q+U5aKeNzElKirvvJoiCiAgICAgICAgIjEw5pyI5Y2V5pyI5Lit5Zu95rW35aSW5biC5Zy66Ieq5Li75ZOB54mM6ZSA6YePNTMuMeS4h+WPsOOAgeWQjOavlOWinjQ4Je+8mzIwMjXlubTkuK3lm73oh6rkuLvovabkvIHlnKjlj6/nu5/orqHlnLDljLrlvZPlnLDplIDph48zNTTkuIflj7DjgIHlkIzmr5Tlop4yOCXjgIIiCiAgICAgICAgIuWPo+W+hOS4uuS5mOiBlOWIhuS8muWPr+e7n+iuoeW4guWcuumbtuWUru+8jOmdnua1t+WFs+WHuuWPo+WPo+W+hO+8jOS4jeWQq+aXoOazlee7n+iuoeWcsOWMuuOAgu+8iOadpea6kO+8mlvkuJzmlrnotKLlr4xdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMDUzOTQ4MzkyODQ3Lmh0bWwp772cMTLmnIg15pelMTE6MzPvvIlcbiIpCmlmIGFuY2hvcjQgbm90IGluIHM6CiAgICBwcmludCgiTUlTUyBhbmNob3I0Iik7IHN5cy5leGl0KDEpCnMgPSBzLnJlcGxhY2UoYW5jaG9yNCwgYW5jaG9yNCArIGFkZDQsIDEpCgojIDIpIOWFreiKgui0oue7j+aWsOmXu++8muaPkuWcqOe7j+WQiOe7hOe7h+adoeS5i+WQjgphbmNob3I2ID0gIuaKpeWRiuWQjOaXtuaPkOekuuaXpeacrOmAmuiDgOWOi+WKm+S4jui0ouaUv+aJqeW8oOeahOWPr+aMgee7reaAp+mXrumimOOAgu+8iOadpea6kO+8mlvkuJzmlrnotKLlr4xdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMDUzOTQ4MzkwMDkwLmh0bWwp772cMTLmnIg15pelMTA6NTPvvIlcbiIKYWRkNiA9ICgiXG4tICoq5Yqg5a+G6LSn5biB5YWo57q/5pq06LeM77yM5q+U54m55biB5LiA5bqm6LeM56C0NC4y5LiH576O5YWD44CB5bm05YaF6LeM57qmNTAl77yMMjTlsI/ml7Y1MuS4h+S6uueIhuS7kyoq77yaIgogICAgICAgICLljJfkuqzml7bpl7QxMuaciDXml6XvvIzmr5TnibnluIHot4znoLQ15LiH576O5YWD5ZCO55u057q/6Lez5rC077yM5oqlNDM3NzkuOee+juWFg+OAgei3jOi/kTE3Je+8m+S7peWkquWdiuOAgVNPTOOAgVhSUOOAgUJOQuOAgeeLl+eLl+W4geWIhuWIq+i3jOi2hTE0JeOAgTE5JeOAgTE2JeOAgTE4JeOAgTIxJeOAgiIKICAgICAgICAiQ29pbkdsYXNz5pWw5o2u5pi+56S66L+RMjTlsI/ml7blhajnvZHov5E1MuS4h+S6uueIhuS7k++8jOeIhuS7k+aAu+mHkeminei/kTM45Lq/576O5YWD44CC6K+x5Zug5Li65oqV6LWE6ICF5ouF5b+n6YeP5a2Q6K6h566X5aiB6IOB546w5pyJ5Yqg5a+G5oqA5pyv77yMIgogICAgICAgICJHbGFzc25vZGXnp7DnuqY3MjDkuIfmnprmr5TnibnluIHlrZjkuo7lhazpkqXlt7LmmrTpnLLlnLDlnYDjgIHljaDmtYHpgJrph4/ov5HkuInliIbkuYvkuIDjgILvvIjmnaXmupDvvJpb5Lic5pa56LSi5a+MXShodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjA1Mzk0ODM5MDc2NC5odG1sKe+9nDEy5pyINeaXpTEwOjQ477yJXG4iKQppZiBhbmNob3I2IG5vdCBpbiBzOgogICAgcHJpbnQoIk1JU1MgYW5jaG9yNiIpOyBzeXMuZXhpdCgxKQpzID0gcy5yZXBsYWNlKGFuY2hvcjYsIGFuY2hvcjYgKyBhZGQ2LCAxKQoKIyDlm57loavmlofmnKvpk77mjqXmlbAKaW1wb3J0IHJlCm4gPSBsZW4oc2V0KHJlLmZpbmRhbGwociJcXVwoKGh0dHBbXildKylcKSIsIHMpKSkKcyA9IHJlLnN1YihyIlxkK+adoeWUr+S4gOmTvuaOpSIsICIlZOadoeWUr+S4gOmTvuaOpSIgJSBuLCBzKQoKaW8ub3BlbihQLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMpCnByaW50KCJvayBvcmlnPSVkIG5ldz0lZCBsaW5rcz0lZCIgJSAob3JpZywgbGVuKHMpLCBuKSk=
+# -*- coding: utf-8 -*-
+import io, sys
+
+P = "05_归档/2026-12/新闻午报_2026-12-05.md"
+s = io.open(P, encoding="utf-8").read()
+orig = len(s)
+
+# 1) 四节行业动态：插在牧星智能条之后
+anchor4 = "（来源：[科创板日报](https://www.chinastarmarket.cn/detail/2553746)｜12月5日）\n"
+add4 = ("\n- **乘联分会崔东树：1—10月中国自主品牌海外可统计销量481万台、同比增71%**："
+        "10月单月中国海外市场自主品牌销量53.1万台、同比增48%；2025年中国自主车企在可统计地区当地销量354万台、同比增28%。"
+        "口径为乘联分会可统计市场零售，非海关出口口径，不含无法统计地区。（来源：[东方财富](https://finance.eastmoney.com/a/202612053948392847.html)｜12月5日11:33）\n")
+if anchor4 not in s:
+    print("MISS anchor4"); sys.exit(1)
+s = s.replace(anchor4, anchor4 + add4, 1)
+
+# 2) 六节财经新闻：插在经合组织条之后
+anchor6 = "报告同时提示日本通胀压力与财政扩张的可持续性问题。（来源：[东方财富](https://finance.eastmoney.com/a/202612053948390090.html)｜12月5日10:53）\n"
+add6 = ("\n- **加密货币全线暴跌，比特币一度跌破4.2万美元、年内跌约50%，24小时52万人爆仓**："
+        "北京时间12月5日，比特币跌破5万美元后直线跳水，报43779.9美元、跌近17%；以太坊、SOL、XRP、BNB、狗狗币分别跌超14%、19%、16%、18%、21%。"
+        "CoinGlass数据显示近24小时全网近52万人爆仓，爆仓总金额近38亿美元。诱因为投资者担忧量子计算威胁现有加密技术，"
+        "Glassnode称约720万枚比特币存于公钥已暴露地址、占流通量近三分之一。（来源：[东方财富](https://finance.eastmoney.com/a/202612053948390764.html)｜12月5日10:48）\n")
+if anchor6 not in s:
+    print("MISS anchor6"); sys.exit(1)
+s = s.replace(anchor6, anchor6 + add6, 1)
+
+# 回填文末链接数
+import re
+n = len(set(re.findall(r"\]\((http[^)]+)\)", s)))
+s = re.sub(r"\d+条唯一链接", "%d条唯一链接" % n, s)
+
+io.open(P, "w", encoding="utf-8").write(s)
+print("ok orig=%d new=%d links=%d" % (orig, len(s), n))

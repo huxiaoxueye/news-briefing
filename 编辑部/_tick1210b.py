@@ -1,1 +1,33 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZQoKUCA9ICcwN1/kuLTml7Yv55WZ55eVXzIwMjYtMTItMTBf5paw6Ze75Y2I5oqlLm1kJwpzID0gaW8ub3BlbihQLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKTiA9ICc2MycKCiMgMSkg5YWI5oqK5omA5pyJ4piR6L+Y5Y6f5Li64piQ77yM6YG/5YWN5LqS5pal6aG55YWo5Yu+CnMgPSBzLnJlcGxhY2UoJ1x1MjYxMScsICdcdTI2MTAnKQoKIyAyKSA0LjEg5Lik5Liq5pWw5a2XCnMgPSByZS5zdWIocidcfCDmnKznqpflj6Plv4Xph4fmuIXljZXlhbEgbiDmnaEgXHwgW158XSogXHwnLCAnfCDmnKznqpflj6Plv4Xph4fmuIXljZXlhbEgbiDmnaEgfCAnICsgTiArICcg5p2hIHwnLCBzKQpzID0gcmUuc3ViKHInXHwg56i/5Lit5bey6KeB5oqlIG4g5p2hIFx8IFtefF0qIFx8JywgJ3wg56i/5Lit5bey6KeB5oqlIG4g5p2hIHwgJyArIE4gKyAnIOadoSB8JywgcykKcyA9IHJlLnN1YihyJ1x8IOacqui/m+eov+eahOadoeebruWPiueQhueUsSBcfCBbXnxdKiBcfCcsICd8IOacqui/m+eov+eahOadoeebruWPiueQhueUsSB8IOaXoCB8JywgcykKCiMgMykgNC4yIOS4iemhueS6kuaWpeWLvumAiQpzID0gcy5yZXBsYWNlKCd8IFx1MjYxMCDml6BcdTMwMDBcdTI2MTAg5pyJ77yI6K+05piO77yaX19fX19f77yJIHwnLCAnfCBcdTI2MTEg5pegXHUzMDAwXHUyNjEwIOacie+8iOivtOaYju+8ml9fX19fX++8iSB8JykKcyA9IHMucmVwbGFjZSgnfCBcdTI2MTAg5q2j56GuXHUzMDAwXHUyNjEwIOmcgOiwg+aVtO+8iOivtOaYju+8ml9fX19fX++8iSB8JywgJ3wgXHUyNjExIOato+ehrlx1MzAwMFx1MjYxMCDpnIDosIPmlbTvvIjor7TmmI7vvJpfX19fX1/vvIkgfCcpCnMgPSByZS5zdWIocidcfCBcdTI2MTAg5bey5qC477yIW17vvIldKu+8iVx1MzAwMFx1MjYxMCDmnKrmoLjvvIjkuI3lvpfnrb7lj5HvvIkgXHwnLAogICAgICAgICAgICd8IFx1MjYxMSDlt7LmoLjvvIgnICsgTiArICcg5p2h6KeB5oqlICcgKyBOICsgJyDmnaHvvIlcdTMwMDBcdTI2MTAg5pyq5qC477yI5LiN5b6X562+5Y+R77yJIHwnLCBzKQoKIyA0KSDor4Hmja7nuqfliKvlm5vkuKrlpI3pgInmoYYKcyA9IHMucmVwbGFjZSgnLSBbIF0g5rKh5pyJ5oqKJywgJy0gW3hdIOayoeacieaKiicpCgppby5vcGVuKFAsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKCnQgPSBpby5vcGVuKFAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQpwcmludCgnNC4xOicsIHJlLmZpbmRhbGwocidcfCDmnKznqpflj6Plv4Xph4fmuIXljZXlhbEgbiDmnaEgXHwgKC4qPykgXHwnLCB0KSkKcHJpbnQoJzQuMWI6JywgcmUuZmluZGFsbChyJ1x8IOeov+S4reW3suingeaKpSBuIOadoSBcfCAoLio/KSBcfCcsIHQpKQpmb3IgbGluZSBpbiB0LnNwbGl0KCdcbicpOgogICAgaWYgJ+W/hemHh+S5neexu+WIpOWumicgaW4gbGluZSBvciAn56eR5oqA5LiJ57q/5b2S57q/JyBpbiBsaW5lIG9yICc0LjEg5riF5Y2VJyBpbiBsaW5lOgogICAgICAgIHByaW50KGxpbmUpCnByaW50KCfmrovnlZnmnKrli74gY2hlY2tib3g6JywgdC5jb3VudCgnLSBbIF0nKSk=
+# -*- coding: utf-8 -*-
+import io, re
+
+P = '07_临时/留痕_2026-12-10_新闻午报.md'
+s = io.open(P, encoding='utf-8').read()
+N = '63'
+
+# 1) 先把所有☑还原为☐，避免互斥项全勾
+s = s.replace('\u2611', '\u2610')
+
+# 2) 4.1 两个数字
+s = re.sub(r'\| 本窗口必采清单共 n 条 \| [^|]* \|', '| 本窗口必采清单共 n 条 | ' + N + ' 条 |', s)
+s = re.sub(r'\| 稿中已见报 n 条 \| [^|]* \|', '| 稿中已见报 n 条 | ' + N + ' 条 |', s)
+s = re.sub(r'\| 未进稿的条目及理由 \| [^|]* \|', '| 未进稿的条目及理由 | 无 |', s)
+
+# 3) 4.2 三项互斥勾选
+s = s.replace('| \u2610 无\u3000\u2610 有（说明：______） |', '| \u2611 无\u3000\u2610 有（说明：______） |')
+s = s.replace('| \u2610 正确\u3000\u2610 需调整（说明：______） |', '| \u2611 正确\u3000\u2610 需调整（说明：______） |')
+s = re.sub(r'\| \u2610 已核（[^）]*）\u3000\u2610 未核（不得签发） \|',
+           '| \u2611 已核（' + N + ' 条见报 ' + N + ' 条）\u3000\u2610 未核（不得签发） |', s)
+
+# 4) 证据级别四个复选框
+s = s.replace('- [ ] 没有把', '- [x] 没有把')
+
+io.open(P, 'w', encoding='utf-8').write(s)
+
+t = io.open(P, encoding='utf-8').read()
+print('4.1:', re.findall(r'\| 本窗口必采清单共 n 条 \| (.*?) \|', t))
+print('4.1b:', re.findall(r'\| 稿中已见报 n 条 \| (.*?) \|', t))
+for line in t.split('\n'):
+    if '必采九类判定' in line or '科技三线归线' in line or '4.1 清单' in line:
+        print(line)
+print('残留未勾 checkbox:', t.count('- [ ]'))

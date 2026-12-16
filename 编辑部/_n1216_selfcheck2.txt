@@ -1,1 +1,29 @@
-c2VsZmNoZWNrLnB5IHYyLjkNCiAg4oCm5bey6aqMIDEwLzQ2DQogIOKApuW3sumqjCAyMC80Ng0KICDigKblt7LpqowgMzAvNDYNCiAg4oCm5bey6aqMIDQwLzQ2DQo9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQ0K44CK5paw6Ze75pep5oqlXzIwMjYtMTItMTYubWTjgIsNCiAg57uf6K6h77yaMTAvMTAg6IqCIO+9nCDpgJ/op4ggOCDmnaEg772cIOadpea6kOagh+azqCA0NyDlpIQg772cIOmTvuaOpSA1Nu+8iOWUr+S4gCA0Nu+8ie+9nCAxMTIyMiDlrZcNCiAgKEMpIOmVv+WPpe+8mjEyNyDlrZfpk7rpmYjlj6XvvIjmlbDlrZflr4bluqY0JeOAgeaXoOW5tuWIl+agh+iusO+8ie+8jOWunOaLhu+8muWkluS6pOmDqOWbnuW6lCLkuK3nvo7lkIzmhI/lu7bplb/lhbPnqI7mmoLlgZzmnJ/pmZAi77yaMTLmnIgxNeaXpeS+i+ihjOiusOiAheS8muS4iu+8jOWPkeiogOS6uumDreWYieaYhuWwseKApg0KICAoQykg6ZW/5Y+l77yaMTMyIOWtl+mTuumZiOWPpe+8iOaVsOWtl+WvhuW6pjUl44CB5peg5bm25YiX5qCH6K6w77yJ77yM5a6c5ouG77ya5paw5YWl5Zu06ZO26KGM5YaF5rWL5pWw5a2X5Lq65rCR5biB5Lia5Yqh77yM6aKE6K6hMjAyN+W5tOWIneWIhuaJueS4iue6v++8muS7iuW5tDTmnIjmlbDlrZfkurrmsJHluIHov5DokKXmnLrigKYNCiAgKEMpIOmVv+WPpe+8mjExMyDlrZfpk7rpmYjlj6XvvIjmlbDlrZflr4bluqYwJeOAgeaXoOW5tuWIl+agh+iusO+8ie+8jOWunOaLhu+8muWbveWcsOS4reW/g+m6kum6n+iuree7g+WcuuaOoue0ouWFt+i6q+aZuuiDveaVsOaNrumXreeOr++8muS9jeS6juS4iua1t+W8oOaxn+OAgeeUseWbveWutuWcsOaWueWFseW7uuS6uuW9ouacuuWZqOS6uuWIm+KApg0KICAoQykg6ZW/5Y+l77yaMTI3IOWtl+mTuumZiOWPpe+8iOaVsOWtl+WvhuW6pjExJeOAgeaXoOW5tuWIl+agh+iusO+8ie+8jOWunOaLhu+8muOAkOacquivgeWunuOAkeiLueaenOiuoeWIkjIwMjflubTov5vooYzlj7LkuIrop4TmqKHmnIDlpKfnmoTkuIDova7mlrDlk4Hlj5HluIPvvJrmja7lva3ljZrnpL7orrDogIXlj6TlsJTmm7zmiqvigKYNCiAgKEIpIOeql+WPo++8muaciSAxIOWkhOato+aWh+aXtueCueaXqeS6juWIiuacnyAzIOWkqeS7peS4iu+8jOWPr+iDveS4uuS6jOaJi+axh+e8luW4puWFpeeahOeql+WPo+WkluaXp+mXu++8jOmhu+mAkOadoeehruiupO+8mg0KICAoQikg56qX5Y+j77yaICDml6kgLTMzMSDlpKnvvJpb5pen6Ze75paw5Y+RP10gLSAqKueJueacl+aZrue0oui1lEJCQzEwMOS6v+e+juWFg++8jOWwhuS6jjIwMjflubQx5pyIMTnml6XlrqPoqpPkvZzor4EqKu+8mueJueacl+aZrueahOW+i+W4iOihqOekuu+8jOeJueacl+aZruW3suWQjOaEj+S6jjHmnIgxOeaXpeWuow0KICDigJTigJQg6ZO+5o6l6aqM5rS777yIR0VU77yL5YaF5a655qC46aqM77yJ4oCU4oCUDQogIOmqjOa0u++8mjQ1LzQ2IOi/lOWbniAyMDAg772cIOWGheWuueehruiupO+8mjM5LzQ2IO+9nCDlvoXkurrlt6XlpI3moLjvvJo3IO+9nCDlgYfmtLvpk77vvJowDQogIFtBXSDlpLHmlYjpk77mjqUgMCBVUkxFcnJvcjo8dXJsb3BlbiBlcnJvciBbU1NMOiBDRVJUSUZJQ0FURV9WRVJJRllfRkFJTEVEXSBjZe+8mmh0dHBzOi8vcG9saXRpY3MucGVvcGxlLmNvbS5jbi9uMS8yMDI2LzEyMTUvYzEwMDEtNDA4NTE4OTYuaHRtbA0KICBb5b6F5aSN5qC4XSDku6XkuIsgNyDmnaHlj5bkuI3liLDmraPmlofvvIzlpJrkuLrlj43niKzmi6bmiKrmiJZKU+a4suafk++8jOmdnuWkseaViO+8m+mhu+S6uuW3peWcqOa1j+iniOWZqOaJk+W8gOehruiupOWQjuWGjeetvuWPke+8mg0KICAgICAgwrcg5pegIHRpdGxl77yI5aSa5Li6SlPmuLLmn5PpobXvvInvvIzpnIDkurrlt6XlpI3moLjvvJpodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMTYvMTIyNTcyODY5OC5QREYNCiAgICAgIMK3IOaXoCB0aXRsZe+8iOWkmuS4ukpT5riy5p+T6aG177yJ77yM6ZyA5Lq65bel5aSN5qC477yaaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTE2LzEyMjU3MjkwNTMuUERGDQogICAgICDCtyDml6AgdGl0bGXvvIjlpJrkuLpKU+a4suafk+mhte+8ie+8jOmcgOS6uuW3peWkjeaguO+8mmh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0xNi8xMjI1NzI5MDE5LlBERg0KICAgICAgwrcg5pegIHRpdGxl77yI5aSa5Li6SlPmuLLmn5PpobXvvInvvIzpnIDkurrlt6XlpI3moLjvvJpodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMTYvMTIyNTcyOTAxNy5QREYNCiAgICAgIMK3IOaXoCB0aXRsZe+8iOWkmuS4ukpT5riy5p+T6aG177yJ77yM6ZyA5Lq65bel5aSN5qC477yaaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTE2LzEyMjU3Mjg3NjYuUERGDQogICAgICDCtyDml6AgdGl0bGXvvIjlpJrkuLpKU+a4suafk+mhte+8ie+8jOmcgOS6uuW3peWkjeaguO+8mmh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0xNi8xMjI1NzI4NDYwLlBERg0KICAgICAgwrcg5pegIHRpdGxl77yI5aSa5Li6SlPmuLLmn5PpobXvvInvvIzpnIDkurrlt6XlpI3moLjvvJpodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMTYvMTIyNTcyNzcxOS5QREYNCj09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09DQrlhbHmoLjlr7kgMSDmnJ/vvIxBIOe6p+mXrumimCAxIOmhuSDvvZwg5b6F5Lq65bel5aSN5qC4IDcg5p2hIO+9nCDljY/orq7lvoXmlLkgMCDmnaENCuivtOaYju+8muW+heWkjeaguOmhueS4jeetieS6juWkseaViOOAguWPjeeIrOmqjOivgemhteOAgUpTIOa4suafk+mhteOAgeWuouaIt+erryBINSDpppbpobXlnYflj5bkuI3liLAgPHRpdGxlPu+8jOS9humTvuaOpeacrOi6q+acieaViO+8mw0KICAgICAg5b+F6aG75Lq65bel5byA5rWP6KeI5Zmo56Gu6K6k5YaF5a655a+55b6X5LiK77yM56Gu6K6k5ZCO5pys5p2h5LiN5p6E5oiQIEEg57qn44CCDQo=
+selfcheck.py v2.9
+  …已验 10/46
+  …已验 20/46
+  …已验 30/46
+  …已验 40/46
+====================================================================
+《新闻早报_2026-12-16.md》
+  统计：10/10 节 ｜ 速览 8 条 ｜ 来源标注 47 处 ｜ 链接 56（唯一 46）｜ 11222 字
+  (C) 长句：127 字铺陈句（数字密度4%、无并列标记），宜拆：外交部回应"中美同意延长关税暂停期限"：12月15日例行记者会上，发言人郭嘉昆就…
+  (C) 长句：132 字铺陈句（数字密度5%、无并列标记），宜拆：新入围银行内测数字人民币业务，预计2027年初分批上线：今年4月数字人民币运营机…
+  (C) 长句：113 字铺陈句（数字密度0%、无并列标记），宜拆：国地中心麒麟训练场探索具身智能数据闭环：位于上海张江、由国家地方共建人形机器人创…
+  (C) 长句：127 字铺陈句（数字密度11%、无并列标记），宜拆：【未证实】苹果计划2027年进行史上规模最大的一轮新品发布：据彭博社记者古尔曼披…
+  (B) 窗口：有 1 处正文时点早于刊期 3 天以上，可能为二手汇编带入的窗口外旧闻，须逐条确认：
+  (B) 窗口：  早 -331 天：[旧闻新发?] - **特朗普索赔BBC100亿美元，将于2027年1月19日宣誓作证**：特朗普的律师表示，特朗普已同意于1月19日宣
+  —— 链接验活（GET＋内容核验）——
+  验活：45/46 返回 200 ｜ 内容确认：39/46 ｜ 待人工复核：7 ｜ 假活链：0
+  [A] 失效链接 0 URLError:<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] ce：https://politics.people.com.cn/n1/2026/1215/c1001-40851896.html
+  [待复核] 以下 7 条取不到正文，多为反爬拦截或JS渲染，非失效；须人工在浏览器打开确认后再签发：
+      · 无 title（多为JS渲染页），需人工复核：http://static.cninfo.com.cn/finalpage/2026-12-16/1225728698.PDF
+      · 无 title（多为JS渲染页），需人工复核：http://static.cninfo.com.cn/finalpage/2026-12-16/1225729053.PDF
+      · 无 title（多为JS渲染页），需人工复核：http://static.cninfo.com.cn/finalpage/2026-12-16/1225729019.PDF
+      · 无 title（多为JS渲染页），需人工复核：http://static.cninfo.com.cn/finalpage/2026-12-16/1225729017.PDF
+      · 无 title（多为JS渲染页），需人工复核：http://static.cninfo.com.cn/finalpage/2026-12-16/1225728766.PDF
+      · 无 title（多为JS渲染页），需人工复核：http://static.cninfo.com.cn/finalpage/2026-12-16/1225728460.PDF
+      · 无 title（多为JS渲染页），需人工复核：http://static.cninfo.com.cn/finalpage/2026-12-16/1225727719.PDF
+====================================================================
+共核对 1 期，A 级问题 1 项 ｜ 待人工复核 7 条 ｜ 协议待改 0 条
+说明：待复核项不等于失效。反爬验证页、JS 渲染页、客户端 H5 首页均取不到 <title>，但链接本身有效；
+      必须人工开浏览器确认内容对得上，确认后本条不构成 A 级。

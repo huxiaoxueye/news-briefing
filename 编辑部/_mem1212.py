@@ -1,1 +1,20 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi6Ieq5Yqo5YyW6K6w5b+G6L+95Yqg77ya5riy5p+T5Zmo6KGM6aaW5qCH54K5IGJ1ZyIiIgppbXBvcnQgaW8KClAgPSByIkM6L1VzZXJzL0FkbWluaXN0cmF0b3IvV29ya0J1ZGR5L3NwYWNlcy8yMDI2XzExXzE5XzIxLTA5LTIxLy53b3JrYnVkZHkvbWVtb3J5L2F1dG9tYXRpb25zLzg4NmY4MDJjLWU3YTItNGJhOS1hMWU2LTE4NmI2ZGYxMzZiNC9tZW1vcnkubWQiCnMgPSBpby5vcGVuKFAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQoKYWRkID0gIiIiCiMjIDIwMjYtMTItMTIgMDg6MDUg6K+76ICF5oyH5Ye677ya5paH56ug6aG16KGM6aaW5qCH54K577yI5riy5p+T5ZmoIGJ1Z++8jOW3suS/ruWkjeW5tuWFqOermemHjea4suafk++8iQoKLSAqKueOsOixoSoq77ya6aKE6KeI5q2j5paH5q615Lul6YCX5Y+35byA5aS077yI44CM77yM5Z+56IKy5r+A5Y+R5YaF6ZyA5r2c5Yqb4oCm44CN77yJ44CCCi0gKirmoLnlm6AqKu+8mmByZW5kZXJfYXJ0aWNsZS5weWAg5oqK44CMKirmoIfpopgqKu+8jOato+aWh+OAjeaLhuaIkCBpdGVtLWggKyBpdGVtLWIg5Lik5Z2X77yM5q2j5paH5q616aaW5q6L55WZ6KGU5o6l5qCH54K544CC5pen54mI5Yml56a76KeE5YiZ5Y+q5YaZ5LqG5YaS5Y+35LiA56eN77yM5ryP5LqG6YCX5Y+3L+mhv+WPty/liIblj7cv5Y+l5Y+344CC5oiQ56i/IDEwMCDlpITnlKjjgIwqKu+8muOAjeiiq+WJpeaOieOAgTgg5aSE55So44CMKirvvIzjgI3lhajpg6jmvI/lh7rjgIIKLSAqKuW9seWTjemdoioq77yaNiDmnJ/lhbEgNzgg5aSE77yI5pys5pyfIDjjgIExMS0xOSDmmZrmiqUgMjbjgIExMS0yMCDljYjmiqUgMzbjgIExMS0yOCDml6nmiqUgNeOAgTEyLTA3IOaXqeaKpSAy44CBMTItMDgg5pep5oqlIDHvvInvvIxidWcg6Iez5bCR5a2Y5ZyoIDIzIOWkqeOAggotICoq5L+u5aSNKirvvJrliaXnprvop4TliJnmiankuLrlhpLlj7cv6YCX5Y+3L+mhv+WPty/liIblj7cv5Y+l5Y+3L+WPueWPty/pl67lj7flhajpm4bvvIzliqDjgIzliaXnqbrliJnlubblm57moIfpopjjgI3kv53miqTjgII1IOacn+WOhuWPsumhteW3sumHjea4suafk++8iOWkh+S7vSBgMDdf5Li05pe2L19iYWtfaHRtbF8yMDI2MTIxMi9g77yJ77yM5YmN5ZCO5p2h55uu5pWw5LiO6ZO+5o6l5pWw6YCQ5pyf5LiA6Ie077yM5Y+q5pS55qCH54K55pyq5Yqo5YaF5a6544CC5YWo56uZ5aSN5qOAIDAg5q6L55WZ77yM5bey6YeN5paw6YOo572y44CCCi0gKirmlZnorq0qKu+8muacuuajgOafpeS4jeWIsO+8iHNlbGZjaGVjayDpqoznmoTmmK/miJDnqL8gTWFya2Rvd27vvIzjgIwqKu+8jOOAjeWcqCBNYXJrZG93biDph4zlrozlhajlkIjms5XvvInjgIIqKkEwL0IwIOS4juOAjOmTvuaOpeWFqCAyMDDjgI3pg73mmK/miJDnqL/lsYLmjIfmoIfvvIzpobXpnaLlsYLkuIDkuKrpg73msqHpqowqKuKAlOKAlOacrOacn+S4pOasoSBzdGFnZeOAgeS4pOasoemDqOe9suOAgTgg5p2h6YCf6KeI5YWo57u/5LuN5bim55eF5LiK57q/44CCCi0gKirlt7LokL3lnLAqKu+8muavj+asoSBzdGFnZSDlkI7ot5Hlhajnq5nooYzpppbmoIfngrnmiavmj48gKyDnqbogaXRlbS1iIOaJq+aPj++8jOmdniAwIOWNs+S4jeW+l+mDqOe9su+8m+a4suafk+WZqOaUueWKqOWQjuWbuuWumuWFqOermemHjea4suafk++8i+WkjeajgOOAggoiIiIKCmlvLm9wZW4oUCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZShzLnJzdHJpcCgpICsgIlxuIiArIGFkZCkKcHJpbnQoIuiHquWKqOWMluiusOW/huW3sui/veWKoCIpCg==
+# -*- coding: utf-8 -*-
+"""自动化记忆追加：渲染器行首标点 bug"""
+import io
+
+P = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/.workbuddy/memory/automations/886f802c-e7a2-4ba9-a1e6-186b6df136b4/memory.md"
+s = io.open(P, encoding="utf-8").read()
+
+add = """
+## 2026-12-12 08:05 读者指出：文章页行首标点（渲染器 bug，已修复并全站重渲染）
+
+- **现象**：预览正文段以逗号开头（「，培育激发内需潜力…」）。
+- **根因**：`render_article.py` 把「**标题**，正文」拆成 item-h + item-b 两块，正文段首残留衔接标点。旧版剥离规则只写了冒号一种，漏了逗号/顿号/分号/句号。成稿 100 处用「**：」被剥掉、8 处用「**，」全部漏出。
+- **影响面**：6 期共 78 处（本期 8、11-19 晚报 26、11-20 午报 36、11-28 早报 5、12-07 早报 2、12-08 早报 1），bug 至少存在 23 天。
+- **修复**：剥离规则扩为冒号/逗号/顿号/分号/句号/叹号/问号全集，加「剥空则并回标题」保护。5 期历史页已重渲染（备份 `07_临时/_bak_html_20261212/`），前后条目数与链接数逐期一致，只改标点未动内容。全站复检 0 残留，已重新部署。
+- **教训**：机检查不到（selfcheck 验的是成稿 Markdown，「**，」在 Markdown 里完全合法）。**A0/B0 与「链接全 200」都是成稿层指标，页面层一个都没验**——本期两次 stage、两次部署、8 条速览全绿仍带病上线。
+- **已落地**：每次 stage 后跑全站行首标点扫描 + 空 item-b 扫描，非 0 即不得部署；渲染器改动后固定全站重渲染＋复检。
+"""
+
+io.open(P, "w", encoding="utf-8").write(s.rstrip() + "\n" + add)
+print("自动化记忆已追加")

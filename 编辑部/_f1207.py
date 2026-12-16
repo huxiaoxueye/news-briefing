@@ -1,1 +1,24 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IHJlLGlvLHN5cyx1cmxsaWIucmVxdWVzdAp1cmxzPVsKImh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMDczOTQ4NzgwMjgzLmh0bWwiLAoiaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIwNzM5NDg3ODMwODEuaHRtbCIsCiJodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjA3Mzk0ODczNjE3NC5odG1sIiwKImh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMDczOTQ4Nzc3ODk1Lmh0bWwiLAoiaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIwNzM5NDg3NTc3ODYuaHRtbCIsCl0KZm9yIHUgaW4gdXJsczoKICAgIHRyeToKICAgICAgICByZXE9dXJsbGliLnJlcXVlc3QuUmVxdWVzdCh1LGhlYWRlcnM9eydVc2VyLUFnZW50JzonTW96aWxsYS81LjAnfSkKICAgICAgICBoPXVybGxpYi5yZXF1ZXN0LnVybG9wZW4ocmVxLHRpbWVvdXQ9MjApLnJlYWQoKS5kZWNvZGUoJ3V0Zi04JywnaWdub3JlJykKICAgICAgICB0PXJlLnNlYXJjaChyJzx0aXRsZT4oLio/KTwvdGl0bGU+JyxoKQogICAgICAgIHByaW50KCc9PScsdSkKICAgICAgICBwcmludCgnVDonLHQuZ3JvdXAoMSkgaWYgdCBlbHNlICdOQScpCiAgICAgICAgYm9keT1yZS5zdWIocic8c2NyaXB0Lio/PC9zY3JpcHQ+JywnJyxoLGZsYWdzPXJlLlMpCiAgICAgICAgYm9keT1yZS5zdWIocic8c3R5bGUuKj88L3N0eWxlPicsJycsYm9keSxmbGFncz1yZS5TKQogICAgICAgIHBzPXJlLmZpbmRhbGwocic8cFtePl0qPiguKj8pPC9wPicsYm9keSxmbGFncz1yZS5TKQogICAgICAgIHR4dD0nICcuam9pbihyZS5zdWIocic8W14+XSs+JywnJyxwKS5zdHJpcCgpIGZvciBwIGluIHBzKQogICAgICAgIHR4dD1yZS5zdWIocidccysnLCcgJyx0eHQpCiAgICAgICAgcHJpbnQodHh0WzoxNjAwXSkKICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICBwcmludCgnRVJSJyx1LGUpCg==
+# -*- coding: utf-8 -*-
+import re,io,sys,urllib.request
+urls=[
+"https://finance.eastmoney.com/a/202612073948780283.html",
+"https://finance.eastmoney.com/a/202612073948783081.html",
+"https://finance.eastmoney.com/a/202612073948736174.html",
+"https://finance.eastmoney.com/a/202612073948777895.html",
+"https://finance.eastmoney.com/a/202612073948757786.html",
+]
+for u in urls:
+    try:
+        req=urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0'})
+        h=urllib.request.urlopen(req,timeout=20).read().decode('utf-8','ignore')
+        t=re.search(r'<title>(.*?)</title>',h)
+        print('==',u)
+        print('T:',t.group(1) if t else 'NA')
+        body=re.sub(r'<script.*?</script>','',h,flags=re.S)
+        body=re.sub(r'<style.*?</style>','',body,flags=re.S)
+        ps=re.findall(r'<p[^>]*>(.*?)</p>',body,flags=re.S)
+        txt=' '.join(re.sub(r'<[^>]+>','',p).strip() for p in ps)
+        txt=re.sub(r'\s+',' ',txt)
+        print(txt[:1600])
+    except Exception as e:
+        print('ERR',u,e)

@@ -1,1 +1,32 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZSwgc3lzCgpQID0gIjA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+WNiOaKpV8yMDI2LTEyLTA1Lm1kIgpzID0gaW8ub3BlbihQLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKbyA9IGxlbihzKQoKVVJMID0gImh0dHBzOi8vd3d3LmNlLmNuL3h3engvZ25zei9nZHh3LzIwMjYxMi90MjAyNjEyMDVfMzMyMDczMy5zaHRtbCIKCmFuY2hvcjYgPSAiXG4jIyDlha3jgIHotKLnu4/mlrDpl7tcblxuLSAqKueOsOi0p+m7hOmHkVblnovlj43ovazmtqgxLjY1JeaKpTM3OTXnvo7lhYMiCm5ldzYgPSAoIlxuIyMg5YWt44CB6LSi57uP5paw6Ze7XG5cbiIKICAgICAgICAiLSAqKuS4iuS4gOS6pOaYk+aXpUHogqHmlL7ph4/kuIvmjKvvvIzmsqrmjIfot4wxLjI0JeaKpTM2MTguNjnngrnjgIHkuInluILmiJDkuqQyMDQwMeS6v+WFg++8jOS7iuaXpeS8keW4gioq77yaIgogICAgICAgICIxMuaciDTml6Xlj5flpJblm7TluILlnLrpm4bkvZPkuIvmjKvlvbHlk43vvIzkuIror4HmjIfmlbDmlLYzNjE4LjY554K56LeMMS4yNCXvvIzmt7Hor4HmiJDmjIcxMDcwMS4wNueCuei3jDMuMDMl77yMIgogICAgICAgICLliJvkuJrmnb/mjIcyMzU0LjA554K56LeMNC40OCXvvIznp5HliJvnu7zmjIcxNTI2LjMy54K56LeMMi43NSXjgILmsqrmt7HljJfkuInluILlhajlpKnmiJDkuqQyMDQwMeS6v+WFg+OAgei+g+WJjeS4gOS6pOaYk+aXpeaUvumHj+e6pjQwMDDkur/lhYPvvIwiCiAgICAgICAgIkFJ56Gs5Lu256uv5YaN6YGt5oqb5ZSu77yM6LWE6YeR5oqx5Zui6ZO26KGM44CB55m96YWS44CB5a6255S1562J6Ziy5b6h5p2/5Z2X44CCMTLmnIg15pel5Li65ZGo5YWt77yMQeiCoeS8keW4guOAgiIKICAgICAgICAi77yI5p2l5rqQ77yaW+S4reWbvee7j+a1jue9kV0oIiArIFVSTCArICIp772cMTLmnIg15pel6KeB5oql77yJXG5cbiIKICAgICAgICAiLSAqKueOsOi0p+m7hOmHkVblnovlj43ovazmtqgxLjY1JeaKpTM3OTXnvo7lhYMiKQppZiBhbmNob3I2IG5vdCBpbiBzOgogICAgcHJpbnQoIk1JU1Mgc2VjNiIpOyBzeXMuZXhpdCgxKQpzID0gcy5yZXBsYWNlKGFuY2hvcjYsIG5ldzYsIDEpCgpvbGQ4ID0gIu+8iFvkuJzmlrnotKLlr4xdKGh0dHBzOi8vY2FpZnVoYW8uZWFzdG1vbmV5LmNvbS9uZXdzLzIwMjYxMjA1MDcxNzM2MzE1NjE0MTAwKe+9nDEy5pyINOaXpeaUtuebmO+8iSIKbmV3OCA9ICLvvIhb5Lit5Zu957uP5rWO572RXSgiICsgVVJMICsgIinvvZwxMuaciDXml6Xop4HmiqXvvIkiCmlmIG9sZDggbm90IGluIHM6CiAgICBwcmludCgiTUlTUyBzcGVlZDgiKTsgc3lzLmV4aXQoMSkKcyA9IHMucmVwbGFjZShvbGQ4LCBuZXc4LCAxKQoKbiA9IGxlbihzZXQocmUuZmluZGFsbChyIlxdXCgoaHR0cFteKV0rKVwpIiwgcykpKQpzID0gcmUuc3ViKHIiXGQr5p2h5ZSv5LiA6ZO+5o6lIiwgc3RyKG4pICsgIuadoeWUr+S4gOmTvuaOpSIsIHMpCgppby5vcGVuKFAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUocykKcHJpbnQoIm9rIG9yaWc9JWQgbmV3PSVkIGxpbmtzPSVkIiAlIChvLCBsZW4ocyksIG4pKQ==
+# -*- coding: utf-8 -*-
+import io, re, sys
+
+P = "05_归档/2026-12/新闻午报_2026-12-05.md"
+s = io.open(P, encoding="utf-8").read()
+o = len(s)
+
+URL = "https://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261205_3320733.shtml"
+
+anchor6 = "\n## 六、财经新闻\n\n- **现货黄金V型反转涨1.65%报3795美元"
+new6 = ("\n## 六、财经新闻\n\n"
+        "- **上一交易日A股放量下挫，沪指跌1.24%报3618.69点、三市成交20401亿元，今日休市**："
+        "12月4日受外围市场集体下挫影响，上证指数收3618.69点跌1.24%，深证成指10701.06点跌3.03%，"
+        "创业板指2354.09点跌4.48%，科创综指1526.32点跌2.75%。沪深北三市全天成交20401亿元、较前一交易日放量约4000亿元，"
+        "AI硬件端再遭抛售，资金抱团银行、白酒、家电等防御板块。12月5日为周六，A股休市。"
+        "（来源：[中国经济网](" + URL + ")｜12月5日见报）\n\n"
+        "- **现货黄金V型反转涨1.65%报3795美元")
+if anchor6 not in s:
+    print("MISS sec6"); sys.exit(1)
+s = s.replace(anchor6, new6, 1)
+
+old8 = "（[东方财富](https://caifuhao.eastmoney.com/news/20261205071736315614100)｜12月4日收盘）"
+new8 = "（[中国经济网](" + URL + ")｜12月5日见报）"
+if old8 not in s:
+    print("MISS speed8"); sys.exit(1)
+s = s.replace(old8, new8, 1)
+
+n = len(set(re.findall(r"\]\((http[^)]+)\)", s)))
+s = re.sub(r"\d+条唯一链接", str(n) + "条唯一链接", s)
+
+io.open(P, "w", encoding="utf-8").write(s)
+print("ok orig=%d new=%d links=%d" % (o, len(s), n))

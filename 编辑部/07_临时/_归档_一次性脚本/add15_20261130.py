@@ -1,1 +1,16 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gciJDOi9Vc2Vycy9BZG1pbmlzdHJhdG9yL1dvcmtCdWRkeS9zcGFjZXMvMjAyNl8xMV8xOV8yMS0wOS0yMS/nvJbovpHpg6gvMDVf5b2S5qGjLzIwMjYtMTEv5paw6Ze75Y2I5oqlXzIwMjYtMTEtMzAubWQiCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQoKYW5jaG9yID0gIi0gKirmuK/ogqExMeaciDMw5pel5Y2I6Ze05pS255uYIgphZGQgPSAiIiItICoqMTHmnIgzMOaXpeS4iuWNiOS4u+WKm+i1hOmHkeWHgOa1geWFpeacuuWZqOS6uuamguW/tTgzLjgz5Lq/5YWD44CB5Lq65b2i5py65Zmo5Lq6NjMuNTjkur/lhYPjgIHoiq/niYfmpoLlv7U1MC4wNuS6v+WFg++8jOi/meS4ieaWueWQkeWQiOiuoea2qOWBnOi2hTE2MOWutu+8m+WFiemAmuS/oeOAgUNQT+OAgTVH5qaC5b+15YeA5rWB5Ye677yM5YW25Lit5YWJ6YCa5L+h5YeA5rWB5Ye66LaFNDjkur/lhYPjgIIqKiDkuKrogqHnq6/lhYnov4Xnp5HmioDlh4DkubDlhaXotoU15Lq/5YWD5bGF6aaW77yM5paw5piT55ub6YGt5YeA5Y2W5Ye66LaFMTXkur/lhYPlsYXpppbjgILvvIjmnaXmupDvvJpb5ZCM6Iqx6aG6XShodHRwczovL25ld3MuMTBqcWthLmNvbS5jbi8yMDI2MTEzMC9jNjgyMzQ0MjQ1LnNodG1sKe+8j1votKLogZTnpL5dKGh0dHBzOi8vd3d3LmNscy5jbi9kZXRhaWwvMjU0NzgwMCnvvZzml7bpl7TvvJoxMeaciDMw5pelMTHml7Y0NeWIhu+8iQoKIiIiCmFzc2VydCBhbmNob3IgaW4gcywgImFuY2hvciBtaXNzaW5nIgphc3NlcnQgIjgzLjgz5Lq/IiBub3QgaW4gcwpzID0gcy5yZXBsYWNlKGFuY2hvciwgYWRkICsgYW5jaG9yLCAxKQoKaW8ub3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMpCnByaW50KCJPSywgbGVuOiIsIGxlbihzKSk=
+# -*- coding: utf-8 -*-
+import io
+
+p = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-11/新闻午报_2026-11-30.md"
+s = io.open(p, encoding="utf-8").read()
+
+anchor = "- **港股11月30日午间收盘"
+add = """- **11月30日上午主力资金净流入机器人概念83.83亿元、人形机器人63.58亿元、芯片概念50.06亿元，这三方向合计涨停超160家；光通信、CPO、5G概念净流出，其中光通信净流出超48亿元。** 个股端光迅科技净买入超5亿元居首，新易盛遭净卖出超15亿元居首。（来源：[同花顺](https://news.10jqka.com.cn/20261130/c682344245.shtml)／[财联社](https://www.cls.cn/detail/2547800)｜时间：11月30日11时45分）
+
+"""
+assert anchor in s, "anchor missing"
+assert "83.83亿" not in s
+s = s.replace(anchor, add + anchor, 1)
+
+io.open(p, "w", encoding="utf-8").write(s)
+print("OK, len:", len(s))

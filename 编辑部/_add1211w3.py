@@ -1,1 +1,32 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gIjA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+aZmuaKpV8yMDI2LTEyLTExLm1kIgpzID0gaW8ub3BlbihwLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKCmRlZiByZXAobywgbik6CiAgICBnbG9iYWwgcwogICAgYXNzZXJ0IHMuY291bnQobykgPT0gMSwgKHMuY291bnQobyksIG9bOjQwXSkKICAgIHMgPSBzLnJlcGxhY2UobywgbikKCiMgMSkg5YWs5Y+45paw6Ze76IqC6aaW5p2h5YmN5o+S5YWl5rW35bq35aiB6KeG77yI5L2T6YeP5LiO5b2x5ZON5pyA5aSn77yM572u6aG277yJCmFuY2hvciA9ICIjIyDkuIPjgIHlhazlj7jmlrDpl7tcblxuIgphZGQgPSBhbmNob3IgKyAiIiItICoq5rW35bq35aiB6KeG57uI5q2i5YiG5ouG5rW35bq35py65Zmo5Lq66Iez5Yib5Lia5p2/5LiK5biC77yM5pKk5Zue55u45YWz55Sz6K+35paH5Lu2KirvvJoxMuaciDEx5pel56ys5YWt5bGK6JGj5LqL5Lya56ys5Y2B5LqM5qyh5Lya6K6u5a6h6K6u6YCa6L+H77yM6K6u5qGI5bCa6ZyA6IKh5Lic5Lya5a6h6K6u44CC6K+l5YiG5ouG6IeqMjAyMeW5tDEy5pyI5ZCv5Yqo56255aSH77yMMjAyMuW5tDEy5pyI6IKh5Lic5Lya6YCa6L+H77yM5rW35bq35py65Zmo5Lq6MjAyM+W5tDPmnIg35pel6I635rex5Lqk5omA5Y+X55CG77yI5rex6K+B5LiK5a6h44CUMjAyM+OAlTI1MuWPt++8ie+8jOiHs+S7iui/keWbm+W5tOacquWujOaIkOOAguWFrOWPuOensOe7vOWQiOiAg+iZkeW4guWcuueOr+Wig+WPmOWMluOAgee7j+WuoeaFjuiuuuivgeWQjuWGs+Wumue7iOatou+8jOW5tuensOS4jeW9seWTjeWFrOWPuOWPiua1t+W6t+acuuWZqOS6uueOsOacieeUn+S6p+e7j+iQpeOAgu+8iOadpea6kO+8mlvlt6jmva7otYTorq9dKGh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0xMi8xMjI1NzIyOTI5LlBERinvvZzlj5HluIPvvJoxMuaciDEx5pel77yJCgoiIiIKcmVwKGFuY2hvciwgYWRkKQoKIyAyKSDpgJ/op4jnrKw05p2h6IW+5L2N77ya5oqK5pm25Y2O5b6u5p2h5Y6L5Li656ysNOW5tuWQjuenu++8jOa1t+W6t+aPkuWFpeesrDQKcmVwKCIiIjQuICoq6K+B55uR5Lya6K6k5a6a5pm25Y2O5b6uMjAyMuW5tOiZmuWinuaUtuWFpeWIqea2puOAgea2ieWrjOasuuiviOWPkeihjO+8jOaLn+e9muWFrOWPuDEuMeS6v+WFg+OAgTXkuro0MjAw5LiH5YWD44CCKiogMTLmnIgxNeaXpei1t+aItOW4vSIqU1TmmbbljY4i77yM5ZCv5Yqo6YCA5biC56iL5bqP44CC77yIW+S4nOaWuei0ouWvjF0oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIxMTM5NTM3MTQxNzYuaHRtbCnvvZwxMuaciDEx5pelMjA6MjPvvIkiIiIsCiAgICAiIiI0LiAqKua1t+W6t+Wogeinhue7iOatouWIhuaLhua1t+W6t+acuuWZqOS6uuiHs+WIm+S4muadv+S4iuW4gu+8jOaSpOWbnueUs+ivt+aWh+S7tuOAgioqIOivpeWIhuaLhjIwMjPlubQz5pyI6I635rex5Lqk5omA5Y+X55CG77yM6Iez5LuK6L+R5Zub5bm05pyq5a6M5oiQ44CC77yIW+W3qOa9rui1hOiur10oaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTEyLzEyMjU3MjI5MjkuUERGKe+9nDEy5pyIMTHml6XvvIkKCjUuICoq6K+B55uR5Lya6K6k5a6a5pm25Y2O5b6uMjAyMuW5tOiZmuWinuaUtuWFpeWIqea2puOAgea2ieWrjOasuuiviOWPkeihjO+8jOaLn+e9muWFrOWPuDEuMeS6v+WFg+OAgTXkuro0MjAw5LiH5YWD44CCKiogMTLmnIgxNeaXpei1t+aItOW4vSIqU1TmmbbljY4i77yM5ZCv5Yqo6YCA5biC56iL5bqP44CC77yIW+S4nOaWuei0ouWvjF0oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIxMTM5NTM3MTQxNzYuaHRtbCnvvZwxMuaciDEx5pelMjA6MjPvvIkiIiIpCgojIDMpIOWOnyA14oCUOCDpobrlu7bkuLogNuKAlDkKcmVwKCI1LiAqKuayquaMh+aUtui3jDAuNjUl5oqlMzYyOS4xMOeCuSIsICI2LiAqKuayquaMh+aUtui3jDAuNjUl5oqlMzYyOS4xMOeCuSIpCnJlcCgiNi4gKirotLXlt57ojIXlj7DkuK3mnJ/liIbnuqLmr4/ogqEyNS42MOWFgyIsICI3LiAqKui0teW3nuiMheWPsOS4reacn+WIhue6ouavj+iCoTI1LjYw5YWDIikKcmVwKCI3LiAqKua4r+S6pOaJgOW7uuiuruWwhkdFTeW5tuWFpeS4u+advyIsICI4LiAqKua4r+S6pOaJgOW7uuiuruWwhkdFTeW5tuWFpeS4u+advyIpCnJlcCgiOC4gKirotKLmlL/pg6jnrYnkuInpg6jpl6jlj5HluIPlubPmva3nu7zlkIjlrp7pqozljLoiLCAiOS4gKirotKLmlL/pg6jnrYnkuInpg6jpl6jlj5HluIPlubPmva3nu7zlkIjlrp7pqozljLoiKQoKaW8ub3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMpCnByaW50KCJkb25lIik=
+# -*- coding: utf-8 -*-
+import io
+
+p = "05_归档/2026-12/新闻晚报_2026-12-11.md"
+s = io.open(p, encoding="utf-8").read()
+
+def rep(o, n):
+    global s
+    assert s.count(o) == 1, (s.count(o), o[:40])
+    s = s.replace(o, n)
+
+# 1) 公司新闻节首条前插入海康威视（体量与影响最大，置顶）
+anchor = "## 七、公司新闻\n\n"
+add = anchor + """- **海康威视终止分拆海康机器人至创业板上市，撤回相关申请文件**：12月11日第六届董事会第十二次会议审议通过，议案尚需股东会审议。该分拆自2021年12月启动筹备，2022年12月股东会通过，海康机器人2023年3月7日获深交所受理（深证上审〔2023〕252号），至今近四年未完成。公司称综合考虑市场环境变化、经审慎论证后决定终止，并称不影响公司及海康机器人现有生产经营。（来源：[巨潮资讯](http://static.cninfo.com.cn/finalpage/2026-12-12/1225722929.PDF)｜发布：12月11日）
+
+"""
+rep(anchor, add)
+
+# 2) 速览第4条腾位：把晶华微条压为第4并后移，海康插入第4
+rep("""4. **证监会认定晶华微2022年虚增收入利润、涉嫌欺诈发行，拟罚公司1.1亿元、5人4200万元。** 12月15日起戴帽"*ST晶华"，启动退市程序。（[东方财富](https://finance.eastmoney.com/a/202612113953714176.html)｜12月11日20:23）""",
+    """4. **海康威视终止分拆海康机器人至创业板上市，撤回申请文件。** 该分拆2023年3月获深交所受理，至今近四年未完成。（[巨潮资讯](http://static.cninfo.com.cn/finalpage/2026-12-12/1225722929.PDF)｜12月11日）
+
+5. **证监会认定晶华微2022年虚增收入利润、涉嫌欺诈发行，拟罚公司1.1亿元、5人4200万元。** 12月15日起戴帽"*ST晶华"，启动退市程序。（[东方财富](https://finance.eastmoney.com/a/202612113953714176.html)｜12月11日20:23）""")
+
+# 3) 原 5—8 顺延为 6—9
+rep("5. **沪指收跌0.65%报3629.10点", "6. **沪指收跌0.65%报3629.10点")
+rep("6. **贵州茅台中期分红每股25.60元", "7. **贵州茅台中期分红每股25.60元")
+rep("7. **港交所建议将GEM并入主板", "8. **港交所建议将GEM并入主板")
+rep("8. **财政部等三部门发布平潭综合实验区", "9. **财政部等三部门发布平潭综合实验区")
+
+io.open(p, "w", encoding="utf-8").write(s)
+print("done")

@@ -1,1 +1,26 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBzeXMKClAgPSAiMDdf5Li05pe2L+aXpeWkjeebmOWNoV8yMDI2LTEyLm1kIgpzID0gaW8ub3BlbihQLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKbyA9IGxlbihzKQoKYW5jaG9yID0gInwg5pel5pyfIHwg5YiK5qyhIHwg5pyA6LS55pe2546v6IqCIHwg5L6l5bm46Lqy6L+H55qE5beu6ZSZIHwg5paw5a2m5Yiw55qE5Lic6KW/IHwg5piO5pel5pS56L+b5Yqo5L2cIHxcbnwtLS18LS0tfC0tLXwtLS18LS0tfC0tLXxcbiIKcm93ID0gKCJ8IDIwMjYtMTItMDUgfCDljYjmiqUgfCAxMTo1MCDotbfojYnvvIwxMTo1NiDpppbova7mnLrmo4DlkI7ov5vlhaXlm5vova7ooaXph4fvvIgxMjowMOKAlDEyOjE477yJ77yMIgogICAgICAgIjEyOjE4IOWFqOmDqOWwsee7quWBnOWcqOWHhueCueWJje+8m+acgOi0ueaXtueahOaYryoq5bC+6YOo5omr5o6g5ZCO55qE6KGl6YeH5LiO5YaN5Y6L57ypKirvvIjnuqYgMTgg5YiG6ZKf44CBNCDova7ooaXph4flhbEgNSDmnaEgKyDmr4/ova7ph43ot5Egc3RhZ2XvvI/pg6jnvbLvvI/li77nlZnnl5XvvIkgIgogICAgICAgInwg4pGgKirpgJ/op4jnrKwgOCDmnaHjgIzku4rml6VB6IKh5LyR5biC44CN6ZW/5pyf5rKh5pyJ5q2j5paH5a+55bqU5p2hKirvvIzkuJTljp/lh7rlpITmmK/ljY7lsJTooZfop4Hpl7vjgIzml6nppJBGTeOAjeaxh+e8lumhte+8iOWxnui0oue7j+aXqemkkOexu++8jOWItuW6puaYjuaWh+S4jeW+l+S9nOWHuuWkhO+8ie+8jCIKICAgICAgICLnm7TliLDooaXph4fml7bmiY3nlKjkuK3lm73or4HliLjmiqXkuJPmlofvvIjnu4/mtY7nvZHovazovb3vvInmm7/mjaLlubbooaXlhaXlha3oioLvvJvikaEqKuWKoOWvhui0p+W4geaatOi3jOOAgeWbveWutue6p+iEkeacuuaOpeWPo+aVsOaNruS4reW/g+OAgemVv+WuieS4juixquWogeetvue6pioq5LiJ5p2hIDEwOjQ44oCUMTI6MDkg55qE56qX5Y+j5YaF5p2h55uu5YWo6YOo6aaW5qyh5ryP6YeH77yMIgogICAgICAgIuWFqOmdoCAxMjowMCDkuI4gMTI6MTAg5Lik5qyh5bC+6YOo5omr5o6g5o2e5Ye677yb4pGi5paH5pyr6ZO+5o6l5pWw5Zyo6KGl6YeH6L+H56iL5Lit6KKr6ISa5pys6Ieq5Yqo5Zue5aGrIDQg5qyh77yIMzDihpIzMuKGkjMz4oaSMzTvvInvvIzmnKrlh7rnjrAgQSDnuqfplJnmoIcgIgogICAgICAgInwg4pGgKirkvJHluILml6XnmoTjgIzku4rml6XkvJHluILjgI3mnKzouqvlsLHmmK/kuIDmnaHmlrDpl7sqKu+8jOS9huWItuW6puimgeaxgumAn+iniOKGlOato+aWh+WvueW6lO+8jOW/hemhu+e7meato+aWh+S4gOadoeWQq+S4iuS4gOS6pOaYk+aXpeWujOaVtOaUtuebmOaVsOaNrueahOadoeebru+8jCIKICAgICAgICLlkKbliJnpgJ/op4jnrKwgOCDmnaHmsLjov5zmgqznqbrvvJvikaEqKuaxh+e8lumhtea3t+WFpemAn+iniOeahOW9ouaAgeaegemakOiUvSoq77yaYGNhaWZ1aGFvLmVhc3Rtb25leS5jb20vbmV3cy8uLi5gIOeci+edgOWDj+S4nOi0ouiHquiQpe+8jOWunumZheaYr+OAjOWNjuWwlOihl+ingemXu+aXqemkkEZNLVJhZGlv44CN6L2s5b2V77yMIgogICAgICAgIuagh+mimOmhtSBgXyDkuJzmlrnotKLlr4znvZFgIOWQjue8gOaOqeebluS6huecn+WunuS9nOiAhe+8jOW/hemhu+afpeato+aWh+mmluihjOOAjOWNjuWwlOihl+ingemXu+OAjeWtl+agt++8m+KRoioqMTI6MDDigJQxMjoyMCDmmK/ljYjmiqXlsL7pg6jnmoTnrKzkuozkuKrpq5jkuqfmrrUqKu+8iOesrOS4gOacn+Wunua1i++8muWKoOWvhui0p+W4geS6jOasoeW/q+iur+OAgeiEkeacuuaOpeWPo+aVsOaNruS4reW/g+OAgemVv+WuieixquWogeOAgemdkuiMguWPo+WyuCA0IOadoe+8ie+8jOavlCAxMTozMCDljYjnm5jmrrXmm7Tlr4YgIgogICAgICAgInwg4pGg5LyR5biC5pel5qih5p2/77ya6YCf6KeI5pyr5p2h5Zu65a6a5YaZ44CM5LuK5pel5LyR5biC44CN5bm25Zyo5YWt6IqC6aaW5p2h57uZ5LiK5LiA5Lqk5piT5pel5a6M5pW05pS255uY77yI5ZCr5LiJ5biC5oiQ5Lqk6aKd5LiO6aKG5rao6aKG6LeM5p2/5Z2X77yJ77yM6LW36I2J5pe25bCx6YWN5a+55YaZ5aW977ybIgogICAgICAgIuKRoWBjYWlmdWhhby5lYXN0bW9uZXkuY29tYCDov5nnsbvotKLlr4zlj7fovazlvZXpobXkuIDlvovkuI3ov5vpgJ/op4jvvIzmn6XmraPmlofpppbooYznoa7orqTljp/kvZzogIXvvIzlsZ7msYfnvJYv6L2s5b2V5Y2z5o2i5LiT5paH77ybIgogICAgICAgIuKRouaKiuOAjDEyOjEw44CBMTI6MjAg5Lik5qyh5bC+6YOo5omr5o6g44CN5LuO5bu66K6u5Y2H5Li656Gs5Yqo5L2c77yM5omr5a6M5Y2z6KGl77yM5LiN562JIDEyOjI1IHxcbiIpCgppZiBhbmNob3Igbm90IGluIHM6CiAgICBwcmludCgiTUlTUyBhbmNob3IiKTsgc3lzLmV4aXQoMSkKcyA9IHMucmVwbGFjZShhbmNob3IsIGFuY2hvciArIHJvdywgMSkKCmlvLm9wZW4oUCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZShzKQpwcmludCgib2siLCBvLCAiLT4iLCBsZW4ocykp
+# -*- coding: utf-8 -*-
+import io, sys
+
+P = "07_临时/日复盘卡_2026-12.md"
+s = io.open(P, encoding="utf-8").read()
+o = len(s)
+
+anchor = "| 日期 | 刊次 | 最费时环节 | 侥幸躲过的差错 | 新学到的东西 | 明日改进动作 |\n|---|---|---|---|---|---|\n"
+row = ("| 2026-12-05 | 午报 | 11:50 起草，11:56 首轮机检后进入四轮补采（12:00—12:18），"
+       "12:18 全部就绪停在准点前；最费时的是**尾部扫掠后的补采与再压缩**（约 18 分钟、4 轮补采共 5 条 + 每轮重跑 stage／部署／勾留痕） "
+       "| ①**速览第 8 条「今日A股休市」长期没有正文对应条**，且原出处是华尔街见闻「早餐FM」汇编页（属财经早餐类，制度明文不得作出处），"
+       "直到补采时才用中国证券报专文（经济网转载）替换并补入六节；②**加密货币暴跌、国家级脑机接口数据中心、长安与豪威签约**三条 10:48—12:09 的窗口内条目全部首次漏采，"
+       "全靠 12:00 与 12:10 两次尾部扫掠捞出；③文末链接数在补采过程中被脚本自动回填 4 次（30→32→33→34），未出现 A 级错标 "
+       "| ①**休市日的「今日休市」本身就是一条新闻**，但制度要求速览↔正文对应，必须给正文一条含上一交易日完整收盘数据的条目，"
+       "否则速览第 8 条永远悬空；②**汇编页混入速览的形态极隐蔽**：`caifuhao.eastmoney.com/news/...` 看着像东财自营，实际是「华尔街见闻早餐FM-Radio」转录，"
+       "标题页 `_ 东方财富网` 后缀掩盖了真实作者，必须查正文首行「华尔街见闻」字样；③**12:00—12:20 是午报尾部的第二个高产段**（第一期实测：加密货币二次快讯、脑机接口数据中心、长安豪威、青茂口岸 4 条），比 11:30 午盘段更密 "
+       "| ①休市日模板：速览末条固定写「今日休市」并在六节首条给上一交易日完整收盘（含三市成交额与领涨领跌板块），起草时就配对写好；"
+       "②`caifuhao.eastmoney.com` 这类财富号转录页一律不进速览，查正文首行确认原作者，属汇编/转录即换专文；"
+       "③把「12:10、12:20 两次尾部扫掠」从建议升为硬动作，扫完即补，不等 12:25 |\n")
+
+if anchor not in s:
+    print("MISS anchor"); sys.exit(1)
+s = s.replace(anchor, anchor + row, 1)
+
+io.open(P, "w", encoding="utf-8").write(s)
+print("ok", o, "->", len(s))

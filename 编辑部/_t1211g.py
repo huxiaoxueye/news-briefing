@@ -1,1 +1,20 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBzeXMKc3lzLnBhdGguaW5zZXJ0KDAsIHIiQzpcVXNlcnNcQWRtaW5pc3RyYXRvclxXb3JrQnVkZHlcc3BhY2VzXDIwMjZfMTFfMTlfMjEtMDktMjFc57yW6L6R6YOoIikKZnJvbSB0ZXh0bWV0cmljIGltcG9ydCBwbGFpbl9sZW4KClAgPSByIkM6XFVzZXJzXEFkbWluaXN0cmF0b3JcV29ya0J1ZGR5XHNwYWNlc1wyMDI2XzExXzE5XzIxLTA5LTIxXOe8lui+kemDqFwwNV/lvZLmoaNcMjAyNi0xMlzmlrDpl7vml6nmiqVfMjAyNi0xMi0xMS5tZCIKcyA9IGlvLm9wZW4oUCwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpCgphbmNob3IgPSAi6ZW/5rGf5a2Y5YKo55SxMTQl5Zue6JC96IezMTMl44CC77yI5p2l5rqQ77yaW+i0ouiBlOekvsK3572R5piTXShodHRwczovL3d3dy4xNjMuY29tL2R5L2FydGljbGUvTERSRjRNRzMwNTU2OFcwQS5odG1sKe+9nDEy5pyIMTHml6XvvIkiCm5ldyA9IGFuY2hvciArICIiIgoKLSAqKueOm+iOjuaLieiSguS4juaxn+a3ruOAgem4v+iSmeaZuuihjOOAgeW8leacm+etvuaImOeVpeWQiOS9nOWNj+iuru+8jOWcqOWNjue6r+eUteWPiuWinueoi+i9puWei+aLn+eUqCLlsIrnlYwi5ZOB54mMKirvvJoxMuaciDEw5pelU3RlbGxhbnRpc+mbhuWbouWcqOaEj+Wkp+WIqeaRqeW+t+e6s+WPkeW4g+eOm+iOjuaLieiSguaWsOaImOeVpeOAguWIhuW3peS4uuaxn+a3rui+k+WHuueUteWKqOaxvei9puW8gOWPkeS4juWItumAoOiDveWKm+OAgeW8leacm+aPkOS+m+aZuuiDveaxvei9pumbtumDqOS7tuOAgem4v+iSmeaZuuihjOaPkOS+m+i9r+S7tuS4juaZuuiDveaVtOi9puaKgOacr+WPiumbtuWUruiDveWKm++8jOeOm+iOjuaLieiSguS4u+WvvOiuvuiuoeS4juW6leebmOiwg+agoeOAguebruagh+aKiuixquWNjuW4guWcuuimhueblueOh+eUsTM1JeaPkOWNh+iHszc1Je+8jOWvueWTgeeJjOaKlei1hOmcgOaxgui+g+WOn+inhOWIkumZjTUwJeOAgeeUn+S6p+aIkOacrOmZjTIwJe+8m+WFqOaWsExldmFudGUgU1VWIDIwMjjlubTmjqjlh7rjgILvvIjmnaXmupDvvJpb5q+P5pel57uP5rWO5paw6Ze7XShodHRwczovL3d3dy5uYmQuY29tLmNuL2FydGljbGVzLzIwMjYtMTItMTAvNDY3NTE4NS5odG1sKe+9nDEy5pyIMTDml6XvvIkiIiIKaWYgYW5jaG9yIGluIHM6CiAgICBzID0gcy5yZXBsYWNlKGFuY2hvciwgbmV3KQplbHNlOgogICAgcHJpbnQoIk1JU1MgYW5jaG9yIikKaW8ub3BlbihQLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMpCmZvciBsbiBpbiBuZXcuc3BsaXQoIlxuIik6CiAgICBpZiBsbi5zdGFydHN3aXRoKCItICoq546b6I6O5ouJ6JKCIik6CiAgICAgICAgcHJpbnQocGxhaW5fbGVuKGxuKSk=
+# -*- coding: utf-8 -*-
+import io, sys
+sys.path.insert(0, r"C:\Users\Administrator\WorkBuddy\spaces\2026_11_19_21-09-21\编辑部")
+from textmetric import plain_len
+
+P = r"C:\Users\Administrator\WorkBuddy\spaces\2026_11_19_21-09-21\编辑部\05_归档\2026-12\新闻早报_2026-12-11.md"
+s = io.open(P, encoding="utf-8").read()
+
+anchor = "长江存储由14%回落至13%。（来源：[财联社·网易](https://www.163.com/dy/article/LDRF4MG305568W0A.html)｜12月11日）"
+new = anchor + """
+
+- **玛莎拉蒂与江淮、鸿蒙智行、引望签战略合作协议，在华纯电及增程车型拟用"尊界"品牌**：12月10日Stellantis集团在意大利摩德纳发布玛莎拉蒂新战略。分工为江淮输出电动汽车开发与制造能力、引望提供智能汽车零部件、鸿蒙智行提供软件与智能整车技术及零售能力，玛莎拉蒂主导设计与底盘调校。目标把豪华市场覆盖率由35%提升至75%，对品牌投资需求较原规划降50%、生产成本降20%；全新Levante SUV 2028年推出。（来源：[每日经济新闻](https://www.nbd.com.cn/articles/2026-12-10/4675185.html)｜12月10日）"""
+if anchor in s:
+    s = s.replace(anchor, new)
+else:
+    print("MISS anchor")
+io.open(P, "w", encoding="utf-8").write(s)
+for ln in new.split("\n"):
+    if ln.startswith("- **玛莎拉蒂"):
+        print(plain_len(ln))

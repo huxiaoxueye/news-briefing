@@ -1,1 +1,42 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZQpQID0gciJDOi9Vc2Vycy9BZG1pbmlzdHJhdG9yL1dvcmtCdWRkeS9zcGFjZXMvMjAyNl8xMV8xOV8yMS0wOS0yMS/nvJbovpHpg6gvMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDQubWQiCnMgPSBpby5vcGVuKFAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQoKIyAxIOWbveWGheimgemXu++8muihpSDkuK3mvrPpq5jnuqfliKvlr7nor50gKyDpu4Tku4Hli4vlkKzor4HvvIjlm73lhoXopoHpl7sv5Zu96ZmF77yJCmFuY2hvcl9jbiA9ICItICoq5ZWG5Yqh6YOo5Y+R5biD56ys5Zub54mIIgphZGRfY24gPSAoIi0gKirkuK3mvrPpq5jnuqfliKvlr7nor53nrKzljYHmrKHkvJrorq7lnKjmgonlsLzkuL7ooYzvvIzkuKTlm73mlL/lupzpg6jpl6jotJ/otKPkurrkuI7llYblrabnlYzku6Pooajlh7rluK0qKu+8miIKICAgICAgICAgICLkvJrorq7nlLHkuK3lm73kurrmsJHlpJbkuqTlrabkvJrkuI7mvrPlpKfliKnkuprmvrPkuK3lhbPns7vlm73lrrbln7rph5HkvJrlhbHlkIzkuL7lip7jgIIiCiAgICAgICAgICAi5Lit5r6z6auY57qn5Yir5a+56K+d5Li65Lik5Zu95LiA6L2o5Y2K5Lqk5rWB5py65Yi277yM5LiK5LiA5qyh5Lya6K6u5Zyo5YyX5Lqs5Li+6KGM77ybIgogICAgICAgICAgIuacrOasoeWcqOa+s+aWueS4u+WcuumHjeWQr++8jOiurumimOimhueblue7j+i0uOOAgeawlOWAmeS4juS6uuaWh+S6pOa1ge+8jCIKICAgICAgICAgICLkuLrlj4zovrnlhbPns7vlnKjlhbPnqI7kuI7lronlhajliIbmrafog4zmma/kuIvmj5DkvpvnvJPlhrLmuKDpgZPjgIIiCiAgICAgICAgICAi77yI5p2l5rqQ77yaW+S4nOaWuei0ouWvjOe9kV0oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIwNDM5NDc1MzAzNTguaHRtbCnvvZzlj5HluIPvvJoxMuaciDTml6XvvIlcblxuIikKYXNzZXJ0IHMuY291bnQoYW5jaG9yX2NuKSA9PSAxCnMgPSBzLnJlcGxhY2UoYW5jaG9yX2NuLCBhZGRfY24gKyBhbmNob3JfY24pCgojIDIg5Zu96ZmF5paw6Ze777ya6buE5LuB5YuL5Y+C6K6u6Zmi5ZCs6K+BCmFuY2hvcl9pbnRsID0gIi0gKirml6XmnKzlr7nljY7ng63plYDplIzpkqLlj43lgL7plIDnqI4yMDI25bm0MTLmnIgz5pel55Sf5pWIIgphZGRfaW50bCA9ICgiLSAqKum7hOS7geWLi+WHuuW4ree+juWPguiurumZoumTtuihjOWnlOWRmOS8muWQrOivgeS8mu+8jOitpuWRiuS4juS4reWbveOAjOiEsemSqeOAjeWwhuiuqeWHuuWNiuS4quS4lueVjCoq77yaIgogICAgICAgICAgICAi56ew5LiA5pem5oqK5Y2K5Liq5LiW55WM6K6p57uZ5Lit5Zu95bCx5YaN5Lmf6LWi5LiN5Zue5p2l77yM5bm25Zue5bqU5pyJ5YWz6Iqv54mH5Ye65Y+j566h5Yi255qE6LSo6K+i44CCIgogICAgICAgICAgICAi5ZCs6K+B6IGa54Sm57u05oqk576O5Zu9QUnkvJjlir/kuI7lr7nljY7nrqHliLbovrnnlYzvvIwiCiAgICAgICAgICAgICLoi7HkvJ/ovr7lnKjljY7mlLblhaXljaDmr5Tlt7LmmL7okZfkuIvmu5HvvIwiCiAgICAgICAgICAgICLmraTnlarooajmgIHlh7rnjrDlnKjnvo7mlrnorqjorrrov5vkuIDmraXmlLbntKfnrpflipvlh7rlj6PkuYvpmYXjgIIiCiAgICAgICAgICAgICLvvIjmnaXmupDvvJpb5Lic5pa56LSi5a+M572RXShodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjA0Mzk0NzUxNzI2MC5odG1sKe+9nOWPkeW4g++8mjEy5pyINOaXpe+8iVxuXG4iKQphc3NlcnQgcy5jb3VudChhbmNob3JfaW50bCkgPT0gMQpzID0gcy5yZXBsYWNlKGFuY2hvcl9pbnRsLCBhZGRfaW50bCArIGFuY2hvcl9pbnRsKQoKIyAzIOWFrOWPuOaWsOmXu++8mumhuuS4sOWbnuW6lOWGm+mHh+i1hOagvAphbmNob3JfY28gPSAiLSAqKuenkeaNt+aZuuiDveS4reagh+mhuuS4sOmAn+i/kOiHquWKqOWMlueJqea1gemhueebriIKYWRkX2NvID0gKCItICoq6aG65Liw5Zue5bqU5a2Q5YWs5Y+46KKr5pqC5YGc5YWo5Yab54mp6LWE5bel56iL5pyN5Yqh6YeH6LSt6LWE5qC877ya5bey5oiQ56uL5LiT6aG55bel5L2c57uE5bm25o+Q5Lqk55Sz6K+J5p2Q5paZKirvvJoiCiAgICAgICAgICAi6ZuG5Zui56ewMjAyNuW5tDEx5pyIMTnml6XlhpvpmJ/ph4fotK3nvZHlj5HluIPjgIrnn6Xmg4XlkYrnn6XkuablhazlkYrjgIvlkI7pq5jluqbph43op4bvvIwiCiAgICAgICAgICAi5q2j5oyJ56iL5bqP55Sz6K+35aSN5qC444CCMjAyNeW5tOmhuuS4sOS+m+W6lOmTvuadv+Wdl+aUtuWFpeWNoOavlOS4jei2s+S4gOaIkO+8jCIKICAgICAgICAgICLlhpvph4fkuJrliqHkvZPph4/mnInpmZDvvIzkvYbotYTmoLzmmoLlgZzmtonlj4rlkIjop4TlrqHmn6Xnu5PorrrvvIwiCiAgICAgICAgICAi5aSE55CG57uT5p6c5bCG5b2x5ZON5ZCO57ut5Zu96LWE5LiO5pS/5bqc6YeH6LSt5oqV5qCH6LWE6LSo44CCIgogICAgICAgICAgIu+8iOadpea6kO+8mlvkuJzmlrnotKLlr4znvZFdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMDQzOTQ3NTMyMDk3Lmh0bWwp772c5Y+R5biD77yaMTLmnIg05pel77yJXG5cbiIpCmFzc2VydCBzLmNvdW50KGFuY2hvcl9jbykgPT0gMQpzID0gcy5yZXBsYWNlKGFuY2hvcl9jbywgYWRkX2NvICsgYW5jaG9yX2NvKQoKbiA9IGxlbihzZXQocmUuZmluZGFsbChyJ1xdXCgoaHR0cFteKV0rKVwpJywgcykpKQpzID0gcmUuc3ViKHIn77yIXGQr5p2h5ZSv5LiA6ZO+5o6l5Z2H6L+U5ZueIDIwMO+8iScsICfvvIglZOadoeWUr+S4gOmTvuaOpeWdh+i/lOWbniAyMDDvvIknICUgbiwgcykKaW8ub3BlbihQLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMpCnByaW50KCLooaXlhaUgMyDmnaHvvIzllK/kuIDpk77mjqUiLCBuKQ==
+# -*- coding: utf-8 -*-
+import io, re
+P = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻午报_2026-12-04.md"
+s = io.open(P, encoding="utf-8").read()
+
+# 1 国内要闻：补 中澳高级别对话 + 黄仁勋听证（国内要闻/国际）
+anchor_cn = "- **商务部发布第四版"
+add_cn = ("- **中澳高级别对话第十次会议在悉尼举行，两国政府部门负责人与商学界代表出席**："
+          "会议由中国人民外交学会与澳大利亚澳中关系国家基金会共同举办。"
+          "中澳高级别对话为两国一轨半交流机制，上一次会议在北京举行；"
+          "本次在澳方主场重启，议题覆盖经贸、气候与人文交流，"
+          "为双边关系在关税与安全分歧背景下提供缓冲渠道。"
+          "（来源：[东方财富网](https://finance.eastmoney.com/a/202612043947530358.html)｜发布：12月4日）\n\n")
+assert s.count(anchor_cn) == 1
+s = s.replace(anchor_cn, add_cn + anchor_cn)
+
+# 2 国际新闻：黄仁勋参议院听证
+anchor_intl = "- **日本对华热镀锌钢反倾销税2026年12月3日生效"
+add_intl = ("- **黄仁勋出席美参议院银行委员会听证会，警告与中国「脱钩」将让出半个世界**："
+            "称一旦把半个世界让给中国就再也赢不回来，并回应有关芯片出口管制的质询。"
+            "听证聚焦维护美国AI优势与对华管制边界，"
+            "英伟达在华收入占比已显著下滑，"
+            "此番表态出现在美方讨论进一步收紧算力出口之际。"
+            "（来源：[东方财富网](https://finance.eastmoney.com/a/202612043947517260.html)｜发布：12月4日）\n\n")
+assert s.count(anchor_intl) == 1
+s = s.replace(anchor_intl, add_intl + anchor_intl)
+
+# 3 公司新闻：顺丰回应军采资格
+anchor_co = "- **科捷智能中标顺丰速运自动化物流项目"
+add_co = ("- **顺丰回应子公司被暂停全军物资工程服务采购资格：已成立专项工作组并提交申诉材料**："
+          "集团称2026年11月19日军队采购网发布《知情告知书公告》后高度重视，"
+          "正按程序申请复核。2025年顺丰供应链板块收入占比不足一成，"
+          "军采业务体量有限，但资格暂停涉及合规审查结论，"
+          "处理结果将影响后续国资与政府采购投标资质。"
+          "（来源：[东方财富网](https://finance.eastmoney.com/a/202612043947532097.html)｜发布：12月4日）\n\n")
+assert s.count(anchor_co) == 1
+s = s.replace(anchor_co, add_co + anchor_co)
+
+n = len(set(re.findall(r'\]\((http[^)]+)\)', s)))
+s = re.sub(r'（\d+条唯一链接均返回 200）', '（%d条唯一链接均返回 200）' % n, s)
+io.open(P, "w", encoding="utf-8").write(s)
+print("补入 3 条，唯一链接", n)

@@ -1,1 +1,35 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gJ0M6L1VzZXJzL0FkbWluaXN0cmF0b3IvV29ya0J1ZGR5L3NwYWNlcy8yMDI2XzExXzE5XzIxLTA5LTIxLy53b3JrYnVkZHkvbWVtb3J5L2F1dG9tYXRpb25zLzQ1NDA0MjlhLWYwNzAtNDc2ZS1hMTJhLWI4YTljMzJlODZhOC9tZW1vcnkubWQnCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQoKZW50cnkgPSAiIiIjIOaWsOmXu+WNiOaKpSDoh6rliqjljJbmiafooYzorrDlv4YKCiMjIDIwMjYtMTItMDgKCioq57uT5p6cKirvvJoxMTo1MiDotbfojYnvvIwxMjowNTowMSDpppYgc3RhZ2XjgIExMjowNSDpppbpg6jnvbLvvJvljYHova4gc3RhZ2XjgIHlha3mrKHpg6jnvbLvvJsqKjEyOjMwOjA0IGAtLWZpbmlzaGAg5o6o6YCB5oiQ5YqfIEhUVFAgMjAw77yM6L+fIDQg56eS77yMYC0tc3RhdHVzYCDov5Tlm57noIEgMOOAguWuiOaXtioq44CCCgoqKuinhOaooSoq77ya5Y2B6IqC6b2Q5aSH44CB6YCf6KeIIDgg5p2h44CB5q2j5paHICoqODgg5p2hKirjgIExOTUwMyDlrZfjgIHmnaXmupDmoIfms6ggODkg5aSE44CB6ZO+5o6lIDk377yIKio4NCDmnaHllK/kuIAqKu+8ieOAguacuuajgCAqKkEg57qnIDDjgIFCIOe6pyAwKirvvIxDIOe6pyA277yI6ZW/5Y+lIDXjgIHkv6HmupAgMe+8ie+8mzg0Lzg0IOmTvuaOpei/lOWbniAyMDDjgIHlhoXlrrnnoa7orqQgNzYvODTjgIHlvoXkurrlt6XlpI3moLggOO+8iOW3qOa9riBQREbvvIzlt7LnlKggYF9wZGZ0ZXh0LnB5YCDpgJDku73moLjph5Hpop3ogqHmlbDvvInjgIHlgYfmtLvpk74gMOOAggoKKirlhbPplK7mlZnorq3vvIjkuIvmnJ/lv4Xmn6XvvIkqKgoxLiAqKjEyOjEw4oCUMTI6MjQg5Y+I6KGl5LqGIDEwIOadoeehrOWinumHj++8jOWGjeasoeivgeaYjuOAjDEyOjEwIOWGu+e7k+OAjeWvueWNiOaKpeWkquaXqSoq44CC5pys5pyf5bC+6YOo6KGl5YWl77ya5riv6IKh5a6Y5pa55Y2I55uY77yIMTI6MTAg5Lic6LSi5Y+j5b6E77yJ44CBSVRFUiDpppbkuKror4rmlq3lsY/olL3mqKHlnZfkuqTku5jvvIjlj6/mjqfmoLjogZrlj5jvvInjgIHlvq7ova8gQUkg562W55Wl6L2s5ZCR44CM6JC95ZCO5Lik5LiJ5Liq5pyI44CN44CB576O5a+55Y2K5a+85L2T5pyA6auYIDMwMCUg5YWz56iO44CB6Iux5Lyf6L6+IDEwLVEg5ZGo5LiJ5o+Q5Lqk44CB5LqU6YOo6Zeo5Lmz5Lia5o+Q6LSo5Y2H57qn5oSP6KeB44CBQUkg5Y+R546wIEVDQyDliqDlr4bmvI/mtJ7jgIFEZWVwU2VlayDlhaXogqHlhbfouqvmmbrog73vvIvniannkIYgQUkg5Li757q/44CB5aSp5pWw5pm66IqvIEdQVSDlrZjlgqjnm7TpgJrjgIFBSSDph5HlsZ7mnb/lnZfjgIIqKuWFtuS4rSAxMjoxNeKAlDEyOjIwIOi/meS6lOWIhumSn+S6p+WHuuacgOWvhioq44CCCjIuICoq6YCf6KeI56ysIDYg5p2h44CM5ZWG6aOeIDI1MCDmnrbjgI3lnKjmraPmlofml6Dlr7nlupTmnaHvvIzlsZ4gQSDnuqfjgIzpgJ/op4jmj5DkuobmraPmlofmsqHmnInjgI0qKu+8jOmdoOWFs+mUruivjeavlOWvueiEmuacrOmAruS9j+OAgioq6K+l6ISa5pys5b+F6aG75q+P5pyf5b+F6LeRKirvvIjmr5Tlr7npgJ/op4jlhbPplK7or40gdnMg5q2j5paH77yJ77yM5q+U5Lq66IKJ6K6w5b+G5Y+v6Z2g44CC5L+u5aSN5pa55byP77ya6KGl5YWl5a6M5pW05q2j5paH5p2h55uu77yI5LiO6YCf6KeI5YWx55So5ZCM5LiA6ZO+5o6l77yM5ZSv5LiA6ZO+5o6l5pWw5LiN5Y+Y77yJ44CCCjMuICoq5riv6IKh5p2h55uu6L+e5pS55LiJ5qyh5omN5a6a56i/KirvvJoxMTo0NCDnm5jkuK3niYgg4oaSIOaDs+aNoiAxMjowMCDljYrml6XniYjkvYbmib7kuI3liLDljp/mlofmlK/mkpHvvIjmkqTlm57vvInihpIgMTI6MTAg5Lic6LSi5a6Y5pa55Y2I55uY54mI5omN6JC95Zyw44CCKirmlZnorq3vvJrmib7kuI3liLDlj6/pqozor4Hljp/mloflsLHlm57liLDkuIrkuIDniYjvvIzkuI3og73lh63mkJzntKLnu5Pmnpzmi7zmlbDlrZcqKuOAgjEyOjAwIOeahOaVsOaNrueCueiLpeWPquacieihjOaDheaOpeWPo+OAgeayoeacieaWsOmXu+eov++8jOWwseetiSAxMjoxMCDnmoTlrpjmlrnljYjnm5jnqL/jgIIKNC4gKirnu53lr7nml6XmnJ/lhpnov5vmraPmlofkvJrop6blj5EgQiDnuqfnqpflj6Por6/liKQqKu+8mueJqeeQhiBBSSDmnaHlhpnjgIwxMuaciDTml6XogqHkuJzlpKfkvJrjgI3ooqvliKTjgIzml6kgNCDlpKnjgI3vvIzmlLnjgIzov5HmnJ/ogqHkuJzlpKfkvJrjgI3ljbPov4fjgIIqKui/meaYr+i/nue7reesrOWbm+acn+WQjOS4gOexu+mXrumimO+8jOmhu+WcqOi1t+iNieaXtuWwseW9ouaIkOadoeS7tuWPjeWwhCoq44CCCjUuICoqYC0tc3RhZ2VgIOavj+asoemDvemHjee9rueVmeeXleWNle+8jDQuMSDkuKTkuKrmlbDlrZfkvJrooqvlhrLlm57pu5jorqTjgILmnKzmnJ8gc3RhZ2UgMTAg5qyh77yM5bCx5b+F6aG76YeN5Yu+IDEwIOasoSoq44CC5bey5Zu65YyW44CM5Yu+6YCJ6ISa5pysICsg5q2j5YiZ5ZCM5q2l5p2h5pWw44CN5Lik5q2l5rOV77yM5Y+v5aSN55So44CCCjYuICoq5q+P6KGl5LiA5p2h6YO96KaB56uL5Yi75Zue5YaZ5paH5pyr6ZO+5o6l5pWwKirjgILmnKzmnJ/ku44gNzXihpI3NuKGkjc34oaSNzjihpI3OeKGkjgw4oaSODHihpI4MuKGkjgz4oaSODQg5pS55LqG5Y2B5qyh77yM5q+P5qyh55SoIGByZS5zdWJgIOS4gOasoeaAp+abv+aNou+8jOaXoOS4gOasoeaJi+Whq+OAggo3LiAqKmBkaWZmY2hlY2sucHlgIOaKpeOAjOS6lOS4quaxh+e8luagj+ebruWdh+aXoOaWsOmhteOAjeaYr+WNiOaKpeato+W4uOeOsOixoSoq77yI5Y+q5pyJ5pep6aSQIDA2OjAwIOiQveeql+WPo+WGhe+8ie+8jOi/lOWbnueggSAxIOS4jeW/heWPjeWkjeiwgyBgLS1ub3dg44CC5pys5pyf5bey5YaZ6L+b5aSN55uY5Y2h44CCCjguICoq5pS/562W57G75p2h55uu55yL5paH5Lu26JC95qy+44CB5LiN55yL6K+E6K666KeB5oql5pelKirvvJrkupTpg6jpl6jkubPkuJrmhI/op4EgMTI6MTAg5b2T5pel5Y+R5biD5Y+v6YeH77yb44CK5raI6LS55Z+656GA6K6+5pa95bu66K6+5oyH5a+85oSP6KeB44CL6JC95qy+IDEwIOaciCAxOSDml6XjgIExMi0wOCDku4XlhYnmmI7orrrlnZvor4Torrrop4HmiqUg4oaSIOWIpOaXp+aWh+W8g+eUqOOAggoKKirpgJrpgZPlgaXlurcqKu+8mnB1c2ggdG9rZW4g57yT5a2Y6L6D5paw77yMMTI6MzA6MDQg5LiA5qyh6YCB6L6+IEhUVFAgMjAw77yM5pegIHJldCAtMuOAggoKKirkuIvmnJ/lvIDliIrliqjkvZwqKu+8muWFiOe7rSB0b2tlbiDihpIg6LW36I2J5pyf5Y2z5bu644CM5LiA5rqQ5LiA5p2h44CN6KGoIOKGkiAqKjEyOjEw77yPMTI6MTXvvI8xMjoyMO+8jzEyOjI1IOWbm+asoeWwvumDqOaJq+aOoCoq77yI5pys5pyf6K+B5piOIDEyOjE14oCUMTI6MjAg5pyA5a+G77yJ4oaSIOavj+ihpeS4gOadoeeri+WIu+WbnuWGmeaWh+acq+mTvuaOpeaVsCDihpIg6LeR6YCf6KeI4oaU5q2j5paH5q+U5a+56ISa5pysIOKGkiBgc2VsZmNoZWNrIC0tbGlua3NgIOiHsyBBMC9CMCDihpIgYC0tc3RhZ2VgIOKGkiDpg6jnvbIg4oaSIOmHjeWLvueVmeeXleW5tuWQjOatpeadoeaVsCDihpIgMTI6MzAg5ZCOIGAtLWZpbmlzaGAg4oaSIGAtLXN0YXR1c2Ag6K+7IDDjgIIKCiMjIDIwMjYtMTItMDciIiIKCm9sZF9oZWFkID0gIiMg5paw6Ze75Y2I5oqlIOiHquWKqOWMluaJp+ihjOiusOW/hlxuXG4jIyAyMDI2LTEyLTA3Igphc3NlcnQgb2xkX2hlYWQgaW4gcywgJ2FuY2hvciBub3QgZm91bmQnCnMgPSBzLnJlcGxhY2Uob2xkX2hlYWQsIGVudHJ5LCAxKQppby5vcGVuKHAsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKcHJpbnQoJ21lbW9yeSB3cml0dGVuLCBsZW4gPScsIGxlbihzKSk=
+# -*- coding: utf-8 -*-
+import io
+
+p = 'C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/.workbuddy/memory/automations/4540429a-f070-476e-a12a-b8a9c32e86a8/memory.md'
+s = io.open(p, encoding='utf-8').read()
+
+entry = """# 新闻午报 自动化执行记忆
+
+## 2026-12-08
+
+**结果**：11:52 起草，12:05:01 首 stage、12:05 首部署；十轮 stage、六次部署；**12:30:04 `--finish` 推送成功 HTTP 200，迟 4 秒，`--status` 返回码 0。守时**。
+
+**规模**：十节齐备、速览 8 条、正文 **88 条**、19503 字、来源标注 89 处、链接 97（**84 条唯一**）。机检 **A 级 0、B 级 0**，C 级 6（长句 5、信源 1）；84/84 链接返回 200、内容确认 76/84、待人工复核 8（巨潮 PDF，已用 `_pdftext.py` 逐份核金额股数）、假活链 0。
+
+**关键教训（下期必查）**
+1. **12:10—12:24 又补了 10 条硬增量，再次证明「12:10 冻结」对午报太早**。本期尾部补入：港股官方午盘（12:10 东财口径）、ITER 首个诊断屏蔽模块交付（可控核聚变）、微软 AI 策略转向「落后两三个月」、美对半导体最高 300% 关税、英伟达 10-Q 周三提交、五部门乳业提质升级意见、AI 发现 ECC 加密漏洞、DeepSeek 入股具身智能＋物理 AI 主线、天数智芯 GPU 存储直通、AI 金属板块。**其中 12:15—12:20 这五分钟产出最密**。
+2. **速览第 6 条「商飞 250 架」在正文无对应条，属 A 级「速览提了正文没有」**，靠关键词比对脚本逮住。**该脚本必须每期必跑**（比对速览关键词 vs 正文），比人肉记忆可靠。修复方式：补入完整正文条目（与速览共用同一链接，唯一链接数不变）。
+3. **港股条目连改三次才定稿**：11:44 盘中版 → 想换 12:00 半日版但找不到原文支撑（撤回）→ 12:10 东财官方午盘版才落地。**教训：找不到可验证原文就回到上一版，不能凭搜索结果拼数字**。12:00 的数据点若只有行情接口、没有新闻稿，就等 12:10 的官方午盘稿。
+4. **绝对日期写进正文会触发 B 级窗口误判**：物理 AI 条写「12月4日股东大会」被判「早 4 天」，改「近期股东大会」即过。**这是连续第四期同一类问题，须在起草时就形成条件反射**。
+5. **`--stage` 每次都重置留痕单，4.1 两个数字会被冲回默认。本期 stage 10 次，就必须重勾 10 次**。已固化「勾选脚本 + 正则同步条数」两步法，可复用。
+6. **每补一条都要立刻回写文末链接数**。本期从 75→76→77→78→79→80→81→82→83→84 改了十次，每次用 `re.sub` 一次性替换，无一次手填。
+7. **`diffcheck.py` 报「五个汇编栏目均无新页」是午报正常现象**（只有早餐 06:00 落窗口内），返回码 1 不必反复调 `--now`。本期已写进复盘卡。
+8. **政策类条目看文件落款、不看评论见报日**：五部门乳业意见 12:10 当日发布可采；《消费基础设施建设指导意见》落款 10 月 19 日、12-08 仅光明论坛评论见报 → 判旧文弃用。
+
+**通道健康**：push token 缓存较新，12:30:04 一次送达 HTTP 200，无 ret -2。
+
+**下期开刊动作**：先续 token → 起草期即建「一源一条」表 → **12:10／12:15／12:20／12:25 四次尾部扫掠**（本期证明 12:15—12:20 最密）→ 每补一条立刻回写文末链接数 → 跑速览↔正文比对脚本 → `selfcheck --links` 至 A0/B0 → `--stage` → 部署 → 重勾留痕并同步条数 → 12:30 后 `--finish` → `--status` 读 0。
+
+## 2026-12-07"""
+
+old_head = "# 新闻午报 自动化执行记忆\n\n## 2026-12-07"
+assert old_head in s, 'anchor not found'
+s = s.replace(old_head, entry, 1)
+io.open(p, 'w', encoding='utf-8').write(s)
+print('memory written, len =', len(s))

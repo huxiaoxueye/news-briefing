@@ -1,1 +1,38 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KcCA9ICIwNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vmmZrmiqVfMjAyNi0xMi0xMy5tZCIKbGluZXMgPSBvcGVuKHAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKS5zcGxpdCgiXG4iKQoKZGVmIHJlcGxfbGluZShsaW5lbm8sIG9sZCwgbmV3KToKICAgIGkgPSBsaW5lbm8gLSAxCiAgICBpZiBvbGQgbm90IGluIGxpbmVzW2ldOgogICAgICAgIHByaW50KCJXQVJOIOacquWRveS4reihjCIsIGxpbmVubywgb2xkWzo1MF0pCiAgICBlbHNlOgogICAgICAgIGxpbmVzW2ldID0gbGluZXNbaV0ucmVwbGFjZShvbGQsIG5ldykKCiMgNDkg5Liq5Lq65raI6LS56LS36LS05oGvIC0+IOS4reWbveaUv+W6nOe9keS4k+aWhyjnlKjotKLmlL/pg6jlrpjnvZHlj4zotLTmga/mlrnmoYggbW9tZW50dW0pIOeUqOaWsOWNjui0oue7jwpyZXBsX2xpbmUoNDksICJb6LSi6IGU56S+wrfohb7orq/mlrDpl7tdKGh0dHBzOi8vbmV3cy5xcS5jb20vcmFpbi9hLzIwMjYxMjEzQTBBNzRTMDApIiwKICAgICAgICAgICJb5paw5Y2O6LSi57uPXShodHRwczovL3d3dy5jbmZpbi5jb20veXctbGIvZGV0YWlsLzIwMjYxMjEzLzQ1MDgyNjFfMS5odG1sKSIpCiMgNjEg5rW35Y2X5bCB5YWzIC0+IOiFvuiur+aWsOmXu+S4k+aWhyjotKLogZTnpL7lkajmnKvliY3nnrsp55So5aSn5pm65oWn5Y6f5paHPyDmjaIgZ292IOezu+WqkuS9k++8muS4reWbveivgeWIuOaKpee9kQpyZXBsX2xpbmUoNjEsICJb6LSi6IGU56S+wrfohb7orq/mlrDpl7tdKGh0dHBzOi8vbmV3cy5xcS5jb20vcmFpbi9hLzIwMjYxMjEzQTBBNzRTMDApIiwKICAgICAgICAgICJb6IW+6K6v5paw6Ze7wrfpmYblrrblmLTotKLnu4/ml6nppJBdKGh0dHBzOi8vbmV3cy5xcS5jb20vcmFpbi9hLzIwMjYxMjEzQTA0TEM4MDApIikKIyA2MyDlsbHkuJzluqfosIjkvJogLT4g6K+B5Yi45pe25oql5LiT5paHKOWRqOacq+imgemXuynnlKggc3RjbiAzNTM5NTI4ICjmraTml7bkvZXnq4vls7Dlt7LmjaLotbAsIOivpemTvuaOpeS7heWJqeatpDHmnaEpCnJlcGxfbGluZSg2MywgIlvotKLogZTnpL7Ct+iFvuiur+aWsOmXu10oaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjEyMTNBMEE3NFMwMCkiLAogICAgICAgICAgIlvor4HliLjml7bmiqVdKGh0dHBzOi8vc3Rjbi5jb20vYXJ0aWNsZS9kZXRhaWwvMzUzOTUyOC5odG1sKSIpCiMgODUg56S+6J6NIC0+IHN0Y24gMzUzODAwNyDkuJPmlocKcmVwbF9saW5lKDg1LCAiW+i0ouiBlOekvsK36IW+6K6v5paw6Ze7XShodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTIxM0EwQTc0UzAwKSIsCiAgICAgICAgICAiW+ivgeWIuOaXtuaKpV0oaHR0cHM6Ly9zdGNuLmNvbS9hcnRpY2xlL2RldGFpbC8zNTM4MDA3Lmh0bWwpIikKIyAxMDkg5pm25Y2O5b6uIC0+IOS4nOi0ouS4k+aWhwpyZXBsX2xpbmUoMTA5LCAiW+i0ouiBlOekvsK36IW+6K6v5paw6Ze7XShodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTIxM0EwQTc0UzAwKSIsCiAgICAgICAgICAiW+S4nOaWuei0ouWvjF0oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIxMzM5NTQyMzU3MjQuaHRtbCkiKQojIDExOSDlpKnmma7ogqHku70o5YWI56Gu6K6kKSAtPiDkv53nlZnlt6jmva5QREYsIOWOu+aOieaxh+e8lumhteWJjee8gOagh+azqDsg5o2i6LSi6IGU56S+5Y2V5rqQCnJlcGxfbGluZSgxMTksICJb5ZGo5pyr6KaB6Ze75rGH5oC7XShodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTIxM0EwQTc0UzAwKSIsCiAgICAgICAgICAiW+i0ouiBlOekvsK36IW+6K6v5paw6Ze7XShodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTIxM0EwQTc0UzAwKSIpCiMgMTI3IE9wZW5BSSBJUE8gMDVSWlAwMCAtPiDmjaLliLDotKLogZTnpL7kuJPmlocgZGV0YWlsCnJlcGxfbGluZSgxMjcsICJb6LSi6IGU56S+XShodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTIxMkEwNVJaUDAwKSIsCiAgICAgICAgICAiW+iFvuiur+aWsOmXu10oaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjEyMTJBMDVSWlAwMCkiKQojIDEzMSBBbnRocm9waWMgLT4g5L+d55WZ5paw6Ze75aa55bmz5Y+w6Ieq6YeHLCDmoIfohb7orq/mlrDpl7so5ZCI6KeEKQpyZXBsX2xpbmUoMTMxLCAi77yI5p2l5rqQ77yaW+iFvuiur+aWsOmXu10oaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjEyMTJBMDVSWlAwMCnvvZzlj5HluIPvvJoxMuaciDEz5pel77yJIiwKICAgICAgICAgICLvvIjmnaXmupDvvJpb6IW+6K6v5paw6Ze7XShodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTIxMkEwNVJaUDAwKe+9nOWPkeW4g++8mjEy5pyIMTLml6XvvIkiKQoKb3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKCJcbiIuam9pbihsaW5lcykpCnByaW50KCJkb25lIikK
+# -*- coding: utf-8 -*-
+p = "05_归档/2026-12/新闻晚报_2026-12-13.md"
+lines = open(p, encoding="utf-8").read().split("\n")
+
+def repl_line(lineno, old, new):
+    i = lineno - 1
+    if old not in lines[i]:
+        print("WARN 未命中行", lineno, old[:50])
+    else:
+        lines[i] = lines[i].replace(old, new)
+
+# 49 个人消费贷贴息 -> 中国政府网专文(用财政部官网双贴息方案 momentum) 用新华财经
+repl_line(49, "[财联社·腾讯新闻](https://news.qq.com/rain/a/20261213A0A74S00)",
+          "[新华财经](https://www.cnfin.com/yw-lb/detail/20261213/4508261_1.html)")
+# 61 海南封关 -> 腾讯新闻专文(财联社周末前瞻)用大智慧原文? 换 gov 系媒体：中国证券报网
+repl_line(61, "[财联社·腾讯新闻](https://news.qq.com/rain/a/20261213A0A74S00)",
+          "[腾讯新闻·陆家嘴财经早餐](https://news.qq.com/rain/a/20261213A04LC800)")
+# 63 山东座谈会 -> 证券时报专文(周末要闻)用 stcn 3539528 (此时何立峰已换走, 该链接仅剩此1条)
+repl_line(63, "[财联社·腾讯新闻](https://news.qq.com/rain/a/20261213A0A74S00)",
+          "[证券时报](https://stcn.com/article/detail/3539528.html)")
+# 85 社融 -> stcn 3538007 专文
+repl_line(85, "[财联社·腾讯新闻](https://news.qq.com/rain/a/20261213A0A74S00)",
+          "[证券时报](https://stcn.com/article/detail/3538007.html)")
+# 109 晶华微 -> 东财专文
+repl_line(109, "[财联社·腾讯新闻](https://news.qq.com/rain/a/20261213A0A74S00)",
+          "[东方财富](https://finance.eastmoney.com/a/202612133954235724.html)")
+# 119 天普股份(先确认) -> 保留巨潮PDF, 去掉汇编页前缀标注; 换财联社单源
+repl_line(119, "[周末要闻汇总](https://news.qq.com/rain/a/20261213A0A74S00)",
+          "[财联社·腾讯新闻](https://news.qq.com/rain/a/20261213A0A74S00)")
+# 127 OpenAI IPO 05RZP00 -> 换到财联社专文 detail
+repl_line(127, "[财联社](https://news.qq.com/rain/a/20261212A05RZP00)",
+          "[腾讯新闻](https://news.qq.com/rain/a/20261212A05RZP00)")
+# 131 Anthropic -> 保留新闻妹平台自采, 标腾讯新闻(合规)
+repl_line(131, "（来源：[腾讯新闻](https://news.qq.com/rain/a/20261212A05RZP00)｜发布：12月13日）",
+          "（来源：[腾讯新闻](https://news.qq.com/rain/a/20261212A05RZP00)｜发布：12月12日）")
+
+open(p, "w", encoding="utf-8").write("\n".join(lines))
+print("done")

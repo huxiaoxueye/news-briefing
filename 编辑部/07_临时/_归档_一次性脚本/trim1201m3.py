@@ -1,1 +1,53 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZQpwID0gcidDOi9Vc2Vycy9BZG1pbmlzdHJhdG9yL1dvcmtCdWRkeS9zcGFjZXMvMjAyNl8xMV8xOV8yMS0wOS0yMS/nvJbovpHpg6gvMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDEubWQnCmxpbmVzID0gaW8ub3BlbihwLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkuc3BsaXQoJ1xuJykKCm5ld19ib2RpZXMgPSB7CiAn5ZWG5Yqh6YOo5YWs5ZGKMjAyNuW5tOesrDYy5Y+3JzoKICAn5ZWG5Yqh6YOo5YWs5ZGKMjAyNuW5tOesrDYy5Y+35YWs5biD5pyf57uI5aSN5a6h6KOB5a6a77yM6K6k5a6a6Iul57uI5q2i5o6q5pa977yM5Zub5Zu96L+b5Y+j6IGa6Iuv56Gr6Yaa5a+55Y2O5YC+6ZSA5Y+K5a+55Zu95YaF5Lqn5Lia5o2f5a6z5Y+v6IO957un57ut5oiW5YaN5bqm5Y+R55Sf77yM5b6B56iO6IyD5Zu05a+55bqU56iO5YiZ5Y+3MzkxMTkwMDDjgILnqI7njofvvJrml6XmnKzkuJzkuL0yNi45JeOAgeWkp+i1m+eSkDI1LjIl44CB5YW25LuW5pel5pys5YWs5Y+4NjkuMSXvvJvnvo7lm73kuJbntKLnp5EyMTQuMSXjgIHlhbbku5YyMjAuOSXvvJvpn6nlm73kuJzkuL3lsJbnq6/ntKDmnZAyNi40JeOAgeWFtuS7ljQ2Ljgl77yb6ams5p2l6KW/5Lqa5aSn6LWb55KQMjMuMyXjgIHlhbbku5Y0MC41JeOAguWkp+i1m+eSkOWQjOaXtue7p+aJv+WuneeQhuWhkeaWmTI1LjIl56iO546H44CCJywKCiAnVHJlbmRGb3JjZembhumCpuWSqOivoueglOeptuaYvuekuic6CiAgJ1RyZW5kRm9yY2Xpm4bpgqblkqjor6LnoJTnqbbmmL7npLrvvIznn63nvLrlt7LnlLFHUFXkuLvmnb/pq5jlrrnkuIDoiKzlk4Hlu7bkvLjoh7NDUFXlkajovrnnlLXmupDnur/ot6/vvIzku6Xlj4rkuqTmjaLmnLrjgIHliqDpgJ/ljaHkuI7lhYnpgJrkv6HmqKHlnZfnmoTpgJrkv6Hnibnop4Tlk4HjgILml6Xpn6nlpKfljoIyMDI35bm05Yeg5peg5paw5aKe5Lqn6IO977yM5paw5Lqn6IO95aSa5o6o6L+f6IezMjAyOOW5tOWQju+8m+mDqOWIhuS6keerr+acjeWKoeWVhui3s+i/h09ETeebtOaOpeS4i+WNle+8jOe+juezu0NTUOW3suetvjIwMjflubTplb/nuqbjgILkuqTotKflkajmnJ/lu7bplb/oh7M0MOWRqO+8jOmDqOWIhua2iOi0uee6p+S6p+WTgeS7t+agvOmihOiuoea2qDI1JeiHszMwJeOAguS4reWbveeUteWtkOWFg+S7tuihjOS4muWNj+S8mumihOiuoTIwMjflubTlhajnkIPluILlnLrop4TmqKHovr4xMTgw5Lq/5YWD44CCJywKCiAnMTLmnIgx5pel5Li06L+R5LiK5Y2I5pS255uYJzoKICAnMTLmnIgx5pel5Li06L+R5LiK5Y2I5pS255uY77yM5oi/5Zyw5Lqn5p2/5Z2X55u057q/5ouJ5Y2H77yM5LiH56eRQea2qOWBnOaKpTMuMTXlhYPjgIHmiJDkuqTpop0xMC40MeS6v+WFg+OAgeaNouaJi+eOhzMuNTQl77yMSOiCoeS4h+enkeS8geS4muWQjOatpea2qDEzLjMwJe+8jEFI5rqi5Lu3LTQ0LjY0JeOAguWNjui/nOaOp+iCoeOAgea3seeJqeS4mkHjgIHmlrDlpKfmraPmtqjlgZzvvIzmu6jmsZ/pm4blm6Lmtqg1LjI0JeOAgeaWsOWfjuaOp+iCoea2qDQuNzIl44CC5Lit6K+B5YaF5Zyw5Zyw5Lqn5Li76aKY5oyH5pWw5Y2K5pel5raoMy45MiXjgILlm73ms7DmtbfpgJrorqTkuLrph43ngrnln47luILplIDllK7ljrvljJbpnaLnp6/pppbotoXlnJ/lnLDotK3nva7pnaLnp6/vvIzooYzkuJrmiqXooajlh7rmuIXlt7LlhZHnjrDvvJvkuK3or4E4MDDlnLDkuqfmjIfmlbBQQuS7hTAuNeWAje+8jOS9juS6jui/kTEw5bm057qmOTgl5pe26Ze05Yy66Ze044CCJywKCiAn5bCB5Y2V6LaFNy4y5LiH5omLJzoKICAn5bCB5Y2V6LaFNy4y5LiH5omL77yM5oiQ5Lqk6aKdMjEuN+S6v+WFg++8jOaAu+W4guWAvDMxOOS6v+WFg+OAguivpeiCoeiHqjnmnIgyOOaXpei1t+e0r+iuoea2qDM5My44MiXvvIzlubTlhoXmtqjluYXliJdB6IKh56ys5LiJ44CCOeaciDMw5pel5Lul5p2l5YWt5qyh5Y+R5biD5byC5Yqo5YWs5ZGK77yM6YCQ5p2h5ZCm6K6k77ya5LiO5Y2O5Li65LiN5a2Y5Zyo5oiY55Wl5ZCI5L2c77yM5peg6YeN5aSn6LWE5Lqn6YeN57uE56255YiS77yM5py65Zmo5Lq66aKG5Z+f6LSi5Yqh5oCn5oqV6LWE5a+56JCl5pS25Yip5ram5peg6YeN5aSn5b2x5ZON77yM5rex5oCd6ICD5oqV6LWE5pyq57qz5YWl5ZCI5bm25oql6KGo5LiU5bCa5pyq55uI5Yip77yM4oCc5aSq56m656eR5oqA4oCd5pyq5oiQ54us56uL5p2/5Z2X44CC5YmN5LiJ5a2j5bqm6JCl5pS2NTAuNTLkur/lhYPjgIHpmY05LjU1Je+8jOW9kuavjeWHgOWIqTcxOTguOTXkuIflhYPjgIHpmY00MS43NSXjgIInLAoKICfkuInnlJ/lm73lgaXmnIDpq5gzNS45MOWFgyc6CiAgJ+S4ieeUn+WbveWBpeacgOmrmDM1Ljkw5YWD6Kem5Y+K5rao5YGc77yM5Y2I6Ze05pS25oqlMzIuNDflhYPjgIHmtqg4LjUyJe+8jOaIkOS6pOminTYuMjjkur/lhYPjgILpgJrljJbph5HpqazkuIDlrZfmtqjlgZzmiqUxMi43MuWFg++8jDflpKk05p2/77yb6I2j5piM55Sf54mp44CB5ZCb5a6e55Sf54mp44CB56We5bee57uG6IOe5rao5bmF6Z2g5YmN44CC6Kem5Y+R54K55Li6U3VtbWl0IFRoZXJhcGV1dGljc+WFrOW4g+S+neayg+ilv+WNleaKl0hBUk1PTmktM+S4ieacn+enr+aegee7k+aenO+8muS4gOe6v+mdnuWwj+e7huiDnuiCuueZjOiBlOWQiOWMlueWl+WwhueWvueXhei/m+WxleaIluatu+S6oemjjumZqemZjeS9jjMwJeOAgeS4reS9jeaXoOi/m+WxleeUn+WtmOacn+W7tumVvzQuMOS4quaciO+8jFN1bW1pdOe+juiCoeaUtua2qDkyJeOAgicsCgogJ+S4h+enkUHmtqjlgZznmoTop6blj5HngrnooajpnaInOgogICfkuIfnp5FB5rao5YGc55qE6Kem5Y+R54K56KGo6Z2i5piv5YmNMTHmnIjnmb7lvLrmiL/kvIHplIDllK7jgIHmi7/lnLDpmY3luYXlj4zlj4zmlLbnqoTvvIzkvYbotYTph5HnnJ/mraPkuqTmmJPnmoTmmK/ooYzkuJrmoLzlsYDph43mnoTigJTigJTpq5jmnaDmnYbmiL/kvIHpgIDlh7rlkI7vvIzlrZjmtLvpvpnlpLTnmoTlnJ/lgqjotKjph4/jgIHono3otYTmuKDpgZPkuI7kuqTku5jog73lipvooqvph43mlrDlrprku7fvvIzkuK3or4E4MDDlnLDkuqfmjIfmlbBQQuS7hTAuNeWAjeOAgeS9juS6jui/keWNgeW5tDk4JeaXtumXtOWMuumXtO+8jOaPkOS+m+S6huS8sOWAvOmUmuOAguWPr+aTjeS9nOWIpOaWreWcqOS6juaUv+etluWQkeS4ieWbm+e6v+W7tuS8uOWQju+8iOmDkeW3nuOAgemdkuWym+W3suWHuue7huWIme+8jOi2hTMw5Z+O6Lef6L+b77yJ55qE5omn6KGM5Yqb5bqm77yM5Lul5Y+K5oi/5LyB546w6YeR5rWB6IO95ZCm5o6l5L2P546w5oi/6ZSA5ZSu55qE5Zue5qy+6IqC5aWP5Y+Y5YyW44CC5ou/5Zyw5oC76aKd5LuN5ZCM5q+U6ZmNMTYuOCXvvIzmipXotYTnq6/lubbmnKrovazlkJHjgILlsZ7mnKzmiqXop4Llr5/jgIInLAoKICfmnKzova7mtqjku7fnmoTlhbPplK7kuI3lnKhBSeacjeWKoeWZqCc6CiAgJ+acrOi9rua2qOS7t+eahOWFs+mUruS4jeWcqEFJ5pyN5Yqh5Zmo5aSa55So5LqG5Yeg6aKX55S15a6577yM6ICM5Zyo5pel6Z+p5aSn5Y6CMjAyN+W5tOWHoOaXoOaWsOWinuS6p+iDveOAgeaWsOS6p+iDveaOqOi/n+iHszIwMjjlubTlkI7vvIzogIznn63nvLrlt7Lku45HUFXkuLvmnb/pq5jlrrnlk4HolJPlu7bliLBDUFXlkajovrnnlLXmupDjgIHkuqTmjaLmnLrjgIHliqDpgJ/ljaHkuI7lhYnmqKHlnZfnibnop4Tlk4HjgILplb/nuqbmianlm7TjgIFDU1Dot7Pov4dPRE3nm7TmjqXkuIvljZXjgIHkuqTotKflkajmnJ/mi4nliLA0MOWRqO+8jOS4ieiAheWFseWQjOivtOaYjuWuouaIt+WcqOS4uuKAnOaLv+S4jeWIsOi0p+KAneS7mOa6ouS7t+OAguWPl+ebiumhuuW6j+aYr+eJueinhOWTge+8numrmOWuueWTge+8numAmueUqOWTge+8jOS6p+iDveW8ueaAp+Wkp+S6juS7t+agvOW8ueaAp+OAguWxnuacrOaKpeinguWvn+OAgicsCgogJ+WumOaWuTQ5LjQl44CB6LSi5pawNTEuNiUnOgogICflrpjmlrk0OS40JeOAgei0ouaWsDUxLjYl77yM5beu6LedMi4y54K577yM5Li66L+R5bm05bCR6KeB44CC5beu5byC5qC55rqQ5Zyo5qC35pys57uT5p6E4oCU4oCU6LSi5paw5YGP5ZCR5rK/5rW344CB5rCR6JCl44CB5Ye65Y+j5a+85ZCR55qE5Lit5bCP5Yi26YCg5ZWG77yM5a6Y5pa56KaG55uW5pu05YWo44CB5ZCr5pu05aSa5LiK5ri46YeN5YyW5LiO5Zu95LyB44CC5ZCM5ZCR55qE6YOo5YiG5piv4oCc5L6b57uZ5by65LqO6ZyA5rGC4oCd77ya6LSi5paw5paw6K6i5Y2V5aKe6YCf6ZmN6IezOOaciOS7peadpeacgOS9juOAgeWwseS4muiHqjXmnIjpppbmrKHkuIvpmY3vvIzlrpjmlrnmlrDorqLljZXmjIHlubPjgIHkuqfpnIDnvLrlj6PmianlpKfoh7MtMS4x5Liq55m+5YiG54K544CC6IOM56a75LiN5p6E5oiQ5pa55ZCR5Yik5pat77yM6KaB6Lef6LiqMTHmnIjlh7rlj6Pog73lkKbpqozor4HotKLmlrDlj6PlvoTpn6fmgKfjgIHlubTmnKvotbblt6XlkI7nlJ/kuqfmjIfmlbDog73lkKblrojkvY81MOS4iuaWueOAguWxnuacrOaKpeinguWvn+OAgicsCn0KCmhpdCA9IDAKb3V0ID0gW10KZm9yIGxpbmUgaW4gbGluZXM6CiAgICBpZiBsaW5lLnN0YXJ0c3dpdGgoJy0gKionKSBhbmQgJ++8iOadpea6kCcgaW4gbGluZToKICAgICAgICBpZHggPSBsaW5lLmZpbmQoJyoqJywgMykKICAgICAgICBoZWFkLCByZXN0ID0gbGluZVs6aWR4KzJdLCBsaW5lW2lkeCsyOl0KICAgICAgICBib2R5X25vdyA9IHJlLnN1YihyJ15b77yaOl0nLCAnJywgcmVzdC5zcGxpdCgn77yI5p2l5rqQJylbMF0pCiAgICAgICAgdGFpbCA9ICfvvIjmnaXmupAnICsgcmVzdC5zcGxpdCgn77yI5p2l5rqQJywgMSlbMV0KICAgICAgICBmb3IgYW5jLCBuYiBpbiBuZXdfYm9kaWVzLml0ZW1zKCk6CiAgICAgICAgICAgIGlmIGFuYyBpbiBib2R5X25vdzoKICAgICAgICAgICAgICAgIG91dC5hcHBlbmQoaGVhZCArICfvvJonICsgbmIgKyB0YWlsKTsgaGl0ICs9IDE7IGJyZWFrCiAgICAgICAgZWxzZToKICAgICAgICAgICAgb3V0LmFwcGVuZChsaW5lKQogICAgZWxzZToKICAgICAgICBvdXQuYXBwZW5kKGxpbmUpCmlvLm9wZW4ocCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZSgnXG4nLmpvaW4ob3V0KSkKcHJpbnQoJ2hpdCcsIGhpdCwgJy8nLCBsZW4obmV3X2JvZGllcykpCmZvciBsaW5lIGluICdcbicuam9pbihvdXQpLnNwbGl0KCdcbicpOgogICAgaWYgbGluZS5zdGFydHN3aXRoKCctICoqJykgYW5kICfvvIjmnaXmupAnIGluIGxpbmU6CiAgICAgICAgYiA9IHJlLnN1YihyJ14tIFwqXCpbXipdKlwqXCpb77yaOl0nLCAnJywgbGluZS5zcGxpdCgn77yI5p2l5rqQJylbMF0pCiAgICAgICAgaWYgbGVuKGIpID4gMjAwOgogICAgICAgICAgICBwcmludCgnU1RJTEwnLCBsZW4oYiksIGJbOjQwXSk=
+# -*- coding: utf-8 -*-
+import io, re
+p = r'C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻午报_2026-12-01.md'
+lines = io.open(p, encoding='utf-8').read().split('\n')
+
+new_bodies = {
+ '商务部公告2026年第62号':
+  '商务部公告2026年第62号公布期终复审裁定，认定若终止措施，四国进口聚苯硫醚对华倾销及对国内产业损害可能继续或再度发生，征税范围对应税则号39119000。税率：日本东丽26.9%、大赛璐25.2%、其他日本公司69.1%；美国世索科214.1%、其他220.9%；韩国东丽尖端素材26.4%、其他46.8%；马来西亚大赛璐23.3%、其他40.5%。大赛璐同时继承宝理塑料25.2%税率。',
+
+ 'TrendForce集邦咨询研究显示':
+  'TrendForce集邦咨询研究显示，短缺已由GPU主板高容一般品延伸至CPU周边电源线路，以及交换机、加速卡与光通信模块的通信特规品。日韩大厂2027年几无新增产能，新产能多推迟至2028年后；部分云端服务商跳过ODM直接下单，美系CSP已签2027年长约。交货周期延长至40周，部分消费级产品价格预计涨25%至30%。中国电子元件行业协会预计2027年全球市场规模达1180亿元。',
+
+ '12月1日临近上午收盘':
+  '12月1日临近上午收盘，房地产板块直线拉升，万科A涨停报3.15元、成交额10.41亿元、换手率3.54%，H股万科企业同步涨13.30%，AH溢价-44.64%。华远控股、深物业A、新大正涨停，滨江集团涨5.24%、新城控股涨4.72%。中证内地地产主题指数半日涨3.92%。国泰海通认为重点城市销售去化面积首超土地购置面积，行业报表出清已兑现；中证800地产指数PB仅0.5倍，低于近10年约98%时间区间。',
+
+ '封单超7.2万手':
+  '封单超7.2万手，成交额21.7亿元，总市值318亿元。该股自9月28日起累计涨393.82%，年内涨幅列A股第三。9月30日以来六次发布异动公告，逐条否认：与华为不存在战略合作，无重大资产重组筹划，机器人领域财务性投资对营收利润无重大影响，深思考投资未纳入合并报表且尚未盈利，“太空科技”未成独立板块。前三季度营收50.52亿元、降9.55%，归母净利7198.95万元、降41.75%。',
+
+ '三生国健最高35.90元':
+  '三生国健最高35.90元触及涨停，午间收报32.47元、涨8.52%，成交额6.28亿元。通化金马一字涨停报12.72元，7天4板；荣昌生物、君实生物、神州细胞涨幅靠前。触发点为Summit Therapeutics公布依沃西单抗HARMONi-3三期积极结果：一线非小细胞肺癌联合化疗将疾病进展或死亡风险降低30%、中位无进展生存期延长4.0个月，Summit美股收涨92%。',
+
+ '万科A涨停的触发点表面':
+  '万科A涨停的触发点表面是前11月百强房企销售、拿地降幅双双收窄，但资金真正交易的是行业格局重构——高杠杆房企退出后，存活龙头的土储质量、融资渠道与交付能力被重新定价，中证800地产指数PB仅0.5倍、低于近十年98%时间区间，提供了估值锚。可操作判断在于政策向三四线延伸后（郑州、青岛已出细则，超30城跟进）的执行力度，以及房企现金流能否接住现房销售的回款节奏变化。拿地总额仍同比降16.8%，投资端并未转向。属本报观察。',
+
+ '本轮涨价的关键不在AI服务器':
+  '本轮涨价的关键不在AI服务器多用了几颗电容，而在日韩大厂2027年几无新增产能、新产能推迟至2028年后，而短缺已从GPU主板高容品蔓延到CPU周边电源、交换机、加速卡与光模块特规品。长约扩围、CSP跳过ODM直接下单、交货周期拉到40周，三者共同说明客户在为“拿不到货”付溢价。受益顺序是特规品＞高容品＞通用品，产能弹性大于价格弹性。属本报观察。',
+
+ '官方49.4%、财新51.6%':
+  '官方49.4%、财新51.6%，差距2.2点，为近年少见。差异根源在样本结构——财新偏向沿海、民营、出口导向的中小制造商，官方覆盖更全、含更多上游重化与国企。同向的部分是“供给强于需求”：财新新订单增速降至8月以来最低、就业自5月首次下降，官方新订单持平、产需缺口扩大至-1.1个百分点。背离不构成方向判断，要跟踪11月出口能否验证财新口径韧性、年末赶工后生产指数能否守住50上方。属本报观察。',
+}
+
+hit = 0
+out = []
+for line in lines:
+    if line.startswith('- **') and '（来源' in line:
+        idx = line.find('**', 3)
+        head, rest = line[:idx+2], line[idx+2:]
+        body_now = re.sub(r'^[：:]', '', rest.split('（来源')[0])
+        tail = '（来源' + rest.split('（来源', 1)[1]
+        for anc, nb in new_bodies.items():
+            if anc in body_now:
+                out.append(head + '：' + nb + tail); hit += 1; break
+        else:
+            out.append(line)
+    else:
+        out.append(line)
+io.open(p, 'w', encoding='utf-8').write('\n'.join(out))
+print('hit', hit, '/', len(new_bodies))
+for line in '\n'.join(out).split('\n'):
+    if line.startswith('- **') and '（来源' in line:
+        b = re.sub(r'^- \*\*[^*]*\*\*[：:]', '', line.split('（来源')[0])
+        if len(b) > 200:
+            print('STILL', len(b), b[:40])

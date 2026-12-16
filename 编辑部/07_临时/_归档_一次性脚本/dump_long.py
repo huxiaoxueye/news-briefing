@@ -1,1 +1,28 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZQoKcCA9ICcwNV/lvZLmoaMvMjAyNi0xMS/mlrDpl7vml6nmiqVfMjAyNi0xMS0zMC5tZCcKdCA9IGlvLm9wZW4ocCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCgoKZGVmIGNvdW50KGl0KToKICAgIHBsYWluID0gcmUuc3ViKHIiW++8iChdXHMqXFtbXlxdXSpcXVwoW14pXSpcKVte77yJKV0qW++8iSldIiwgIiIsIGl0KQogICAgcGxhaW4gPSByZS5zdWIociJb77yIKF1ccypcW1teXF1dKlxdXChbXildKlwpXHMqW++8iSldIiwgIiIsIHBsYWluKQogICAgcGxhaW4gPSByZS5zdWIociJcWyhbXlxdXSopXF1cKFteKV0qXCkiLCByIlwxIiwgcGxhaW4pCiAgICBwbGFpbiA9IHJlLnN1YihyIlwqXCp8X198WypgPl0iLCAiIiwgcGxhaW4pCiAgICByZXR1cm4gbGVuKHJlLnN1YihyIlxzIiwgIiIsIHBsYWluKSkKCgpzZWNzID0gcmUuc3BsaXQociJeIyNccysiLCB0LCBmbGFncz1yZS5NKQpmb3IgcyBpbiBzZWNzWzE6XToKICAgIG5hbWUgPSBzLnNwbGl0KCJcbiIsIDEpWzBdLnN0cmlwKCkKICAgIGlmICLpgJ/op4giIGluIG5hbWU6CiAgICAgICAgY29udGludWUKICAgIGNhcCA9IDI1MCBpZiAi54m55Yir5YWz5rOoIiBpbiBuYW1lIGVsc2UgMjAwCiAgICBmb3IgbW0gaW4gcmUuZmluZGl0ZXIociJeXHMqWy0qXVxzKyguKykkIiwgcywgZmxhZ3M9cmUuTSk6CiAgICAgICAgaXQgPSBtbS5ncm91cCgxKQogICAgICAgIGMgPSBjb3VudChpdCkKICAgICAgICBpZiBjID4gMTkwOgogICAgICAgICAgICBwcmludChmInsnT1ZFUicgaWYgYyA+IGNhcCBlbHNlICduZWFyJ30ge2M6M30gW3tuYW1lfV0iKQogICAgICAgICAgICBwcmludCgiICAgIiwgaXQpCiAgICAgICAgICAgIHByaW50KCk=
+# -*- coding: utf-8 -*-
+import io, re
+
+p = '05_归档/2026-11/新闻早报_2026-11-30.md'
+t = io.open(p, encoding='utf-8').read()
+
+
+def count(it):
+    plain = re.sub(r"[（(]\s*\[[^\]]*\]\([^)]*\)[^）)]*[）)]", "", it)
+    plain = re.sub(r"[（(]\s*\[[^\]]*\]\([^)]*\)\s*[）)]", "", plain)
+    plain = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", plain)
+    plain = re.sub(r"\*\*|__|[*`>]", "", plain)
+    return len(re.sub(r"\s", "", plain))
+
+
+secs = re.split(r"^##\s+", t, flags=re.M)
+for s in secs[1:]:
+    name = s.split("\n", 1)[0].strip()
+    if "速览" in name:
+        continue
+    cap = 250 if "特别关注" in name else 200
+    for mm in re.finditer(r"^\s*[-*]\s+(.+)$", s, flags=re.M):
+        it = mm.group(1)
+        c = count(it)
+        if c > 190:
+            print(f"{'OVER' if c > cap else 'near'} {c:3} [{name}]")
+            print("   ", it)
+            print()

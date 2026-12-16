@@ -1,1 +1,25 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBvcywgcmUKcCA9IG9zLnBhdGguam9pbihvcy5wYXRoLmRpcm5hbWUoX19maWxlX18pLCAnLi4nLCAnMDVf5b2S5qGjJywgJzIwMjYtMTInLCAn5paw6Ze75Y2I5oqlXzIwMjYtMTItMDMubWQnKQpwID0gb3MucGF0aC5hYnNwYXRoKHApCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQoKb2xkID0gJzQuICoq5Lit5Zu954m55YyW6ZuG5Zui57uE5bu66JC95Zyw77yM5rGf5Y2X5YyW5bel44CB5YyX5YyW6IKh5Lu95a6e5o6n5Lq65Y+Y5pu044CCKiog5Lik5a625YWs5Y+45LuK5pmo5YWs5ZGK6IKh5Lu95bCG5peg5YG/5YiS6L2s77yM5rCR54iG5LiO5YyW5bel5p2/5Z2X5Y2B5L2Z5Y+q5rao5YGc44CC77yIW+aWsOWNjui0oue7j10oaHR0cHM6Ly93d3cuY25maW4uY29tL2dzLWxiL2RldGFpbC8yMDI2MTIwMy80NTAzNjc5XzEuaHRtbCnvvZwxMuaciDPml6XvvIknCm5ldyA9ICc0LiAqKuaxn+WNl+WMluW3peOAgeWMl+WMluiCoeS7veWunuaOp+S6uuWPmOabtOS4uuS4reWbveeJueWMlumbhuWbouOAgioqIOS4pOWutuWFrOWPuOaYqOaZmuWFrOWRiuiCoeS7veWwhuaXoOWBv+WIkui9rO+8jOS7iuaZqOWPjOWPjOS4gOWtl+a2qOWBnOaKpTYuNzjlhYPjgIEyNC43NOWFg+OAgu+8iFvlpK7lub/nvZFdKGh0dHBzOi8vd3d3LmNuci5jbi9qaW5namkveWNiZC8yMDI2MTIwMy90MjAyNjEyMDNfNTI3ODkwOTg3LnNodG1sKe+9nDEy5pyIM+aXpe+8iScKaWYgb2xkIGluIHM6CiAgICBzID0gcy5yZXBsYWNlKG9sZCwgbmV3KQplbHNlOgogICAgcHJpbnQoJ01JU1Mg6YCf6KeINCcpCgppby5vcGVuKHAsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKCiMg57uf6K6h6YCf6KeI5a2X5pWwCm0gPSByZS5zZWFyY2gocicjIyDkuIDjgIHljYjmiqXpgJ/op4hcbiguKj8pXG4tLS0nLCBzLCByZS5TKQpmb3IgbGluZSBpbiBtLmdyb3VwKDEpLnN0cmlwKCkuc3BsaXQoJ1xuJyk6CiAgICBsaW5lID0gbGluZS5zdHJpcCgpCiAgICBpZiBub3QgbGluZToKICAgICAgICBjb250aW51ZQogICAgYm9keSA9IHJlLnN1YihyJ++8iFxbLio/77yJJywgJycsIGxpbmUpCiAgICBib2R5ID0gcmUuc3ViKHInXlxkK1wuXHMqJywgJycsIGJvZHkpCiAgICBib2R5ID0gYm9keS5yZXBsYWNlKCcqKicsICcnKQogICAgcHJpbnQobGVuKGJvZHkpLCBsaW5lWzozNF0p
+# -*- coding: utf-8 -*-
+import io, os, re
+p = os.path.join(os.path.dirname(__file__), '..', '05_归档', '2026-12', '新闻午报_2026-12-03.md')
+p = os.path.abspath(p)
+s = io.open(p, encoding='utf-8').read()
+
+old = '4. **中国特化集团组建落地，江南化工、北化股份实控人变更。** 两家公司今晨公告股份将无偿划转，民爆与化工板块十余只涨停。（[新华财经](https://www.cnfin.com/gs-lb/detail/20261203/4503679_1.html)｜12月3日）'
+new = '4. **江南化工、北化股份实控人变更为中国特化集团。** 两家公司昨晚公告股份将无偿划转，今晨双双一字涨停报6.78元、24.74元。（[央广网](https://www.cnr.cn/jingji/ycbd/20261203/t20261203_527890987.shtml)｜12月3日）'
+if old in s:
+    s = s.replace(old, new)
+else:
+    print('MISS 速览4')
+
+io.open(p, 'w', encoding='utf-8').write(s)
+
+# 统计速览字数
+m = re.search(r'## 一、午报速览\n(.*?)\n---', s, re.S)
+for line in m.group(1).strip().split('\n'):
+    line = line.strip()
+    if not line:
+        continue
+    body = re.sub(r'（\[.*?）', '', line)
+    body = re.sub(r'^\d+\.\s*', '', body)
+    body = body.replace('**', '')
+    print(len(body), line[:34])

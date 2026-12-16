@@ -1,1 +1,10 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnAgPSAnMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDgubWQnCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQphbmNob3IgPSAnLSAqKklURVLpppbkuKror4rmlq3lsY/olL3mqKHlnZflrozmiJDliLbpgKDlubbkuqTku5gnCmFzc2VydCBzLmNvdW50KGFuY2hvcikgPT0gMQpuZXcgPSAnLSAqKkRlZXBTZWVr5YWl6IKh5YW36Lqr5pm66IO95LyB5Lia5bm25byA5pS+55u45YWz5bKX5L2N5oub6IGY77yM5aSn5qih5Z6L5YWs5Y+46ZuG5L2T5oq85rOo54mp55CGQUkqKu+8mkRlZXBTZWVr5a6Y572R5oyC5Ye65aSa5qih5oCB55CG6Kej44CBQWdlbnTmlbDmja7nrZbnlaXjgIFBR0nnoJTnqbbnrYnlhbfouqvmlrnlkJHlspfkvY3vvJvmipXotYTnq6/mlrDlop7kuLrkuIrmtbfmuKnlrofnk6blipvnp5HmioDogqHkuJzvvIzmraTliY3lt7Llh7rotYQxLjQwOOS6v+WFg+WPguS4juWuh+agkeenkeaKgElQT+aImOeVpemFjeWUruOAgk1pbmlNYXjjgIHmnIjkuYvmmpfpnaLkuqblnKjmi5vli5/lhbfouqvmmbrog73kurrmiY3jgILkuqfkuJrnq6/vvIzpqazmlq/lhYvlnKgxMuaciDTml6XogqHkuJzlpKfkvJrkuIrpooTorqFPcHRpbXVz5LqOMjAyN+W5tOWbm+Wto+W6puWJjeWQjuinhOaooeWMlueUn+S6p+OAgeebruagh+W5tOS6p+iDvTEwMOS4h+WPsOOAgu+8iOadpea6kO+8mlvkuJzmlrnotKLlr4xdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMDgzOTQ5OTA1MDM0Lmh0bWwp772cMTLmnIg45pelMTI6MTfvvIlcblxuJwpzID0gcy5yZXBsYWNlKGFuY2hvciwgbmV3ICsgYW5jaG9yKQppby5vcGVuKHAsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKcHJpbnQoJ2FkZGVkJykK
+# -*- coding: utf-8 -*-
+import io
+p = '05_归档/2026-12/新闻午报_2026-12-08.md'
+s = io.open(p, encoding='utf-8').read()
+anchor = '- **ITER首个诊断屏蔽模块完成制造并交付'
+assert s.count(anchor) == 1
+new = '- **DeepSeek入股具身智能企业并开放相关岗位招聘，大模型公司集体押注物理AI**：DeepSeek官网挂出多模态理解、Agent数据策略、AGI研究等具身方向岗位；投资端新增为上海温宇瓦力科技股东，此前已出资1.408亿元参与宇树科技IPO战略配售。MiniMax、月之暗面亦在招募具身智能人才。产业端，马斯克在12月4日股东大会上预计Optimus于2027年四季度前后规模化生产、目标年产能100万台。（来源：[东方财富](https://finance.eastmoney.com/a/202612083949905034.html)｜12月8日12:17）\n\n'
+s = s.replace(anchor, new + anchor)
+io.open(p, 'w', encoding='utf-8').write(s)
+print('added')

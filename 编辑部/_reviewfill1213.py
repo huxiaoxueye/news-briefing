@@ -1,1 +1,22 @@
-ZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCnAgPSBQYXRoKHIiQzovVXNlcnMvQWRtaW5pc3RyYXRvci9Xb3JrQnVkZHkvc3BhY2VzLzIwMjZfMTFfMTlfMjEtMDktMjEv57yW6L6R6YOoLzA3X+S4tOaXti/ml6XlpI3nm5jljaFfMjAyNi0xMi5tZCIpCnMgPSBwLnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKQpvbGQgPSAifCAyMDI2LTEyLTEzIOaXqeaKpSB8ICoq5b6F5Y+R5biD5Zue5aGrKiogfCDlvoXlj5HluIPlm57loasgfCDlvoXlj5HluIPlm57loasgfCIKbmV3ID0gKAogICAgInwgMjAyNi0xMi0xMyDml6nmiqUgfCAqKjEvMe+8iDA4OjAwOjAzIGZpbmlzaCDmjqjpgIHmiJDlip8gSFRUUCAyMDDvvIzov58gMyDnp5LvvIzlnKggMTAg5YiG6ZKf56Gs57q/5YaF77ybYC0tc3RhdHVzYCDov5Tlm57noIEgMOOAgiIKICAgICLlm5vmrKEgc3RhZ2XvvIgwNzozMTowNO+8jzA3OjMyOjE577yPMDc6NTQ6MjHvvI8wNzo1NzoyMu+8ie+8i+Wbm+asoeermeeCuemDqOe9su+8jOWdh+aXqeS6juWHhueCue+8myIKICAgICIwNzo1NzoyMiDmnKvova4gc3RhZ2Ug5ZCO6KGl5YWl5Liq5Lq65Yy75L+d5LqR6K+V54K577yMMDc6NTc6NDgg6YeN5aGr55WZ55eV77yMMDc6NTgg57q/5LiK5Zue5b2S5YWo6L+H77yJKiogfCAxLzEgfCAiCiAgICAiMO+8jzDvvIjmnLrmo4AgQTAvQjDvvJszMi8zMiDllK/kuIDpk77mjqXlhaggMjAw44CB5YaF5a6556Gu6K6kIDMwLzMy77yMMiDmnaHlt6jmva4gUERGIOW+heWkjeaguOS9huW3sumAkOS7vemqjCBhcHBsaWNhdGlvbi9wZGbvvJsiCiAgICAi5q2j5paHIDQ0IOadoeOAgemAn+iniCA4IOadoeOAgeadpea6kOagh+azqCAzMyDlpITjgIHpk77mjqUgNDHvvIjllK/kuIAgMzLvvInjgIE4NDE4IOWtl++8iSB8IgopCmFzc2VydCBvbGQgaW4gcwpzID0gcy5yZXBsYWNlKG9sZCwgbmV3LCAxKQpzID0gcy5yZXBsYWNlKCJ8ICoq57Sv6K6h77yIMTLmnIjvvIkqKiB8ICoqMjMvMzQqKiIsICJ8ICoq57Sv6K6h77yIMTLmnIjvvIkqKiB8ICoqMjQvMzUqKiIsIDEpCnMgPSBzLnJlcGxhY2UoIuWImeS4uiAqKjIzLzQwKioiLCAi5YiZ5Li6ICoqMjQvNDEqKiIsIDEpCnMgPSBzLnJlcGxhY2UoInwgKiozMy8zMyoqIHwgKiow77yPMCoqIHwiLCAifCAqKjM0LzM0KiogfCAqKjDvvI8wKiogfCIsIDEpCnMgKz0gKAogICAgIlxuPiAyMDI2LTEyLTEzIDA4OjAzIOihpeiusO+8mjEyLTEzIOaXqeaKpeaYjue7huihjOiQveebmOaXtuWQjOatpemHjeeul+e0r+iuoeS4uiAyNC8zNe+8iOS4u+ihjO+8ieOAgTI0LzQx77yI5YWo6YOo6KGM77yJ77yMIgogICAgIuWkjeebmOeVmeeXlSAzNC8zNO+8m+acquWGjeWHuueOsOOAjOihpeihjOWPquWKqOaYjue7huOAgeS4jemHjeeul+e0r+iuoeOAjeeahOesrOS4g+asoeWQjOWei+S6i+aVheOAglxuIgopCnAud3JpdGVfdGV4dChzLCBlbmNvZGluZz0idXRmLTgiKQpwcmludCgicmV2aWV3IGZpbGxlZCIpCg==
+from pathlib import Path
+p = Path(r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/07_临时/日复盘卡_2026-12.md")
+s = p.read_text(encoding="utf-8")
+old = "| 2026-12-13 早报 | **待发布回填** | 待发布回填 | 待发布回填 |"
+new = (
+    "| 2026-12-13 早报 | **1/1（08:00:03 finish 推送成功 HTTP 200，迟 3 秒，在 10 分钟硬线内；`--status` 返回码 0。"
+    "四次 stage（07:31:04／07:32:19／07:54:21／07:57:22）＋四次站点部署，均早于准点；"
+    "07:57:22 末轮 stage 后补入个人医保云试点，07:57:48 重填留痕，07:58 线上回归全过）** | 1/1 | "
+    "0／0（机检 A0/B0；32/32 唯一链接全 200、内容确认 30/32，2 条巨潮 PDF 待复核但已逐份验 application/pdf；"
+    "正文 44 条、速览 8 条、来源标注 33 处、链接 41（唯一 32）、8418 字） |"
+)
+assert old in s
+s = s.replace(old, new, 1)
+s = s.replace("| **累计（12月）** | **23/34**", "| **累计（12月）** | **24/35**", 1)
+s = s.replace("则为 **23/40**", "则为 **24/41**", 1)
+s = s.replace("| **33/33** | **0／0** |", "| **34/34** | **0／0** |", 1)
+s += (
+    "\n> 2026-12-13 08:03 补记：12-13 早报明细行落盘时同步重算累计为 24/35（主行）、24/41（全部行），"
+    "复盘留痕 34/34；未再出现「补行只动明细、不重算累计」的第七次同型事故。\n"
+)
+p.write_text(s, encoding="utf-8")
+print("review filled")

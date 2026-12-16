@@ -1,1 +1,50 @@
-cHVibGlzaC5weSB2Mi4xNeOAgOaooeW8j++8muW/q+mAn+mAmumBk+KRoemDqOe9suWQjg0KICDmiJDnqL/vvJowNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vljYjmiqVfMjAyNi0xMi0xNS5tZA0KICBbMTI6Mjk6NTVdIOW8gOWniw0KICAkIEM6XFVzZXJzXEFkbWluaXN0cmF0b3JcV29ya0J1ZGR5XHNwYWNlc1wyMDI2XzExXzE5XzIxLTA5LTIxXOe8lui+kemDqFxzZWxmY2hlY2sucHkgLS1zeW5jDQogICAgc2VsZmNoZWNrLnB5IHYyLjjjgIDmiJDnqL/ihpTpobXpnaLlkIzmraXmoLjlr7nvvIjku4rml6XvvIkNCiAgICA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQ0KICAgICAg4pyFIOaWsOmXu+aXqeaKpeOAgOaIkOeovyA1NyDmnaHvvJ3pobXpnaIgNTcg5p2hDQogICAgICDinIUg5paw6Ze75Y2I5oql44CA5oiQ56i/IDU5IOadoe+8nemhtemdoiA1OSDmnaENCiAgICA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQ0KICAgIOKchSDkuInliIrpobXpnaLkuI7miJDnqL/mnaHnm67mlbDkuIDoh7QNCg0KWzEvMl0g6ZO+5o6l6aqM5rS7DQogIGh0dHBzOi8vZGFpbHktYnJpZWYtODI5OTQuYXBwLndvcmtidWRkeS5ob3N0L25vb24tMjAyNi0xMi0xNS5odG1sP3NoYXJlY29kZT03M0UzSFJPMlFODQogIDIwMCBPSw0KDQpb5o6o6YCBXSDlvq7kv6HvvIjnuq/mlofmnKwgKyDoo7jnvZHlnYDvvIkNCiAgJCBDOlxVc2Vyc1xBZG1pbmlzdHJhdG9yXFdvcmtCdWRkeVxzcGFjZXNcMjAyNl8xMV8xOV8yMS0wOS0yMVznvJbovpHpg6hccHVzaF9jYXJkLnB5IDA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+WNiOaKpV8yMDI2LTEyLTE1Lm1kIC0tdXJsIGh0dHBzOi8vZGFpbHktYnJpZWYtODI5OTQuYXBwLndvcmtidWRkeS5ob3N0L25vb24tMjAyNi0xMi0xNS5odG1sP3NoYXJlY29kZT03M0UzSFJPMlFOIC0tbm8tbG9nDQogICAgcHVzaF9jYXJkLnB5IHYzLjLvvIjnuq/mlofmnKwgKyDoo7jnvZHlnYDvvZzliIblsYLniYjlvI/vvIkNCiAgICAgIOWIiuWIq+OAgO+8muaWsOmXu+WNiOaKpe+9nDIwMjblubQxMuaciDE15pel772c5pif5pyf5LqMDQogICAgICDmoIfpopjjgIDvvJoxMeaciOinhOS4iuW3peS4muWinuWKoOWAvOWQjOavlOWinjQuNiXvvIznpL7pm7blop4wLjUl77yM5Zu95rCR57uP5rWO6L+Q6KGM5oC75L2T5bmz56izDQogICAgICDmnaHmlbDjgIDvvJo1OSDmnaHvvI8xMCDoioLvvI/nuqYgMTMg5YiG6ZKfDQogICAgICDpk77mjqXjgIDvvJpodHRwczovL2RhaWx5LWJyaWVmLTgyOTk0LmFwcC53b3JrYnVkZHkuaG9zdC9ub29uLTIwMjYtMTItMTUuaHRtbD9zaGFyZWNvZGU9NzNFM0hSTzJRTg0KICAgICAg5a2X5pWw44CA77yaMzc3IOWtl+espu+8iOW+ruS/oeWNleadoeS4iumZkCAyMDQ477yJDQogICAgICDigJTigJQg5raI5oGv5YWo5paHIOKAlOKAlA0KICAgICAgICDmlrDpl7vljYjmiqXvvZwxMuaciDE15pelIOaYn+acn+S6jO+9nDEyOjMwIOahow0KICAgICAgICDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIANCiAgICAgICAg44CQ5aS05p2h44CRMTHmnIjop4TkuIrlt6XkuJrlop7liqDlgLzlkIzmr5Tlop40LjYl77yM56S+6Zu25aKeMC41Je+8jOWbveawkee7j+a1jui/kOihjOaAu+S9k+W5s+eosw0KICAgICAgICANCiAgICAgICAg4paN5pys5pyf6YCf6KeIDQogICAgICAgIDEuIEHogqHljYjnm5jkuInlpKfmjIfmlbDpm4bkvZPkuIvot4zvvJrmsqrmjIfot4wwLjE3JeaKpTM2MjYuNTbngrnvvIzliJvkuJrigKYNCiAgICAgICAgMi4gMTHmnIjkuIDnur/ln47luILllYblk4HkvY/lroXku7fmoLzlkIzmr5TnlLHpmY3ovazmtqjvvIzmlrDmiL/lkIzmr5TmtqgwLjQlDQogICAgICAgIDMuIOS6uuW9ouacuuWZqOS6uuadv+Wdl+aXqeebmOeIhuWPke+8jOWNjuaYjOi+vuOAgeWFhuWogeacuueUteetiea2qOWBnO+8jOiejei1hOWuouaKouetuTE36IKh6L+H5Lq/DQogICAgICAgIDQuIOa2iOi0ueeojuW+geaUtueOr+iKguiwg+aVtOiQveWcsO+8jOS4reWFtOWVhuS4muS4gOWtl+a2qOWBnOOAgeaRqeaJmOi9puamguW/tei1sOW8ug0KICAgICAgICANCiAgICAgICAg5pys5pyfIDU5IOadoSDCtyDljYHoioIgwrcg57qmIDEzIOWIhumSn+ivu+WujA0KICAgICAgICDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIANCiAgICAgICAg5YWo5paH77yI54K55Ye75LiL5pa56ZO+5o6l6ZiF6K+777yJ4oaTDQogICAgICAgIGh0dHBzOi8vZGFpbHktYnJpZWYtODI5OTQuYXBwLndvcmtidWRkeS5ob3N0L25vb24tMjAyNi0xMi0xNS5odG1sP3NoYXJlY29kZT03M0UzSFJPMlFODQogICAgICDvvIF0b2tlbiDlt7LnvJPlrZjnuqYgMjEuMCDlpKnvvIzkuLTov5HlpLHmlYjvvIzlu7rorq7lsL3lv6vnu63mnJ8NCiAgICAgIOWPkemAgee7k+aenO+8muWksei0pSB8IFNFTkRfRkFJTCB8IEhUVFAgMjAwIHwgZXJyY29kZSBOb25lIHwgcmV0IC0yIHwgcHJlcGFyZSBmYWlsZWQNCiAgICANCiAgICAgIO+8gXJldCAtMiBwcmVwYXJlIGZhaWxlZCDigJTigJQg5LiN5pivIHRva2VuIOi/h+acn+OAgeS4jeaYr+mJtOadg+OAgeS4jeaYr+aKpeaWh+mXrumimOOAgg0KICAgICAgICDlrp7mtYvliKTmja7vvJpib3RUb2tlbiDmnInmlYjvvIhnZXR1cGRhdGVzIDIwMO+8ieOAgeaKpeaWh+WQiOazle+8iOe8uuWtl+auteaKpSBpbnZhbGlkIGFyZ3VtZW50c++8ieOAgQ0KICAgICAgICDkvJror53lj6/lhpnvvIhzZW5kdHlwaW5nIHJldDow77yJ77yb5Y+q5pyJ5LiL6KGM5Lya6K+d5LiN5rS76LeD5pe25omN5oqlIHByZXBhcmUgZmFpbGVk44CCDQogICAgICAgIOWUr+S4gOWPr+mdoOino+azle+8mioq55So5omL5py65b6u5L+h57uZ6L+Z5LiqIGJvdCDlj5HkuIDmnaHku7vmhI/mtojmga8qKu+8jOeEtuWQjueri+WIu+mHjeaOqOOAgg0KICAgICAgICDms6jmhI/vvJpXb3JrQnVkZHkg5Li756uv5Lmf5Zyo6L2u6K+i5ZCM5LiAIGJvdO+8jOeUqOaIt+a2iOaBr+WPr+iDveiiq+S4u+err+a2iOi0ue+8jA0KICAgICAgICDlm6DmraQgLS1hY3F1aXJlIOaLv+S4jeWIsOaWsCB0b2tlbiDlsZ7mraPluLjvvIzmnKzlsLHkuI3lvbHlk43lj5HpgIHvvJvkvJror53mv4DmtLvlkI7ml6cgdG9rZW4g5Y2z5Y+v55So44CCDQogICAgICAgIOS4jeimgeaUueaKpeaWh+OAgeS4jeimgemihOeDrSBnZXR1cGRhdGVz44CB5LiN6KaB5Y+N5aSNIC0tYWNxdWlyZSDnqbrot5HvvIjmr4/mrKHnmb3ogJcgMzUg56eS77yJ44CCDQogICAgISBbbWNwXSBjcmVkZW50aWFscy5qc29uIOS4uuepuu+8jOW3suS7jiBpTGluayDmuLjmoIfmgaLlpI0gYm90VG9rZW7vvIhib3QgaWQgNDZiYWQxY2Y3M2Q2QGltLmJvdO+8ieOAgg0KICDvvIHmjqjpgIHlpLHotKXvvIjmiJDnqL/lt7LokL3nm5jvvIzkuqTku5jkuI3lj5flvbHlk43vvIzpobvlpoLlrp7miqXlkYrvvIkNCg==
+publish.py v2.15　模式：快速通道②部署后
+  成稿：05_归档/2026-12/新闻午报_2026-12-15.md
+  [12:29:55] 开始
+  $ C:\Users\Administrator\WorkBuddy\spaces\2026_11_19_21-09-21\编辑部\selfcheck.py --sync
+    selfcheck.py v2.8　成稿↔页面同步核对（今日）
+    ====================================================================
+      ✅ 新闻早报　成稿 57 条＝页面 57 条
+      ✅ 新闻午报　成稿 59 条＝页面 59 条
+    ====================================================================
+    ✅ 三刊页面与成稿条目数一致
+
+[1/2] 链接验活
+  https://daily-brief-82994.app.workbuddy.host/noon-2026-12-15.html?sharecode=73E3HRO2QN
+  200 OK
+
+[推送] 微信（纯文本 + 裸网址）
+  $ C:\Users\Administrator\WorkBuddy\spaces\2026_11_19_21-09-21\编辑部\push_card.py 05_归档/2026-12/新闻午报_2026-12-15.md --url https://daily-brief-82994.app.workbuddy.host/noon-2026-12-15.html?sharecode=73E3HRO2QN --no-log
+    push_card.py v3.2（纯文本 + 裸网址｜分层版式）
+      刊别　：新闻午报｜2026年12月15日｜星期二
+      标题　：11月规上工业增加值同比增4.6%，社零增0.5%，国民经济运行总体平稳
+      条数　：59 条／10 节／约 13 分钟
+      链接　：https://daily-brief-82994.app.workbuddy.host/noon-2026-12-15.html?sharecode=73E3HRO2QN
+      字数　：377 字符（微信单条上限 2048）
+      —— 消息全文 ——
+        新闻午报｜12月15日 星期二｜12:30 档
+        ──────────────────
+        【头条】11月规上工业增加值同比增4.6%，社零增0.5%，国民经济运行总体平稳
+        
+        ▍本期速览
+        1. A股午盘三大指数集体下跌：沪指跌0.17%报3626.56点，创业…
+        2. 11月一线城市商品住宅价格同比由降转涨，新房同比涨0.4%
+        3. 人形机器人板块早盘爆发，华昌达、兆威机电等涨停，融资客抢筹17股过亿
+        4. 消费税征收环节调整落地，中兴商业一字涨停、摩托车概念走强
+        
+        本期 59 条 · 十节 · 约 13 分钟读完
+        ──────────────────
+        全文（点击下方链接阅读）↓
+        https://daily-brief-82994.app.workbuddy.host/noon-2026-12-15.html?sharecode=73E3HRO2QN
+      ！token 已缓存约 21.0 天，临近失效，建议尽快续期
+      发送结果：失败 | SEND_FAIL | HTTP 200 | errcode None | ret -2 | prepare failed
+    
+      ！ret -2 prepare failed —— 不是 token 过期、不是鉴权、不是报文问题。
+        实测判据：botToken 有效（getupdates 200）、报文合法（缺字段报 invalid arguments）、
+        会话可写（sendtyping ret:0）；只有下行会话不活跃时才报 prepare failed。
+        唯一可靠解法：**用手机微信给这个 bot 发一条任意消息**，然后立刻重推。
+        注意：WorkBuddy 主端也在轮询同一 bot，用户消息可能被主端消费，
+        因此 --acquire 拿不到新 token 属正常，本就不影响发送；会话激活后旧 token 即可用。
+        不要改报文、不要预热 getupdates、不要反复 --acquire 空跑（每次白耗 35 秒）。
+    ! [mcp] credentials.json 为空，已从 iLink 游标恢复 botToken（bot id 46bad1cf73d6@im.bot）。
+  ！推送失败（成稿已落盘，交付不受影响，须如实报告）

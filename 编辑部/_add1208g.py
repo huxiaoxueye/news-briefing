@@ -1,1 +1,10 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnAgPSAnMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDgubWQnCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQphbmNob3IgPSAnLSAqKuS4iuaxvembhuWbouWJjTEx5Liq5pyI57Sv6K6h5pW06L2m6ZSA5ZSuNDAxLjbkuIfovoYnCmFzc2VydCBzLmNvdW50KGFuY2hvcikgPT0gMQpuZXcgPSAnLSAqKuS4reWbveWVhumjnuWcqOePoOa1t+iIquWxleetvue9sjI1MOaetumjnuacuuiuouWNle+8jOWFtuS4rUM5MTnovr4yMTDmnrYqKu+8muWbveiIquS4juW3neiIquWQhOetvjIw5p62QzkxOemrmOWOn+Wei++8iOWQiOiuoTQw5p6277yJ77yM5Lic5rW36ZuG5ZuiMjDmnrZDOTE577yM5Lit6ZO26YeR56efNjDmnrbvvIjlkKs1MOaetkM5MTnjgIExMOaetkM5MDnvvInvvIzmtabpk7bph5Hnp58xMDDmnrZDOTE55Lmw5Y2W5Y2P6K6u44CC5ZCM5pyf5Y+R5biD44CK5biC5Zy66aKE5rWL5bm05oql77yIMjAyNuKAlDIwNDXvvInjgIvvvIzpooTorqHmnKrmnaUyMOW5tOS4reWbveWuouacuuacuumYn+i+vjEwMzA25p6244CB5Y2g5YWo55CDMTkuOSXvvIzkuqTku5g5NzA25p625Za35rCU5a6i5py644CC5oiq6IezMTLmnIg35pelQzkxOee0r+iuoeS6pOS7mDQ15p6277yMMeiHszEx5pyI5omn6aOeNDAyODPnj63jgIHlkIzmr5Tlop4xMDEl44CC77yI5p2l5rqQ77yaW+aWsOWNjui0oue7j8K35LiK5rW36K+B5Yi45oqlXShodHRwczovL20uY25maW4uY29tL2hnLWxiL3ppeHVuLzIwMjYxMjA4LzQ1MDU4ODhfMS5odG1sKe+9nDEy5pyIOOaXpTA4OjQx77yJXG5cbicKcyA9IHMucmVwbGFjZShhbmNob3IsIG5ldyArIGFuY2hvcikKaW8ub3BlbihwLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMpCnByaW50KCdhZGRlZCcpCg==
+# -*- coding: utf-8 -*-
+import io
+p = '05_归档/2026-12/新闻午报_2026-12-08.md'
+s = io.open(p, encoding='utf-8').read()
+anchor = '- **上汽集团前11个月累计整车销售401.6万辆'
+assert s.count(anchor) == 1
+new = '- **中国商飞在珠海航展签署250架飞机订单，其中C919达210架**：国航与川航各签20架C919高原型（合计40架），东海集团20架C919，中银金租60架（含50架C919、10架C909），浦银金租100架C919买卖协议。同期发布《市场预测年报（2026—2045）》，预计未来20年中国客机机队达10306架、占全球19.9%，交付9706架喷气客机。截至12月7日C919累计交付45架，1至11月执飞40283班、同比增101%。（来源：[新华财经·上海证券报](https://m.cnfin.com/hg-lb/zixun/20261208/4505888_1.html)｜12月8日08:41）\n\n'
+s = s.replace(anchor, new + anchor)
+io.open(p, 'w', encoding='utf-8').write(s)
+print('added')

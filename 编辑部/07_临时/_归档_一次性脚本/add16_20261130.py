@@ -1,1 +1,16 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gciJDOi9Vc2Vycy9BZG1pbmlzdHJhdG9yL1dvcmtCdWRkeS9zcGFjZXMvMjAyNl8xMV8xOV8yMS0wOS0yMS/nvJbovpHpg6gvMDVf5b2S5qGjLzIwMjYtMTEv5paw6Ze75Y2I5oqlXzIwMjYtMTEtMzAubWQiCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQoKYW5jaG9yID0gIi0gKirkuInmmJ/nlLXlrZDlsIblpJrmrL7lhbPplK7lrZjlgqjoiq/niYflkIjnuqbku7ciCmFkZCA9ICIiIi0gKirmja7ljJfmnoHmmJ/lgqjog73nvZHnu5/orqHvvIwyMDI25bm0MeKAlDEw5pyI5YWxMjDlrrbkvIHkuJrlj5HluIPlgqjog73ns7vnu5/lj4rnlLXoiq/pm4bph4fmi5vmoIflkIjorqExNTNHV2jjgIHlkIzmr5Tlop4xMDYl77yM5YW25LitMTMzR1do5bey5a6M5oiQ5Lit5qCH6JC95Zyw77yb57O757uf6ZuG6YeH5Z2H5Lu35Zue5Y2H6IezMC415YWDL1do5Lul5LiK44CB5ZCM5q+U5Y2HMTIl44CCKiog5aSu5LyB5LulMTE3R1do5Y2gNzYuNCXvvIzkuK3lm73og73lu7ozOC4yR1do5Li65pyA5aSn6ZyA5rGC5pa577yM5Lit5Zu955S15rCU6KOF5aSHMjAuOEdXaOOAgeWbveWutueUteaKlTE5R1do77yM5LiJ5a625ZCI6K6h5Y2gNTAuOSXjgIIyMDI15bm057O757uf5oql5Lu35pu+6LeM6IezMC4zN+WFgy9XaOOAgu+8iOadpea6kO+8mlvmlrDmtarnvZFdKGh0dHBzOi8vay5zaW5hLmNvbS5jbi9hcnRpY2xlXzE5NDE2NTU0ODVfNzNiYjRmYmQwMDEwMWY1cXAuaHRtbCnvvZzml7bpl7TvvJoxMeaciDMw5pel77yJCgoiIiIKYXNzZXJ0IGFuY2hvciBpbiBzLCAiYW5jaG9yIG1pc3NpbmciCmFzc2VydCAiMTUzR1doIiBub3QgaW4gcwpzID0gcy5yZXBsYWNlKGFuY2hvciwgYWRkICsgYW5jaG9yLCAxKQoKaW8ub3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMpCnByaW50KCJPSywgbGVuOiIsIGxlbihzKSk=
+# -*- coding: utf-8 -*-
+import io
+
+p = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-11/新闻午报_2026-11-30.md"
+s = io.open(p, encoding="utf-8").read()
+
+anchor = "- **三星电子将多款关键存储芯片合约价"
+add = """- **据北极星储能网统计，2026年1—10月共20家企业发布储能系统及电芯集采招标合计153GWh、同比增106%，其中133GWh已完成中标落地；系统集采均价回升至0.5元/Wh以上、同比升12%。** 央企以117GWh占76.4%，中国能建38.2GWh为最大需求方，中国电气装备20.8GWh、国家电投19GWh，三家合计占50.9%。2025年系统报价曾跌至0.37元/Wh。（来源：[新浪网](https://k.sina.com.cn/article_1941655485_73bb4fbd00101f5qp.html)｜时间：11月30日）
+
+"""
+assert anchor in s, "anchor missing"
+assert "153GWh" not in s
+s = s.replace(anchor, add + anchor, 1)
+
+io.open(p, "w", encoding="utf-8").write(s)
+print("OK, len:", len(s))

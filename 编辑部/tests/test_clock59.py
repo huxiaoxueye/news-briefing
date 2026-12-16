@@ -1,1 +1,233 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi5o6q5pa9IDU5IOi+ueeVjOagt+acrO+8muazqOmHiumHjOaJv+ivuueahOiHquWKqOihpeeCue+8jOS7juacquWPmOaIkOiwg+eUqAoK5L6d5o2u44CK57yW5Yqh5a2m5Lmg5LiO6IO95Yqb5o+Q5Y2H5py65Yi244CLMS4y77ya6IO95py65qOA55qE5YaZ6L+b5Luj56CB77yM5bm255So6L6555WM5qC35pys6aqM6K+BCu+8iOiHs+WwkSAxMCDnu4TvvIzpobvlkKsi5bqU5L+d55WZIueahOato+WQkeagt+acrOmYsuivr+adgO+8ieOAggoK6KKr5rWL77yaCiAgICBzdGFnZWNsb2NrLm5vdGVfcHVibGlzaCgpICAgICAgICDigJTigJQgcHVibGlzaC5weSAtLWZpbmlzaCDmiJDlip/lkI7oh6rliqjokL3jgIzlj5HluIPjgI3ngrkKICAgIHB1Ymxpc2gucHkg55qE5o6l5YWl5Z2X5piv5ZCm55yf55qE5a2Y5ZyoICDigJTigJQg5rOo6YeK5om/6K+6IHZzIOS7o+eggeiwg+eUqOeahOS4gOiHtOaApwoK6IOM5pmv77yIMjAyNi0xMi0xMe+8ie+8mgogICAgc3RhZ2VjbG9jay5weSDnrKwgMjAg6KGM5LuOIHYxLjAg6LW35bCx5YaZ552A77yaCiAgICAgICAgcHl0aG9uIHN0YWdlY2xvY2sucHkgbWFyayDml6nmiqUg5Y+R5biDICAgIyDmiJbogIXnlLEgcHVibGlzaC5weSAtLWZpbmlzaCDoh6rliqjooaUKICAgIOS9hiBgZ3JlcCAtYyBzdGFnZWNsb2NrIHB1Ymxpc2gucHlgID0gKiowKirjgIIKICAgIOW9k+WkqeS4ieWIiiBmaW5pc2gg5YWo6YOo5oiQ5Yqf77yIMDg6MDA6MDXvvI8xMjozMDowNO+8jzIxOjAwOjEy77yM5pel5b+XIDU5IOeslCBmaW5pc2jvvInvvIwKICAgIOiAjCBzdGFnZWNsb2NrXzIwMjYtMTItMTEuanNvbiDph4zlj6rmnInkuIDkuKrjgIzljYjmiqUg6YeH6ZuGIDExOjUyOjU444CN44CCCiAgICDlhajmnIjkuInkuKrmlofku7bjgIHlkIQgMSDkuKrngrnvvIzov57nu60gMTUg5aSpIDAvMTXjgIIKCiAgICDov5nkuI3mmK8i5Lq65b+Y5LqG5oyJIuKAlOKAlOaYryoq5paH5Lu25LmL6Ze055qE5om/6K+65rKh5Lq65qCh6aqMKirvvJoKICAgIOazqOmHiuivtCJBIOS8muiHquWKqOWBmiBCIu+8jOiAjCBBIOmHjOafpeS4jeWIsCBCIOeahOS7u+S9leeXlei/ue+8jAogICAg5rKh5pyJ5Lu75L2V5bel5YW35Zyo6Zeu6L+Z5Y+l6K+d5piv5ZCm5oiQ56uL44CC5LiO5o6q5pa9IDU077yI566X5LqG5LiN55So77yJ44CBCiAgICDmjqrmlr0gNTfvvIjljbDkuobkuI3liKTvvInlkIzml4/nrKwgNiDmrrXvvJoqKuaJv+ivuuiiq+WGmeS4i+adpe+8jOWNtOS4jeiiq+aJp+ihjOS9jeagoemqjCoq44CCCgrliKTmja7vvJoKICAgIMK3IG5vdGVfcHVibGlzaCDlj6rlhpnjgIzlj5HluIPjgI3kuIDngrnvvIznu53kuI3mjqjnrpflhbbkvZnlm5vnjq/vvIjkuovlkI7mjqjvvJ3pgKDmlbDmja7vvIkKICAgIMK3IOW5guetie+8muW3suacieOAjOWPkeW4g+OAjeS/neeVmemmluasoe+8jOS4jeimhueblgogICAgwrcg5YiK5Yir6K6k5LiN5Ye677yITm9uZe+8ieaXtuS4jeWKqOaVsOaNru+8jOi/lOWbniBGYWxzZQogICAgwrcg5Lu75L2V5byC5bi46Z2Z6buY5ZCe5o6J77yI6K6h5pe25piv5peB6Lev77yM5LiN5b6X6Zi75pat5Y+R5biD77yJ77yM5L2G55SxIGRheWJyaWVmIOeahCBuLzUg5pq06ZyyCiAgICDCtyBwdWJsaXNoLnB5IOS4reW/hemhu+WunumZheW8leeUqCBzdGFnZWNsb2NrLm5vdGVfcHVibGlzaAoK5YiG57uE77yaCiAgQSDku4rml6Xlrp7lhrXvvIjooaXngrnliY3lkI7lv4XpobvmjInnp5LlpI3njrDvvIkKICBCIOato+WQkemYsuivr+adgO+8iOivpeihpeeahOimgeihpeS4iuOAgeW3suacieS4jeiuuOimhueblu+8iQogIEMg6L6555WM77yITm9uZe+8j+epuuWIiuWIq++8j+WdjyBKU09O77yP6YeN5aSN6LCD55So77yJCiAgRCDkuIDoh7TmgKfvvIjms6jph4rmib/or7ogdnMg5Luj56CB6LCD55So77yJCiIiIgppbXBvcnQganNvbgppbXBvcnQgb3MKaW1wb3J0IHNodXRpbAppbXBvcnQgc3lzCmltcG9ydCB0ZW1wZmlsZQppbXBvcnQgdW5pdHRlc3QKCkhFUkUgPSBvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSkKUk9PVCA9IG9zLnBhdGguZGlybmFtZShIRVJFKQpzeXMucGF0aC5pbnNlcnQoMCwgUk9PVCkKCmltcG9ydCBzdGFnZWNsb2NrICAjIG5vcWE6IEU0MDIKClNUQUdFUyA9IFsi6YeH6ZuGIiwgIuWGmeS9nCIsICLljovnvKkiLCAi5qC45p+lIiwgIuWPkeW4gyJdCgoKY2xhc3MgQmFzZSh1bml0dGVzdC5UZXN0Q2FzZSk6CiAgICAiIiLmioogc3RhZ2VjbG9jay5UTVAg5oyH5Yiw5Li05pe255uu5b2V77yM57ud5LiN56Kw55yf5a6eIDA3X+S4tOaXtuOAgiIiIgoKICAgIGRlZiBzZXRVcChzZWxmKToKICAgICAgICBzZWxmLnRtcCA9IHRlbXBmaWxlLm1rZHRlbXAocHJlZml4PSJjbG9jazU5XyIpCiAgICAgICAgc2VsZi5fb3JpZyA9IHN0YWdlY2xvY2suVE1QCiAgICAgICAgc3RhZ2VjbG9jay5UTVAgPSBzZWxmLnRtcAoKICAgIGRlZiB0ZWFyRG93bihzZWxmKToKICAgICAgICBzdGFnZWNsb2NrLlRNUCA9IHNlbGYuX29yaWcKICAgICAgICBzaHV0aWwucm10cmVlKHNlbGYudG1wLCBpZ25vcmVfZXJyb3JzPVRydWUpCgogICAgZGVmIHdyaXRlKHNlbGYsIGRheSwgZGF0YSk6CiAgICAgICAgcCA9IG9zLnBhdGguam9pbihzZWxmLnRtcCwgZiJzdGFnZWNsb2NrX3tkYXl9Lmpzb24iKQogICAgICAgIHdpdGggb3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGY6CiAgICAgICAgICAgIGpzb24uZHVtcChkYXRhLCBmLCBlbnN1cmVfYXNjaWk9RmFsc2UsIGluZGVudD0xKQoKICAgIGRlZiByZWFkKHNlbGYsIGRheSk6CiAgICAgICAgcCA9IG9zLnBhdGguam9pbihzZWxmLnRtcCwgZiJzdGFnZWNsb2NrX3tkYXl9Lmpzb24iKQogICAgICAgIGlmIG5vdCBvcy5wYXRoLmlzZmlsZShwKToKICAgICAgICAgICAgcmV0dXJuIE5vbmUKICAgICAgICByZXR1cm4ganNvbi5sb2FkKG9wZW4ocCwgZW5jb2Rpbmc9InV0Zi04IikpCgogICAgZGVmIGNvdW50KHNlbGYsIGRheSwgcGFwZXIpOgogICAgICAgIGQgPSBzZWxmLnJlYWQoZGF5KSBvciB7fQogICAgICAgIHJlYyA9IGQuZ2V0KHBhcGVyKSBvciB7fQogICAgICAgIHJldHVybiBsZW4oW3MgZm9yIHMgaW4gU1RBR0VTIGlmIGlzaW5zdGFuY2UocmVjLmdldChzKSwgc3RyKV0pCgoKY2xhc3MgVGVzdFRvZGF5KEJhc2UpOgogICAgIiIiQSDku4rml6Xlrp7lhrXvvJrljYjmiqXlj6rmnInph4fpm4bkuIDkuKrngrnvvIzooaXlj5HluIPlkI7lj5ggMi8144CCIiIiCgogICAgZGVmIHRlc3RfQTFfdG9kYXlfcmVhbF9maWxlX2hhc19vbmx5X2NvbGxlY3Qoc2VsZik6CiAgICAgICAgIiIiQTEg5aSN546w5LuK5pel5a6e5Ya177ya5Y+q5pyJ44CM5Y2I5oqlIOmHh+mbhiAxMTo1Mjo1OOOAjeOAgiIiIgogICAgICAgIHNlbGYud3JpdGUoIjIwMjYtMTItMTEiLCB7IuWNiOaKpSI6IHsi6YeH6ZuGIjogIjExOjUyOjU4In19KQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoc2VsZi5jb3VudCgiMjAyNi0xMi0xMSIsICLljYjmiqUiKSwgMSkKICAgICAgICBzZWxmLmFzc2VydE5vdEluKCLlj5HluIMiLCAoc2VsZi5yZWFkKCIyMDI2LTEyLTExIikgb3Ige30pLmdldCgi5Y2I5oqlIiwge30pKQoKICAgIGRlZiB0ZXN0X0EyX25vdGVfcHVibGlzaF9maWxsc19leGFjdGx5X29uZV9wb2ludChzZWxmKToKICAgICAgICAiIiJBMiDooaXngrnlj6rlop7jgIzlj5HluIPjgI3vvIzph4fpm4bkv53mjIHljp/lgLzvvIzmgLvmlbAgMeKGkjLjgIIiIiIKICAgICAgICBzZWxmLndyaXRlKCIyMDI2LTEyLTExIiwgeyLljYjmiqUiOiB7IumHh+mbhiI6ICIxMTo1Mjo1OCJ9fSkKICAgICAgICBvayA9IHN0YWdlY2xvY2subm90ZV9wdWJsaXNoKCIyMDI2LTEyLTExIiwgIuWNiOaKpSIsIGF0PSIxMjozMDowNCIpCiAgICAgICAgc2VsZi5hc3NlcnRUcnVlKG9rKQogICAgICAgIHJlYyA9IHNlbGYucmVhZCgiMjAyNi0xMi0xMSIpWyLljYjmiqUiXQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwocmVjWyLph4fpm4YiXSwgIjExOjUyOjU4IikKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHJlY1si5Y+R5biDIl0sICIxMjozMDowNCIpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChzZWxmLmNvdW50KCIyMDI2LTEyLTExIiwgIuWNiOaKpSIpLCAyKQoKICAgIGRlZiB0ZXN0X0EzX2RvZXNfbm90X2ludmVudF9taWRkbGVfc3RhZ2VzKHNlbGYpOgogICAgICAgICIiIkEzIOWFs+mUru+8mue7neS4jemhuuW4pue8luWHuuWGmeS9nO+8j+WOi+e8qe+8j+aguOafpeKAlOKAlOe8uuS7jeaYr+e8uuOAgiIiIgogICAgICAgIHNlbGYud3JpdGUoIjIwMjYtMTItMTEiLCB7IuWNiOaKpSI6IHsi6YeH6ZuGIjogIjExOjUyOjU4In19KQogICAgICAgIHN0YWdlY2xvY2subm90ZV9wdWJsaXNoKCIyMDI2LTEyLTExIiwgIuWNiOaKpSIsIGF0PSIxMjozMDowNCIpCiAgICAgICAgcmVjID0gc2VsZi5yZWFkKCIyMDI2LTEyLTExIilbIuWNiOaKpSJdCiAgICAgICAgZm9yIHMgaW4gKCLlhpnkvZwiLCAi5Y6L57ypIiwgIuaguOafpSIpOgogICAgICAgICAgICBzZWxmLmFzc2VydE5vdEluKHMsIHJlYywgZiJ7c30g5LiN6K646KKr5o6o566X5Ye65p2lIikKCiAgICBkZWYgdGVzdF9BNF90b2RheV90aHJlZV9wYXBlcnNfYWxsX2dldF9wdWJsaXNoKHNlbGYpOgogICAgICAgICIiIkE0IOS4ieWIiuWQhOihpeS4gOasoe+8jDEvMTUg4oaSIDQvMTXvvIjkuInliIrlkIQgMSDngrnph4fpm4YgKyAxIOeCueWPkeW4g++8jOWNiOaKpeWOn+acieeCue+8ieOAgiIiIgogICAgICAgIHNlbGYud3JpdGUoIjIwMjYtMTItMTEiLCB7IuWNiOaKpSI6IHsi6YeH6ZuGIjogIjExOjUyOjU4In19KQogICAgICAgIHN0YWdlY2xvY2subm90ZV9wdWJsaXNoKCIyMDI2LTEyLTExIiwgIuaXqeaKpSIsIGF0PSIwODowMDowNSIpCiAgICAgICAgc3RhZ2VjbG9jay5ub3RlX3B1Ymxpc2goIjIwMjYtMTItMTEiLCAi5Y2I5oqlIiwgYXQ9IjEyOjMwOjA0IikKICAgICAgICBzdGFnZWNsb2NrLm5vdGVfcHVibGlzaCgiMjAyNi0xMi0xMSIsICLmmZrmiqUiLCBhdD0iMjE6MDA6MTIiKQogICAgICAgIGQgPSBzZWxmLnJlYWQoIjIwMjYtMTItMTEiKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoZFsi5pep5oqlIl1bIuWPkeW4gyJdLCAiMDg6MDA6MDUiKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoZFsi5pma5oqlIl1bIuWPkeW4gyJdLCAiMjE6MDA6MTIiKQogICAgICAgIHRvdGFsID0gc3VtKGxlbihbcyBmb3IgcyBpbiBTVEFHRVMgaWYgcyBpbiBkW3BdXSkgZm9yIHAgaW4gKCLml6nmiqUiLCAi5Y2I5oqlIiwgIuaZmuaKpSIpKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwodG90YWwsIDQpCgoKY2xhc3MgVGVzdFBvc2l0aXZlKEJhc2UpOgogICAgIiIiQiDmraPlkJHpmLLor6/mnYDvvJror6XlhpnnmoTlhpnov5vljrvvvIzlt7LmnInnmoTkuI3orrjooqvmlLnjgIIiIiIKCiAgICBkZWYgdGVzdF9CMV9jcmVhdGVzX2ZpbGVfd2hlbl9hYnNlbnQoc2VsZik6CiAgICAgICAgIiIiQjEg5b2T5aSp5pegIGpzb24g5paH5Lu25pe277yM5bqU5paw5bu66ICM5LiN5piv5oql6ZSZ44CCIiIiCiAgICAgICAgc2VsZi5hc3NlcnRJc05vbmUoc2VsZi5yZWFkKCIyMDI2LTEyLTExIikpCiAgICAgICAgb2sgPSBzdGFnZWNsb2NrLm5vdGVfcHVibGlzaCgiMjAyNi0xMi0xMSIsICLml6nmiqUiLCBhdD0iMDg6MDA6MDUiKQogICAgICAgIHNlbGYuYXNzZXJ0VHJ1ZShvaykKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHNlbGYucmVhZCgiMjAyNi0xMi0xMSIpWyLml6nmiqUiXVsi5Y+R5biDIl0sICIwODowMDowNSIpCgogICAgZGVmIHRlc3RfQjJfa2VlcHNfZmlyc3RfcHVibGlzaF9vbl9kdXBsaWNhdGUoc2VsZik6CiAgICAgICAgIiIiQjIg5bey5pyJ44CM5Y+R5biD44CN5YaN6KGl5LiA5qyh77yM5L+d55WZ6aaW5qyh77yI6YeN5o6o5LiN5pS56aaW5o6o5pe25Yi777yJ44CCIiIiCiAgICAgICAgc2VsZi53cml0ZSgiMjAyNi0xMi0xMSIsIHsi5pma5oqlIjogeyLlj5HluIMiOiAiMjE6MDA6MTIifX0pCiAgICAgICAgb2sgPSBzdGFnZWNsb2NrLm5vdGVfcHVibGlzaCgiMjAyNi0xMi0xMSIsICLmmZrmiqUiLCBhdD0iMjE6MTI6MzAiKQogICAgICAgIHNlbGYuYXNzZXJ0RmFsc2Uob2spCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChzZWxmLnJlYWQoIjIwMjYtMTItMTEiKVsi5pma5oqlIl1bIuWPkeW4gyJdLCAiMjE6MDA6MTIiKQoKICAgIGRlZiB0ZXN0X0IzX3ByZXNlcnZlc19vdGhlcl9wYXBlcnMoc2VsZik6CiAgICAgICAgIiIiQjMg6KGl5Y2I5oql5LiN6K645Yqo5pep5oql77yP5pma5oql55qE5pei5pyJ6K6w5b2V44CCIiIiCiAgICAgICAgc2VsZi53cml0ZSgiMjAyNi0xMi0xMSIsIHsi5pep5oqlIjogeyLph4fpm4YiOiAiMDc6MDA6MDAiLCAi5Y+R5biDIjogIjA4OjAwOjA1In0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICLmmZrmiqUiOiB7IumHh+mbhiI6ICIyMDowMDowMCJ9fSkKICAgICAgICBzdGFnZWNsb2NrLm5vdGVfcHVibGlzaCgiMjAyNi0xMi0xMSIsICLljYjmiqUiLCBhdD0iMTI6MzA6MDQiKQogICAgICAgIGQgPSBzZWxmLnJlYWQoIjIwMjYtMTItMTEiKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoZFsi5pep5oqlIl1bIuWPkeW4gyJdLCAiMDg6MDA6MDUiKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoZFsi5pma5oqlIl1bIumHh+mbhiJdLCAiMjA6MDA6MDAiKQogICAgICAgIHNlbGYuYXNzZXJ0SW4oIuWPkeW4gyIsIGRbIuWNiOaKpSJdKQoKICAgIGRlZiB0ZXN0X0I0X3ByZXNlcnZlc19maWxsZXJfd29ya19sb2coc2VsZik6CiAgICAgICAgIiIiQjQg44CM6L+U5bel44CN6L+Z57G76ZmE5Yqg6ZSu5LiN6K646KKr5YaZ5rKh44CCIiIiCiAgICAgICAgc2VsZi53cml0ZSgiMjAyNi0xMi0xMSIsIHsi5pep5oqlIjogeyLph4fpm4YiOiAiMDc6MDA6MDAiLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAi6L+U5belIjogWyLlj5HluINAMDc6NTg6MDAiXX19KQogICAgICAgIHN0YWdlY2xvY2subm90ZV9wdWJsaXNoKCIyMDI2LTEyLTExIiwgIuaXqeaKpSIsIGF0PSIwODowMDowNSIpCiAgICAgICAgcmVjID0gc2VsZi5yZWFkKCIyMDI2LTEyLTExIilbIuaXqeaKpSJdCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChyZWNbIui/lOW3pSJdLCBbIuWPkeW4g0AwNzo1ODowMCJdKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwocmVjWyLlj5HluIMiXSwgIjA4OjAwOjA1IikKCiAgICBkZWYgdGVzdF9CNV9kZWZhdWx0X3RpbWVfaXNfbm93X2Zvcm1hdChzZWxmKToKICAgICAgICAiIiJCNSDkuI3kvKAgYXQg5pe255So5b2T5YmN5pe25Yi777yM5qC85byP5b+F6aG75pivIEhIOk1NOlNT44CCIiIiCiAgICAgICAgc3RhZ2VjbG9jay5ub3RlX3B1Ymxpc2goIjIwMjYtMTItMTEiLCAi5pep5oqlIikKICAgICAgICB0ID0gc2VsZi5yZWFkKCIyMDI2LTEyLTExIilbIuaXqeaKpSJdWyLlj5HluIMiXQogICAgICAgIHNlbGYuYXNzZXJ0UmVnZXgodCwgciJeXGR7Mn06XGR7Mn06XGR7Mn0kIikKCgpjbGFzcyBUZXN0Qm91bmRhcnkoQmFzZSk6CiAgICAiIiJDIOi+ueeVjOS4juiEj+i+k+WFpeOAgiIiIgoKICAgIGRlZiB0ZXN0X0MxX25vbmVfcGFwZXJfaXNfbm9vcChzZWxmKToKICAgICAgICAiIiJDMSDliIrliKvorqTkuI3lh7rvvIhOb25l77yJ5pe25LiN5Yqo5pWw5o2u44CCIiIiCiAgICAgICAgc2VsZi53cml0ZSgiMjAyNi0xMi0xMSIsIHsi5pep5oqlIjogeyLph4fpm4YiOiAiMDc6MDA6MDAifX0pCiAgICAgICAgc2VsZi5hc3NlcnRGYWxzZShzdGFnZWNsb2NrLm5vdGVfcHVibGlzaCgiMjAyNi0xMi0xMSIsIE5vbmUpKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoc2VsZi5jb3VudCgiMjAyNi0xMi0xMSIsICLml6nmiqUiKSwgMSkKCiAgICBkZWYgdGVzdF9DMl9lbXB0eV9zdHJpbmdfcGFwZXJfaXNfbm9vcChzZWxmKToKICAgICAgICAiIiJDMiDnqbrkuLLliIrliKvlkIzmoLfkuI3liqjjgIIiIiIKICAgICAgICBzZWxmLmFzc2VydEZhbHNlKHN0YWdlY2xvY2subm90ZV9wdWJsaXNoKCIyMDI2LTEyLTExIiwgIiIpKQogICAgICAgIHNlbGYuYXNzZXJ0SXNOb25lKHNlbGYucmVhZCgiMjAyNi0xMi0xMSIpKQoKICAgIGRlZiB0ZXN0X0MzX2NvcnJ1cHRfanNvbl9kb2VzX25vdF9yYWlzZShzZWxmKToKICAgICAgICAiIiJDMyDlnY8gSlNPTu+8muWQnuW8guW4uOi/lOWbniBGYWxzZe+8jOS4jeW+l+iuqeWPkeW4g+a1geeoi+W0qeaOieOAgiIiIgogICAgICAgIHAgPSBvcy5wYXRoLmpvaW4oc2VsZi50bXAsICJzdGFnZWNsb2NrXzIwMjYtMTItMTEuanNvbiIpCiAgICAgICAgd2l0aCBvcGVuKHAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgICAgICAgICAgZi53cml0ZSgieyB0aGlzIGlzIG5vdCBqc29uIikKICAgICAgICBzZWxmLmFzc2VydEZhbHNlKHN0YWdlY2xvY2subm90ZV9wdWJsaXNoKCIyMDI2LTEyLTExIiwgIuaXqeaKpSIsIGF0PSIwODowMDowNSIpKQoKICAgIGRlZiB0ZXN0X0M0X2FjY2VwdHNfZnVsbF9wYXBlcl9uYW1lKHNlbGYpOgogICAgICAgICIiIkM0IOS8oOOAjOaWsOmXu+aXqeaKpeOAjeS5n+W6lOiiq+iupOaIkOOAjOaXqeaKpeOAje+8jOS4jiBqdWRnZV9wYXBlciDkuIDoh7TjgIIiIiIKICAgICAgICBzdGFnZWNsb2NrLm5vdGVfcHVibGlzaCgiMjAyNi0xMi0xMSIsICLmlrDpl7vml6nmiqUiLCBhdD0iMDg6MDA6MDUiKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoc2VsZi5yZWFkKCIyMDI2LTEyLTExIilbIuaXqeaKpSJdWyLlj5HluIMiXSwgIjA4OjAwOjA1IikKCiAgICBkZWYgdGVzdF9DNV91bmtub3duX3BhcGVyX2NyZWF0ZXNfb3duX2tleShzZWxmKToKICAgICAgICAiIiJDNSDorqTkuI3lh7rnmoTliIrliKvmjInljp/lkI3lu7rplK7vvIzkuI3kuLLliLDliKvnmoTliIrkuIrjgIIiIiIKICAgICAgICBzZWxmLndyaXRlKCIyMDI2LTEyLTExIiwgeyLml6nmiqUiOiB7IumHh+mbhiI6ICIwNzowMDowMCJ9fSkKICAgICAgICBzdGFnZWNsb2NrLm5vdGVfcHVibGlzaCgiMjAyNi0xMi0xMSIsICLlj7flpJYiLCBhdD0iMTA6MDA6MDAiKQogICAgICAgIGQgPSBzZWxmLnJlYWQoIjIwMjYtMTItMTEiKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoZFsi5Y+35aSWIl1bIuWPkeW4gyJdLCAiMTA6MDA6MDAiKQogICAgICAgIHNlbGYuYXNzZXJ0Tm90SW4oIuWPkeW4gyIsIGRbIuaXqeaKpSJdKQoKCmNsYXNzIFRlc3RDb250cmFjdChCYXNlKToKICAgICIiIkQg5LiA6Ie05oCn77ya5rOo6YeK5om/6K+655qE6LCD55So5b+F6aG755yf55qE5a2Y5Zyo5LqOIHB1Ymxpc2gucHnjgIIiIiIKCiAgICBkZWYgdGVzdF9EMV9wdWJsaXNoX3B5X3JlZmVyZW5jZXNfc3RhZ2VjbG9jayhzZWxmKToKICAgICAgICAiIiJEMSBwdWJsaXNoLnB5IOW/hemhu+WunumZheW8leeUqCBzdGFnZWNsb2Nr77yI5pys5o6q5pa955qE5qC45b+D5pat6KiA77yJ44CCIiIiCiAgICAgICAgc3JjID0gb3Blbihvcy5wYXRoLmpvaW4oUk9PVCwgInB1Ymxpc2gucHkiKSwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpCiAgICAgICAgc2VsZi5hc3NlcnRJbigiaW1wb3J0IHN0YWdlY2xvY2siLCBzcmMsCiAgICAgICAgICAgICAgICAgICAgICAi5rOo6YeK5om/6K+65LqG6Ieq5Yqo6KGl54K577yMcHVibGlzaC5weSDph4zlv4XpobvnnJ/mnInosIPnlKgiKQogICAgICAgIHNlbGYuYXNzZXJ0SW4oIm5vdGVfcHVibGlzaCIsIHNyYykKCiAgICBkZWYgdGVzdF9EMl9kb2NzdHJpbmdfcHJvbWlzZV9hbmRfY29kZV9hZ3JlZShzZWxmKToKICAgICAgICAiIiJEMiBzdGFnZWNsb2NrLnB5IOaWh+aho+mHjOWGmeS6huOAjHB1Ymxpc2gucHkgLS1maW5pc2gg6Ieq5Yqo6KGl44CN77yMCiAgICAgICAg5YiZIHB1Ymxpc2gucHkg5b+F6aG76LCDIG5vdGVfcHVibGlzaOKAlOKAlOS4pOWPpeivneS4jeiuuOWQhOivtOWQhOeahOOAgiIiIgogICAgICAgIGRvYyA9IG9wZW4ob3MucGF0aC5qb2luKFJPT1QsICJzdGFnZWNsb2NrLnB5IiksIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQogICAgICAgIGlmICJwdWJsaXNoLnB5IC0tZmluaXNoIOiHquWKqOihpSIgaW4gZG9jOgogICAgICAgICAgICBwdWIgPSBvcGVuKG9zLnBhdGguam9pbihST09ULCAicHVibGlzaC5weSIpLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKICAgICAgICAgICAgc2VsZi5hc3NlcnRJbigibm90ZV9wdWJsaXNoIiwgcHViKQoKICAgIGRlZiB0ZXN0X0QzX2RheWJyaWVmX2NvdW50c190aGVfbmV3X3BvaW50KHNlbGYpOgogICAgICAgICIiIkQzIGRheWJyaWVmIOeahOWIhuauteiuoeaVsOW/hemhu+iupOOAjOWPkeW4g+OAjeeCue+8iOivu+aVsOerr+S4juWGmeerr+WQjOS4gOWll+eOr+iKguWQje+8ieOAgiIiIgogICAgICAgIGltcG9ydCBkYXlicmllZgogICAgICAgIHNlbGYud3JpdGUoIjIwMjYtMTItMTEiLCB7IuaXqeaKpSI6IHsi6YeH6ZuGIjogIjA3OjAwOjAwIiwgIuWPkeW4gyI6ICIwODowMDowNSJ9fSkKICAgICAgICBvcmlnID0gZGF5YnJpZWYuVE1QCiAgICAgICAgZGF5YnJpZWYuVE1QID0gc2VsZi50bXAKICAgICAgICB0cnk6CiAgICAgICAgICAgIGNzID0gZGF5YnJpZWYuY2xvY2tfc3RhdGUoIjIwMjYtMTItMTEiKQogICAgICAgICAgICBzZWxmLmFzc2VydEVxdWFsKGNzWyLml6nmiqUiXVsi5bey6K6wIl0sIDIpCiAgICAgICAgICAgIHNlbGYuYXNzZXJ0SW4oIuWPkeW4gyIsIGNzWyLml6nmiqUiXVsi54K5Il0pCiAgICAgICAgZmluYWxseToKICAgICAgICAgICAgZGF5YnJpZWYuVE1QID0gb3JpZwoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICB1bml0dGVzdC5tYWluKHZlcmJvc2l0eT0yKQ==
+# -*- coding: utf-8 -*-
+"""措施 59 边界样本：注释里承诺的自动补点，从未变成调用
+
+依据《编务学习与能力提升机制》1.2：能机检的写进代码，并用边界样本验证
+（至少 10 组，须含"应保留"的正向样本防误杀）。
+
+被测：
+    stageclock.note_publish()        —— publish.py --finish 成功后自动落「发布」点
+    publish.py 的接入块是否真的存在  —— 注释承诺 vs 代码调用的一致性
+
+背景（2026-12-11）：
+    stageclock.py 第 20 行从 v1.0 起就写着：
+        python stageclock.py mark 早报 发布   # 或者由 publish.py --finish 自动补
+    但 `grep -c stageclock publish.py` = **0**。
+    当天三刊 finish 全部成功（08:00:05／12:30:04／21:00:12，日志 59 笔 finish），
+    而 stageclock_2026-12-11.json 里只有一个「午报 采集 11:52:58」。
+    全月三个文件、各 1 个点，连续 15 天 0/15。
+
+    这不是"人忘了按"——是**文件之间的承诺没人校验**：
+    注释说"A 会自动做 B"，而 A 里查不到 B 的任何痕迹，
+    没有任何工具在问这句话是否成立。与措施 54（算了不用）、
+    措施 57（印了不判）同族第 6 段：**承诺被写下来，却不被执行位校验**。
+
+判据：
+    · note_publish 只写「发布」一点，绝不推算其余四环（事后推＝造数据）
+    · 幂等：已有「发布」保留首次，不覆盖
+    · 刊别认不出（None）时不动数据，返回 False
+    · 任何异常静默吞掉（计时是旁路，不得阻断发布），但由 daybrief 的 n/5 暴露
+    · publish.py 中必须实际引用 stageclock.note_publish
+
+分组：
+  A 今日实况（补点前后必须按秒复现）
+  B 正向防误杀（该补的要补上、已有不许覆盖）
+  C 边界（None／空刊别／坏 JSON／重复调用）
+  D 一致性（注释承诺 vs 代码调用）
+"""
+import json
+import os
+import shutil
+import sys
+import tempfile
+import unittest
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path.insert(0, ROOT)
+
+import stageclock  # noqa: E402
+
+STAGES = ["采集", "写作", "压缩", "核查", "发布"]
+
+
+class Base(unittest.TestCase):
+    """把 stageclock.TMP 指到临时目录，绝不碰真实 07_临时。"""
+
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp(prefix="clock59_")
+        self._orig = stageclock.TMP
+        stageclock.TMP = self.tmp
+
+    def tearDown(self):
+        stageclock.TMP = self._orig
+        shutil.rmtree(self.tmp, ignore_errors=True)
+
+    def write(self, day, data):
+        p = os.path.join(self.tmp, f"stageclock_{day}.json")
+        with open(p, "w", encoding="utf-8") as f:
+            json.dump(data, f, ensure_ascii=False, indent=1)
+
+    def read(self, day):
+        p = os.path.join(self.tmp, f"stageclock_{day}.json")
+        if not os.path.isfile(p):
+            return None
+        return json.load(open(p, encoding="utf-8"))
+
+    def count(self, day, paper):
+        d = self.read(day) or {}
+        rec = d.get(paper) or {}
+        return len([s for s in STAGES if isinstance(rec.get(s), str)])
+
+
+class TestToday(Base):
+    """A 今日实况：午报只有采集一个点，补发布后变 2/5。"""
+
+    def test_A1_today_real_file_has_only_collect(self):
+        """A1 复现今日实况：只有「午报 采集 11:52:58」。"""
+        self.write("2026-12-11", {"午报": {"采集": "11:52:58"}})
+        self.assertEqual(self.count("2026-12-11", "午报"), 1)
+        self.assertNotIn("发布", (self.read("2026-12-11") or {}).get("午报", {}))
+
+    def test_A2_note_publish_fills_exactly_one_point(self):
+        """A2 补点只增「发布」，采集保持原值，总数 1→2。"""
+        self.write("2026-12-11", {"午报": {"采集": "11:52:58"}})
+        ok = stageclock.note_publish("2026-12-11", "午报", at="12:30:04")
+        self.assertTrue(ok)
+        rec = self.read("2026-12-11")["午报"]
+        self.assertEqual(rec["采集"], "11:52:58")
+        self.assertEqual(rec["发布"], "12:30:04")
+        self.assertEqual(self.count("2026-12-11", "午报"), 2)
+
+    def test_A3_does_not_invent_middle_stages(self):
+        """A3 关键：绝不顺带编出写作／压缩／核查——缺仍是缺。"""
+        self.write("2026-12-11", {"午报": {"采集": "11:52:58"}})
+        stageclock.note_publish("2026-12-11", "午报", at="12:30:04")
+        rec = self.read("2026-12-11")["午报"]
+        for s in ("写作", "压缩", "核查"):
+            self.assertNotIn(s, rec, f"{s} 不许被推算出来")
+
+    def test_A4_today_three_papers_all_get_publish(self):
+        """A4 三刊各补一次，1/15 → 4/15（三刊各 1 点采集 + 1 点发布，午报原有点）。"""
+        self.write("2026-12-11", {"午报": {"采集": "11:52:58"}})
+        stageclock.note_publish("2026-12-11", "早报", at="08:00:05")
+        stageclock.note_publish("2026-12-11", "午报", at="12:30:04")
+        stageclock.note_publish("2026-12-11", "晚报", at="21:00:12")
+        d = self.read("2026-12-11")
+        self.assertEqual(d["早报"]["发布"], "08:00:05")
+        self.assertEqual(d["晚报"]["发布"], "21:00:12")
+        total = sum(len([s for s in STAGES if s in d[p]]) for p in ("早报", "午报", "晚报"))
+        self.assertEqual(total, 4)
+
+
+class TestPositive(Base):
+    """B 正向防误杀：该写的写进去，已有的不许被改。"""
+
+    def test_B1_creates_file_when_absent(self):
+        """B1 当天无 json 文件时，应新建而不是报错。"""
+        self.assertIsNone(self.read("2026-12-11"))
+        ok = stageclock.note_publish("2026-12-11", "早报", at="08:00:05")
+        self.assertTrue(ok)
+        self.assertEqual(self.read("2026-12-11")["早报"]["发布"], "08:00:05")
+
+    def test_B2_keeps_first_publish_on_duplicate(self):
+        """B2 已有「发布」再补一次，保留首次（重推不改首推时刻）。"""
+        self.write("2026-12-11", {"晚报": {"发布": "21:00:12"}})
+        ok = stageclock.note_publish("2026-12-11", "晚报", at="21:12:30")
+        self.assertFalse(ok)
+        self.assertEqual(self.read("2026-12-11")["晚报"]["发布"], "21:00:12")
+
+    def test_B3_preserves_other_papers(self):
+        """B3 补午报不许动早报／晚报的既有记录。"""
+        self.write("2026-12-11", {"早报": {"采集": "07:00:00", "发布": "08:00:05"},
+                                 "晚报": {"采集": "20:00:00"}})
+        stageclock.note_publish("2026-12-11", "午报", at="12:30:04")
+        d = self.read("2026-12-11")
+        self.assertEqual(d["早报"]["发布"], "08:00:05")
+        self.assertEqual(d["晚报"]["采集"], "20:00:00")
+        self.assertIn("发布", d["午报"])
+
+    def test_B4_preserves_filler_work_log(self):
+        """B4 「返工」这类附加键不许被写没。"""
+        self.write("2026-12-11", {"早报": {"采集": "07:00:00",
+                                          "返工": ["发布@07:58:00"]}})
+        stageclock.note_publish("2026-12-11", "早报", at="08:00:05")
+        rec = self.read("2026-12-11")["早报"]
+        self.assertEqual(rec["返工"], ["发布@07:58:00"])
+        self.assertEqual(rec["发布"], "08:00:05")
+
+    def test_B5_default_time_is_now_format(self):
+        """B5 不传 at 时用当前时刻，格式必须是 HH:MM:SS。"""
+        stageclock.note_publish("2026-12-11", "早报")
+        t = self.read("2026-12-11")["早报"]["发布"]
+        self.assertRegex(t, r"^\d{2}:\d{2}:\d{2}$")
+
+
+class TestBoundary(Base):
+    """C 边界与脏输入。"""
+
+    def test_C1_none_paper_is_noop(self):
+        """C1 刊别认不出（None）时不动数据。"""
+        self.write("2026-12-11", {"早报": {"采集": "07:00:00"}})
+        self.assertFalse(stageclock.note_publish("2026-12-11", None))
+        self.assertEqual(self.count("2026-12-11", "早报"), 1)
+
+    def test_C2_empty_string_paper_is_noop(self):
+        """C2 空串刊别同样不动。"""
+        self.assertFalse(stageclock.note_publish("2026-12-11", ""))
+        self.assertIsNone(self.read("2026-12-11"))
+
+    def test_C3_corrupt_json_does_not_raise(self):
+        """C3 坏 JSON：吞异常返回 False，不得让发布流程崩掉。"""
+        p = os.path.join(self.tmp, "stageclock_2026-12-11.json")
+        with open(p, "w", encoding="utf-8") as f:
+            f.write("{ this is not json")
+        self.assertFalse(stageclock.note_publish("2026-12-11", "早报", at="08:00:05"))
+
+    def test_C4_accepts_full_paper_name(self):
+        """C4 传「新闻早报」也应被认成「早报」，与 judge_paper 一致。"""
+        stageclock.note_publish("2026-12-11", "新闻早报", at="08:00:05")
+        self.assertEqual(self.read("2026-12-11")["早报"]["发布"], "08:00:05")
+
+    def test_C5_unknown_paper_creates_own_key(self):
+        """C5 认不出的刊别按原名建键，不串到别的刊上。"""
+        self.write("2026-12-11", {"早报": {"采集": "07:00:00"}})
+        stageclock.note_publish("2026-12-11", "号外", at="10:00:00")
+        d = self.read("2026-12-11")
+        self.assertEqual(d["号外"]["发布"], "10:00:00")
+        self.assertNotIn("发布", d["早报"])
+
+
+class TestContract(Base):
+    """D 一致性：注释承诺的调用必须真的存在于 publish.py。"""
+
+    def test_D1_publish_py_references_stageclock(self):
+        """D1 publish.py 必须实际引用 stageclock（本措施的核心断言）。"""
+        src = open(os.path.join(ROOT, "publish.py"), encoding="utf-8").read()
+        self.assertIn("import stageclock", src,
+                      "注释承诺了自动补点，publish.py 里必须真有调用")
+        self.assertIn("note_publish", src)
+
+    def test_D2_docstring_promise_and_code_agree(self):
+        """D2 stageclock.py 文档里写了「publish.py --finish 自动补」，
+        则 publish.py 必须调 note_publish——两句话不许各说各的。"""
+        doc = open(os.path.join(ROOT, "stageclock.py"), encoding="utf-8").read()
+        if "publish.py --finish 自动补" in doc:
+            pub = open(os.path.join(ROOT, "publish.py"), encoding="utf-8").read()
+            self.assertIn("note_publish", pub)
+
+    def test_D3_daybrief_counts_the_new_point(self):
+        """D3 daybrief 的分段计数必须认「发布」点（读数端与写端同一套环节名）。"""
+        import daybrief
+        self.write("2026-12-11", {"早报": {"采集": "07:00:00", "发布": "08:00:05"}})
+        orig = daybrief.TMP
+        daybrief.TMP = self.tmp
+        try:
+            cs = daybrief.clock_state("2026-12-11")
+            self.assertEqual(cs["早报"]["已记"], 2)
+            self.assertIn("发布", cs["早报"]["点"])
+        finally:
+            daybrief.TMP = orig
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

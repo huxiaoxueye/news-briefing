@@ -1,1 +1,18 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpQID0gJzA3X+S4tOaXti/ml6XlpI3nm5jljaFfMjAyNi0xMi5tZCcKcyA9IGlvLm9wZW4oUCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCgpvbGQgPSAnKioxLzHvvIgxMjoyOTo0MiBmaW5pc2gg5o6o6YCB5oiQ5YqfIEhUVFAgMjAw77yM6L6D5YeG54K55pepIDE4IOenku+8jOWcqCAxMCDliIbpkp/noaznur/lhoXvvJtgLS1zdGF0dXNgIOi/lOWbnueggSAw44CC5Zub6L2uIHN0YWdl77yIMTI6MDU6MjfvvI8xMjowNzoyOe+8jzEyOjEyOjE277yPMTI6MTQ6MDjvvInvvIvlm5vova7nq5nngrnpg6jnvbLvvIzlnYfml6nkuo7lh4bngrnvvIkqKicKYXNzZXJ0IG9sZCBpbiBzLCAnTUlTUyBvbGQnCgpub3RlID0gKAogICAgJyoqMS8x77yIMTI6Mjk6NDIgZmluaXNoIOaOqOmAgeaIkOWKnyBIVFRQIDIwMO+8jGAtLXN0YXR1c2Ag6L+U5Zue56CBIDDvvJsnCiAgICAn5Zub6L2uIHN0YWdl77yIMTI6MDU6MjfvvI8xMjowNzoyOe+8jzEyOjEyOjE277yPMTI6MTQ6MDjvvInvvIvlm5vova7nq5nngrnpg6jnvbLvvIzlnYfml6nkuo7lh4bngrnvvIkqKicKICAgICfjgIA8c3ViPjIwMjYtMTItMTAgMTI6MzUg6KGl6K6w77ya5a6e6ZmF5o6o6YCBIDEyOjI5OjQy77yMKirmr5Tlh4bngrnml6kgMTgg56eS77yMYGRheWJyaWVmYCDlvILluLjmuIXljZXliKTjgIzml6nlj5EgMSDliIbpkp/vvIjov53kuI3ml6nlj5HvvInjgI0qKuOAgicKICAgICfnoazmi6bmiKrlj6rmi6bml6nkuo4gMzAg56eS5Lul5LiK77yMMTgg56eS6KKr5pS+6KGM77yM5L2G44CM5LiN5pep5Y+R44CN5piv57qq5b6L5LiN5piv6Ze46Zeo4oCU4oCU5LiL5pyf6LW35omL5pe25Yi75pS5IDEyOjI5OjU177yM5LiN5oqi6L+Z5Y2B5Yeg56eSPC9zdWI+JwopCnMgPSBzLnJlcGxhY2Uob2xkLCBub3RlLCAxKQppby5vcGVuKFAsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKcHJpbnQoJ+W3suihpeiusOaXqeWPkScp
+# -*- coding: utf-8 -*-
+import io
+
+P = '07_临时/日复盘卡_2026-12.md'
+s = io.open(P, encoding='utf-8').read()
+
+old = '**1/1（12:29:42 finish 推送成功 HTTP 200，较准点早 18 秒，在 10 分钟硬线内；`--status` 返回码 0。四轮 stage（12:05:27／12:07:29／12:12:16／12:14:08）＋四轮站点部署，均早于准点）**'
+assert old in s, 'MISS old'
+
+note = (
+    '**1/1（12:29:42 finish 推送成功 HTTP 200，`--status` 返回码 0；'
+    '四轮 stage（12:05:27／12:07:29／12:12:16／12:14:08）＋四轮站点部署，均早于准点）**'
+    '　<sub>2026-12-10 12:35 补记：实际推送 12:29:42，**比准点早 18 秒，`daybrief` 异常清单判「早发 1 分钟（违不早发）」**。'
+    '硬拦截只拦早于 30 秒以上，18 秒被放行，但「不早发」是纪律不是闸门——下期起手时刻改 12:29:55，不抢这十几秒</sub>'
+)
+s = s.replace(old, note, 1)
+io.open(P, 'w', encoding='utf-8').write(s)
+print('已补记早发')

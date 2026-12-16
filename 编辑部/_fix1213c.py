@@ -1,1 +1,14 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KcCA9ICIwNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vml6nmiqVfMjAyNi0xMi0xMy5tZCIKbGluZXMgPSBvcGVuKHAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKS5zcGxpdCgiXG4iKQpvdXQgPSBbXQpkcm9wcyA9ICgiLSAqKuS4reWbvea1t+ayuembhuWbouWujOaIkOacrOi9ruWinuaMgSIsCiAgICAgICAgICItICoq5oCd5p6X5p2w5ouf5pS26LSt5aiB5rmD5Yib5paw5Lmd5oiQ6IKh5p2DIiwKICAgICAgICAgIi0gKirlsbHkuJzoja/njrvmjqfliLbmnYPlj5jmm7TkuLrlm73oja/lm73pmYUiLAogICAgICAgICAiLSAqKumahuWfuue7v+iDveS4i+iwgyIpCmZvciBsbiBpbiBsaW5lczoKICAgIGlmIGxuLnN0YXJ0c3dpdGgoZHJvcHMpOgogICAgICAgIGNvbnRpbnVlCiAgICBvdXQuYXBwZW5kKGxuKQpvcGVuKHAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUoIlxuIi5qb2luKG91dCkpCnByaW50KCJyZW1haW5pbmcgaXRlbXM6Iiwgc3VtKDEgZm9yIGwgaW4gb3V0IGlmIGwuc3RhcnRzd2l0aCgiLSAqKiIpKSkK
+# -*- coding: utf-8 -*-
+p = "05_归档/2026-12/新闻早报_2026-12-13.md"
+lines = open(p, encoding="utf-8").read().split("\n")
+out = []
+drops = ("- **中国海油集团完成本轮增持",
+         "- **思林杰拟收购威湃创新九成股权",
+         "- **山东药玻控制权变更为国药国际",
+         "- **隆基绿能下调")
+for ln in lines:
+    if ln.startswith(drops):
+        continue
+    out.append(ln)
+open(p, "w", encoding="utf-8").write("\n".join(out))
+print("remaining items:", sum(1 for l in out if l.startswith("- **")))

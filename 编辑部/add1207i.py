@@ -1,1 +1,35 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gIjA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+aZmuaKpV8yMDI2LTEyLTA3Lm1kIgpzID0gaW8ub3BlbihwLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKCiMgMSkg5a6P6KeC5pS/562W6IqC6L+95Yqg4oCc55S1572R5YWs5bmz5byA5pS+55uR566h5Yqe5rOV4oCd77yI6YOo5aeU6KeE56ug77yM5b+F6YeH4pGg57G777yJCmFuY2hvciA9ICIjIyDlm5vjgIHooYzkuJrliqjmgIFcbiIKaSA9IHMuZmluZChhbmNob3IpCmFzc2VydCBpID4gMAppdGVtMSA9ICgKICAgICItICoq44CK55S1572R5YWs5bmz5byA5pS+55uR566h5Yqe5rOV44CL5YWs5biD77yMMjAyN+W5tDHmnIgx5pel5pa96KGM44CB5Y2H5qC85Li66YOo6Zeo6KeE56ugKirvvJoiCiAgICAi6K+l5Yqe5rOV57uP5Zu95a625Y+R5bGV5pS56Z2p5aeUMTHmnIgyM+aXpeWnlOWKoeS8muiuruWuoeiurumAmui/h++8jOmmluasoeeUseinhOiMg+aAp+aWh+S7tuWNh+agvOS4uumDqOmXqOinhOeroO+8jCIKICAgICLnu4bljJbnlLXnvZHkvIHkuJo456eN6L+d6KeE5oOF5b2i5bm26K6+6KGM5pS/5aSE572a44CC6KaB5rGC5Lia5Li76Ieq5bu65o6l572R5bel56iL5oqV5Lqn5ZCOMuW5tOWGheWujOaIkOWbnui0re+8jCIKICAgICLliIbluIPlvI/mlrDog73mupDlubbnvZHpqozmlLblnKjlj5fnkIblkI4xMOS4quW3peS9nOaXpeWGheWujOaIkO+8jOaOpee9keS4muWKoeWFqOa1geeoi+e9keS4iuWKnueQhuOAgiIKICAgICLvvIjmnaXmupDvvJpb5Lq65rCR5pel5oql5rW35aSW54mIXShodHRwczovL3BhcGVyLnBlb3BsZS5jb20uY24vcm1yYmh3Yi9wYy9jb250ZW50LzIwMjYxMi8wNy9jb250ZW50XzMwMTk1MDI0Lmh0bWwp772cMTLmnIg35pel77yJXG5cbiIKKQpzID0gc1s6aV0gKyBpdGVtMSArIHNbaTpdCgojIDIpIOWbvemZheaWsOmXu+i/veWKoOKAnOiTneiJsui1t+a6kOmmlui9ruWklumDqOiejei1hOKAnQphbmNob3IyID0gIiMjIOWNgeOAgeeJueWIq+WFs+azqFxuIgpqID0gcy5maW5kKGFuY2hvcjIpCmFzc2VydCBqID4gMAppdGVtMiA9ICgKICAgICItICoq6JOd6Imy6LW35rqQ5a6M5oiQ6LaFMTAw5Lq/576O5YWDQei9ruiejei1hO+8jOaKleWQjuS8sOWAvOmAvjE0MDDkur/nvo7lhYMqKu+8miIKICAgICLotJ3ntKLmlq/ml5fkuIvllYbkuJroiKrlpKnlhazlj7gxMuaciDfml6XlrqPluIPlrozmiJDmiJDnq4vku6XmnaXpppbova7lpJbpg6jogqHmnYPono3otYTvvIwiCiAgICAi55SxQ29hdHVl5LiO6LSd57Si5pav6aKG5oqV77yM5Lqa6ams6YCK44CB6Iux5Lyf6L6+44CBT3BlbkFJ5Y+K5a+M6L6+44CB6auY55ub6LWE566h562J5Y+C5LiO77yM6K6k6LSt6LaF6aKd44CCIgogICAgIui1hOmHkeeUqOS6juaPkOWNh+aWsOagvOS8pueBq+eureWPkeWwhOmikeasoeOAgemDqOe9slRlcmFXYXZl5LiOUHJvamVjdCBTdW5yaXNl5Y2r5pif5pif5bqn77ybIgogICAgIuWQjuiAheinhOWIkjUuMTbkuIfpopfljavmmJ/mnoTlu7rovajpgZPmlbDmja7kuK3lv4PjgIIiCiAgICAi77yI5p2l5rqQ77yaW+avj+aXpee7j+a1juaWsOmXu10oaHR0cHM6Ly93d3cubmJkLmNvbS5jbi9hcnRpY2xlcy8yMDI2LTEyLTA3LzQ2NzE5NTIuaHRtbCnvvZwxMuaciDfml6XvvIlcblxuIgopCnMgPSBzWzpqXSArIGl0ZW0yICsgc1tqOl0KCmlvLm9wZW4ocCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZShzKQpwcmludCgib2siLCBsZW4ocykp
+# -*- coding: utf-8 -*-
+import io
+
+p = "05_归档/2026-12/新闻晚报_2026-12-07.md"
+s = io.open(p, encoding="utf-8").read()
+
+# 1) 宏观政策节追加“电网公平开放监管办法”（部委规章，必采①类）
+anchor = "## 四、行业动态\n"
+i = s.find(anchor)
+assert i > 0
+item1 = (
+    "- **《电网公平开放监管办法》公布，2027年1月1日施行、升格为部门规章**："
+    "该办法经国家发展改革委11月23日委务会议审议通过，首次由规范性文件升格为部门规章，"
+    "细化电网企业8种违规情形并设行政处罚。要求业主自建接网工程投产后2年内完成回购，"
+    "分布式新能源并网验收在受理后10个工作日内完成，接网业务全流程网上办理。"
+    "（来源：[人民日报海外版](https://paper.people.com.cn/rmrbhwb/pc/content/202612/07/content_30195024.html)｜12月7日）\n\n"
+)
+s = s[:i] + item1 + s[i:]
+
+# 2) 国际新闻追加“蓝色起源首轮外部融资”
+anchor2 = "## 十、特别关注\n"
+j = s.find(anchor2)
+assert j > 0
+item2 = (
+    "- **蓝色起源完成超100亿美元A轮融资，投后估值逾1400亿美元**："
+    "贝索斯旗下商业航天公司12月7日宣布完成成立以来首轮外部股权融资，"
+    "由Coatue与贝索斯领投，亚马逊、英伟达、OpenAI及富达、高盛资管等参与，认购超额。"
+    "资金用于提升新格伦火箭发射频次、部署TeraWave与Project Sunrise卫星星座；"
+    "后者规划5.16万颗卫星构建轨道数据中心。"
+    "（来源：[每日经济新闻](https://www.nbd.com.cn/articles/2026-12-07/4671952.html)｜12月7日）\n\n"
+)
+s = s[:j] + item2 + s[j:]
+
+io.open(p, "w", encoding="utf-8").write(s)
+print("ok", len(s))

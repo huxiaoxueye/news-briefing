@@ -1,1 +1,24 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IHJlLGlvLHVybGxpYi5yZXF1ZXN0CnVybHM9WwoiaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIwNzM5NDg3NDYwOTcuaHRtbCIsCiJodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjA3Mzk0ODc2Mzc5MC5odG1sIiwKImh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMDczOTQ4NzYyMDI4Lmh0bWwiLAoiaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIwNzM5NDg3ODA1ODIuaHRtbCIsCiJodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjA3Mzk0ODc3MDg5MC5odG1sIiwKImh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMDczOTQ4NzY1Mzc1Lmh0bWwiLAoiaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIwNzM5NDg3ODA2OTcuaHRtbCIsCl0KZm9yIHUgaW4gdXJsczoKICAgIHRyeToKICAgICAgICByZXE9dXJsbGliLnJlcXVlc3QuUmVxdWVzdCh1LGhlYWRlcnM9eydVc2VyLUFnZW50JzonTW96aWxsYS81LjAnfSkKICAgICAgICBoPXVybGxpYi5yZXF1ZXN0LnVybG9wZW4ocmVxLHRpbWVvdXQ9MjApLnJlYWQoKS5kZWNvZGUoJ3V0Zi04JywnaWdub3JlJykKICAgICAgICB0PXJlLnNlYXJjaChyJzx0aXRsZT4oLio/KTwvdGl0bGU+JyxoKQogICAgICAgIGJvZHk9cmUuc3ViKHInPHNjcmlwdC4qPzwvc2NyaXB0PicsJycsaCxmbGFncz1yZS5TKQogICAgICAgIHBzPXJlLmZpbmRhbGwocic8cFtePl0qPiguKj8pPC9wPicsYm9keSxmbGFncz1yZS5TKQogICAgICAgIHR4dD0nICcuam9pbihyZS5zdWIocic8W14+XSs+JywnJyxwKS5zdHJpcCgpIGZvciBwIGluIHBzKQogICAgICAgIHR4dD1yZS5zdWIocidccysnLCcgJyx0eHQpCiAgICAgICAgcHJpbnQoJz09Jyx1LCdcblQ6Jyx0Lmdyb3VwKDEpIGlmIHQgZWxzZSAnTkEnKQogICAgICAgIHByaW50KHR4dFs6MTMwMF0sJ1xuJykKICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICBwcmludCgnRVJSJyx1LGUpCg==
+# -*- coding: utf-8 -*-
+import re,io,urllib.request
+urls=[
+"https://finance.eastmoney.com/a/202612073948746097.html",
+"https://finance.eastmoney.com/a/202612073948763790.html",
+"https://finance.eastmoney.com/a/202612073948762028.html",
+"https://finance.eastmoney.com/a/202612073948780582.html",
+"https://finance.eastmoney.com/a/202612073948770890.html",
+"https://finance.eastmoney.com/a/202612073948765375.html",
+"https://finance.eastmoney.com/a/202612073948780697.html",
+]
+for u in urls:
+    try:
+        req=urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0'})
+        h=urllib.request.urlopen(req,timeout=20).read().decode('utf-8','ignore')
+        t=re.search(r'<title>(.*?)</title>',h)
+        body=re.sub(r'<script.*?</script>','',h,flags=re.S)
+        ps=re.findall(r'<p[^>]*>(.*?)</p>',body,flags=re.S)
+        txt=' '.join(re.sub(r'<[^>]+>','',p).strip() for p in ps)
+        txt=re.sub(r'\s+',' ',txt)
+        print('==',u,'\nT:',t.group(1) if t else 'NA')
+        print(txt[:1300],'\n')
+    except Exception as e:
+        print('ERR',u,e)

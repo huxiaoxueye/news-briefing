@@ -1,1 +1,54 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi57uf6K6h5b2S5qGj56i/5Lu25Lit5ZCE5Z+f5ZCNL+agh+azqOWqkuS9k+eahOecn+WunuS9v+eUqOmikeasoeOAgiIiIgppbXBvcnQgb3MsIHJlLCBnbG9iLCBjb2xsZWN0aW9ucywgdXJsbGliLnBhcnNlCgpST09UID0gb3MucGF0aC5kaXJuYW1lKG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKSkKQVJDSCA9IG9zLnBhdGguam9pbihST09ULCAiMDVf5b2S5qGjIikKCiMg5Yy56YWNIG1hcmtkb3duIOmTvuaOpSBb5qCH5rOo5ZCNXSh1cmwpCkxJTktfUkUgPSByZS5jb21waWxlKHIiXFsoW15cXVx8XXsxLDQwfSlcXVwoKGh0dHBzPzovL1teXClcc10rKVwpIikKCmRvbV9jbnQgPSBjb2xsZWN0aW9ucy5Db3VudGVyKCkKZG9tX2xhYmVsID0gY29sbGVjdGlvbnMuZGVmYXVsdGRpY3QoY29sbGVjdGlvbnMuQ291bnRlcikKbGFiZWxfY250ID0gY29sbGVjdGlvbnMuQ291bnRlcigpCmZpbGVzID0gW10KCmZvciBzdWIgaW4gKCIyMDI2LTExIiwgIjIwMjYtMTIiKToKICAgIGQgPSBvcy5wYXRoLmpvaW4oQVJDSCwgc3ViKQogICAgaWYgbm90IG9zLnBhdGguaXNkaXIoZCk6CiAgICAgICAgY29udGludWUKICAgIGZvciBmIGluIHNvcnRlZChnbG9iLmdsb2Iob3MucGF0aC5qb2luKGQsICIqLm1kIikpKToKICAgICAgICBmaWxlcy5hcHBlbmQoZikKCnRvdGFsX2xpbmtzID0gMApmb3IgZiBpbiBmaWxlczoKICAgIHR4dCA9IG9wZW4oZiwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpCiAgICBmb3IgbGFiZWwsIHVybCBpbiBMSU5LX1JFLmZpbmRhbGwodHh0KToKICAgICAgICB0b3RhbF9saW5rcyArPSAxCiAgICAgICAgdHJ5OgogICAgICAgICAgICBob3N0ID0gdXJsbGliLnBhcnNlLnVybHBhcnNlKHVybCkubmV0bG9jLmxvd2VyKCkKICAgICAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICAgICBob3N0ID0gIj8iCiAgICAgICAgaWYgaG9zdC5zdGFydHN3aXRoKCJ3d3cuIik6CiAgICAgICAgICAgIGhvc3QgPSBob3N0WzQ6XQogICAgICAgIGRvbV9jbnRbaG9zdF0gKz0gMQogICAgICAgIGRvbV9sYWJlbFtob3N0XVtsYWJlbF0gKz0gMQogICAgICAgIGxhYmVsX2NudFtsYWJlbF0gKz0gMQoKcHJpbnQoIueov+S7tuaVsCAlZOOAgOmTvuaOpeaAu+aVsCAlZOOAgOWfn+WQjeaVsCAlZCIgJSAobGVuKGZpbGVzKSwgdG90YWxfbGlua3MsIGxlbihkb21fY250KSkpCnByaW50KCkKcHJpbnQoIj09PSDln5/lkI0gVE9QIDQwID09PSIpCmZvciBob3N0LCBuIGluIGRvbV9jbnQubW9zdF9jb21tb24oNDApOgogICAgcGN0ID0gbiAvIHRvdGFsX2xpbmtzICogMTAwCiAgICBsYWJzID0gIi8iLmpvaW4oIiVzOiVkIiAlIGt2IGZvciBrdiBpbiBkb21fbGFiZWxbaG9zdF0ubW9zdF9jb21tb24oMikpCiAgICBwcmludCgiJS0zNHMgJTVkICAlNS4xZiUlICAgJXMiICUgKGhvc3QsIG4sIHBjdCwgbGFicykpCgpwcmludCgpCnByaW50KCI9PT0g5qCH5rOo5aqS5L2T5ZCNIFRPUCAzMCA9PT0iKQpmb3IgbGFiLCBuIGluIGxhYmVsX2NudC5tb3N0X2NvbW1vbigzMCk6CiAgICBwcmludCgiJS0yMHMgJTVkICAlNS4xZiUlIiAlIChsYWIsIG4sIG4gLyB0b3RhbF9saW5rcyAqIDEwMCkpCgpwcmludCgpCnByaW50KCI9PT0g6ZW/5bC+77ya5Y+q5Ye6546wIDEg5qyh55qE5Z+f5ZCN5pWwID09PSIpCm9uY2UgPSBbaCBmb3IgaCwgbiBpbiBkb21fY250Lml0ZW1zKCkgaWYgbiA9PSAxXQpwcmludCgiJWQg5Liq5Z+f5ZCN5LuF5Ye6546wIDEg5qyh77yM5ZCI6K6hICVkIOadoSIgJSAobGVuKG9uY2UpLCBsZW4ob25jZSkpKQo=
+# -*- coding: utf-8 -*-
+"""统计归档稿件中各域名/标注媒体的真实使用频次。"""
+import os, re, glob, collections, urllib.parse
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ARCH = os.path.join(ROOT, "05_归档")
+
+# 匹配 markdown 链接 [标注名](url)
+LINK_RE = re.compile(r"\[([^\]\|]{1,40})\]\((https?://[^\)\s]+)\)")
+
+dom_cnt = collections.Counter()
+dom_label = collections.defaultdict(collections.Counter)
+label_cnt = collections.Counter()
+files = []
+
+for sub in ("2026-11", "2026-12"):
+    d = os.path.join(ARCH, sub)
+    if not os.path.isdir(d):
+        continue
+    for f in sorted(glob.glob(os.path.join(d, "*.md"))):
+        files.append(f)
+
+total_links = 0
+for f in files:
+    txt = open(f, encoding="utf-8").read()
+    for label, url in LINK_RE.findall(txt):
+        total_links += 1
+        try:
+            host = urllib.parse.urlparse(url).netloc.lower()
+        except Exception:
+            host = "?"
+        if host.startswith("www."):
+            host = host[4:]
+        dom_cnt[host] += 1
+        dom_label[host][label] += 1
+        label_cnt[label] += 1
+
+print("稿件数 %d　链接总数 %d　域名数 %d" % (len(files), total_links, len(dom_cnt)))
+print()
+print("=== 域名 TOP 40 ===")
+for host, n in dom_cnt.most_common(40):
+    pct = n / total_links * 100
+    labs = "/".join("%s:%d" % kv for kv in dom_label[host].most_common(2))
+    print("%-34s %5d  %5.1f%%   %s" % (host, n, pct, labs))
+
+print()
+print("=== 标注媒体名 TOP 30 ===")
+for lab, n in label_cnt.most_common(30):
+    print("%-20s %5d  %5.1f%%" % (lab, n, n / total_links * 100))
+
+print()
+print("=== 长尾：只出现 1 次的域名数 ===")
+once = [h for h, n in dom_cnt.items() if n == 1]
+print("%d 个域名仅出现 1 次，合计 %d 条" % (len(once), len(once)))

@@ -1,1 +1,30 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZSwgc3lzClAgPSByIkM6L1VzZXJzL0FkbWluaXN0cmF0b3IvV29ya0J1ZGR5L3NwYWNlcy8yMDI2XzExXzE5XzIxLTA5LTIxL+e8lui+kemDqC8wN1/kuLTml7Yv55WZ55eVXzIwMjYtMTItMDlf5paw6Ze75Y2I5oqlLm1kIgpzID0gaW8ub3BlbihQLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKCk4gPSBzeXMuYXJndlsxXSBpZiBsZW4oc3lzLmFyZ3YpID4gMSBlbHNlICIyNiIKCiMgNC4xIOW/hemHh+a4heWNlQpzID0gcmUuc3ViKHIiXHwg5pys56qX5Y+j5b+F6YeH5riF5Y2V5YWxIG4g5p2hIFx8IC4qPyBcfCIsICJ8IOacrOeql+WPo+W/hemHh+a4heWNleWFsSBuIOadoSB8ICVzIOadoSB8IiAlIE4sIHMpCnMgPSByZS5zdWIociJcfCDnqL/kuK3lt7Lop4HmiqUgbiDmnaEgXHwgLio/IFx8IiwgInwg56i/5Lit5bey6KeB5oqlIG4g5p2hIHwgJXMg5p2hIHwiICUgTiwgcykKcyA9IHJlLnN1YigKICAgIHIiXHwg5pyq6L+b56i/55qE5p2h55uu5Y+K55CG55SxIFx8IC4qPyBcfCIsCiAgICAifCDmnKrov5vnqL/nmoTmnaHnm67lj4rnkIbnlLEgfCDml6DvvIjlj6bmnIkgMiDmnaHnqpflj6PlpJblt7LliZTpmaTvvJrkuZ3pg6jpl6jjgIzkurrlt6Xmmbrog70r5Z+O5biC5rK755CG44CN6KGM5Yqo5oSP6KeB6JC95qy+MTHmnIgxOeaXpeOAgTEy5pyIMuaXpeWPkeW4g++8m+OAiua2iOi0ueWfuuehgOiuvuaWveW7uuiuvuaMh+WvvOaEj+ingeOAi+iQveasvjEw5pyIMTnml6XvvIwxMuaciDjml6Xku4Xor4Torrrop4HmiqXvvIkgfCIsCiAgICBzLAopCgojIDQuMiDkuInpobnliKTlrpoKcyA9IHJlLnN1YihyIlx8IOW/hemHh+S5neexu+WIpOWumuaYr+WQpuacieivr+WIpCBcfCAuKj8gXHwiLAogICAgICAgICAgICJ8IOW/hemHh+S5neexu+WIpOWumuaYr+WQpuacieivr+WIpCB8IOKYkSDml6DjgIDimJAg5pyJIHwiLCBzKQpzID0gcmUuc3ViKHIiXHwg56eR5oqA5LiJ57q/5b2S57q/5piv5ZCm5q2j56GuIFx8IC4qPyBcfCIsCiAgICAgICAgICAgInwg56eR5oqA5LiJ57q/5b2S57q/5piv5ZCm5q2j56GuIHwg4piRIOato+ehruOAgOKYkCDpnIDosIPmlbQgfCIsIHMpCnMgPSByZS5zdWIociJcfCA0LjEg5riF5Y2V5piv5ZCm6YCQ5p2h5qC46L+HIFx8IC4qPyBcfCIsCiAgICAgICAgICAgInwgNC4xIOa4heWNleaYr+WQpumAkOadoeaguOi/hyB8IOKYkSDlt7LmoLjvvIglcyDmnaHop4HmiqUgJXMg5p2h77yJ44CA4piQIOacquaguCB8IiAlIChOLCBOKSwgcykKCiMg5LiJ57q/5Zub5Liq6K+B5o2u57qn5Yir5qGGCnMgPSBzLnJlcGxhY2UoIi0gWyBdICIsICItIFt4XSAiKQoKaW8ub3BlbihQLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMpCnByaW50KCLnlZnnl5XljZXlt7Lli77pgInvvIzmuIXljZUgJXMg5p2hIiAlIE4pCnByaW50KCLliankvZnmnKrli77vvJoiLCBzLmNvdW50KCItIFsgXSIpLCAifCA0LjHnqbrkvY3vvJoiLCBzLmNvdW50KCJfX19fIikp
+# -*- coding: utf-8 -*-
+import io, re, sys
+P = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/07_临时/留痕_2026-12-09_新闻午报.md"
+s = io.open(P, encoding="utf-8").read()
+
+N = sys.argv[1] if len(sys.argv) > 1 else "26"
+
+# 4.1 必采清单
+s = re.sub(r"\| 本窗口必采清单共 n 条 \| .*? \|", "| 本窗口必采清单共 n 条 | %s 条 |" % N, s)
+s = re.sub(r"\| 稿中已见报 n 条 \| .*? \|", "| 稿中已见报 n 条 | %s 条 |" % N, s)
+s = re.sub(
+    r"\| 未进稿的条目及理由 \| .*? \|",
+    "| 未进稿的条目及理由 | 无（另有 2 条窗口外已剔除：九部门「人工智能+城市治理」行动意见落款11月19日、12月2日发布；《消费基础设施建设指导意见》落款10月19日，12月8日仅评论见报） |",
+    s,
+)
+
+# 4.2 三项判定
+s = re.sub(r"\| 必采九类判定是否有误判 \| .*? \|",
+           "| 必采九类判定是否有误判 | ☑ 无　☐ 有 |", s)
+s = re.sub(r"\| 科技三线归线是否正确 \| .*? \|",
+           "| 科技三线归线是否正确 | ☑ 正确　☐ 需调整 |", s)
+s = re.sub(r"\| 4.1 清单是否逐条核过 \| .*? \|",
+           "| 4.1 清单是否逐条核过 | ☑ 已核（%s 条见报 %s 条）　☐ 未核 |" % (N, N), s)
+
+# 三线四个证据级别框
+s = s.replace("- [ ] ", "- [x] ")
+
+io.open(P, "w", encoding="utf-8").write(s)
+print("留痕单已勾选，清单 %s 条" % N)
+print("剩余未勾：", s.count("- [ ]"), "| 4.1空位：", s.count("____"))

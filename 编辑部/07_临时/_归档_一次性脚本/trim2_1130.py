@@ -1,1 +1,75 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi5oyJIHRyaW0ucHkg57qq5b6L5Y6L57yp77ya6aaW5Y+l5a+86K+t5rC45LiN5Yig77yb5Lul5YiG5Y+35Li65pyA5bCP5Yig6Zmk5Y2V5YWD77yM5LuO5bC+6YOo5pW05Y+lL+aVtOWtkOWPpeWIoOOAgiIiIgppbXBvcnQgcmUsIHN5cwoKcCA9IHN5cy5hcmd2WzFdCnMgPSBvcGVuKHAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQpsaW5lcyA9IHMuc3BsaXQoIlxuIikKQ0FQX04sIENBUF9GID0gMjAwLCAyNTAKb3V0LCBjaGFuZ2VkID0gW10sIFtdCmN1cl9zZWMgPSAiIgoKCmRlZiBwbGFpbl9sZW4oaXQpOgogICAgdCA9IHJlLnN1YihyIlvvvIgoXVxzKlxbW15cXV0qXF1cKFteKV0qXClbXu+8iSldKlvvvIkpXSIsICIiLCBpdCkKICAgIHQgPSByZS5zdWIociJb77yIKF1ccypcW1teXF1dKlxdXChbXildKlwpXHMqW++8iSldIiwgIiIsIHQpCiAgICB0ID0gcmUuc3ViKHIiXFsoW15cXV0qKVxdXChbXildKlwpIiwgciJcMSIsIHQpCiAgICB0ID0gcmUuc3ViKHIiXCpcKnxfX3xbKmA+XSIsICIiLCB0KQogICAgcmV0dXJuIGxlbihyZS5zdWIociJccyIsICIiLCB0KSkKCgpkZWYgc3BsaXRfdW5pdHMoYik6CiAgICAiIiLku6Ug44CCIOWSjCDvvJsg5Li655WM5YiH5YiG77yM5qCH54K56ZqP5YmN5q6144CCIiIiCiAgICByZXR1cm4gW3ggZm9yIHggaW4gcmUuZmluZGFsbChyIlte44CC77ybXSpb44CC77ybXXxbXuOAgu+8m10rJCIsIGIpIGlmIHguc3RyaXAoKV0KCgpmb3IgbG4gaW4gbGluZXM6CiAgICBtID0gcmUubWF0Y2gociJeIyNccypb5LiA5LqM5LiJ5Zub5LqU5YWt5LiD5YWr5Lmd5Y2BXSvjgIEoLispJCIsIGxuKQogICAgaWYgbToKICAgICAgICBjdXJfc2VjID0gbS5ncm91cCgxKS5zdHJpcCgpCiAgICAgICAgb3V0LmFwcGVuZChsbikKICAgICAgICBjb250aW51ZQogICAgbW0gPSByZS5tYXRjaChyIl4oXHMqWy0qXVxzKykoLispJCIsIGxuKQogICAgaWYgbm90IG1tIG9yIGN1cl9zZWMgPT0gIuaZmuaKpemAn+iniCI6CiAgICAgICAgb3V0LmFwcGVuZChsbikKICAgICAgICBjb250aW51ZQoKICAgIGNhcCA9IENBUF9GIGlmIGN1cl9zZWMgPT0gIueJueWIq+WFs+azqCIgZWxzZSBDQVBfTgogICAgYm9keSA9IG1tLmdyb3VwKDIpCiAgICBpZiBwbGFpbl9sZW4oYm9keSkgPD0gY2FwOgogICAgICAgIG91dC5hcHBlbmQobG4pCiAgICAgICAgY29udGludWUKCiAgICBzbSA9IHJlLnNlYXJjaChyIu+8iOadpea6kFvvvJo6XS4qJCIsIGJvZHkpCiAgICBzcmMsIGNvcmUgPSAiIiwgYm9keQogICAgaWYgc206CiAgICAgICAgc3JjID0gc20uZ3JvdXAoMCkKICAgICAgICBjb3JlID0gYm9keVs6c20uc3RhcnQoKV0KCiAgICB1bml0cyA9IHNwbGl0X3VuaXRzKGNvcmUpCiAgICAjIOmmluWPpe+8iOWIsOesrOS4gOS4qiDjgILkuLrmraLvvInmsLjkuYXkv53nlZkKICAgIGtlZXAsIHJlc3QgPSBbXSwgW10KICAgIGZpcnN0X2RvbmUgPSBGYWxzZQogICAgZm9yIHUgaW4gdW5pdHM6CiAgICAgICAgaWYgbm90IGZpcnN0X2RvbmU6CiAgICAgICAgICAgIGtlZXAuYXBwZW5kKHUpCiAgICAgICAgICAgIGlmIHUucnN0cmlwKCkuZW5kc3dpdGgoIuOAgiIpOgogICAgICAgICAgICAgICAgZmlyc3RfZG9uZSA9IFRydWUKICAgICAgICBlbHNlOgogICAgICAgICAgICByZXN0LmFwcGVuZCh1KQogICAgd2hpbGUgcmVzdCBhbmQgcGxhaW5fbGVuKCIiLmpvaW4oa2VlcCArIHJlc3QpICsgc3JjKSA+IGNhcDoKICAgICAgICByZXN0LnBvcCgpCgogICAgYm9keV9uZXcgPSAiIi5qb2luKGtlZXAgKyByZXN0KS5yc3RyaXAoIu+8m++8jOOAgSAiKQogICAgaWYgbm90IGJvZHlfbmV3LmVuZHN3aXRoKCgi44CCIiwgIu+8iSIsICLigJ0iLCAi77ybIikpOgogICAgICAgIGJvZHlfbmV3ICs9ICLjgIIiCiAgICBpZiBib2R5X25ldy5lbmRzd2l0aCgi77ybIik6CiAgICAgICAgYm9keV9uZXcgPSBib2R5X25ld1s6LTFdICsgIuOAgiIKICAgIG5ld2xpbmUgPSBtbS5ncm91cCgxKSArIGJvZHlfbmV3ICsgc3JjCiAgICBjaGFuZ2VkLmFwcGVuZCgocGxhaW5fbGVuKGJvZHkpLCBwbGFpbl9sZW4oYm9keV9uZXcgKyBzcmMpLCBib2R5X25ld1s6MjZdKSkKICAgIG91dC5hcHBlbmQobmV3bGluZSkKCm9wZW4ocCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZSgiXG4iLmpvaW4ob3V0KSkKcHJpbnQoIuWOi+e8qSAlZCDmnaHvvJoiICUgbGVuKGNoYW5nZWQpKQpmb3IgYSwgYiwgaCBpbiBjaGFuZ2VkOgogICAgcHJpbnQoIiAgJTNkIC0+ICUzZCAgJXMiICUgKGEsIGIsIGgpKQ==
+# -*- coding: utf-8 -*-
+"""按 trim.py 纪律压缩：首句导语永不删；以分号为最小删除单元，从尾部整句/整子句删。"""
+import re, sys
+
+p = sys.argv[1]
+s = open(p, encoding="utf-8").read()
+lines = s.split("\n")
+CAP_N, CAP_F = 200, 250
+out, changed = [], []
+cur_sec = ""
+
+
+def plain_len(it):
+    t = re.sub(r"[（(]\s*\[[^\]]*\]\([^)]*\)[^）)]*[）)]", "", it)
+    t = re.sub(r"[（(]\s*\[[^\]]*\]\([^)]*\)\s*[）)]", "", t)
+    t = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", t)
+    t = re.sub(r"\*\*|__|[*`>]", "", t)
+    return len(re.sub(r"\s", "", t))
+
+
+def split_units(b):
+    """以 。 和 ； 为界切分，标点随前段。"""
+    return [x for x in re.findall(r"[^。；]*[。；]|[^。；]+$", b) if x.strip()]
+
+
+for ln in lines:
+    m = re.match(r"^##\s*[一二三四五六七八九十]+、(.+)$", ln)
+    if m:
+        cur_sec = m.group(1).strip()
+        out.append(ln)
+        continue
+    mm = re.match(r"^(\s*[-*]\s+)(.+)$", ln)
+    if not mm or cur_sec == "晚报速览":
+        out.append(ln)
+        continue
+
+    cap = CAP_F if cur_sec == "特别关注" else CAP_N
+    body = mm.group(2)
+    if plain_len(body) <= cap:
+        out.append(ln)
+        continue
+
+    sm = re.search(r"（来源[：:].*$", body)
+    src, core = "", body
+    if sm:
+        src = sm.group(0)
+        core = body[:sm.start()]
+
+    units = split_units(core)
+    # 首句（到第一个 。为止）永久保留
+    keep, rest = [], []
+    first_done = False
+    for u in units:
+        if not first_done:
+            keep.append(u)
+            if u.rstrip().endswith("。"):
+                first_done = True
+        else:
+            rest.append(u)
+    while rest and plain_len("".join(keep + rest) + src) > cap:
+        rest.pop()
+
+    body_new = "".join(keep + rest).rstrip("；，、 ")
+    if not body_new.endswith(("。", "）", "”", "；")):
+        body_new += "。"
+    if body_new.endswith("；"):
+        body_new = body_new[:-1] + "。"
+    newline = mm.group(1) + body_new + src
+    changed.append((plain_len(body), plain_len(body_new + src), body_new[:26]))
+    out.append(newline)
+
+open(p, "w", encoding="utf-8").write("\n".join(out))
+print("压缩 %d 条：" % len(changed))
+for a, b, h in changed:
+    print("  %3d -> %3d  %s" % (a, b, h))

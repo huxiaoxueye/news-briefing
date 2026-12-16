@@ -1,1 +1,103 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi5o6q5pa9IDMwIOi+ueeVjOagt+acrO+8mueVmeeXleWNlSA0LjHjgIzlv4Xph4fmuIXljZXpgJDmnaHop4HmiqXmoLjlr7njgI3nurPlhaXnrb7lj5Hpl6jnpoHvvIgyMDI2LTExLTMw77yJCgrog4zmma/vvJoxMS0zMCDmmZrmiqXnlZnnl5XljZXkuZ3nsbvlhagg4pyF44CB5YaZ552AIuWRveS4rSA5Lzkg57G7Iu+8jOaNruatpOetvuWPke+8mwrnlKjmiLcgMjE6MDYg5oyH5Ye6IDE1IOadoee6v+e0oua8j+S6hiA5IOadoe+8jOWQq+mHkeato+aBqeiuv+WNjuOAgeadnOeJueWwlOeJuea1t+eJmeWPl+WuoeS4pOadoeWktOadoeOAggrigJTigJTnlZnnl5XljZXlj6rnu5/orqHlhbPplK7or43ooqvop6blj5HmrKHmlbDvvIzku47mnKrmoLjlr7ki6K+l6YeH55qE5Zyo5LiN5Zyo56i/6YeMIuOAggrmlYXnrKzlm5vmrrXmlrDlop4gNC4x77yI5aGr5Lik5Liq5pWw5a2X77yM5LiN562J5Y2z5ryP6YeH77yJ77yM5bm257qz5YWlIGNoZWNrX3RyYWNlIOmXqOemgeOAggoK6KeE55+p77yI5o6q5pa9IDE277yJ77ya5paw5aKeL+aUueWKqOmXqOemgeWIpOWumuW/hemhu+i3keato+i0n+WQkeagt+acrO+8jOWPqua1iyLog73mi6bkvY8i5LiN5rWLCiLkvJrkuI3kvJror6/mi6Yi77yM562J5LqO5YWz5o6J6Zeo56aB5YaS5YWF5L+u5aW944CC5LiL6Z2iIDkg57uE5oiQ5a+55YaZ77ya5pei6KaB5pyJ6K+l5oum55qE77yMCuS5n+imgeacieivpeaUvuihjOeahOOAggoiIiIKaW1wb3J0IGltcG9ydGxpYi51dGlsCmltcG9ydCBvcwppbXBvcnQgc3lzCmltcG9ydCB0ZW1wZmlsZQoKSEVSRSA9IG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKQpCQVNFID0gb3MucGF0aC5kaXJuYW1lKEhFUkUpCgpUUEwgPSAiIiIjIOeVmeeXleWNlSDCtyAyMDI2LTExLTMwIOaWsOmXu+aZmuaKpQoKIyMg5Zub44CB5Lq65bel56Gu6K6kCgojIyMgNC4xIOW/hemHh+a4heWNlemAkOadoeingeaKpeaguOWvue+8iDIwMjYtMTEtMzAg5paw5aKe77yM56Gs6KaB5rGC77yJCgp8IOmhuSB8IOWhq+WGmSB8CnwtLS18LS0tfAp8IOacrOeql+WPo+W/hemHh+a4heWNleWFsSBuIOadoSB8IHthfSB8Cnwg56i/5Lit5bey6KeB5oqlIG4g5p2hIHwge2J9IHwKfCDmnKrov5vnqL/nmoTmnaHnm67lj4rnkIbnlLEgfCB7cn0gfAoKIyMjIDQuMiDkuInpobnliKTlrpoKCnwg6aG555uuIHwg57uT6K66IHwKfC0tLXwtLS18Cnwg5b+F6YeH5Lmd57G75Yik5a6a5piv5ZCm5pyJ6K+v5YikIHwge2MxfSB8Cnwg56eR5oqA5LiJ57q/5b2S57q/5piv5ZCm5q2j56GuIHwge2MyfSB8CnwgNC4xIOa4heWNleaYr+WQpumAkOadoeaguOi/hyB8IHtjM30gfAoiIiIKCk9LX0MxID0gIuKYkSDml6DjgIDimJAg5pyJ77yI6K+05piO77yaX19fX19f77yJIgpPS19DMiA9ICLimJEg5q2j56Gu44CA4piQIOmcgOiwg+aVtO+8iOivtOaYju+8ml9fX19fX++8iSIKT0tfQzMgPSAi4piRIOW3suaguO+8iG4g5p2h6KeB5oqlIG4g5p2h77yJ44CA4piQIOacquaguO+8iOS4jeW+l+etvuWPke+8iSIKCgpkZWYgbWFpbigpOgogICAgc3BlYyA9IGltcG9ydGxpYi51dGlsLnNwZWNfZnJvbV9maWxlX2xvY2F0aW9uKCJwdWIiLCBvcy5wYXRoLmpvaW4oQkFTRSwgInB1Ymxpc2gucHkiKSkKICAgIG0gPSBpbXBvcnRsaWIudXRpbC5tb2R1bGVfZnJvbV9zcGVjKHNwZWMpCiAgICBzcGVjLmxvYWRlci5leGVjX21vZHVsZShtKQogICAgb3JpZ19oZXJlID0gbS5IRVJFCiAgICBzcmMgPSBvcy5wYXRoLmpvaW4oQkFTRSwgIjA1X+W9kuahoyIsICIyMDI2LTExIiwgIuaWsOmXu+aZmuaKpV8yMDI2LTExLTMwLm1kIikKCiAgICBjYXNlcyA9IFsKICAgICAgICAoIjEg5Lik5pWw55u4562JIDE1LzE1IOWFqOWLviDihpIg5pS+6KGMIiwKICAgICAgICAgZGljdChhPSIxNSDmnaEiLCBiPSIxNSDmnaEiLCByPSLml6AiLCBjMT1PS19DMSwgYzI9T0tfQzIsIGMzPU9LX0MzKSwgTm9uZSksCiAgICAgICAgKCIyIOa4heWNlTE1L+ingeaKpTbvvIjmnKzmnJ/nnJ/lrp7lvaLmgIHvvInihpIg5oumIiwKICAgICAgICAgZGljdChhPSIxNSDmnaEiLCBiPSI2IOadoSIsIHI9Ijkg5p2h5b6F6KGlIiwgYzE9T0tfQzEsIGMyPU9LX0MyLCBjMz1PS19DMyksICLkuI3nm7jnrYkiKSwKICAgICAgICAoIjMg5Lik5pWw55WZ56m6IOKGkiDmi6YiLAogICAgICAgICBkaWN0KGE9Il9fX18g5p2hIiwgYj0iX19fXyDmnaEiLCByPSJfX19f77yI5peg5YiZ5YaZ44CM5peg44CN77yJIiwKICAgICAgICAgICAgICBjMT1PS19DMSwgYzI9T0tfQzIsIGMzPU9LX0MzKSwgIuacquWhqyIpLAogICAgICAgICgiNCA0LjEg5Lik6aG56YO95rKh5Yu+IOKGkiDmi6YiLAogICAgICAgICBkaWN0KGE9IjE1IOadoSIsIGI9IjE1IOadoSIsIHI9IuaXoCIsIGMxPU9LX0MxLCBjMj1PS19DMiwKICAgICAgICAgICAgICBjMz0i4piQIOW3suaguO+8iG4g5p2h6KeB5oqlIG4g5p2h77yJ44CA4piQIOacquaguO+8iOS4jeW+l+etvuWPke+8iSIpLCAi5pyq5Yu+6YCJIiksCiAgICAgICAgKCI1IOS5neexu+WLvuOAjuacieOAj+S9huivtOaYjuagj+epuiDihpIg5oumIiwKICAgICAgICAgZGljdChhPSIxNSDmnaEiLCBiPSIxNSDmnaEiLCByPSLml6AiLAogICAgICAgICAgICAgIGMxPSLimJAg5peg44CA4piRIOacie+8iOivtOaYju+8ml9fX19fX++8iSIsIGMyPU9LX0MyLCBjMz1PS19DMyksICLmnKrloavor7TmmI4iKSwKICAgICAgICAoIjYg6KeB5oql5aSa5LqO5riF5Y2V77yIMTAvMTLvvIzlj6PlvoTlj43kuobvvInihpIg5oumIiwKICAgICAgICAgZGljdChhPSIxMCDmnaEiLCBiPSIxMiDmnaEiLCByPSLml6AiLCBjMT1PS19DMSwgYzI9T0tfQzIsIGMzPU9LX0MzKSwgIuS4jeebuOetiSIpLAogICAgICAgICgiNyDmuIXljZUwL+ingeaKpTDvvIjnqpflj6Pnoa7lrp7muIXmt6HvvInihpIg5pS+6KGMIiwKICAgICAgICAgZGljdChhPSIwIOadoSIsIGI9IjAg5p2hIiwgcj0i5pegIiwgYzE9T0tfQzEsIGMyPU9LX0MyLCBjMz1PS19DMyksIE5vbmUpLAogICAgICAgICgiOCDmuIXljZXmnInmnKrov5vnqL/mnaHnm67kvYbkuKTmlbDnm7jnrYnvvIjlt7LlhpnmmI7nkIbnlLHvvInihpIg5pS+6KGMIiwKICAgICAgICAgZGljdChhPSIxNSDmnaEiLCBiPSIxNSDmnaEiLCByPSIxIOadoe+8muWxniBEIOe6p+a6kOW3suaNoiIsCiAgICAgICAgICAgICAgYzE9T0tfQzEsIGMyPU9LX0MyLCBjMz1PS19DMyksIE5vbmUpLAogICAgICAgICgiOSDkuInnur/li77jgI7pnIDosIPmlbTjgI/kvYbor7TmmI7nqbog4oaSIOaLpiIsCiAgICAgICAgIGRpY3QoYT0iMTUg5p2hIiwgYj0iMTUg5p2hIiwgcj0i5pegIiwgYzE9T0tfQzEsCiAgICAgICAgICAgICAgYzI9IuKYkCDmraPnoa7jgIDimJEg6ZyA6LCD5pW077yI6K+05piO77yaX19fX19f77yJIiwgYzM9T0tfQzMpLCAi5pyq5aGr6K+05piOIiksCiAgICBdCgogICAgb2sgPSBmYWlsID0gMAogICAgZm9yIG5hbWUsIHZhbHMsIHdhbnQgaW4gY2FzZXM6CiAgICAgICAgZCA9IHRlbXBmaWxlLm1rZHRlbXAoKQogICAgICAgIHRyeToKICAgICAgICAgICAgIyBjaGVja190cmFjZSDmjIkgSEVSRS8wN1/kuLTml7Yv55WZ55eVXyoubWQg5Y+W77yM5pWF5Li05pe25qC55LiL6KaB5bu65ZCM5ZCN5a2Q55uu5b2VCiAgICAgICAgICAgIG9zLm1ha2VkaXJzKG9zLnBhdGguam9pbihkLCAiMDdf5Li05pe2IikpCiAgICAgICAgICAgIHAgPSBvcy5wYXRoLmpvaW4oZCwgIjA3X+S4tOaXtiIsICLnlZnnl5VfMjAyNi0xMS0zMF/mlrDpl7vmmZrmiqUubWQiKQogICAgICAgICAgICBvcGVuKHAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUoVFBMLmZvcm1hdCgqKnZhbHMpKQogICAgICAgICAgICBtLkhFUkUgPSBkCiAgICAgICAgICAgIHIgPSBtLmNoZWNrX3RyYWNlKHNyYykKICAgICAgICBmaW5hbGx5OgogICAgICAgICAgICBtLkhFUkUgPSBvcmlnX2hlcmUKICAgICAgICBwYXNzZWQgPSAociBpcyBOb25lKSBpZiB3YW50IGlzIE5vbmUgZWxzZSAociBpcyBub3QgTm9uZSBhbmQgd2FudCBpbiByKQogICAgICAgIG9rICs9IHBhc3NlZAogICAgICAgIGZhaWwgKz0gbm90IHBhc3NlZAogICAgICAgIHByaW50KCgiICDinJMgIiBpZiBwYXNzZWQgZWxzZSAiICDinJcgIikgKyBuYW1lICsgIiDihpIgIiArIChyIG9yICJQQVNTIilbOjYyXSkKCiAgICBwcmludCgiPSIgKiA3MCkKICAgIHByaW50KGYi5YWxIHtvayArIGZhaWx9IOe7hO+8mumAmui/hyB7b2t977yM5aSx6LSlIHtmYWlsfSIpCiAgICByZXR1cm4gMCBpZiBmYWlsID09IDAgZWxzZSAxCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHN5cy5leGl0KG1haW4oKSk=
+# -*- coding: utf-8 -*-
+"""措施 30 边界样本：留痕单 4.1「必采清单逐条见报核对」纳入签发门禁（2026-11-30）
+
+背景：11-30 晚报留痕单九类全 ✅、写着"命中 9/9 类"，据此签发；
+用户 21:06 指出 15 条线索漏了 9 条，含金正恩访华、杜特尔特海牙受审两条头条。
+——留痕单只统计关键词被触发次数，从未核对"该采的在不在稿里"。
+故第四段新增 4.1（填两个数字，不等即漏采），并纳入 check_trace 门禁。
+
+规矩（措施 16）：新增/改动门禁判定必须跑正负向样本，只测"能拦住"不测
+"会不会误拦"，等于关掉门禁冒充修好。下面 9 组成对写：既要有该拦的，
+也要有该放行的。
+"""
+import importlib.util
+import os
+import sys
+import tempfile
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+BASE = os.path.dirname(HERE)
+
+TPL = """# 留痕单 · 2026-11-30 新闻晚报
+
+## 四、人工确认
+
+### 4.1 必采清单逐条见报核对（2026-11-30 新增，硬要求）
+
+| 项 | 填写 |
+|---|---|
+| 本窗口必采清单共 n 条 | {a} |
+| 稿中已见报 n 条 | {b} |
+| 未进稿的条目及理由 | {r} |
+
+### 4.2 三项判定
+
+| 项目 | 结论 |
+|---|---|
+| 必采九类判定是否有误判 | {c1} |
+| 科技三线归线是否正确 | {c2} |
+| 4.1 清单是否逐条核过 | {c3} |
+"""
+
+OK_C1 = "☑ 无　☐ 有（说明：______）"
+OK_C2 = "☑ 正确　☐ 需调整（说明：______）"
+OK_C3 = "☑ 已核（n 条见报 n 条）　☐ 未核（不得签发）"
+
+
+def main():
+    spec = importlib.util.spec_from_file_location("pub", os.path.join(BASE, "publish.py"))
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    orig_here = m.HERE
+    src = os.path.join(BASE, "05_归档", "2026-11", "新闻晚报_2026-11-30.md")
+
+    cases = [
+        ("1 两数相等 15/15 全勾 → 放行",
+         dict(a="15 条", b="15 条", r="无", c1=OK_C1, c2=OK_C2, c3=OK_C3), None),
+        ("2 清单15/见报6（本期真实形态）→ 拦",
+         dict(a="15 条", b="6 条", r="9 条待补", c1=OK_C1, c2=OK_C2, c3=OK_C3), "不相等"),
+        ("3 两数留空 → 拦",
+         dict(a="____ 条", b="____ 条", r="____（无则写「无」）",
+              c1=OK_C1, c2=OK_C2, c3=OK_C3), "未填"),
+        ("4 4.1 两项都没勾 → 拦",
+         dict(a="15 条", b="15 条", r="无", c1=OK_C1, c2=OK_C2,
+              c3="☐ 已核（n 条见报 n 条）　☐ 未核（不得签发）"), "未勾选"),
+        ("5 九类勾『有』但说明栏空 → 拦",
+         dict(a="15 条", b="15 条", r="无",
+              c1="☐ 无　☑ 有（说明：______）", c2=OK_C2, c3=OK_C3), "未填说明"),
+        ("6 见报多于清单（10/12，口径反了）→ 拦",
+         dict(a="10 条", b="12 条", r="无", c1=OK_C1, c2=OK_C2, c3=OK_C3), "不相等"),
+        ("7 清单0/见报0（窗口确实清淡）→ 放行",
+         dict(a="0 条", b="0 条", r="无", c1=OK_C1, c2=OK_C2, c3=OK_C3), None),
+        ("8 清单有未进稿条目但两数相等（已写明理由）→ 放行",
+         dict(a="15 条", b="15 条", r="1 条：属 D 级源已换",
+              c1=OK_C1, c2=OK_C2, c3=OK_C3), None),
+        ("9 三线勾『需调整』但说明空 → 拦",
+         dict(a="15 条", b="15 条", r="无", c1=OK_C1,
+              c2="☐ 正确　☑ 需调整（说明：______）", c3=OK_C3), "未填说明"),
+    ]
+
+    ok = fail = 0
+    for name, vals, want in cases:
+        d = tempfile.mkdtemp()
+        try:
+            # check_trace 按 HERE/07_临时/留痕_*.md 取，故临时根下要建同名子目录
+            os.makedirs(os.path.join(d, "07_临时"))
+            p = os.path.join(d, "07_临时", "留痕_2026-11-30_新闻晚报.md")
+            open(p, "w", encoding="utf-8").write(TPL.format(**vals))
+            m.HERE = d
+            r = m.check_trace(src)
+        finally:
+            m.HERE = orig_here
+        passed = (r is None) if want is None else (r is not None and want in r)
+        ok += passed
+        fail += not passed
+        print(("  ✓ " if passed else "  ✗ ") + name + " → " + (r or "PASS")[:62])
+
+    print("=" * 70)
+    print(f"共 {ok + fail} 组：通过 {ok}，失败 {fail}")
+    return 0 if fail == 0 else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

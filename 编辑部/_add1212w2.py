@@ -1,1 +1,19 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnAgPSAiMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75pma5oqlXzIwMjYtMTItMTIubWQiCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQoKIyAxKSDlm73pmYXmlrDpl7vloZ7lsJTnu7TkuprpppbmnaHvvJrooaXlhaUyMDozNuitpuaWuTfkurrmrbvkuqHnmoTmnIDmlrDljYfnuqcKb2xkMSA9ICLkuK3lm73pqbvloZ7lsJTnu7TkuprlpKfkvb/ppoYxMuaXpeensDE05ZCN5Lit5Zu95YWs5rCR55WZ6Zmi5rK755aX44CC77yI5p2l5rqQ77yaW+WkruinhuaWsOmXu10oaHR0cHM6Ly95c3h3LmNjdHYuY24vYXJ0aWNsZS5odG1sP3RvY19zdHlsZV9pZD1mZWVkc19kZWZhdWx0JnQ9MTc5NzA3Mzc3MjUzOCZpdGVtX2lkPTM5OTg0ODQ0NDE0NzQ0OTAxNjImY2hhbm5lbElkPTEyMTUp772c5Y+R5biD77yaMTLmnIgxMuaXpe+8iSIKbmV3MSA9ICLkuK3lm73pqbvloZ7lsJTnu7TkuprlpKfkvb/ppoYxMuaXpeensDE05ZCN5Lit5Zu95YWs5rCR55WZ6Zmi5rK755aX44CC5aGe6K2m5pa5MjDml7YzNuWIhumAmuaKpe+8jOS6i+aVheW3sumAoOaIkDfkurrmrbvkuqHjgILvvIjmnaXmupDvvJpb5aSu6KeG5paw6Ze7XShodHRwczovL3lzeHcuY2N0di5jbi9hcnRpY2xlLmh0bWw/dG9jX3N0eWxlX2lkPWZlZWRzX2RlZmF1bHQmdD0xNzk3MDczNzcyNTM4Jml0ZW1faWQ9Mzk5ODQ4NDQ0MTQ3NDQ5MDE2MiZjaGFubmVsSWQ9MTIxNSnjgIFb5Lic5pa56LSi5a+MXShodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjEyMzk1NDI0MzI0Mi5odG1sKe+9nOWPkeW4g++8mjEy5pyIMTLml6XvvIkiCmFzc2VydCBzLmNvdW50KG9sZDEpID09IDEsICgi6aaW5p2hIiwgcy5jb3VudChvbGQxKSkKcyA9IHMucmVwbGFjZShvbGQxLCBuZXcxLCAxKQoKIyAyKSDpgJ/op4jnrKw05p2h5ZCM5q2l6KGl5q275Lqh5pWw77yI5o6n5Yi25ZyoODDlrZfnoazkuIrpmZDlhoXvvIkKb2xkMiA9ICLloZ7lsJTnu7TkuprotJ3lsJTmoLzojrHlvrflhpvlt6XljoLniIbngrjlt7Loh7TotoUxMDAw5Lq65Y+X5Lyk77yMMTTlkI3kuK3lm73lhazmsJHnlZnpmaLmsrvnlpfjgIIqKiDmraboo4XlhrLnqoHlj6/og73mgKfmnKrmjpLpmaTvvIzor6XluILov5vlhaXntKfmgKXnirbmgIHjgIIiCm5ldzIgPSAi5aGe5bCU57u05Lqa6LSd5bCU5qC86I6x5b635Yab5bel5Y6C54iG54K45bey6Ie0N+S6uuatu+S6oeOAgei2hTEwMDDkurrlj5fkvKTvvIwxNOWQjeS4reWbveWFrOawkeeVmemZouayu+eWl+OAgioqIOivpeW4gui/m+WFpee0p+aApeeKtuaAgeOAgiIKYXNzZXJ0IHMuY291bnQob2xkMikgPT0gMSwgKCLpgJ/op4giLCBzLmNvdW50KG9sZDIpKQpzID0gcy5yZXBsYWNlKG9sZDIsIG5ldzIsIDEpCgppby5vcGVuKHAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUocykKcHJpbnQoIuW3suihpeWFpeWhnuWwlOe7tOS6mjfkurrmrbvkuqHljYfnuqciKQo=
+# -*- coding: utf-8 -*-
+import io
+p = "05_归档/2026-12/新闻晚报_2026-12-12.md"
+s = io.open(p, encoding="utf-8").read()
+
+# 1) 国际新闻塞尔维亚首条：补入20:36警方7人死亡的最新升级
+old1 = "中国驻塞尔维亚大使馆12日称14名中国公民留院治疗。（来源：[央视新闻](https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&t=1797073772538&item_id=3998484441474490162&channelId=1215)｜发布：12月12日）"
+new1 = "中国驻塞尔维亚大使馆12日称14名中国公民留院治疗。塞警方20时36分通报，事故已造成7人死亡。（来源：[央视新闻](https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&t=1797073772538&item_id=3998484441474490162&channelId=1215)、[东方财富](https://finance.eastmoney.com/a/202612123954243242.html)｜发布：12月12日）"
+assert s.count(old1) == 1, ("首条", s.count(old1))
+s = s.replace(old1, new1, 1)
+
+# 2) 速览第4条同步补死亡数（控制在80字硬上限内）
+old2 = "塞尔维亚贝尔格莱德军工厂爆炸已致超1000人受伤，14名中国公民留院治疗。** 武装冲突可能性未排除，该市进入紧急状态。"
+new2 = "塞尔维亚贝尔格莱德军工厂爆炸已致7人死亡、超1000人受伤，14名中国公民留院治疗。** 该市进入紧急状态。"
+assert s.count(old2) == 1, ("速览", s.count(old2))
+s = s.replace(old2, new2, 1)
+
+io.open(p, "w", encoding="utf-8").write(s)
+print("已补入塞尔维亚7人死亡升级")

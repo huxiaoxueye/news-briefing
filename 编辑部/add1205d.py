@@ -1,1 +1,21 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZSwgc3lzCgpQID0gIjA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+WNiOaKpV8yMDI2LTEyLTA1Lm1kIgpzID0gaW8ub3BlbihQLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKbyA9IGxlbihzKQoKYW5jaG9yID0gIi0gKirpobrkuLDlm57lupTlrZDlhazlj7jooqvmmoLlgZzlhajlhpvph4fotK3otYTmoLzvvJrlt7LmiJDnq4vkuJPpobnlt6XkvZznu4TjgIHkvp3op4Tmj5DkuqTnlLPor4kqKiIKYWRkID0gKCItICoq6ZW/5a6J5rG96L2m5LiO6LGq5aiB6ZuG5Zui562+572y5oiY55Wl5ZCI5L2c5qGG5p625Y2P6K6u77yM5rex5YyW6Iqv54mH5Lqn5ZOB5bqU55So5LiO6LWE5pys5ZCI5L2cKirvvJoiCiAgICAgICAiMTLmnIg05pel5Y+M5pa5562+57qm77yM5LiL5LiA5q2l5bCG5Zyo6Iqv54mH5Lqn5ZOB5bqU55So44CB5Lqn5Lia6ZO+5Y+v5oyB57ut5Y+R5bGV44CB6LWE5pys5ZCI5L2c562J6YeN54K56aKG5Z+f5rex5YyW5Y2P5ZCM44CCIgogICAgICAgIuixquWogembhuWbouWQjOaXpeaKq+mcsuaLn+S7pTg0LjI55Lq/5YWD546w6YeR5pS26LSt6ZWt6Iqv5YWJ55S1OTkuMTY3MSXogqHku73vvIzlhbZDVy1ERkLmv4DlhYnlmajpnaLlkJE4MDBH44CBMS42VOWFieaooeWdl+OAgiIKICAgICAgICLvvIjmnaXmupDvvJpb5Lic5pa56LSi5a+MXShodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjA1Mzk0ODM5MzkyNi5odG1sKe+9nDEy5pyINeaXpTEyOjA577yJXG5cbiIpCmlmIGFuY2hvciBub3QgaW4gczoKICAgIHByaW50KCJNSVNTIik7IHN5cy5leGl0KDEpCnMgPSBzLnJlcGxhY2UoYW5jaG9yLCBhZGQgKyBhbmNob3IsIDEpCgpuID0gbGVuKHNldChyZS5maW5kYWxsKHIiXF1cKChodHRwW14pXSspXCkiLCBzKSkpCnMgPSByZS5zdWIociJcZCvmnaHllK/kuIDpk77mjqUiLCBzdHIobikgKyAi5p2h5ZSv5LiA6ZO+5o6lIiwgcykKCmlvLm9wZW4oUCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZShzKQpwcmludCgib2sgb3JpZz0lZCBuZXc9JWQgbGlua3M9JWQiICUgKG8sIGxlbihzKSwgbikp
+# -*- coding: utf-8 -*-
+import io, re, sys
+
+P = "05_归档/2026-12/新闻午报_2026-12-05.md"
+s = io.open(P, encoding="utf-8").read()
+o = len(s)
+
+anchor = "- **顺丰回应子公司被暂停全军采购资格：已成立专项工作组、依规提交申诉**"
+add = ("- **长安汽车与豪威集团签署战略合作框架协议，深化芯片产品应用与资本合作**："
+       "12月4日双方签约，下一步将在芯片产品应用、产业链可持续发展、资本合作等重点领域深化协同。"
+       "豪威集团同日披露拟以84.29亿元现金收购镭芯光电99.1671%股份，其CW-DFB激光器面向800G、1.6T光模块。"
+       "（来源：[东方财富](https://finance.eastmoney.com/a/202612053948393926.html)｜12月5日12:09）\n\n")
+if anchor not in s:
+    print("MISS"); sys.exit(1)
+s = s.replace(anchor, add + anchor, 1)
+
+n = len(set(re.findall(r"\]\((http[^)]+)\)", s)))
+s = re.sub(r"\d+条唯一链接", str(n) + "条唯一链接", s)
+
+io.open(P, "w", encoding="utf-8").write(s)
+print("ok orig=%d new=%d links=%d" % (o, len(s), n))

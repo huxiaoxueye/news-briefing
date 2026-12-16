@@ -1,1 +1,11 @@
-aW1wb3J0IHJlLHVybGxpYi5yZXF1ZXN0Cmlkcz1bIjM5NDg3NDYwOTciLCIzOTQ4Nzc0MjkyIiwiMzk0ODczNDAzMSIsIjM5NDg3NjIwMjgiLCIzOTQ4NzcyNjk2IiwiMzk0ODczMDgyOCIsIjM5NDg3NjU0NjciLCIzOTQ4NzYwNDYwIiwiMzk0ODc2MjU2NSIsIjM5NDg3NjMxNTciLCIzOTQ4NzgyOTgyIiwiMzk0ODc4MzE0NCIsIjM5NDg3NjAyODEiLCIzOTQ4NzgwMjgzIiwiMzk0ODcxNDMyMyIsIjM5NDg3NjM3OTAiXQpmb3IgaSBpbiBpZHM6CiAgICB1PSJodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjA3IitpKyIuaHRtbCIKICAgIHRyeToKICAgICAgICBoPXVybGxpYi5yZXF1ZXN0LnVybG9wZW4odXJsbGliLnJlcXVlc3QuUmVxdWVzdCh1LGhlYWRlcnM9eydVc2VyLUFnZW50JzonTW96aWxsYS81LjAnfSksdGltZW91dD0xNSkucmVhZCgpLmRlY29kZSgndXRmLTgnLCdpZ25vcmUnKQogICAgICAgIG09cmUuc2VhcmNoKHIn77yI5paH56ug5p2l5rqQ77yaKFte77yJXXsyLDIwfSnvvIknLGgpCiAgICAgICAgdD1yZS5zZWFyY2gocic8dGl0bGU+KC4qPyk8L3RpdGxlPicsaCkKICAgICAgICBwcmludChpLCBtLmdyb3VwKDEpIGlmIG0gZWxzZSAnTkEnLCAnfCcsICh0Lmdyb3VwKDEpWzo0NV0gaWYgdCBlbHNlICcnKSkKICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICBwcmludChpLCdFUlInLGUpCg==
+import re,urllib.request
+ids=["3948746097","3948774292","3948734031","3948762028","3948772696","3948730828","3948765467","3948760460","3948762565","3948763157","3948782982","3948783144","3948760281","3948780283","3948714323","3948763790"]
+for i in ids:
+    u="https://finance.eastmoney.com/a/20261207"+i+".html"
+    try:
+        h=urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0'}),timeout=15).read().decode('utf-8','ignore')
+        m=re.search(r'（文章来源：([^）]{2,20})）',h)
+        t=re.search(r'<title>(.*?)</title>',h)
+        print(i, m.group(1) if m else 'NA', '|', (t.group(1)[:45] if t else ''))
+    except Exception as e:
+        print(i,'ERR',e)

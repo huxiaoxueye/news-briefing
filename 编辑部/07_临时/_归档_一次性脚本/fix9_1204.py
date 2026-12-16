@@ -1,1 +1,24 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZSwgc3lzCnN5cy5zdGRvdXQgPSBpby5UZXh0SU9XcmFwcGVyKHN5cy5zdGRvdXQuYnVmZmVyLCBlbmNvZGluZz0ndXRmLTgnKQoKUCA9IHIiMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75pep5oqlXzIwMjYtMTItMDQubWQiCmxpbmVzID0gb3BlbihQLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkuc3BsaXQoJ1xuJykKCiMgNjkg576O6IKh77ya5o2i5oiQ5Lic5pa56LSi5a+M44CK5YWo55CD5biC5Zy644CL5LiT5paH77yM6KGl6Laz5pWw5o2uCmxpbmVzWzY4XSA9ICcnJy0gKirnvo7ogqHkuInlpKfmjIfmlbDmtqjot4zkuI3kuIDvvIzotLnln47ljYrlr7zkvZPmjIfmlbDmtqgzLjkl77yM6YGT5oyH57uI57uT5LiD6L+e5raoKirvvJrnvo7kuJwxMuaciDPml6XvvIzpgZPmjIfot4wxMDAuNDXngrnmiqU1MTE1Ni44N+eCueOAgei3jOW5hTAuMjAl77yM5qCH5pmuNTAw5raoMC4wNiXmiqU3NDA1Ljk454K577yM57qz5oyH5raoMC4zNCXmiqUyNDc3My4wMueCueOAguWtmOWCqOS4juWFiemAmuS/oeadv+Wdl+Wkp+a2qO+8jOmXqui/qua2qDEyLjI3JeOAgUFNROa2qDcuMTQl44CBU0vmtbflipvlo6vmtqg2Ljg4JeOAgee+juWFiea2qDUuNzgl77yb6YeP5a2Q6K6h566X5LiO572R5a6J6IKh6LWw5by677yMUGFsbyBBbHRv5raoMTQuMTcl44CBQ3Jvd2RTdHJpa2XmtqgxMy41MyXjgILliqDlr4bmpoLlv7XogqHlpKfluYXkuIvmjKvvvIxTdHJhdGVneei3jDE1LjQ5JeOAgu+8iOadpea6kO+8mlvkuJzmlrnotKLlr4xdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMDQzOTQ2OTczOTI4Lmh0bWwp772c576O5LicMTLmnIgz5pel5pS255uY77yJJycnCgojIDEwOSDmrKfnm58gTWV0YSDmnaHljovnvKkKbGluZXNbMTA4XSA9ICcnJy0gKirmrKfnm5/liJ3mraXorqTlrppNZXRh6L+d5Y+N44CK5pWw5a2X5pyN5Yqh5rOV44CL77yM572a5qy+5LiK6ZmQ5Li65YWo55CD5bm06JCl5Lia6aKdNiUqKu+8muasp+ebn+WnlOWRmOS8mjEy5pyIM+aXpeWFrOaKpeensO+8jE1ldGHmnKrog73lhYXliIbor4TkvLDlkozpmY3kvY5JbnN0YWdyYW3kuI5GYWNlYm9va+S8oOaSreiviOmql+W5v+WRiueahOmjjumZqe+8jOaVsOeZvuS4h+adoeW5v+WRiue0r+iuoeWxleekuuaVsOWNgeS6v+asoe+8jOmDqOWIhuWIqeeUqEFJ55Sf5oiQ5YaS5YWF5YWs5LyX5Lq654mp77ybTWV0YeS6puacquacieaViOivhuWIq+WPkeW4g+iviOmql+W5v+WRiueahOi0puaIt+OAguiLpeacgOe7iOehruiupO+8jOWPr+WkhOWFqOeQg+W5tOiQpeS4mumineacgOmrmDYl572a5qy+44CCTWV0YeensOWPjeWvueivpeaMh+aOp+OAgu+8iOadpea6kO+8mlvlm73pmYXlnKjnur9dKGh0dHBzOi8vbmV3cy5jcmkuY24vMjAyNjEyMDQvMWE0YzkzNzUtMzE3ZC00MTI4LWE3MGYtN2I2Y2U0ODc1NzEwLmh0bWwp772cMTLmnIg05pel77yJJycnCgpkZWYgY250KGl0KToKICAgIHBsYWluID0gcmUuc3ViKHIiW++8iChdXHMqXFtbXlxdXSpcXVwoW14pXSpcKVte77yJKV0qW++8iSldIiwgIiIsIGl0KQogICAgcGxhaW4gPSByZS5zdWIociJb77yIKF1ccypcW1teXF1dKlxdXChbXildKlwpXHMqW++8iSldIiwgIiIsIHBsYWluKQogICAgcGxhaW4gPSByZS5zdWIociJcWyhbXlxdXSopXF1cKFteKV0qXCkiLCByIlwxIiwgcGxhaW4pCiAgICBwbGFpbiA9IHJlLnN1YihyIlwqXCp8X198WypgPl0iLCAiIiwgcGxhaW4pCiAgICByZXR1cm4gbGVuKHJlLnN1YihyIlxzIiwgIiIsIHBsYWluKSkKCmZvciBuIGluICg2OSwgMTA5KToKICAgIHByaW50KG4sIGNudChsaW5lc1tuIC0gMV0pKQoKb3BlbihQLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKCdcbicuam9pbihsaW5lcykp
+# -*- coding: utf-8 -*-
+import io, re, sys
+sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
+
+P = r"05_归档/2026-12/新闻早报_2026-12-04.md"
+lines = open(P, encoding='utf-8').read().split('\n')
+
+# 69 美股：换成东方财富《全球市场》专文，补足数据
+lines[68] = '''- **美股三大指数涨跌不一，费城半导体指数涨3.9%，道指终结七连涨**：美东12月3日，道指跌100.45点报51156.87点、跌幅0.20%，标普500涨0.06%报7405.98点，纳指涨0.34%报24773.02点。存储与光通信板块大涨，闪迪涨12.27%、AMD涨7.14%、SK海力士涨6.88%、美光涨5.78%；量子计算与网安股走强，Palo Alto涨14.17%、CrowdStrike涨13.53%。加密概念股大幅下挫，Strategy跌15.49%。（来源：[东方财富](https://finance.eastmoney.com/a/202612043946973928.html)｜美东12月3日收盘）'''
+
+# 109 欧盟 Meta 条压缩
+lines[108] = '''- **欧盟初步认定Meta违反《数字服务法》，罚款上限为全球年营业额6%**：欧盟委员会12月3日公报称，Meta未能充分评估和降低Instagram与Facebook传播诈骗广告的风险，数百万条广告累计展示数十亿次，部分利用AI生成冒充公众人物；Meta亦未有效识别发布诈骗广告的账户。若最终确认，可处全球年营业额最高6%罚款。Meta称反对该指控。（来源：[国际在线](https://news.cri.cn/20261204/1a4c9375-317d-4128-a70f-7b6ce4875710.html)｜12月4日）'''
+
+def cnt(it):
+    plain = re.sub(r"[（(]\s*\[[^\]]*\]\([^)]*\)[^）)]*[）)]", "", it)
+    plain = re.sub(r"[（(]\s*\[[^\]]*\]\([^)]*\)\s*[）)]", "", plain)
+    plain = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", plain)
+    plain = re.sub(r"\*\*|__|[*`>]", "", plain)
+    return len(re.sub(r"\s", "", plain))
+
+for n in (69, 109):
+    print(n, cnt(lines[n - 1]))
+
+open(P, 'w', encoding='utf-8').write('\n'.join(lines))

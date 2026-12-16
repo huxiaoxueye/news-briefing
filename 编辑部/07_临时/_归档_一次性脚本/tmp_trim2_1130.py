@@ -1,1 +1,35 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gJzA1X+W9kuahoy8yMDI2LTExL+aWsOmXu+aXqeaKpV8yMDI2LTExLTMwLm1kJwp0ID0gaW8ub3BlbihwLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKCgpkZWYgcmVwKGEsIGIpOgogICAgZ2xvYmFsIHQKICAgIGlmIGEgbm90IGluIHQ6CiAgICAgICAgcHJpbnQoJ01JU1M6JywgYVs6NDBdKQogICAgICAgIHJldHVybgogICAgdCA9IHQucmVwbGFjZShhLCBiLCAxKQogICAgcHJpbnQoJ09LICA6JywgYVs6MjhdLCAnLT4nLCBiWzoyOF0pCgoKIyDotKLnu4/mlrDpl7sgRVRGIOadoSAyMDEgLT4gMTk2CnJlcCgn5YeA5rWB5YWlNDU3My44N+S6v+WFg+OAgeWIm+WNleaciOaWsOmrmO+8iDEw5pyIMzc0Ny42M+S6v+WFg++8iScsCiAgICAn5YeA5rWB5YWlNDU3My44N+S6v+WFg+WIm+aWsOmrmO+8iDEw5pyIMzc0Ny42M+S6v+WFg++8iScpCnJlcCgnMjPlj6rooYzkuJpFVEbpm4bkuK3ojrfmibknLCAnMjPlj6rooYzkuJpFVEbojrfmibknKQoKIyDlhazlj7jmlrDpl7sg5YWJ6L+F56eR5oqAIDIwNCAtPiAxOTYKcmVwKCfkuJPliKnku4Xorrjlj6/kvb/nlKjjgIHmiYDmnInmnYPkuI3ovazorqnjgILorq7moYjmj5DkuqQxMuaciDE05pel5Li05pe26IKh5Lic5Lya5a6h6K6u77yM5a+55omL5pa55ZCN56ew6LGB5YWN5oqr6Zyy44CCJywKICAgICfkuJPliKnku4Xorrjlj6/kvb/nlKjjgILorq7moYjmj5DkuqQxMuaciDE05pel5Li05pe26IKh5Lic5Lya5a6h6K6u77yM5a+55omL5pa56LGB5YWN5oqr6Zyy44CCJykKCiMg5Zu96ZmF5paw6Ze7IOasp+S9qeWFiyAyMDYgLT4gMTk4CnJlcCgn6Zi/5pu877yJ5b2T5pel57q/5LiK5Lya6K6u56CU5Yik5biC5Zy677yM5aOw5piO5a+56KKt5Ye76IO95rqQ5Z+656GA6K6+5pa96KGo56S65YWz5YiHJywKICAgICfpmL/mm7zvvInnur/kuIrkvJrorq7noJTliKTluILlnLrvvIzlo7DmmI7lr7nog73mupDorr7mlr3pga3ooq3ooajnpLrlhbPliIcnKQpyZXAoJ+WPpuS4gOS7veWjsOaYjuensOWQjue7reS6p+mHj+awtOW5s+WwhuWcqDIwMjflubQ25pyINuaXpeesrDQz5bGK6YOo6ZW/57qn5Lya6K6u5a6J5o6SJywKICAgICflj6bkuIDku73lo7DmmI7np7DlkI7nu63kuqfph4/lnKgyMDI35bm0NuaciDbml6XnrKw0M+WxiumDqOmVv+e6p+S8muiuruWuieaOkicpCnJlcCgn5LuK5bm0NOaciOiHsznmnIjkuLvopoHkuqfmsrnlm73pgJDmnIjlop7kuqfjgIExMOaciOi1t+aaguWBnOOAgicsCiAgICAnNOaciOiHsznmnIjkuLvopoHkuqfmsrnlm73pgJDmnIjlop7kuqfjgIExMOaciOi1t+aaguWBnOOAgicpCgppby5vcGVuKHAsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUodCkKcHJpbnQoJ1dST1RFJywgbGVuKHQpKQ==
+# -*- coding: utf-8 -*-
+import io
+
+p = '05_归档/2026-11/新闻早报_2026-11-30.md'
+t = io.open(p, encoding='utf-8').read()
+
+
+def rep(a, b):
+    global t
+    if a not in t:
+        print('MISS:', a[:40])
+        return
+    t = t.replace(a, b, 1)
+    print('OK  :', a[:28], '->', b[:28])
+
+
+# 财经新闻 ETF 条 201 -> 196
+rep('净流入4573.87亿元、创单月新高（10月3747.63亿元）',
+    '净流入4573.87亿元创新高（10月3747.63亿元）')
+rep('23只行业ETF集中获批', '23只行业ETF获批')
+
+# 公司新闻 光迅科技 204 -> 196
+rep('专利仅许可使用、所有权不转让。议案提交12月14日临时股东会审议，对手方名称豁免披露。',
+    '专利仅许可使用。议案提交12月14日临时股东会审议，对手方豁免披露。')
+
+# 国际新闻 欧佩克 206 -> 198
+rep('阿曼）当日线上会议研判市场，声明对袭击能源基础设施表示关切',
+    '阿曼）线上会议研判市场，声明对能源设施遭袭表示关切')
+rep('另一份声明称后续产量水平将在2027年6月6日第43届部长级会议安排',
+    '另一份声明称后续产量在2027年6月6日第43届部长级会议安排')
+rep('今年4月至9月主要产油国逐月增产、10月起暂停。',
+    '4月至9月主要产油国逐月增产、10月起暂停。')
+
+io.open(p, 'w', encoding='utf-8').write(t)
+print('WROTE', len(t))

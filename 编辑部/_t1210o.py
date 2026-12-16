@@ -1,1 +1,29 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZQoKUCA9ICcwNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vljYjmiqVfMjAyNi0xMi0xMC5tZCcKcyA9IGlvLm9wZW4oUCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCgptID0gcmUuc2VhcmNoKHInLSBcKlwq5Y2a6YCa56ys5Zub6LSi5a2jLio/XG4nLCBzKQphc3NlcnQgbSwgJ01JU1MgYmNvbScKbmV3X2Jjb20gPSAoCiAgICAnLSAqKuWNmumAmuesrOWbm+i0ouWto+iQpeaUtjM1NOS6v+e+juWFg+WQjOavlOWinjk3Je+8jEFJ5Y2K5a+85L2T5pS25YWl5aKeMjQ1JSoq77ya5Y2a6YCaMTLmnIg55pel5YWs5biD5oiq6IezMTHmnIgx5pel55qE56ys5Zub6LSi5a2j5Lia57up77yMJwogICAgJ+aUtuWFpTM1NOS6v+e+juWFg+Winjk3JeOAgUFJ5Y2K5a+85L2T5pS25YWl5aKeMjQ1Je+8jOWdh+i2heWIhuaekOW4iOmihOacn++8mzIwMjfotKLlubRBSeaUtuWFpeaMh+W8leS4iuiwg+iHszEyNTDkur/nvo7lhYPvvIwnCiAgICAn5bm25o6I5p2D6IezMjAyN+W5tOacq+acgOmrmDIwMOS6v+e+juWFg+Wbnui0reOAgkNFT+mZiOemj+mYs+ensDIwMjfotKLlubRMUFPmnLrmiL/phY3lpZfln7rmnKzplIHlrprvvIzmmbblnIbjgIHlhoXlrZjjgIHln7rmnb/lt7LnurPlhaXmjpLkuqfjgIInCiAgICAn77yI5p2l5rqQ77yaW+S4iua1t+ivgeWIuOaKpcK35Lic5pa56LSi5a+MXShodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjEwMzk1MjEzNjA0MC5odG1sKe+9nDEy5pyIMTDml6UxMDo0MO+8iVxuJwopCnMgPSBzWzptLnN0YXJ0KCldICsgbmV3X2Jjb20gKyBzW20uZW5kKCk6XQoKbTIgPSByZS5zZWFyY2gocictIFwqXCrlm73lhoXph5HppbDlhYvku7cuKj9cbicsIHMpCmFzc2VydCBtMiwgJ01JU1MgZ29sZCcKbmV3X2dvbGQgPSAoCiAgICAnLSAqKuWbveWGhemHkemlsOWFi+S7t+WFqOe6v+a2qOegtDExNDHlhYPvvIzlm73pmYXnjrDotKfph5Hpk7bnm5jkuK3lkIzmraXlpKfot4wqKu+8mjEy5pyIMTDml6XlkajlpKfnpo/otrPph5HmiqUxMTQx5YWDL+WFi+a2qDEw5YWD44CBJwogICAgJ+iAgeWHpOelpTExMznlhYMv5YWL5raoMTTlhYPvvIzmsLTotJ3ph5Hku7c5NjTlhYMv5YWL77yb6Zu25ZSu6LCD5Lu36Lef6ZqP5LiK5LiA5Lqk5piT5pel5Zu96ZmF6YeR5Lu377yM5LiO5b2T5pel55uY5Lit5pyJ5pe25rue44CCJwogICAgJ+WQjOaXpeeOsOi0p+m7hOmHkeaXpeWGhei3jOW5heS4gOW6puaJqeiHszIl5oqlMzc1Ni4wNue+juWFgy/nm47lj7jjgIHnjrDotKfnmb3pk7bot4w0JeaKpTQ1LjA5576O5YWDL+ebjuWPuO+8jOW4g+ayueebmOS4rei3jOegtDkw576O5YWD77yP5qG244CCJwogICAgJ++8iOadpea6kO+8mlvkuJzmlrnotKLlr4xdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMTAzOTUyMTY0OTE5Lmh0bWwp44CBJwogICAgJ1vkuJzmlrnotKLlr4xdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMTAzOTUyMDk5NTQxLmh0bWwp772cMTLmnIgxMOaXpTExOjUx77yPMDk6NDbvvIlcbicKKQpzID0gc1s6bTIuc3RhcnQoKV0gKyBuZXdfZ29sZCArIHNbbTIuZW5kKCk6XQoKaW8ub3BlbihQLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMpCnByaW50KCdPSycp
+# -*- coding: utf-8 -*-
+import io, re
+
+P = '05_归档/2026-12/新闻午报_2026-12-10.md'
+s = io.open(P, encoding='utf-8').read()
+
+m = re.search(r'- \*\*博通第四财季.*?\n', s)
+assert m, 'MISS bcom'
+new_bcom = (
+    '- **博通第四财季营收354亿美元同比增97%，AI半导体收入增245%**：博通12月9日公布截至11月1日的第四财季业绩，'
+    '收入354亿美元增97%、AI半导体收入增245%，均超分析师预期；2027财年AI收入指引上调至1250亿美元，'
+    '并授权至2027年末最高200亿美元回购。CEO陈福阳称2027财年LPS机房配套基本锁定，晶圆、内存、基板已纳入排产。'
+    '（来源：[上海证券报·东方财富](https://finance.eastmoney.com/a/202612103952136040.html)｜12月10日10:40）\n'
+)
+s = s[:m.start()] + new_bcom + s[m.end():]
+
+m2 = re.search(r'- \*\*国内金饰克价.*?\n', s)
+assert m2, 'MISS gold'
+new_gold = (
+    '- **国内金饰克价全线涨破1141元，国际现货金银盘中同步大跌**：12月10日周大福足金报1141元/克涨10元、'
+    '老凤祥1139元/克涨14元，水贝金价964元/克；零售调价跟随上一交易日国际金价，与当日盘中有时滞。'
+    '同日现货黄金日内跌幅一度扩至2%报3756.06美元/盎司、现货白银跌4%报45.09美元/盎司，布油盘中跌破90美元／桶。'
+    '（来源：[东方财富](https://finance.eastmoney.com/a/202612103952164919.html)、'
+    '[东方财富](https://finance.eastmoney.com/a/202612103952099541.html)｜12月10日11:51／09:46）\n'
+)
+s = s[:m2.start()] + new_gold + s[m2.end():]
+
+io.open(P, 'w', encoding='utf-8').write(s)
+print('OK')

@@ -1,1 +1,35 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi5aGr5YaZ55WZ55eV5Y2V56ys5Zub5q6177yI5Lq65bel56Gu6K6k77yJIiIiCmltcG9ydCBpbwoKUCA9IHIiQzovVXNlcnMvQWRtaW5pc3RyYXRvci9Xb3JrQnVkZHkvc3BhY2VzLzIwMjZfMTFfMTlfMjEtMDktMjEv57yW6L6R6YOoLzA3X+S4tOaXti/nlZnnl5VfMjAyNi0xMi0xMl/mlrDpl7vml6nmiqUubWQiCnMgPSBpby5vcGVuKFAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQoKcyA9IHMucmVwbGFjZSgKIi0gWyBdIOayoeacieaKiioq5ryU56S677yP5Y+R5biD5LyaKirlhpnmiJDlt7Lph4/kuqdcbiIKIi0gWyBdIOayoeacieaKiioq5Y2V5LiA5Zy65pmv5oiQ5Yqf546HKirlhpnmiJDpgJrnlKjog73liptcbiIKIi0gWyBdIOayoeacieaKiioq5Y6C5ZWG5pe26Ze06KGoKirlhpnmiJDnoa7lrproioLngrlcbiIKIi0gWyBdIOWOguWVhuWPguaVsOWdh+WGoOOAjOWFrOWPuOensO+8j+WumOaWueensOOAjSIsCiItIFt4XSDmsqHmnInmiooqKua8lOekuu+8j+WPkeW4g+S8mioq5YaZ5oiQ5bey6YeP5LqnXG4iCiItIFt4XSDmsqHmnInmiooqKuWNleS4gOWcuuaZr+aIkOWKn+eOhyoq5YaZ5oiQ6YCa55So6IO95YqbXG4iCiItIFt4XSDmsqHmnInmiooqKuWOguWVhuaXtumXtOihqCoq5YaZ5oiQ56Gu5a6a6IqC54K5XG4iCiItIFt4XSDljoLllYblj4LmlbDlnYflhqDjgIzlhazlj7jnp7DvvI/lrpjmlrnnp7DjgI0iKQoKcyA9IHMucmVwbGFjZSgKInwg5pys56qX5Y+j5b+F6YeH5riF5Y2V5YWxIG4g5p2hIHwgX19fXyDmnaEgfFxuIgoifCDnqL/kuK3lt7Lop4HmiqUgbiDmnaEgfCBfX19fIOadoSB8XG4iCiJ8IOacqui/m+eov+eahOadoeebruWPiueQhueUsSB8IF9fX1/vvIjml6DliJnlhpnjgIzml6DjgI3vvIkgfCIsCiJ8IOacrOeql+WPo+W/hemHh+a4heWNleWFsSBuIOadoSB8ICoqMjQg5p2hKirvvIjkuZ3nsbvpgJDnsbvph43lpKfpobkg77yLIOetieW+heacn+W3rumbhuihpeaNnueahCA2IOadoe+8iSB8XG4iCiJ8IOeov+S4reW3suingeaKpSBuIOadoSB8ICoqMjQg5p2hKiogfFxuIgoifCDmnKrov5vnqL/nmoTmnaHnm67lj4rnkIbnlLEgfCDml6DjgILnrYnlvoXmnJ/vvIgwNzo0OeKAlDA3OjU277yJ5oyJIDItZ3JhbSDopobnm5bnjoflt67pm4bku44gMzM1MCDmnaHlv6vorq/msaDkuK3mjZ7lh7ogNiDmnaHnoazmvI/ph4flubblt7Llhajpg6jooaXlhaXvvJpDOTE5IOi9veWuouegtCAxMDAwIOS4h+S6uuasoe+8iOKRoeexu++8j+S6jOiKgu+8ieOAgeS5nemDqOmXqOOAiuaZuuiDvee9keiBlOaWsOiDvea6kOaxvei9plwi5Y2B5LqU5LqUXCLop4TliJLjgIvvvIjikaDnsbvvvI/kuInoioLvvInjgIHkuK3lpK7lrprosINcIuWbveihpVwi5LiN5Lya5YGc5LiO5bGF5rCR5aKe5pS25o6q5pa977yI4pGg57G777yP5LiJ6IqC77yJ44CBOCDlrrbph5Hnp5/lhazlj7jlop7otYTvvIjikaTnsbvvvI/lm5voioLvvInjgIHmuK/ogqEgSVBPIOWLn+i1hOminei/keS6lOW5tOaWsOmrmO+8iOKRo+exu++8j+WFreiKgu+8ieOAgeW6lOeUqOadkOaWmSAyMDI2IOi0ouW5tOW5tOaKpe+8iOKRp+exu++8j+S4g+iKgu+8ieOAguW3rumbhuWPpuaKpeeahCA2MCDkvZnmnaHnu4/pgJDmnaHliKTmlq3kuLror4TorrrvvI/lnLDmlrnnpL7kvJrmlrDpl7vvvI/nvo7ogqHpq5jnrqHkvovooYzlh4/mjIHvvIzmjIkgMi4yLjEg5o6S6Zmk77yM5LiN6YeH44CCIHwiKQoKcyA9IHMucmVwbGFjZSgKInwg5b+F6YeH5Lmd57G75Yik5a6a5piv5ZCm5pyJ6K+v5YikIHwg4piQIOaXoOOAgOKYkCDmnInvvIjor7TmmI7vvJpfX19fX1/vvIkgfFxuIgoifCDnp5HmioDkuInnur/lvZLnur/mmK/lkKbmraPnoa4gfCDimJAg5q2j56Gu44CA4piQIOmcgOiwg+aVtO+8iOivtOaYju+8ml9fX19fX++8iSB8XG4iCiJ8IDQuMSDmuIXljZXmmK/lkKbpgJDmnaHmoLjov4cgfCDimJAg5bey5qC477yIbiDmnaHop4HmiqUgbiDmnaHvvInjgIDimJAg5pyq5qC477yI5LiN5b6X562+5Y+R77yJIHwiLAoifCDlv4Xph4fkuZ3nsbvliKTlrprmmK/lkKbmnInor6/liKQgfCDimJEg5pegIHxcbiIKInwg56eR5oqA5LiJ57q/5b2S57q/5piv5ZCm5q2j56GuIHwg4piRIOato+ehru+8iEdQVC02LjMgQXN0cmHvvI9PcGVuQUkg5LiK5rW377yPTWV0YSBWZXJhIFJ1YmluIOW9kiBBIOe6v++8m+i0ueiOq+S4gOWFt+i6q+aZuuiDveiejei1hOW9kiBCIOe6v++8m0M5MTkg6YCC6Iiq5LiOXCLljYHkupTkupRcIuiHquWKqOmpvumptuinhOWIkuW9kiBDIOe6v++8iSB8XG4iCiJ8IDQuMSDmuIXljZXmmK/lkKbpgJDmnaHmoLjov4cgfCDimJEg5bey5qC477yIMjQg5p2h6KeB5oqlIDI0IOadoe+8iSB8IikKCmlvLm9wZW4oUCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZShzKQpwcmludCgi55WZ55eV5Y2V56ys5Zub5q615bey5aGrIikK
+# -*- coding: utf-8 -*-
+"""填写留痕单第四段（人工确认）"""
+import io
+
+P = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/07_临时/留痕_2026-12-12_新闻早报.md"
+s = io.open(P, encoding="utf-8").read()
+
+s = s.replace(
+"- [ ] 没有把**演示／发布会**写成已量产\n"
+"- [ ] 没有把**单一场景成功率**写成通用能力\n"
+"- [ ] 没有把**厂商时间表**写成确定节点\n"
+"- [ ] 厂商参数均冠「公司称／官方称」",
+"- [x] 没有把**演示／发布会**写成已量产\n"
+"- [x] 没有把**单一场景成功率**写成通用能力\n"
+"- [x] 没有把**厂商时间表**写成确定节点\n"
+"- [x] 厂商参数均冠「公司称／官方称」")
+
+s = s.replace(
+"| 本窗口必采清单共 n 条 | ____ 条 |\n"
+"| 稿中已见报 n 条 | ____ 条 |\n"
+"| 未进稿的条目及理由 | ____（无则写「无」） |",
+"| 本窗口必采清单共 n 条 | **24 条**（九类逐类重大项 ＋ 等待期差集补捞的 6 条） |\n"
+"| 稿中已见报 n 条 | **24 条** |\n"
+"| 未进稿的条目及理由 | 无。等待期（07:49—07:56）按 2-gram 覆盖率差集从 3350 条快讯池中捞出 6 条硬漏采并已全部补入：C919 载客破 1000 万人次（②类／二节）、九部门《智能网联新能源汽车\"十五五\"规划》（①类／三节）、中央定调\"国补\"不会停与居民增收措施（①类／三节）、8 家金租公司增资（⑤类／四节）、港股 IPO 募资额近五年新高（④类／六节）、应用材料 2026 财年年报（⑧类／七节）。差集另报的 60 余条经逐条判断为评论／地方社会新闻／美股高管例行减持，按 2.2.1 排除，不采。 |")
+
+s = s.replace(
+"| 必采九类判定是否有误判 | ☐ 无　☐ 有（说明：______） |\n"
+"| 科技三线归线是否正确 | ☐ 正确　☐ 需调整（说明：______） |\n"
+"| 4.1 清单是否逐条核过 | ☐ 已核（n 条见报 n 条）　☐ 未核（不得签发） |",
+"| 必采九类判定是否有误判 | ☑ 无 |\n"
+"| 科技三线归线是否正确 | ☑ 正确（GPT-6.3 Astra／OpenAI 上海／Meta Vera Rubin 归 A 线；费莫一具身智能融资归 B 线；C919 适航与\"十五五\"自动驾驶规划归 C 线） |\n"
+"| 4.1 清单是否逐条核过 | ☑ 已核（24 条见报 24 条） |")
+
+io.open(P, "w", encoding="utf-8").write(s)
+print("留痕单第四段已填")

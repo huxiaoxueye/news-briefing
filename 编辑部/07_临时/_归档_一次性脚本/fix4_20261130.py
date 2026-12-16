@@ -1,1 +1,9 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnAgPSByJ0M6L1VzZXJzL0FkbWluaXN0cmF0b3IvV29ya0J1ZGR5L3NwYWNlcy8yMDI2XzExXzE5XzIxLTA5LTIxL+e8lui+kemDqC8wNV/lvZLmoaMvMjAyNi0xMS/mlrDpl7vljYjmiqVfMjAyNi0xMS0zMC5tZCcKcyA9IGlvLm9wZW4ocCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCmEgPSAi5Lq65rCR5YWa5b6X56Wo546H57qmMzIuNSXjgIHlt6XkurrnpL7kvJrlhZoyOC45JeOAgeWRvOWjsOWFmjE2JeOAguahkeWIh+aWrzI55pel5pma6Ie055S16LS56ZyN5om/6K6k6LSl6YCJ44CC6Iul6IGU5ZCI57uE6ZiB77yM5bCG5pivMTk3NeW5tOS7peadpeaegeWPs+e/vOmmluasoei/m+WFpeilv+ePreeJmeS4reWkruaUv+W6nOOAgiIKYiA9ICLkurrmsJHlhZrlvpfnpajnjofnuqYzMi41JeOAgeW3peS6uuekvuS8muWFmjI4Ljkl44CB5ZG85aOw5YWaMTYl44CC5qGR5YiH5pavMjnml6XmmZroh7TnlLXotLnpnI3mib/orqTotKXpgInjgILoi6XogZTlkIjnu4TpmIHvvIzlsIbmmK8xOTc15bm05Lul5p2l5p6B5Y+z57+86aaW5qyh5YWl6ZiB44CCIgpwcmludChhIGluIHMpCnMgPSBzLnJlcGxhY2UoYSwgYikKaW8ub3BlbihwLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMp
+# -*- coding: utf-8 -*-
+import io
+p = r'C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-11/新闻午报_2026-11-30.md'
+s = io.open(p, encoding='utf-8').read()
+a = "人民党得票率约32.5%、工人社会党28.9%、呼声党16%。桑切斯29日晚致电费霍承认败选。若联合组阁，将是1975年以来极右翼首次进入西班牙中央政府。"
+b = "人民党得票率约32.5%、工人社会党28.9%、呼声党16%。桑切斯29日晚致电费霍承认败选。若联合组阁，将是1975年以来极右翼首次入阁。"
+print(a in s)
+s = s.replace(a, b)
+io.open(p, 'w', encoding='utf-8').write(s)

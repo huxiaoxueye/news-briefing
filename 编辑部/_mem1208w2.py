@@ -1,1 +1,28 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnAgPSAnMDdf5Li05pe2L+aXpeWkjeebmOWNoV8yMDI2LTEyLm1kJwpzID0gaW8ub3BlbihwLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKCnJvdyA9ICgnfCAyMDI2LTEyLTA4IHwg5pma5oqlIHwg5pyA6LS55pe277yaKirmjaLmupDkuI7lt67pm4blpI3moLgqKu+8iDIwOjIz4oCUMjA6MzTvvIznuqYgMTEg5YiG6ZKf77yJ44CC6aaW56i/5ZCr5Lik5p2h5py65qOA44CM5b6F5aSN5qC444CN6ZO+5o6lJwogICAgICAgJ++8iDM25rCq5LiH56eR56Wo5o2u6aG144CB5Lq656S+6YOo5a6Y572R6YCa55+l6aG177yJ77yM5Lik5Lu96YO95pivIEpTIOa4suafk+mqqOaetumhteWPluS4jeWIsCB0aXRsZe+8m+mAkOadoeaNouaIkOW3qOa9ruWFrOWRiiBQREbvvI/kuK3lm73mlL/lupznvZHvvI/kuJzotKLkuJPmloflkI4nCiAgICAgICAn5py65qOAIEEwL0Iw44CBNDkvNDkg6ZO+5o6l5YWo56Gu6K6k44CB5b6F5aSN5qC45riF6Zu244CC5beu6ZuG5oqlIDMwIOadoSBNSVNT77yM6YCQ5p2h6L+H5b+F6YeH5Lmd57G75ZCO6KGl5YWl5Lqa57+U6ZuG5oiQIDUuMjIg5Lq/576O5YWD5paw5Yqg5Z2h5rSB5YeA5a6k5bel56iL44CBJwogICAgICAgJ+mHkeivmuS/oee6piAzLjYg5Lq/576O5YWD5Y2w5bC8IFRCIOmTnOefv+S4pOadoeS6v+e6p+a1t+WkluWkp+WNleOAgiB8ICcKICAgICAgICfikaAqKuS4h+enkeelqOaNrumCo+adoeeahOOAjDEyIOaciCA4IOaXpeW8gOW4gui1t+WBnOeJjOOAjeS4gOWPpe+8jOWPquaciSAzNuawqiDkuIDkuKrmnaXmupDkuJTpobXpnaLlj5bkuI3liLDmraPmlofvvJvlt6jmva7lhazlkYrkuI7otKLogZTnpL7nqL/pg73lj6rorrLjgIzmi58gMTIg5pyIIDIxIOaXpScKICAgICAgICflj6zlvIDmjIHmnInkurrkvJrorq7lrqHorq7lsZXmnJ/jgI3vvIzmsqHmnInku7vkvZXjgIzlgZzniYzjgI3ooajov7AqKuKAlOKAlOaMieS4jeWtpOivgeWOn+WImeaVtOadoeaUueWGmeS4uuS8muiuruWuieaOkuWPo+W+hO+8jOS4jeS/neeVmeaXoOazleWbnua6r+eahOWBnOeJjOaXpeacn+OAgicKICAgICAgICfov5nmmK/mnKzmnJ/mnIDph43opoHnmoTkuIDmrKHjgIzkuI3oh4bpgKDjgI3liKTmlq3vvJrnu4boioLotorlg4/nnJ/nmoTvvIjmnInlhbfkvZPml6XmnJ/jgIHmnInjgIznu4/lhazlj7jnlLPor7fjgI3ov5nnsbvnqIvluo/or63vvInvvIzotoropoHlm57liLDljp/mlofjgIInCiAgICAgICAn4pGhKirlt67pm4YgMzAg5p2hIE1JU1Mg6YeM5LuN5o2e5Ye65Lik5p2h5Lq/57qn5rW35aSW5aSn5Y2VKirvvIjkuprnv5Tpm4bmiJAgNS4yMiDkur/nvo7lhYPjgIHph5Hor5rkv6EgMy41OTc3IOS6v+e+juWFg++8ie+8jOWNsOivgSAxMi0wNyDnmoTnu5PorrrvvJonCiAgICAgICAnTUlTUyDmuIXljZXkuI3og73mjInjgIzmnaHmlbDlpKrlpJrjgI3mlbTmrrXmlL7ov4fvvIzopoHmjInph5Hpop3ph4/nuqflhYjov4fkuIDpgY3jgILikaIqKumDqOWnlOWumOe9keS7jeacieWkp+mHjyBKUyDpqqjmnrbpobUqKu+8mm1vaHJzcy5nb3YuY24g5LiOIDM2a3Ig5ZCM5bGe5LiA57G777yMJwogICAgICAgJ2AtLWxpbmtzYCDlj5bkuI3liLAgdGl0bGUg5Y2z5YiX5b6F5aSN5qC44oCU4oCU5pS/5bqc572R56uZ5LiN5YaN5aSp54S2562J5LqO44CM5Y+v6aqM5rS744CN44CCIHwgJwogICAgICAgJ+KRoCoq5beu6ZuGIE1JU1Mg5pS55Li65oyJ44CM6YeR6aKd77yP6IKh5pWw44CN5o6S5bqP5YaN6L+HKirvvJrmnKzmnJ8gMzAg5p2h6YeM57qmIDIwIOadoeaYr+WNg+S4h+WFg+e6p+Wbnui0re+8jOS4pOadoeS6v+e6p+Wkp+WNleaOkuWcqOa4heWNleS4reWQjuaute+8jOmdoOmhuuivu+WuueaYk+a8j+OAgicKICAgICAgICfikaEqKumDqOWnlOWOn+aWh+S4gOW+i+WFiOaJviBnb3YuY24g5pS/562W5bqT5ZCM5rqQ54mI5pysKirvvIh6aGVuZ2NlL3poZW5nY2Vrde+8ie+8jG1vaHJzc+OAgW1paXQg562J5a6Y572R5Y+q5b2T57q/57Si77yb5pys5pyf5o2i5LqG5Lik5Liq5rqQ5Y2z5YWo57u/77yM5oiQ5pys5LiA5YiG6ZKf44CCJwogICAgICAgJ+KRoioq55WZ55eV5Y2VIDQuMSDkuI4gNC4yIOeUqOiEmuacrOaJuemHj+Whqyoq77ya5pys5pyf5LiA5p2h6KGl5p2h6ISa5pys5pS55Yiw5L2N77yMYC0tZmluaXNoYCDmnKrooqvov5Tlm57noIEgNCDmi6bvvIzpqozor4HjgIxzdGFnZSDlkI7nq4vliLvot5Hph43loavohJrmnKzjgI3nmoTlrprlvI/mnInmlYjvvIwnCiAgICAgICAn5piO5pel5LiJ5YiK57un57ut5rK/55So44CCIHwnKQoKYW5jaG9yID0gJ3wgMjAyNi0xMi0wMSB8IOaZmuaKpe+8iOi0qOivouWQjumHjee8lu+8iSB8JwppZiBhbmNob3IgaW4gczoKICAgIHMgPSBzLnJlcGxhY2UoYW5jaG9yLCByb3cgKyAnXG4nICsgYW5jaG9yKQplbHNlOgogICAgcHJpbnQoJ2FuY2hvciBtaXNzaW5nJykKICAgIHJhaXNlIFN5c3RlbUV4aXQoMSkKaW8ub3BlbihwLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMpCnByaW50KCdvaycp
+# -*- coding: utf-8 -*-
+import io
+p = '07_临时/日复盘卡_2026-12.md'
+s = io.open(p, encoding='utf-8').read()
+
+row = ('| 2026-12-08 | 晚报 | 最费时：**换源与差集复核**（20:23—20:34，约 11 分钟）。首稿含两条机检「待复核」链接'
+       '（36氪万科票据页、人社部官网通知页），两份都是 JS 渲染骨架页取不到 title；逐条换成巨潮公告 PDF／中国政府网／东财专文后'
+       '机检 A0/B0、49/49 链接全确认、待复核清零。差集报 30 条 MISS，逐条过必采九类后补入亚翔集成 5.22 亿美元新加坡洁净室工程、'
+       '金诚信约 3.6 亿美元印尼 TB 铜矿两条亿级海外大单。 | '
+       '①**万科票据那条的「12 月 8 日开市起停牌」一句，只有 36氪 一个来源且页面取不到正文；巨潮公告与财联社稿都只讲「拟 12 月 21 日'
+       '召开持有人会议审议展期」，没有任何「停牌」表述**——按不孤证原则整条改写为会议安排口径，不保留无法回溯的停牌日期。'
+       '这是本期最重要的一次「不臆造」判断：细节越像真的（有具体日期、有「经公司申请」这类程序语），越要回到原文。'
+       '②**差集 30 条 MISS 里仍捞出两条亿级海外大单**（亚翔集成 5.22 亿美元、金诚信 3.5977 亿美元），印证 12-07 的结论：'
+       'MISS 清单不能按「条数太多」整段放过，要按金额量级先过一遍。③**部委官网仍有大量 JS 骨架页**：mohrss.gov.cn 与 36kr 同属一类，'
+       '`--links` 取不到 title 即列待复核——政府网站不再天然等于「可验活」。 | '
+       '①**差集 MISS 改为按「金额／股数」排序再过**：本期 30 条里约 20 条是千万元级回购，两条亿级大单排在清单中后段，靠顺读容易漏。'
+       '②**部委原文一律先找 gov.cn 政策库同源版本**（zhengce/zhengceku），mohrss、miit 等官网只当线索；本期换了两个源即全绿，成本一分钟。'
+       '③**留痕单 4.1 与 4.2 用脚本批量填**：本期一条补条脚本改到位，`--finish` 未被返回码 4 拦，验证「stage 后立刻跑重填脚本」的定式有效，'
+       '明日三刊继续沿用。 |')
+
+anchor = '| 2026-12-01 | 晚报（质询后重编） |'
+if anchor in s:
+    s = s.replace(anchor, row + '\n' + anchor)
+else:
+    print('anchor missing')
+    raise SystemExit(1)
+io.open(p, 'w', encoding='utf-8').write(s)
+print('ok')

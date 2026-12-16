@@ -1,1 +1,13 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IHJlCnAgPSAnMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75pep5oqlXzIwMjYtMTItMTQubWQnCmxpbmVzID0gb3BlbihwLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkuc3BsaXQoJ1xuJykKbmV3ID0gJy0gKioyMDDkvZnlkI3lr4bnoIHlrabogIXogZTlkI3oh7Tkv6FPcGVuQUnkuI5BbnRocm9waWPvvIzopoHmsYLmgaLlpI3lr4bnoIHlrabnoJTnqbborr/pl64qKu+8mjEy5pyIMTHml6XvvIzkuIDlsIHoh7TkuKTlrrblhazlj7jnmoTlhazlvIDkv6Hlj5HluIPvvIzmiKroh7MxM+aXpeiBlOe9suiAhei2hTIwMOS6uuOAguatpOWJjUFudGhyb3BpY+abtOaWsENsYXVkZeeUqOaIt+aUv+etlu+8jOemgeatouaooeWei+WbnuetlOWvhueggeWtpuebuOWFs+aVsOWtpumXrumimO+8jE9wZW5BSeS6puWinuiuvuexu+S8vOmZkOWItuOAguWtpuiAheensOmZkOWItuWJiuW8seWFtua1i+ivleWKoOWvhuezu+e7n+eahOiDveWKm++8jOimgeaxguWQkeWQiOagvOeglOeptuS6uuWRmOaBouWkjeiuv+mXruOAgu+8iOadpea6kO+8mlvlh6Tlh7DnvZHnp5HmioBdKGh0dHBzOi8vbmV3cy5xcS5jb20vcmFpbi9hLzIwMjYxMjEzQTA1S1hFMDAp772c5Y+R5biD77yaMTLmnIgxM+aXpe+8iScKaGl0ID0gMApmb3IgaSwgbG4gaW4gZW51bWVyYXRlKGxpbmVzKToKICAgIGlmIGxuLnN0YXJ0c3dpdGgoJy0gKioyMDDkvZnlkI3lr4bnoIHlrabogIXogZTlkI3oh7Tkv6EnKToKICAgICAgICBwcmludCgnT0xEIExFTicsIGxlbihsbikpCiAgICAgICAgbGluZXNbaV0gPSBuZXcKICAgICAgICBoaXQgKz0gMQpvcGVuKHAsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUoJ1xuJy5qb2luKGxpbmVzKSkKcHJpbnQoJ3JlcGxhY2VkJywgaGl0LCAnbmV3IGxlbicsIGxlbihuZXcpKQo=
+# -*- coding: utf-8 -*-
+import re
+p = '05_归档/2026-12/新闻早报_2026-12-14.md'
+lines = open(p, encoding='utf-8').read().split('\n')
+new = '- **200余名密码学者联名致信OpenAI与Anthropic，要求恢复密码学研究访问**：12月11日，一封致两家公司的公开信发布，截至13日联署者超200人。此前Anthropic更新Claude用户政策，禁止模型回答密码学相关数学问题，OpenAI亦增设类似限制。学者称限制削弱其测试加密系统的能力，要求向合格研究人员恢复访问。（来源：[凤凰网科技](https://news.qq.com/rain/a/20261213A05KXE00)｜发布：12月13日）'
+hit = 0
+for i, ln in enumerate(lines):
+    if ln.startswith('- **200余名密码学者联名致信'):
+        print('OLD LEN', len(ln))
+        lines[i] = new
+        hit += 1
+open(p, 'w', encoding='utf-8').write('\n'.join(lines))
+print('replaced', hit, 'new len', len(new))

@@ -1,1 +1,29 @@
-aW1wb3J0IHJlLCBzeXMKcCA9IHIiMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75pep5oqlXzIwMjYtMTItMDEubWQiCnMgPSBvcGVuKHAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQpib2R5ID0gcwpsaW5lcyA9IGJvZHkuc3BsaXQoIlxuIikKIyDmib7lh7rlkIToioIKc2VjaWR4ID0ge30KZm9yIGksIGxuIGluIGVudW1lcmF0ZShsaW5lcyk6CiAgICBtID0gcmUubWF0Y2gociJeIyNccysoW+S4gOS6jOS4ieWbm+S6lOWFreS4g+WFq+S5neWNgV0p44CBKC4rKSQiLCBsbi5zdHJpcCgpKQogICAgaWYgbToKICAgICAgICBzZWNpZHhbaV0gPSBtLmdyb3VwKDIpLnN0cmlwKCkKa2V5cyA9IHNvcnRlZChzZWNpZHgpCmZvciBrLCBpIGluIGVudW1lcmF0ZShrZXlzKToKICAgIHNlYyA9IHNlY2lkeFtpXQogICAgZW5kID0ga2V5c1trKzFdIGlmIGsrMSA8IGxlbihrZXlzKSBlbHNlIGxlbihsaW5lcykKICAgIGNhcCA9IDI1MCBpZiBzZWMgPT0gIueJueWIq+WFs+azqCIgZWxzZSAyMDAKICAgIGZvciBqIGluIHJhbmdlKGkrMSwgZW5kKToKICAgICAgICBpdCA9IGxpbmVzW2pdCiAgICAgICAgbW0gPSByZS5tYXRjaChyIl5ccypbLSpdXHMrKC4rKSQiLCBpdCkKICAgICAgICBpZiBub3QgbW06CiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgdCA9IG1tLmdyb3VwKDEpCiAgICAgICAgcGxhaW4gPSByZS5zdWIociJb77yIKF1ccypcW1teXF1dKlxdXChbXildKlwpW17vvIkpXSpb77yJKV0iLCAiIiwgdCkKICAgICAgICBwbGFpbiA9IHJlLnN1YihyIlvvvIgoXVxzKlxbW15cXV0qXF1cKFteKV0qXClccypb77yJKV0iLCAiIiwgcGxhaW4pCiAgICAgICAgcGxhaW4gPSByZS5zdWIociJcWyhbXlxdXSopXF1cKFteKV0qXCkiLCByIlwxIiwgcGxhaW4pCiAgICAgICAgcGxhaW4gPSByZS5zdWIociJcKlwqfF9ffFsqYD5dIiwgIiIsIHBsYWluKQogICAgICAgIGNoYXJzID0gbGVuKHJlLnN1YihyIlxzIiwgIiIsIHBsYWluKSkKICAgICAgICBpZiBjaGFycyA+IGNhcCAqIDAuODg6CiAgICAgICAgICAgIHByaW50KGYiTHtqKzF9IFt7c2VjfV0ge2NoYXJzfS97Y2FwfSAge3RbOjI2XX0iKQ==
+import re, sys
+p = r"05_归档/2026-12/新闻早报_2026-12-01.md"
+s = open(p, encoding="utf-8").read()
+body = s
+lines = body.split("\n")
+# 找出各节
+secidx = {}
+for i, ln in enumerate(lines):
+    m = re.match(r"^##\s+([一二三四五六七八九十])、(.+)$", ln.strip())
+    if m:
+        secidx[i] = m.group(2).strip()
+keys = sorted(secidx)
+for k, i in enumerate(keys):
+    sec = secidx[i]
+    end = keys[k+1] if k+1 < len(keys) else len(lines)
+    cap = 250 if sec == "特别关注" else 200
+    for j in range(i+1, end):
+        it = lines[j]
+        mm = re.match(r"^\s*[-*]\s+(.+)$", it)
+        if not mm:
+            continue
+        t = mm.group(1)
+        plain = re.sub(r"[（(]\s*\[[^\]]*\]\([^)]*\)[^）)]*[）)]", "", t)
+        plain = re.sub(r"[（(]\s*\[[^\]]*\]\([^)]*\)\s*[）)]", "", plain)
+        plain = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", plain)
+        plain = re.sub(r"\*\*|__|[*`>]", "", plain)
+        chars = len(re.sub(r"\s", "", plain))
+        if chars > cap * 0.88:
+            print(f"L{j+1} [{sec}] {chars}/{cap}  {t[:26]}")

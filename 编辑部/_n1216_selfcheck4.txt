@@ -1,1 +1,27 @@
-c2VsZmNoZWNrLnB5IHYyLjkNCiAg4oCm5bey6aqMIDEwLzQ4DQogIOKApuW3sumqjCAyMC80OA0KICDigKblt7LpqowgMzAvNDgNCiAg4oCm5bey6aqMIDQwLzQ4DQo9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQ0K44CK5paw6Ze75pep5oqlXzIwMjYtMTItMTYubWTjgIsNCiAg57uf6K6h77yaMTAvMTAg6IqCIO+9nCDpgJ/op4ggOCDmnaEg772cIOadpea6kOagh+azqCA0OSDlpIQg772cIOmTvuaOpSA1OO+8iOWUr+S4gCA0OO+8ie+9nCAxMTY1NiDlrZcNCiAgKEMpIOmVv+WPpe+8mjEyNyDlrZfpk7rpmYjlj6XvvIjmlbDlrZflr4bluqY0JeOAgeaXoOW5tuWIl+agh+iusO+8ie+8jOWunOaLhu+8muWkluS6pOmDqOWbnuW6lCLkuK3nvo7lkIzmhI/lu7bplb/lhbPnqI7mmoLlgZzmnJ/pmZAi77yaMTLmnIgxNeaXpeS+i+ihjOiusOiAheS8muS4iu+8jOWPkeiogOS6uumDreWYieaYhuWwseKApg0KICAoQykg6ZW/5Y+l77yaMTMyIOWtl+mTuumZiOWPpe+8iOaVsOWtl+WvhuW6pjUl44CB5peg5bm25YiX5qCH6K6w77yJ77yM5a6c5ouG77ya5paw5YWl5Zu06ZO26KGM5YaF5rWL5pWw5a2X5Lq65rCR5biB5Lia5Yqh77yM6aKE6K6hMjAyN+W5tOWIneWIhuaJueS4iue6v++8muS7iuW5tDTmnIjmlbDlrZfkurrmsJHluIHov5DokKXmnLrigKYNCiAgKEMpIOmVv+WPpe+8mjExMyDlrZfpk7rpmYjlj6XvvIjmlbDlrZflr4bluqYwJeOAgeaXoOW5tuWIl+agh+iusO+8ie+8jOWunOaLhu+8muWbveWcsOS4reW/g+m6kum6n+iuree7g+WcuuaOoue0ouWFt+i6q+aZuuiDveaVsOaNrumXreeOr++8muS9jeS6juS4iua1t+W8oOaxn+OAgeeUseWbveWutuWcsOaWueWFseW7uuS6uuW9ouacuuWZqOS6uuWIm+KApg0KICAoQykg6ZW/5Y+l77yaMTI3IOWtl+mTuumZiOWPpe+8iOaVsOWtl+WvhuW6pjExJeOAgeaXoOW5tuWIl+agh+iusO+8ie+8jOWunOaLhu+8muOAkOacquivgeWunuOAkeiLueaenOiuoeWIkjIwMjflubTov5vooYzlj7LkuIrop4TmqKHmnIDlpKfnmoTkuIDova7mlrDlk4Hlj5HluIPvvJrmja7lva3ljZrnpL7orrDogIXlj6TlsJTmm7zmiqvigKYNCiAg4oCU4oCUIOmTvuaOpemqjOa0u++8iEdFVO+8i+WGheWuueaguOmqjO+8ieKAlOKAlA0KICDpqozmtLvvvJo0OC80OCDov5Tlm54gMjAwIO+9nCDlhoXlrrnnoa7orqTvvJo0MC80OCDvvZwg5b6F5Lq65bel5aSN5qC477yaOCDvvZwg5YGH5rS76ZO+77yaMA0KICBb5b6F5aSN5qC4XSDku6XkuIsgOCDmnaHlj5bkuI3liLDmraPmlofvvIzlpJrkuLrlj43niKzmi6bmiKrmiJZKU+a4suafk++8jOmdnuWkseaViO+8m+mhu+S6uuW3peWcqOa1j+iniOWZqOaJk+W8gOehruiupOWQjuWGjeetvuWPke+8mg0KICAgICAgwrcg5pegIHRpdGxl77yI5aSa5Li6SlPmuLLmn5PpobXvvInvvIzpnIDkurrlt6XlpI3moLjvvJpodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMTYvMTIyNTcyODY5OC5QREYNCiAgICAgIMK3IOaXoCB0aXRsZe+8iOWkmuS4ukpT5riy5p+T6aG177yJ77yM6ZyA5Lq65bel5aSN5qC477yaaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTE2LzEyMjU3MjkwNTMuUERGDQogICAgICDCtyDml6AgdGl0bGXvvIjlpJrkuLpKU+a4suafk+mhte+8ie+8jOmcgOS6uuW3peWkjeaguO+8mmh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0xNi8xMjI1NzI5MDE5LlBERg0KICAgICAgwrcg5pegIHRpdGxl77yI5aSa5Li6SlPmuLLmn5PpobXvvInvvIzpnIDkurrlt6XlpI3moLjvvJpodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMTYvMTIyNTcyOTAxNy5QREYNCiAgICAgIMK3IOaXoCB0aXRsZe+8iOWkmuS4ukpT5riy5p+T6aG177yJ77yM6ZyA5Lq65bel5aSN5qC477yaaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTE2LzEyMjU3Mjg3NjYuUERGDQogICAgICDCtyDml6AgdGl0bGXvvIjlpJrkuLpKU+a4suafk+mhte+8ie+8jOmcgOS6uuW3peWkjeaguO+8mmh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0xNi8xMjI1NzI4NDYwLlBERg0KICAgICAgwrcg5pegIHRpdGxl77yI5aSa5Li6SlPmuLLmn5PpobXvvInvvIzpnIDkurrlt6XlpI3moLjvvJpodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMTYvMTIyNTcyNzcxOS5QREYNCiAgICAgIMK3IOaXoCB0aXRsZe+8iOWkmuS4ukpT5riy5p+T6aG177yJ77yM6ZyA5Lq65bel5aSN5qC477yaaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTE1LzEyMjU3Mjg2NTguUERGDQo9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQ0K5YWx5qC45a+5IDEg5pyf77yMQSDnuqfpl67popggMCDpobkg772cIOW+heS6uuW3peWkjeaguCA4IOadoSDvvZwg5Y2P6K6u5b6F5pS5IDAg5p2hDQror7TmmI7vvJrlvoXlpI3moLjpobnkuI3nrYnkuo7lpLHmlYjjgILlj43niKzpqozor4HpobXjgIFKUyDmuLLmn5PpobXjgIHlrqLmiLfnq68gSDUg6aaW6aG15Z2H5Y+W5LiN5YiwIDx0aXRsZT7vvIzkvYbpk77mjqXmnKzouqvmnInmlYjvvJsNCiAgICAgIOW/hemhu+S6uuW3peW8gOa1j+iniOWZqOehruiupOWGheWuueWvueW+l+S4iu+8jOehruiupOWQjuacrOadoeS4jeaehOaIkCBBIOe6p+OAgg0K
+selfcheck.py v2.9
+  …已验 10/48
+  …已验 20/48
+  …已验 30/48
+  …已验 40/48
+====================================================================
+《新闻早报_2026-12-16.md》
+  统计：10/10 节 ｜ 速览 8 条 ｜ 来源标注 49 处 ｜ 链接 58（唯一 48）｜ 11656 字
+  (C) 长句：127 字铺陈句（数字密度4%、无并列标记），宜拆：外交部回应"中美同意延长关税暂停期限"：12月15日例行记者会上，发言人郭嘉昆就…
+  (C) 长句：132 字铺陈句（数字密度5%、无并列标记），宜拆：新入围银行内测数字人民币业务，预计2027年初分批上线：今年4月数字人民币运营机…
+  (C) 长句：113 字铺陈句（数字密度0%、无并列标记），宜拆：国地中心麒麟训练场探索具身智能数据闭环：位于上海张江、由国家地方共建人形机器人创…
+  (C) 长句：127 字铺陈句（数字密度11%、无并列标记），宜拆：【未证实】苹果计划2027年进行史上规模最大的一轮新品发布：据彭博社记者古尔曼披…
+  —— 链接验活（GET＋内容核验）——
+  验活：48/48 返回 200 ｜ 内容确认：40/48 ｜ 待人工复核：8 ｜ 假活链：0
+  [待复核] 以下 8 条取不到正文，多为反爬拦截或JS渲染，非失效；须人工在浏览器打开确认后再签发：
+      · 无 title（多为JS渲染页），需人工复核：http://static.cninfo.com.cn/finalpage/2026-12-16/1225728698.PDF
+      · 无 title（多为JS渲染页），需人工复核：http://static.cninfo.com.cn/finalpage/2026-12-16/1225729053.PDF
+      · 无 title（多为JS渲染页），需人工复核：http://static.cninfo.com.cn/finalpage/2026-12-16/1225729019.PDF
+      · 无 title（多为JS渲染页），需人工复核：http://static.cninfo.com.cn/finalpage/2026-12-16/1225729017.PDF
+      · 无 title（多为JS渲染页），需人工复核：http://static.cninfo.com.cn/finalpage/2026-12-16/1225728766.PDF
+      · 无 title（多为JS渲染页），需人工复核：http://static.cninfo.com.cn/finalpage/2026-12-16/1225728460.PDF
+      · 无 title（多为JS渲染页），需人工复核：http://static.cninfo.com.cn/finalpage/2026-12-16/1225727719.PDF
+      · 无 title（多为JS渲染页），需人工复核：http://static.cninfo.com.cn/finalpage/2026-12-15/1225728658.PDF
+====================================================================
+共核对 1 期，A 级问题 0 项 ｜ 待人工复核 8 条 ｜ 协议待改 0 条
+说明：待复核项不等于失效。反爬验证页、JS 渲染页、客户端 H5 首页均取不到 <title>，但链接本身有效；
+      必须人工开浏览器确认内容对得上，确认后本条不构成 A 级。

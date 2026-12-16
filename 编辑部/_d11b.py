@@ -1,1 +1,9 @@
-aW1wb3J0IGlvLCBqc29uLCByZQpkID0ganNvbi5sb2FkKGlvLm9wZW4oJ19lMTF1Lmpzb24nLCBlbmNvZGluZz0ndXRmLTgnKSkKaXRlbXMgPSBkIGlmIGlzaW5zdGFuY2UoZCwgbGlzdCkgZWxzZSBkLmdldCgnaXRlbXMnLCBbXSkKcyA9IGlvLm9wZW4oJzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+WNiOaKpV8yMDI2LTEyLTExLm1kJywgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCmhhdmUgPSBzZXQocmUuZmluZGFsbChyJ1xdXCgoaHR0cHM/Oi8vW14pXSspXCknLCBzKSkKbmV3ID0gW3ggZm9yIHggaW4gaXRlbXMgaWYgeC5nZXQoJ3VybCcpIG5vdCBpbiBoYXZlXQpwcmludCgn5oC7JywgbGVuKGl0ZW1zKSwgJ+acqui/m+eovycsIGxlbihuZXcpKQpmb3IgeCBpbiBuZXdbOjIyXToKICAgIHByaW50KHguZ2V0KCd0aW1lJyksICd8JywgKHguZ2V0KCd0aXRsZScpIG9yICcnKVs6NjRdKQo=
+import io, json, re
+d = json.load(io.open('_e11u.json', encoding='utf-8'))
+items = d if isinstance(d, list) else d.get('items', [])
+s = io.open('05_归档/2026-12/新闻午报_2026-12-11.md', encoding='utf-8').read()
+have = set(re.findall(r'\]\((https?://[^)]+)\)', s))
+new = [x for x in items if x.get('url') not in have]
+print('总', len(items), '未进稿', len(new))
+for x in new[:22]:
+    print(x.get('time'), '|', (x.get('title') or '')[:64])

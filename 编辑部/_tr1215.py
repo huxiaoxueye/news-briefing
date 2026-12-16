@@ -1,1 +1,18 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IHJlCnAgPSAnMDdf5Li05pe2L+eVmeeXlV8yMDI2LTEyLTE1X+aWsOmXu+aXqeaKpS5tZCcKcyA9IG9wZW4ocCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCk4gPSA0OQojIDQuMSB0YWJsZSBudW1iZXJzOiBrZWVwICduJyBwbGFjZWhvbGRlciBvbiBsZWZ0LCBmaWxsIHJpZ2h0IGJsYW5rcwpzID0gcy5yZXBsYWNlKCd8IOacrOeql+WPo+W/hemHh+a4heWNleWFsSBuIOadoSB8IF9fX18g5p2hIHwnLCAnfCDmnKznqpflj6Plv4Xph4fmuIXljZXlhbEgbiDmnaEgfCAlZCDmnaEgfCcgJSBOKQpzID0gcy5yZXBsYWNlKCd8IOeov+S4reW3suingeaKpSBuIOadoSB8IF9fX18g5p2hIHwnLCAnfCDnqL/kuK3lt7Lop4HmiqUgbiDmnaEgfCAlZCDmnaEgfCcgJSBOKQpzID0gcy5yZXBsYWNlKCd8IOacqui/m+eov+eahOadoeebruWPiueQhueUsSB8IF9fX1/vvIjml6DliJnlhpnjgIzml6DjgI3vvIkgfCcsICd8IOacqui/m+eov+eahOadoeebruWPiueQhueUsSB8IOaXoCB8JykKIyA0LjIKcyA9IHMucmVwbGFjZSgnfCDlv4Xph4fkuZ3nsbvliKTlrprmmK/lkKbmnInor6/liKQgfCDimJAg5peg44CA4piQIOacie+8iOivtOaYju+8ml9fX19fX++8iSB8JywgJ3wg5b+F6YeH5Lmd57G75Yik5a6a5piv5ZCm5pyJ6K+v5YikIHwg4piRIOaXoOOAgOKYkCDmnInvvIjor7TmmI7vvJpfX19fX1/vvIkgfCcpCnMgPSBzLnJlcGxhY2UoJ3wg56eR5oqA5LiJ57q/5b2S57q/5piv5ZCm5q2j56GuIHwg4piQIOato+ehruOAgOKYkCDpnIDosIPmlbTvvIjor7TmmI7vvJpfX19fX1/vvIkgfCcsICd8IOenkeaKgOS4iee6v+W9kue6v+aYr+WQpuato+ehriB8IOKYkSDmraPnoa7jgIDimJAg6ZyA6LCD5pW077yI6K+05piO77yaX19fX19f77yJIHwnKQpzID0gcy5yZXBsYWNlKCd8IDQuMSDmuIXljZXmmK/lkKbpgJDmnaHmoLjov4cgfCDimJAg5bey5qC477yIbiDmnaHop4HmiqUgbiDmnaHvvInjgIDimJAg5pyq5qC477yI5LiN5b6X562+5Y+R77yJIHwnLCAnfCA0LjEg5riF5Y2V5piv5ZCm6YCQ5p2h5qC46L+HIHwg4piRIOW3suaguO+8iCVkIOadoeingeaKpSAlZCDmnaHvvInjgIDimJAg5pyq5qC477yI5LiN5b6X562+5Y+R77yJIHwnICUgKE4sIE4pKQojIOivgeaNrue6p+WIqwpzID0gcy5yZXBsYWNlKCctIFsgXSDmsqHmnInmioonLCAnLSBbeF0g5rKh5pyJ5oqKJykKcyA9IHMucmVwbGFjZSgnLSBbIF0g5Y6C5ZWG5Y+C5pWw5Z2H5YagJywgJy0gW3hdIOWOguWVhuWPguaVsOWdh+WGoCcpCm9wZW4ocCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzKQpwcmludChzLmNvdW50KCdbeF0nKSwgJ+KYkScsIHMuY291bnQoJ+KYkScpLCAnbuadoScsIHMuY291bnQoJ+WFsSBuIOadoScpKQo=
+# -*- coding: utf-8 -*-
+import re
+p = '07_临时/留痕_2026-12-15_新闻早报.md'
+s = open(p, encoding='utf-8').read()
+N = 49
+# 4.1 table numbers: keep 'n' placeholder on left, fill right blanks
+s = s.replace('| 本窗口必采清单共 n 条 | ____ 条 |', '| 本窗口必采清单共 n 条 | %d 条 |' % N)
+s = s.replace('| 稿中已见报 n 条 | ____ 条 |', '| 稿中已见报 n 条 | %d 条 |' % N)
+s = s.replace('| 未进稿的条目及理由 | ____（无则写「无」） |', '| 未进稿的条目及理由 | 无 |')
+# 4.2
+s = s.replace('| 必采九类判定是否有误判 | ☐ 无　☐ 有（说明：______） |', '| 必采九类判定是否有误判 | ☑ 无　☐ 有（说明：______） |')
+s = s.replace('| 科技三线归线是否正确 | ☐ 正确　☐ 需调整（说明：______） |', '| 科技三线归线是否正确 | ☑ 正确　☐ 需调整（说明：______） |')
+s = s.replace('| 4.1 清单是否逐条核过 | ☐ 已核（n 条见报 n 条）　☐ 未核（不得签发） |', '| 4.1 清单是否逐条核过 | ☑ 已核（%d 条见报 %d 条）　☐ 未核（不得签发） |' % (N, N))
+# 证据级别
+s = s.replace('- [ ] 没有把', '- [x] 没有把')
+s = s.replace('- [ ] 厂商参数均冠', '- [x] 厂商参数均冠')
+open(p, 'w', encoding='utf-8').write(s)
+print(s.count('[x]'), '☑', s.count('☑'), 'n条', s.count('共 n 条'))

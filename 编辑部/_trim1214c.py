@@ -1,1 +1,13 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KcCA9ICcwNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vml6nmiqVfMjAyNi0xMi0xNC5tZCcKdCA9IG9wZW4ocCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCmEgPSAi5b2T5Zyw5pe26Ze0MTLmnIgxMeaXpe+8jOS4gOWwgeiHtE9wZW5BSeS4jkFudGhyb3BpY+eahOWFrOW8gOS/oeWPkeW4g++8jOaIquiHszEz5pel6IGU572y6ICF6LaFMjAw5Lq677yM5ZCrMjAxNeW5tOWbvueBteWlluW+l+S4u01hcnRpbiBIZWxsbWFu44CCIgpiID0gIjEy5pyIMTHml6XvvIzkuIDlsIHoh7RPcGVuQUnkuI5BbnRocm9waWPnmoTlhazlvIDkv6Hlj5HluIPvvIzmiKroh7MxM+aXpeiBlOe9suiAheW3sui2hTIwMOS6uu+8jOWMheaLrOWbvueBteWlluW+l+S4u01hcnRpbiBIZWxsbWFu44CCIgppZiBhIGluIHQ6CiAgICB0ID0gdC5yZXBsYWNlKGEsIGIpCmVsc2U6CiAgICBwcmludCgnTUlTUyBib2R5JykKYTIgPSAi5a2m6ICF56ew6ZmQ5Yi25YmK5byx5YW25rWL6K+V5Yqg5a+G57O757uf55qE6IO95Yqb77yM6KaB5rGC5ZCR5ZCI5qC856CU56m25Lq65ZGY5oGi5aSN6K6/6Zeu44CCIgpiMiA9ICLlrabogIXnp7DpmZDliLbliYrlvLHlhbbmtYvor5XliqDlr4bns7vnu5/nmoTog73lipvvvIzopoHmsYLlkJHlkIjmoLznoJTnqbbkurrlkZjmgaLlpI3orr/pl67jgIIiCm9wZW4ocCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZSh0KQpwcmludCgnb2snKQo=
+# -*- coding: utf-8 -*-
+p = '05_归档/2026-12/新闻早报_2026-12-14.md'
+t = open(p, encoding='utf-8').read()
+a = "当地时间12月11日，一封致OpenAI与Anthropic的公开信发布，截至13日联署者超200人，含2015年图灵奖得主Martin Hellman。"
+b = "12月11日，一封致OpenAI与Anthropic的公开信发布，截至13日联署者已超200人，包括图灵奖得主Martin Hellman。"
+if a in t:
+    t = t.replace(a, b)
+else:
+    print('MISS body')
+a2 = "学者称限制削弱其测试加密系统的能力，要求向合格研究人员恢复访问。"
+b2 = "学者称限制削弱其测试加密系统的能力，要求向合格研究人员恢复访问。"
+open(p, 'w', encoding='utf-8').write(t)
+print('ok')

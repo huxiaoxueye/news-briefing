@@ -1,1 +1,14 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnAgPSAnMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMTAubWQnCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQpkZWYgcmVwKGEsIGIpOgogICAgZ2xvYmFsIHMKICAgIGFzc2VydCBhIGluIHMsIGFbOjQwXQogICAgcyA9IHMucmVwbGFjZShhLCBiKQoKcmVwKCIxMuaciDnml6XvvIzkuIrkuqTmiYDkuI7or4HliLjlhazlj7jjgIHln7rph5Hlhazlj7jjgIHkv53pmanlhazlj7jjgIHlpJbotYTmnLrmnoTlj4rkuJPlrrblrabogIXku6Pooajmt7HlhaXkuqTmtYHvvIzlsLHlvZPliY3otYTmnKzluILlnLrlvaLlir/lhYXliIblkKzlj5bmhI/op4HjgILkuIrkuqTmiYDnm7jlhbPotJ/otKPkurrooajnpLrvvIzlsIblnZrmjIHku6XpmLLpo47pmanjgIHlvLrnm5HnrqHjgIHkv4Ppq5jotKjph4/lj5HlsZXkuLrkuLvnur/vvIzlnZrmjIHpgIblkajmnJ/osIPoioLlkozmlLnpnanmlLvlnZrkuKTmiYvmipPvvIzokL3lrp7okL3nu4blkITpobnlrZjph4/mlL/nrZbvvIzkvJrlkIzmnInlhbPmlrnpnaLmipPntKfnoJTnqbblh7rlj7Dmm7TlpJrlop7ph4/mlL/nrZbvvIzmjIHnu63lrozlloTotYTmnKzluILlnLrnqLPluILmnLrliLbjgIIiLAogICAgIjEy5pyIOeaXpe+8jOS4iuS6pOaJgOS4juivgeWIuOWFrOWPuOOAgeWfuumHkeWFrOWPuOOAgeS/nemZqeWFrOWPuOOAgeWklui1hOacuuaehOWPiuS4k+WutuWtpuiAheS7o+ihqOa3seWFpeS6pOa1geOAguS4iuS6pOaJgOebuOWFs+i0n+i0o+S6uuihqOekuu+8jOWwhuWdmuaMgemAhuWRqOacn+iwg+iKguWSjOaUuemdqeaUu+WdmuS4pOaJi+aKk++8jOiQveWunuiQvee7huWQhOmhueWtmOmHj+aUv+etlu+8jOS8muWQjOacieWFs+aWuemdouaKk+e0p+eglOeptuWHuuWPsOabtOWkmuWinumHj+aUv+etlu+8jOaMgee7reWujOWWhOi1hOacrOW4guWcuueos+W4guacuuWItuOAgiIpCgppby5vcGVuKHAsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKcHJpbnQoJ29rJyk=
+# -*- coding: utf-8 -*-
+import io
+p = '05_归档/2026-12/新闻午报_2026-12-10.md'
+s = io.open(p, encoding='utf-8').read()
+def rep(a, b):
+    global s
+    assert a in s, a[:40]
+    s = s.replace(a, b)
+
+rep("12月9日，上交所与证券公司、基金公司、保险公司、外资机构及专家学者代表深入交流，就当前资本市场形势充分听取意见。上交所相关负责人表示，将坚持以防风险、强监管、促高质量发展为主线，坚持逆周期调节和改革攻坚两手抓，落实落细各项存量政策，会同有关方面抓紧研究出台更多增量政策，持续完善资本市场稳市机制。",
+    "12月9日，上交所与证券公司、基金公司、保险公司、外资机构及专家学者代表深入交流。上交所相关负责人表示，将坚持逆周期调节和改革攻坚两手抓，落实落细各项存量政策，会同有关方面抓紧研究出台更多增量政策，持续完善资本市场稳市机制。")
+
+io.open(p, 'w', encoding='utf-8').write(s)
+print('ok')

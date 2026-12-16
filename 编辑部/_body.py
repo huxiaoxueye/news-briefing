@@ -1,1 +1,21 @@
-aW1wb3J0IHN5cywgcmUsIGh0bWwsIHVybGxpYi5yZXF1ZXN0LCBjb25jdXJyZW50LmZ1dHVyZXMKCmRlZiBnZXQodSk6CiAgICB0cnk6CiAgICAgICAgcmVxID0gdXJsbGliLnJlcXVlc3QuUmVxdWVzdCh1LCBoZWFkZXJzPXsnVXNlci1BZ2VudCc6ICdNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSd9KQogICAgICAgIHQgPSB1cmxsaWIucmVxdWVzdC51cmxvcGVuKHJlcSwgdGltZW91dD0xNSkucmVhZCgpLmRlY29kZSgndXRmLTgnLCAnaWdub3JlJykKICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICByZXR1cm4gJz09PSAlc1xuRVJSICVzJyAlICh1LCBlKQogICAgbSA9IHJlLnNlYXJjaChyJzx0aXRsZT4oLio/KTwvdGl0bGU+JywgdCwgcmUuUykKICAgIHRpdGxlID0gaHRtbC51bmVzY2FwZShtLmdyb3VwKDEpKS5zdHJpcCgpIGlmIG0gZWxzZSAnTi9BJwogICAgYiA9IHJlLnN1YihyJzxzY3JpcHQuKj88L3NjcmlwdD4nLCAnJywgdCwgZmxhZ3M9cmUuUykKICAgIGIgPSByZS5zdWIocic8c3R5bGUuKj88L3N0eWxlPicsICcnLCBiLCBmbGFncz1yZS5TKQogICAgYiA9IHJlLnN1YihyJzxbXj5dKz4nLCAnXG4nLCBiKQogICAgbGluZXMgPSBbbC5zdHJpcCgpIGZvciBsIGluIGIuc3BsaXQoJ1xuJykgaWYgbGVuKGwuc3RyaXAoKSkgPiAxMl0KICAgIHJldHVybiAnPT09ICVzXG5USVRMRTogJXNcbiVzJyAlICh1LCB0aXRsZSwgJ1xuJy5qb2luKGxpbmVzWzoyOF0pKQoKdXJscyA9IFtsLnN0cmlwKCkgZm9yIGwgaW4gb3BlbihzeXMuYXJndlsxXSwgZW5jb2Rpbmc9J3V0Zi04JykgaWYgbC5zdHJpcCgpXQp3aXRoIGNvbmN1cnJlbnQuZnV0dXJlcy5UaHJlYWRQb29sRXhlY3V0b3IobWF4X3dvcmtlcnM9OCkgYXMgZXg6CiAgICBmb3IgciBpbiBleC5tYXAoZ2V0LCB1cmxzKToKICAgICAgICBwcmludChyWzoyMDAwXSkKICAgICAgICBwcmludCgp
+import sys, re, html, urllib.request, concurrent.futures
+
+def get(u):
+    try:
+        req = urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'})
+        t = urllib.request.urlopen(req, timeout=15).read().decode('utf-8', 'ignore')
+    except Exception as e:
+        return '=== %s\nERR %s' % (u, e)
+    m = re.search(r'<title>(.*?)</title>', t, re.S)
+    title = html.unescape(m.group(1)).strip() if m else 'N/A'
+    b = re.sub(r'<script.*?</script>', '', t, flags=re.S)
+    b = re.sub(r'<style.*?</style>', '', b, flags=re.S)
+    b = re.sub(r'<[^>]+>', '\n', b)
+    lines = [l.strip() for l in b.split('\n') if len(l.strip()) > 12]
+    return '=== %s\nTITLE: %s\n%s' % (u, title, '\n'.join(lines[:28]))
+
+urls = [l.strip() for l in open(sys.argv[1], encoding='utf-8') if l.strip()]
+with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
+    for r in ex.map(get, urls):
+        print(r[:2000])
+        print()

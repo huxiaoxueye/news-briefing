@@ -1,1 +1,20 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi6YCf6KeI77yaQ0JBTSDmnaHkuIvnp7vvvIzmjaLlhaXkv4Tlhpvnqbrooq3vvIjlm73pmYXph43lpKfkuovku7bov5vpgJ/op4jvvIwxMS0zMCDmlZnorq3vvIkiIiIKaW1wb3J0IGlvCgpQID0gIjA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+aZmuaKpV8yMDI2LTEyLTAxLm1kIgpzID0gaW8ub3BlbihQLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKCm9sZCA9ICgiNS4gKirllYbliqHpg6jlsLHmrKfnm5/norPovrnlooPosIPoioLmnLrliLblj4rmianlm7Tmj5DmoYjlr7nljY7lvbHlk43lhazlvIDlvoHmsYLmhI/op4HjgIIqKiAiCiAgICAgICAi5oSP6KeB5pyfMTLmnIgx5pel6IezMzHml6XvvIzkuLrmnJ/kuIDkuKrmnIjjgIIiCiAgICAgICAi77yIW+iFvuiur+aWsOmXu10oaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjEyMDFBMENQTjEwMCnvvZzml7bpl7TvvJoxMuaciDHml6XvvIkiKQpuZXcgPSAoIjUuICoq5L+E5Yab5a+55LmM5Y+R5Yqo5aSn6KeE5qih56m66KKt77yM5Z+66L6FNeS6uuatu+S6oeOAgeaVsOWNgeS6uuWPl+S8pOOAgioqICIKICAgICAgICLms73ov57mlq/ln7rnp7Dkv4Tmlrnlj5HlsIQ0MOaemuWvvOW8ueWPiui/keeZvuaetuaXoOS6uuacuu+8jOWIh+WwlOWNoeeRn+i3qOays+ahpeaigeiiq+WHu+S4reOAgiIKICAgICAgICLvvIhb6IW+6K6v5paw6Ze7XShodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTIwMUEwRTZKMjAwKe+9nOaXtumXtO+8mjEy5pyIMeaXpe+8iSIpCmFzc2VydCBvbGQgaW4gcwpzID0gcy5yZXBsYWNlKG9sZCwgbmV3LCAxKQppby5vcGVuKFAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUocykKcHJpbnQoIuKckyDpgJ/op4jnrKw15p2h5bey5o2i5Li65L+E5Yab56m66KKtIikKZm9yIGxuIGluIHMuc3BsaXQoIiMjIOS4gOOAgeaZmuaKpemAn+iniCIpWzFdLnNwbGl0KCItLS0iKVswXS5zdHJpcCgpLnNwbGl0KCJcblxuIik6CiAgICBpZiBsbi5zdHJpcCgpWzoxXSBpbiAiMTIzNDU2NzgiOgogICAgICAgIHByaW50KGxlbihsbi5zdHJpcCgpKSwgbG4uc3RyaXAoKVs6MThdKQ==
+# -*- coding: utf-8 -*-
+"""速览：CBAM 条下移，换入俄军空袭（国际重大事件进速览，11-30 教训）"""
+import io
+
+P = "05_归档/2026-12/新闻晚报_2026-12-01.md"
+s = io.open(P, encoding="utf-8").read()
+
+old = ("5. **商务部就欧盟碳边境调节机制及扩围提案对华影响公开征求意见。** "
+       "意见期12月1日至31日，为期一个月。"
+       "（[腾讯新闻](https://news.qq.com/rain/a/20261201A0CPN100)｜时间：12月1日）")
+new = ("5. **俄军对乌发动大规模空袭，基辅5人死亡、数十人受伤。** "
+       "泽连斯基称俄方发射40枚导弹及近百架无人机，切尔卡瑟跨河桥梁被击中。"
+       "（[腾讯新闻](https://news.qq.com/rain/a/20261201A0E6J200)｜时间：12月1日）")
+assert old in s
+s = s.replace(old, new, 1)
+io.open(P, "w", encoding="utf-8").write(s)
+print("✓ 速览第5条已换为俄军空袭")
+for ln in s.split("## 一、晚报速览")[1].split("---")[0].strip().split("\n\n"):
+    if ln.strip()[:1] in "12345678":
+        print(len(ln.strip()), ln.strip()[:18])

@@ -1,1 +1,74 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBzeXMKClAgPSAiMDdf5Li05pe2L+eVmeeXlV8yMDI2LTEyLTA1X+aWsOmXu+WNiOaKpS5tZCIKcyA9IGlvLm9wZW4oUCwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpCm8gPSBsZW4ocykKCmZvciBrIGluIFsi5rKh5pyJ5oqKKirmvJTnpLrvvI/lj5HluIPkvJoqKuWGmeaIkOW3sumHj+S6pyIsCiAgICAgICAgICAi5rKh5pyJ5oqKKirljZXkuIDlnLrmma/miJDlip/njocqKuWGmeaIkOmAmueUqOiDveWKmyIsCiAgICAgICAgICAi5rKh5pyJ5oqKKirljoLllYbml7bpl7TooagqKuWGmeaIkOehruWumuiKgueCuSIsCiAgICAgICAgICAi5Y6C5ZWG5Y+C5pWw5Z2H5Yag44CM5YWs5Y+456ew77yP5a6Y5pa556ew44CNIl06CiAgICBvbGQgPSAiLSBbIF0gIiArIGsKICAgIGlmIG9sZCBub3QgaW4gczoKICAgICAgICBwcmludCgiTUlTUyBjaGVja2JveDoiLCBrKTsgc3lzLmV4aXQoMSkKICAgIHMgPSBzLnJlcGxhY2Uob2xkLCAiLSBbeF0gIiArIGssIDEpCgpyZXBzID0gWwogICAgKCJ8IOacrOeql+WPo+W/hemHh+a4heWNleWFsSBuIOadoSB8IF9fX18g5p2hIHwiLAogICAgICJ8IOacrOeql+WPo+W/hemHh+a4heWNleWFsSBuIOadoSB8IDI0IOadoSB8IiksCiAgICAoInwg56i/5Lit5bey6KeB5oqlIG4g5p2hIHwgX19fXyDmnaEgfCIsCiAgICAgInwg56i/5Lit5bey6KeB5oqlIG4g5p2hIHwgMjQg5p2hIHwiKSwKICAgICgifCDmnKrov5vnqL/nmoTmnaHnm67lj4rnkIbnlLEgfCBfX19f77yI5peg5YiZ5YaZ44CM5peg44CN77yJIHwiLAogICAgICJ8IOacqui/m+eov+eahOadoeebruWPiueQhueUsSB8IOaXoO+8iDI0IOadoeWFqOmDqOingeaKpe+8jOaYjue7huingSA0LjEg6ZmE6KGo77yJIHwiKSwKICAgICgifCDlv4Xph4fkuZ3nsbvliKTlrprmmK/lkKbmnInor6/liKQgfCDimJAg5peg44CA4piQIOacie+8iOivtOaYju+8ml9fX19fX++8iSB8IiwKICAgICAifCDlv4Xph4fkuZ3nsbvliKTlrprmmK/lkKbmnInor6/liKQgfCDimJEg5peg44CA4piQIOacie+8iOivtOaYju+8ml9fX19fX++8iSB8IiksCiAgICAoInwg56eR5oqA5LiJ57q/5b2S57q/5piv5ZCm5q2j56GuIHwg4piQIOato+ehruOAgOKYkCDpnIDosIPmlbTvvIjor7TmmI7vvJpfX19fX1/vvIkgfCIsCiAgICAgInwg56eR5oqA5LiJ57q/5b2S57q/5piv5ZCm5q2j56GuIHwg4piRIOato+ehruOAgOKYkCDpnIDosIPmlbTvvIjor7TmmI7vvJpfX19fX1/vvIkgfCIpLAogICAgKCJ8IDQuMSDmuIXljZXmmK/lkKbpgJDmnaHmoLjov4cgfCDimJAg5bey5qC477yIbiDmnaHop4HmiqUgbiDmnaHvvInjgIDimJAg5pyq5qC477yI5LiN5b6X562+5Y+R77yJIHwiLAogICAgICJ8IDQuMSDmuIXljZXmmK/lkKbpgJDmnaHmoLjov4cgfCDimJEg5bey5qC477yIMjQg5p2h6KeB5oqlIDI0IOadoe+8ieOAgOKYkCDmnKrmoLjvvIjkuI3lvpfnrb7lj5HvvIkgfCIpLApdCmZvciBvbGQsIG5ldyBpbiByZXBzOgogICAgaWYgb2xkIG5vdCBpbiBzOgogICAgICAgIHByaW50KCJNSVNTOiIsIG9sZFs6NDBdKTsgc3lzLmV4aXQoMSkKICAgIHMgPSBzLnJlcGxhY2Uob2xkLCBuZXcsIDEpCgojIDQuMSDpmYTmmI7nu4booagKYW5jaG9yID0gIioq5Lik5Liq5pWw5a2X5LiN562J5Y2z5Li65ryP6YeH77yM6aG75YWI6KGl56i/5oiW5YaZ5piO5LiN6YeH55CG55Sx77yM5YaN562+5Y+R44CCKioiCmRldGFpbCA9IGFuY2hvciArICIiIgoKKirmnKzmnJ/lv4Xph4fmuIXljZXmmI7nu4bvvIgyNCDmnaHvvIzpgJDmnaHlr7nlupTop4HmiqXkvY3nva7vvIkqKgoKfCAjIHwg57G7IHwg5b+F6YeH6aG5IHwg6KeB5oql5L2N572uIHwKfC0tLXwtLS18LS0tfC0tLXwKfCAxIHwg4pGgIHwg5Lit5Yqe5Zu95Yqe5Z+656GA5pWZ6IKy6auY6LSo6YeP5Y+R5bGV5oSP6KeBIHwg5LqMIHwKfCAyIHwg4pGgIHwg5L2P5bu66YOo562JOemDqOmXqOOAjOS6uuW3peaZuuiDvSvln47luILmsrvnkIbjgI0gfCDkuowgfAp8IDMgfCDikaAgfCDjgIrnlLXnvZHlhazlubPlvIDmlL7nm5HnrqHlip7ms5XjgIsgfCDkuIkgfAp8IDQgfCDikaAgfCDmsb3ovabmlrDmioDmnK/mlrDlt6XoibrmlrDmnZDmlpnlh4blhaXlip7ms5UgfCDkuIkgfAp8IDUgfCDikaAgfCDlj5HmlLnlp5TlkJHmsJHkvIHmjqjku4s0NuS4qumhueebriA5MDHkur8gfCDkuIkgfAp8IDYgfCDikaAgfCAyMDI35bm054eD5paZ5rK56Z2e5Zu96JCl6LS45piT6L+b5Y+j5YWB6K646YePIHwg5LiJIHwKfCA3IHwg4pGgIHwg5raI6Ziy5bel5L2c44CM5Y2B5LqU5LqU44CN6KeE5YiSIHwg5LiJIHwKfCA4IHwg4pGgIHwg5Z+O6ZWH54eD5rCU6YeN5aSn6ZqQ5oKj5Yik5a6a5YeG5YiZ5by65Yi25oCn5Zu95qCHIHwg5LqMIHwKfCA5IHwg4pGhIHwgQ1I0NTAg5Yqo6L2m57uE6K6+6K6h5a6a5Z6LIHwg5LqM77yP5Y2BIHwKfCAxMCB8IOKRoSB8IOWFqOWbvemmluWNleOAjOivgeeUteWQiOS4gOOAjei3qOWig+e7v+eUtSB8IOWbm++8j+WNgSB8CnwgMTEgfCDikaEgfCDmt7HmuK/pgJrlvIDpgJrljYHlkajlubQgMTc4LjMg5LiH5Lq/IHwg5YWtIHwKfCAxMiB8IOKRoiB8IOawlOixoeWxgOaatOmbquWvkua9ruWbm+e6p+W6lOaApeWTjeW6lCB8IOS6jO+8j+WNgSB8CnwgMTMgfCDikaIgfCDogZTlpKfpgJrov4fkuK3lm73jgIzlkozlubPliKnnlKjlm73pmYXlkIjkvZzjgI3lhrPorq4gfCDkuZ0gfAp8IDE0IHwg4pGjIHwg576O6IKh5LiJ5aSn5oyH5pWw5pS26LeM44CB57qz5oyH6LeMMi4zNyUgfCDlha0gfAp8IDE1IHwg4pGjIHwg57uP5ZCI57uE57uH6aKE6K6h5pel5pysMjAyNuW5tEdEUOWinjAuOSUgfCDlha0gfAp8IDE2IHwg4pGk4pGlIHwgMTHmnIjlpKflrpfllYblk4Hku7fmoLzmjIfmlbAxMzEuOeeCuSB8IOWbm++8j+WNgSB8CnwgMTcgfCDikaQgfCDltJTkuJzmoJHvvJox4oCUMTDmnIjoh6rkuLvlk4HniYzmtbflpJY0ODHkuIflj7AgfCDlm5sgfAp8IDE4IHwg4pGlIHwg546w6LSn6buE6YeRVuWei+WPjei9rOaKpTM3OTXnvo7lhYMgfCDlha0gfAp8IDE5IHwg4pGlIHwg5Yqg5a+G6LSn5biB5pq06LeM44CBNTLkuIfkurrniIbku5MgfCDlha0gfAp8IDIwIHwg4pGnIHwg6LGq5aiB6ZuG5ZuiODQuMjnkur/mlLbotK3pla3oiq/lhYnnlLUgfCDkuIMgfAp8IDIxIHwg4pGnIHwg5Y2O6ZSQ57K+5a+GNy4y5Lq/5pS26LSt5piO5ZKM6YCa6L6+IHwg5LiDIHwKfCAyMiB8IOKRp+KRqCB8IOmhuuS4sOWbnuW6lOWtkOWFrOWPuOiiq+aaguWBnOWFqOWGm+mHh+i0rei1hOagvCB8IOS4gyB8CnwgMjMgfCDikaggfCDmipfph4/lrZDlr4bnoIHmpoLlv7XmvoTmuIXvvIjlpKfllJDnlLXkv6HnrYnvvIkgfCDlhasgfAp8IDI0IHwg4pGoIHwgT3BlbkFJ5bm05YyW6JCl5pS257qmNTAw5Lq/576O5YWD77yI5pyq6K+B5a6e77yJIHwg5YWrIHwKIiIiCmlmIGFuY2hvciBub3QgaW4gczoKICAgIHByaW50KCJNSVNTIGFuY2hvciIpOyBzeXMuZXhpdCgxKQpzID0gcy5yZXBsYWNlKGFuY2hvciwgZGV0YWlsLCAxKQoKaW8ub3BlbihQLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMpCnByaW50KCJvayIsIG8sICItPiIsIGxlbihzKSwgIl9fX19sZWZ0Iiwgcy5jb3VudCgiX19fXyIpKQ==
+# -*- coding: utf-8 -*-
+import io, sys
+
+P = "07_临时/留痕_2026-12-05_新闻午报.md"
+s = io.open(P, encoding="utf-8").read()
+o = len(s)
+
+for k in ["没有把**演示／发布会**写成已量产",
+          "没有把**单一场景成功率**写成通用能力",
+          "没有把**厂商时间表**写成确定节点",
+          "厂商参数均冠「公司称／官方称」"]:
+    old = "- [ ] " + k
+    if old not in s:
+        print("MISS checkbox:", k); sys.exit(1)
+    s = s.replace(old, "- [x] " + k, 1)
+
+reps = [
+    ("| 本窗口必采清单共 n 条 | ____ 条 |",
+     "| 本窗口必采清单共 n 条 | 24 条 |"),
+    ("| 稿中已见报 n 条 | ____ 条 |",
+     "| 稿中已见报 n 条 | 24 条 |"),
+    ("| 未进稿的条目及理由 | ____（无则写「无」） |",
+     "| 未进稿的条目及理由 | 无（24 条全部见报，明细见 4.1 附表） |"),
+    ("| 必采九类判定是否有误判 | ☐ 无　☐ 有（说明：______） |",
+     "| 必采九类判定是否有误判 | ☑ 无　☐ 有（说明：______） |"),
+    ("| 科技三线归线是否正确 | ☐ 正确　☐ 需调整（说明：______） |",
+     "| 科技三线归线是否正确 | ☑ 正确　☐ 需调整（说明：______） |"),
+    ("| 4.1 清单是否逐条核过 | ☐ 已核（n 条见报 n 条）　☐ 未核（不得签发） |",
+     "| 4.1 清单是否逐条核过 | ☑ 已核（24 条见报 24 条）　☐ 未核（不得签发） |"),
+]
+for old, new in reps:
+    if old not in s:
+        print("MISS:", old[:40]); sys.exit(1)
+    s = s.replace(old, new, 1)
+
+# 4.1 附明细表
+anchor = "**两个数字不等即为漏采，须先补稿或写明不采理由，再签发。**"
+detail = anchor + """
+
+**本期必采清单明细（24 条，逐条对应见报位置）**
+
+| # | 类 | 必采项 | 见报位置 |
+|---|---|---|---|
+| 1 | ① | 中办国办基础教育高质量发展意见 | 二 |
+| 2 | ① | 住建部等9部门「人工智能+城市治理」 | 二 |
+| 3 | ① | 《电网公平开放监管办法》 | 三 |
+| 4 | ① | 汽车新技术新工艺新材料准入办法 | 三 |
+| 5 | ① | 发改委向民企推介46个项目 901亿 | 三 |
+| 6 | ① | 2027年燃料油非国营贸易进口允许量 | 三 |
+| 7 | ① | 消防工作「十五五」规划 | 三 |
+| 8 | ① | 城镇燃气重大隐患判定准则强制性国标 | 二 |
+| 9 | ② | CR450 动车组设计定型 | 二／十 |
+| 10 | ② | 全国首单「证电合一」跨境绿电 | 四／十 |
+| 11 | ② | 深港通开通十周年 178.3 万亿 | 六 |
+| 12 | ③ | 气象局暴雪寒潮四级应急响应 | 二／十 |
+| 13 | ③ | 联大通过中国「和平利用国际合作」决议 | 九 |
+| 14 | ④ | 美股三大指数收跌、纳指跌2.37% | 六 |
+| 15 | ④ | 经合组织预计日本2026年GDP增0.9% | 六 |
+| 16 | ⑤⑥ | 11月大宗商品价格指数131.9点 | 四／十 |
+| 17 | ⑤ | 崔东树：1—10月自主品牌海外481万台 | 四 |
+| 18 | ⑥ | 现货黄金V型反转报3795美元 | 六 |
+| 19 | ⑥ | 加密货币暴跌、52万人爆仓 | 六 |
+| 20 | ⑧ | 豪威集团84.29亿收购镭芯光电 | 七 |
+| 21 | ⑧ | 华锐精密7.2亿收购明和通达 | 七 |
+| 22 | ⑧⑨ | 顺丰回应子公司被暂停全军采购资格 | 七 |
+| 23 | ⑨ | 抗量子密码概念澄清（大唐电信等） | 八 |
+| 24 | ⑨ | OpenAI年化营收约500亿美元（未证实） | 八 |
+"""
+if anchor not in s:
+    print("MISS anchor"); sys.exit(1)
+s = s.replace(anchor, detail, 1)
+
+io.open(P, "w", encoding="utf-8").write(s)
+print("ok", o, "->", len(s), "____left", s.count("____"))

@@ -1,1 +1,11 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KcCA9ICfml6XlpI3nm5jljaFfMjAyNi0xMi5tZCcKcyA9IG9wZW4ocCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCm5vdGUgPSAoJ1xuXG4+ICoqMjAyNi0xMi0xNSDmmZrmiqXooaXorrDvvIgyMTowMe+8iSoq77ya56uZ54K5IDIxOjAwIOWHhueCueS4iue6v+OAgee6v+S4iuWbnuW9kuWFqOi/h++8mycKICAgICAgICAn5b6u5L+hIGZpbmlzaCDkuo4gMjE6MDA6MzTvvI8yMTowMDo1MCDkuKTmrKEgcmV0IC0yIHByZXBhcmUgZmFpbGVk77yI5LiL6KGM5Lya6K+d5LiN5rS76LeD77yM5pys5pyI56ysIE4g5qyh77yJ77yMJwogICAgICAgICdzdGF0dXMg6L+U5Zue56CBIDjjgIHor7vogIXmnKrmlLbliLDjgILkuKTmrKHph43or5XljbPlgZzmiYvvvIzmnKrnqbrot5EgYWNxdWlyZeOAgicKICAgICAgICAn5oiQ56i/77yP5py65qOAIEEwQjDvvI80OSDllK/kuIDpk77mjqXlhaggMjAw77yP56uZ54K55YWo57u/77yM5ZSv5b6u5L+h5pyq6YCB6L6+4oCU4oCUJwogICAgICAgICflrojml7borrDnq5nngrkgMS8x44CB5b6u5L+h5b6F6K+76ICF5omL5py65Y+R5raI5oGv5r+A5rS75Lya6K+d5ZCO6YeN5o6o77yI6YeN5o6o5oiQ5Yqf5Lqm5oyJ6L+f5Yiw6K6h77yJ44CCXG4nKQpzID0gcy5yc3RyaXAoKSArIG5vdGUKb3BlbihwLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMpCnByaW50KCdub3RlIGFkZGVkIGNsZWFubHknKQo=
+# -*- coding: utf-8 -*-
+p = '日复盘卡_2026-12.md'
+s = open(p, encoding='utf-8').read()
+note = ('\n\n> **2026-12-15 晚报补记（21:01）**：站点 21:00 准点上线、线上回归全过；'
+        '微信 finish 于 21:00:34／21:00:50 两次 ret -2 prepare failed（下行会话不活跃，本月第 N 次），'
+        'status 返回码 8、读者未收到。两次重试即停手，未空跑 acquire。'
+        '成稿／机检 A0B0／49 唯一链接全 200／站点全绿，唯微信未送达——'
+        '守时记站点 1/1、微信待读者手机发消息激活会话后重推（重推成功亦按迟到计）。\n')
+s = s.rstrip() + note
+open(p, 'w', encoding='utf-8').write(s)
+print('note added cleanly')

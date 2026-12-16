@@ -1,1 +1,15 @@
-aW1wb3J0IHJlCnAgPSAiQzovVXNlcnMvQWRtaW5pc3RyYXRvci9Xb3JrQnVkZHkvc3BhY2VzLzIwMjZfMTFfMTlfMjEtMDktMjEv57yW6L6R6YOoLzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+WNiOaKpV8yMDI2LTEyLTAyLm1kIgpzID0gb3BlbihwLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKc2VjcyA9IHJlLnNwbGl0KHIiXG4jIyAiLCBzKQpuYW1lcyA9IFt4LnNwbGl0KCJcbiIpWzBdLnN0cmlwKCkgZm9yIHggaW4gc2Vjc1sxOl1dCnByaW50KCLoioLmlbAiLCBsZW4obmFtZXMpLCBuYW1lcykKCmJvZHkgPSAiXG4jIyAiLmpvaW4oc2Vjc1syOl0pICAjIOS6jOiKguS5i+WQjgprZXlzID0gWyLmsqrmjIciLCAiNzA2MOS6vyIsICLnlJ/nianliLbpgKAiLCAi5paw5LiA5Luj6YCa5L+h572RIiwgIuaYh+iFvjk1MERUIiwgIueogOWcn+awuOejgSIsICLml6Xpn6kiLCAi5LyK5pyXIl0KZm9yIGsgaW4ga2V5czoKICAgIHByaW50KGssICItPiIsIGJvZHkuY291bnQoayksICLmrKEiKQpwcmludCgiLS0tLSDlkIToioLmnaHmlbAgLS0tLSIpCmZvciBpLCB4IGluIGVudW1lcmF0ZShzZWNzWzE6XSwgMSk6CiAgICBuID0gbGVuKHJlLmZpbmRhbGwociJeXHMqWy0qXVxzKyIsIHgsIGZsYWdzPXJlLk0pKSBpZiBpID4gMSBlbHNlIGxlbihyZS5maW5kYWxsKHIiXlxkK1wuXHMrIiwgeCwgZmxhZ3M9cmUuTSkpCiAgICBwcmludChpLCBuYW1lc1tpLTFdLCBuKQ==
+import re
+p = "C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻午报_2026-12-02.md"
+s = open(p, encoding='utf-8').read()
+secs = re.split(r"\n## ", s)
+names = [x.split("\n")[0].strip() for x in secs[1:]]
+print("节数", len(names), names)
+
+body = "\n## ".join(secs[2:])  # 二节之后
+keys = ["沪指", "7060亿", "生物制造", "新一代通信网", "昇腾950DT", "稀土永磁", "日韩", "伊朗"]
+for k in keys:
+    print(k, "->", body.count(k), "次")
+print("---- 各节条数 ----")
+for i, x in enumerate(secs[1:], 1):
+    n = len(re.findall(r"^\s*[-*]\s+", x, flags=re.M)) if i > 1 else len(re.findall(r"^\d+\.\s+", x, flags=re.M))
+    print(i, names[i-1], n)

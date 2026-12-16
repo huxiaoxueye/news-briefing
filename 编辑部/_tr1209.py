@@ -1,1 +1,27 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IHJlCgpwID0gJzA3X+S4tOaXti/nlZnnl5VfMjAyNi0xMi0wOV/mlrDpl7vml6nmiqUubWQnCnMgPSBvcGVuKHAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQoKcyA9IHJlLnN1YihyJ1x8IOacrOeql+WPo+W/hemHh+a4heWNleWFsSBuIOadoSBcfCBfKyDmnaEgXHwnLCAnfCDmnKznqpflj6Plv4Xph4fmuIXljZXlhbEgbiDmnaEgfCAzNSDmnaEgfCcsIHMpCnMgPSByZS5zdWIocidcfCDnqL/kuK3lt7Lop4HmiqUgbiDmnaEgXHwgXysg5p2hIFx8JywgJ3wg56i/5Lit5bey6KeB5oqlIG4g5p2hIHwgMzUg5p2hIHwnLCBzKQpzID0gcmUuc3ViKHInXHwg5pyq6L+b56i/55qE5p2h55uu5Y+K55CG55SxIFx8IF8r77yI5peg5YiZ5YaZ44CM5peg44CN77yJIFx8JywKICAgICAgICAgICAnfCDmnKrov5vnqL/nmoTmnaHnm67lj4rnkIbnlLEgfCDml6DvvIjlt67pm4bmiqXlh7rnmoTpgJrkv6HnvZHmjqjov5vkvJrjgIHmlrDog73mupDovabpm7bllK7jgIHkuZjogZTmlbDmja7lnYflt7LlnKgxMi0wOOaZmuaKpeingeaKpe+8iSB8JywgcykKCnMgPSBzLnJlcGxhY2UoJ3wg5b+F6YeH5Lmd57G75Yik5a6a5piv5ZCm5pyJ6K+v5YikIHwg4piQIOaXoCcsICd8IOW/hemHh+S5neexu+WIpOWumuaYr+WQpuacieivr+WIpCB8IOKYkSDml6AnKQpzID0gcy5yZXBsYWNlKCd8IOenkeaKgOS4iee6v+W9kue6v+aYr+WQpuato+ehriB8IOKYkCDmraPnoa4nLCAnfCDnp5HmioDkuInnur/lvZLnur/mmK/lkKbmraPnoa4gfCDimJEg5q2j56GuJykKcyA9IHMucmVwbGFjZSgn4piQIOW3suaguO+8iG4g5p2h6KeB5oqlIG4g5p2h77yJJywgJ+KYkSDlt7LmoLjvvIgzNSDmnaHop4HmiqUgMzUg5p2h77yJJykKCkwgPSBzLnNwbGl0KCdcbicpCmZvciBpLCBsbiBpbiBlbnVtZXJhdGUoTCk6CiAgICBpZiAnWyBdIOayoeacieaKiicgaW4gbG4gb3IgJ1sgXSDljoLllYblj4LmlbDlnYflhqAnIGluIGxuOgogICAgICAgIExbaV0gPSBsbi5yZXBsYWNlKCctIFsgXScsICctIFt4XScpCnMgPSAnXG4nLmpvaW4oTCkKCm9wZW4ocCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzKQoKdCA9IG9wZW4ocCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCmZvciBrIGluIFsnMzUg5p2hIHwnLCAn4piRIOaXoCcsICfimJEg5q2j56GuJywgJ+KYkSDlt7LmoLjvvIgzNSDmnaHop4HmiqUgMzUg5p2h77yJJ106CiAgICBwcmludCgoJ09LICAnIGlmIGsgaW4gdCBlbHNlICdNSVNTJyksIGspCnByaW50KCfliankvZkgLSBbIF06JywgdC5jb3VudCgnLSBbIF0nKSk=
+# -*- coding: utf-8 -*-
+import re
+
+p = '07_临时/留痕_2026-12-09_新闻早报.md'
+s = open(p, encoding='utf-8').read()
+
+s = re.sub(r'\| 本窗口必采清单共 n 条 \| _+ 条 \|', '| 本窗口必采清单共 n 条 | 35 条 |', s)
+s = re.sub(r'\| 稿中已见报 n 条 \| _+ 条 \|', '| 稿中已见报 n 条 | 35 条 |', s)
+s = re.sub(r'\| 未进稿的条目及理由 \| _+（无则写「无」） \|',
+           '| 未进稿的条目及理由 | 无（差集报出的通信网推进会、新能源车零售、乘联数据均已在12-08晚报见报） |', s)
+
+s = s.replace('| 必采九类判定是否有误判 | ☐ 无', '| 必采九类判定是否有误判 | ☑ 无')
+s = s.replace('| 科技三线归线是否正确 | ☐ 正确', '| 科技三线归线是否正确 | ☑ 正确')
+s = s.replace('☐ 已核（n 条见报 n 条）', '☑ 已核（35 条见报 35 条）')
+
+L = s.split('\n')
+for i, ln in enumerate(L):
+    if '[ ] 没有把' in ln or '[ ] 厂商参数均冠' in ln:
+        L[i] = ln.replace('- [ ]', '- [x]')
+s = '\n'.join(L)
+
+open(p, 'w', encoding='utf-8').write(s)
+
+t = open(p, encoding='utf-8').read()
+for k in ['35 条 |', '☑ 无', '☑ 正确', '☑ 已核（35 条见报 35 条）']:
+    print(('OK  ' if k in t else 'MISS'), k)
+print('剩余 - [ ]:', t.count('- [ ]'))

@@ -1,1 +1,13 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KcCA9IHIiMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75pep5oqlXzIwMjYtMTItMDEubWQiCmxpbmVzID0gb3BlbihwLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkuc3BsaXQoIlxuIikKTkVXID0ge30KIyDlrofmoJEg4oaSIOS4nOaWuei0ouWvjO+8iOS4reWbveivgeWIuOaKpe+8iQpORVdbNzNdID0gJy0gKirlrofmoJHnp5HmioDnjovlhbTlhbTvvJroiq/niYfkuqfog73pnIDmsYLlsIblkYjmlbDljYHlgI3oh7PmlbDnmb7lgI3lop7plb8qKu+8muWcqOesrOS5neWxiuS4reWbveS8geS4muiuuuWdm+S4iuihqOekuu+8jOmaj+edgEFJ6IO95Yqb5aKe5by677yM5pyq5p2l5pyA6YeN6KaB55qE5piv5pWw5o2u5ZKM566X5Yqb77yM5b2T5YmN6Iqv54mH5Lqn6IO96L+c6L+c5LiN5aSf77yM5aSn6KeE5qih5o+Q5Y2H6Iqv54mH5Lqn6IO95piv5Lqn5Lia5Y+R5bGV6L+r5YiH6ZyA5rGC44CC5LuW5Yik5pat5b+r5YiZ5piO5bm05Y+v6K6p5py65Zmo5Lq66L+b5YWl57qmODAl6ZmM55Sf5Zy65pmv5bm25a6M5oiQODAl5Lu75Yqh44CC5bGe5Y6C5ZWG5YWs5byA6KGo5oCB44CC77yI5p2l5rqQ77yaW+S4nOaWuei0ouWvjOe9kV0oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTEzMDM5NDMyNjcxNzMuaHRtbCnvvZzlj5HluIPvvJoxMeaciDMw5pel77yJJwojIOWTiOWhnueJuSDihpIg5Lic5pa56LSi5a+M5a6H5qCR56i/5LiN5ZCr77yb5pS55oyCIE1TQ0kg56i/5LiN6KGM44CC55So6LSi6IGU56S+IDI1NDg5MDcg5Y+q5Ymp5q2k5aSEIOKGkiDkv53nlZkKIyBNU0NJIOKGkiDor4HliLjml7bmiqXnvZEKTkVXWzEwMV0gPSAnLSAqKk1TQ0nkuK3lm73mjIfmlbDosIPmlbTnlJ/mlYjvvIzmlrDnurPlhaUz5Y+q44CB5YmU6ZmkMzjlj6oqKu+8mjEx5pyIMzDml6XmlLbnm5jlkI7nlJ/mlYjvvIzmlrDnurPlhaXljY7nlLXmlrDog73jgIHkupHljZfplJfkuJrjgIHkuK3pmYXml63liJvvvIhI6IKh77yJ77yb5YmU6ZmkMzjlj6rvvIzlkKsyMuWPqkHogqHjgIExNeWPqua4r+iCoeWPijHlj6pBRFLjgILooqvliZTpmaRB6IKh5ZCr5a6J55Cq6YW15q+N44CB5YyX5paw5bu65p2Q44CB5ZCI55ub56GF5Lia44CB54ix576O5a6i44CB5Zu955u+6YeP5a2Q562J44CC77yI5p2l5rqQ77yaW+ivgeWIuOaXtuaKpee9kV0oaHR0cHM6Ly93d3cuc3Rjbi5jb20vYXJ0aWNsZS9kZXRhaWwvNDM2MDMwMi5odG1sKe+9nOWPkeW4g++8mjEy5pyIMeaXpe+8iScKZm9yIGssIHYgaW4gTkVXLml0ZW1zKCk6CiAgICBsaW5lc1trLTFdID0gdgpvcGVuKHAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUoIlxuIi5qb2luKGxpbmVzKSkKcHJpbnQoIm9rIik=
+# -*- coding: utf-8 -*-
+p = r"05_归档/2026-12/新闻早报_2026-12-01.md"
+lines = open(p, encoding="utf-8").read().split("\n")
+NEW = {}
+# 宇树 → 东方财富（中国证券报）
+NEW[73] = '- **宇树科技王兴兴：芯片产能需求将呈数十倍至数百倍增长**：在第九届中国企业论坛上表示，随着AI能力增强，未来最重要的是数据和算力，当前芯片产能远远不够，大规模提升芯片产能是产业发展迫切需求。他判断快则明年可让机器人进入约80%陌生场景并完成80%任务。属厂商公开表态。（来源：[东方财富网](https://finance.eastmoney.com/a/202611303943267173.html)｜发布：11月30日）'
+# 哈塞特 → 东方财富宇树稿不含；改挂 MSCI 稿不行。用财联社 2548907 只剩此处 → 保留
+# MSCI → 证券时报网
+NEW[101] = '- **MSCI中国指数调整生效，新纳入3只、剔除38只**：11月30日收盘后生效，新纳入华电新能、云南锗业、中际旭创（H股）；剔除38只，含22只A股、15只港股及1只ADR。被剔除A股含安琪酵母、北新建材、合盛硅业、爱美客、国盾量子等。（来源：[证券时报网](https://www.stcn.com/article/detail/4360302.html)｜发布：12月1日）'
+for k, v in NEW.items():
+    lines[k-1] = v
+open(p, "w", encoding="utf-8").write("\n".join(lines))
+print("ok")

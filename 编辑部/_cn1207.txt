@@ -1,1 +1,74 @@
-5beo5r2u5YWs5ZGKICBjbmZlZWQucHkgdjEuMA0K5Yy66Ze077yaMjAyNi0xMi0wNn4yMDI2LTEyLTA344CA772c44CA6K+N6KGo77ya6YeN5aSn6LWE5Lqn6YeN57uE44CB6YeN57uE44CB5a6e6ZmF5o6n5Yi25Lq644CB5pS26LSt44CB5a6a5aKe44CB6Z2e5YWs5byA5Y+R6KGM44CB5Y+v6L2s5YC644CB5Zue6LSt44CB5aKe5oyB44CB5YiG57qi44CB5Lia57up6aKE5ZGK44CB6IKh5p2D5r+A5Yqx44CB5Lit5qCH44CB6aKE5Lit5qCH44CB6YeN5aSn5ZCI5ZCM44CB6K+J6K6844CB5aSE572a44CB56uL5qGI44CB6YCA5biC44CB5YGc54mM44CB5YeP5oyBDQrlkb3kuK0gMTUg5p2hDQoNCuKWoCDph43nu4TlubbotK3vvIg3IOadoe+8iQ0KICAgMS4gWzY4ODE5OV0g5LmF5pel5paw5p2Q44CAMjAyNi0xMi0wN++8iOS7heaXpeacn++8iQ0KICAgICAg5aSp5rSl5LmF5pel5paw5p2Q5paZ6IKh5Lu95pyJ6ZmQ5YWs5Y+45YWz5LqO6IGU5ZCI5oqV6LWE5Lq65YWx5ZCM5a+55aSW5oqV6LWE5pqo5pS26LStSWduaXRpb24gTmV3IE1pZGNvIEIuVi4xMDAl6IKh5p2D55qE6L+b5bGV5YWs5ZGKDQogICAgICBodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDcvMTIyNTcxMDQ0Ny5QREYNCiAgICAgIOWRveS4reivje+8muaUtui0rQ0KICAgMi4gWzMwMTI2Nl0g5a6H6YKm5paw5p2Q44CAMjAyNi0xMi0wN++8iOS7heaXpeacn++8iQ0KICAgICAg6IuP5bee5b6357+O5LyB5Lia566h55CG5ZKo6K+i5pyJ6ZmQ5YWs5Y+45YWz5LqO6KaB57qm5pS26LSt5o+Q56S65oCn5YWs5ZGK5pyf5ruhOTDml6XnmoTor7TmmI4NCiAgICAgIGh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0wNy8xMjI1NzA5Mjg5LlBERg0KICAgICAg5ZG95Lit6K+N77ya5pS26LStDQogICAzLiBbMDAyNzc0XSDlv6vmhI/nlLXmoq/jgIAyMDI2LTEyLTA377yI5LuF5pel5pyf77yJDQogICAgICDlv6vmhI/nlLXmoq/ogqHku73mnInpmZDlhazlj7jmi5/ov5vooYzogqHmnYPmlLbotK3miYDmtonlj4rnmoTkuIrmtbfmsZ/mnKjmmbrog73np5HmioDmnInpmZDlhazlj7jogqHkuJzlhajpg6jmnYPnm4rku7flgLzotYTkuqfor4TkvLDmiqXlkYoNCiAgICAgIGh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0wNy8xMjI1NzA5NzQyLlBERg0KICAgICAg5ZG95Lit6K+N77ya5pS26LStDQogICA0LiBbMDAyNzc0XSDlv6vmhI/nlLXmoq/jgIAyMDI2LTEyLTA377yI5LuF5pel5pyf77yJDQogICAgICDlhbPkuo7lr7nkuIrmtbfmsZ/mnKjmmbrog73np5HmioDmnInpmZDlhazlj7jov5vooYzlop7otYTlj4rogqHmnYPmlLbotK3nmoTlhazlkYoNCiAgICAgIGh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0wNy8xMjI1NzA5NzQwLlBERg0KICAgICAg5ZG95Lit6K+N77ya5pS26LStDQogICA1LiBbMDAyNTAxXSAqU1TliKnmupDjgIAyMDI2LTEyLTA377yI5LuF5pel5pyf77yJDQogICAgICDlhbPkuo7lrp7pmYXmjqfliLbkurrlop7mjIHlhazlj7jogqHku73orqHliJLnmoTlhazlkYoNCiAgICAgIGh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0wNy8xMjI1NzA4OTMyLlBERg0KICAgICAg5ZG95Lit6K+N77ya5a6e6ZmF5o6n5Yi25Lq644CB5aKe5oyBDQogICA2LiBbMDAyMjgzXSDlpKnmtqblt6XkuJrjgIAyMDI2LTEyLTA377yI5LuF5pel5pyf77yJDQogICAgICDlhbPkuo7mi5/mlLbotK3looPlpJblhazlj7jogqHmnYPlj4rlooPlhoXotYTkuqfnmoTlhazlkYrvvIjmm7TmraPlkI7vvIkNCiAgICAgIGh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0wNy8xMjI1NzEwNDQwLlBERg0KICAgICAg5ZG95Lit6K+N77ya5pS26LStDQogICA3LiBbMDAyMjgzXSDlpKnmtqblt6XkuJrjgIAyMDI2LTEyLTA377yI5LuF5pel5pyf77yJDQogICAgICDlhbPkuo7mi5/mlLbotK3looPlpJblhazlj7jogqHmnYPlj4rlooPlhoXotYTkuqflhazlkYrnmoTmm7TmraPlhazlkYoNCiAgICAgIGh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0wNy8xMjI1NzEwNDM5LlBERg0KICAgICAg5ZG95Lit6K+N77ya5pS26LStDQoNCuKWoCDlho3ono3otYTvvIgxIOadoe+8iQ0KICAgMS4gWzY4ODIwMF0g5Y2O5bOw5rWL5o6n44CAMjAyNi0xMi0wN++8iOS7heaXpeacn++8iQ0KICAgICAg5Y2O5bOw5rWL5o6n5YWz5LqO5Y+v6L2s5YC65oqV6LWE6ICF6YCC5b2T5oCn6KaB5rGC55qE6aOO6Zmp5o+Q56S65oCn5YWs5ZGKDQogICAgICBodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDcvMTIyNTcxMDQzNC5QREYNCiAgICAgIOWRveS4reivje+8muWPr+i9rOWAug0KDQrilqAg5Zue6LSt5aKe5oyB77yINSDmnaHvvIkNCiAgIDEuIFs2MDM4NTldIOiDveenkeenkeaKgOOAgDIwMjYtMTItMDfvvIjku4Xml6XmnJ/vvIkNCiAgICAgIOWFs+S6juaUtuWIsOWbnui0reS4k+mhuei0t+asvuaJv+ivuuWHveeahOWFrOWRig0KICAgICAgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MTA0MzMuUERGDQogICAgICDlkb3kuK3or43vvJrlm57otK0NCiAgIDIuIFs2MDMyMTNdIOmVh+a0i+WPkeWxleOAgDIwMjYtMTItMDfvvIjku4Xml6XmnJ/vvIkNCiAgICAgIOa1meaxn+mVh+a0i+WPkeWxleiCoeS7veaciemZkOWFrOWPuOWFs+S6jua1meaxn+ayquadreeUrOmrmOmAn+WFrOi3r+iCoeS7veaciemZkOWFrOWPuOaNouiCoeWQuOaUtuWQiOW5tua1meaxn+mVh+a0i+WPkeWxleiCoeS7veaciemZkOWFrOWPuOaaqOWFs+iBlOS6pOaYk+S6i+mhuemVh+a0i+i9rOWAuueUs+aKpeWbnui0reivt+axguadg+eahOesrOS6jOasoeaPkA0KICAgICAgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MTA0MzIuUERGDQogICAgICDlkb3kuK3or43vvJrlm57otK0NCiAgIDMuIFszMDA3NzldIOaDoOWfjueOr+S/neOAgDIwMjYtMTItMDfvvIjku4Xml6XmnJ/vvIkNCiAgICAgIOWFs+S6juWbnui0reiCoeS7veS6i+mhueWJjeWNgeWkp+iCoeS4nOWPiuWJjeWNgeWkp+aXoOmZkOWUruadoeS7tuiCoeS4nOaMgeiCoeaDheWGteeahOWFrOWRig0KICAgICAgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MDg0OTAuUERGDQogICAgICDlkb3kuK3or43vvJrlm57otK0NCiAgIDQuIFswMDIxNDZdIOiNo+ebm+WPkeWxleOAgDIwMjYtMTItMDfvvIjku4Xml6XmnJ/vvIkNCiAgICAgIOWFs+S6juWFrOWPuOaguOW/g+mqqOW5suS6uuWRmOWinuaMgeWFrOWPuOiCoeS7veiuoeWIkuWunuaWveWujOaIkOeahOWFrOWRig0KICAgICAgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MDk2OTMuUERGDQogICAgICDlkb3kuK3or43vvJrlop7mjIENCiAgIDUuIFswMDEzNjVdIOWkqea1t+eUteWtkOOAgDIwMjYtMTItMDfvvIjku4Xml6XmnJ/vvIkNCiAgICAgIOWFs+S6jumDqOWIhuiRo+S6i+WPiumrmOe6p+euoeeQhuS6uuWRmOWinuaMgeWFrOWPuOiCoeS7veiuoeWIkueahOWFrOWRig0KICAgICAgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MDc5MjIuUERGDQogICAgICDlkb3kuK3or43vvJrlop7mjIENCg0K4pagIOWIhue6ou+8iDIg5p2h77yJDQogICAxLiBbNjAxOTg4XSDkuK3lm73pk7booYzjgIAyMDI2LTEyLTA377yI5LuF5pel5pyf77yJDQogICAgICDkuK3lm73pk7booYzogqHku73mnInpmZDlhazlj7gyMDI25bm05Y2K5bm05bqmQeiCoeWIhue6oua0vuaBr+WunuaWveWFrOWRig0KICAgICAgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MTA0MjguUERGDQogICAgICDlkb3kuK3or43vvJrliIbnuqINCiAgIDIuIFs2MDEzMjhdIOS6pOmAmumTtuihjOOAgDIwMjYtMTItMDfvvIjku4Xml6XmnJ/vvIkNCiAgICAgIOS6pOmAmumTtuihjDIwMjblubTljYrlubTluqZB6IKh5YiG57qi5rS+5oGv5a6e5pa95YWs5ZGKDQogICAgICBodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDcvMTIyNTcxMDQzMS5QREYNCiAgICAgIOWRveS4reivje+8muWIhue6og0KDQrml7bpl7Tnsr7luqbvvJoxNS8xNSDmnaHku4Xml6XmnJ/nsr7luqbvvIjlt6jmva7mnKrmj5Dkvpvlj5HluIPml7bliLvvvIzlt7LmjInml6XmnJ/moIfms6jvvIzmnKrooaXpm7bml7bpm7bliIbvvIkNCuWFrOWRiuexu+adoeebruivt+S7pSBQREYg5Y6f5paH5Li65YeG77yb6YeR6aKd5LiO6IKh5pWw6YCQ5a2X5q+U5a+544CCDQo=
+巨潮公告  cnfeed.py v1.0
+区间：2026-12-06~2026-12-07　｜　词表：重大资产重组、重组、实际控制人、收购、定增、非公开发行、可转债、回购、增持、分红、业绩预告、股权激励、中标、预中标、重大合同、诉讼、处罚、立案、退市、停牌、减持
+命中 15 条
+
+■ 重组并购（7 条）
+   1. [688199] 久日新材　2026-12-07（仅日期）
+      天津久日新材料股份有限公司关于联合投资人共同对外投资暨收购Ignition New Midco B.V.100%股权的进展公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225710447.PDF
+      命中词：收购
+   2. [301266] 宇邦新材　2026-12-07（仅日期）
+      苏州德翎企业管理咨询有限公司关于要约收购提示性公告期满90日的说明
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225709289.PDF
+      命中词：收购
+   3. [002774] 快意电梯　2026-12-07（仅日期）
+      快意电梯股份有限公司拟进行股权收购所涉及的上海江木智能科技有限公司股东全部权益价值资产评估报告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225709742.PDF
+      命中词：收购
+   4. [002774] 快意电梯　2026-12-07（仅日期）
+      关于对上海江木智能科技有限公司进行增资及股权收购的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225709740.PDF
+      命中词：收购
+   5. [002501] *ST利源　2026-12-07（仅日期）
+      关于实际控制人增持公司股份计划的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225708932.PDF
+      命中词：实际控制人、增持
+   6. [002283] 天润工业　2026-12-07（仅日期）
+      关于拟收购境外公司股权及境内资产的公告（更正后）
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225710440.PDF
+      命中词：收购
+   7. [002283] 天润工业　2026-12-07（仅日期）
+      关于拟收购境外公司股权及境内资产公告的更正公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225710439.PDF
+      命中词：收购
+
+■ 再融资（1 条）
+   1. [688200] 华峰测控　2026-12-07（仅日期）
+      华峰测控关于可转债投资者适当性要求的风险提示性公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225710434.PDF
+      命中词：可转债
+
+■ 回购增持（5 条）
+   1. [603859] 能科科技　2026-12-07（仅日期）
+      关于收到回购专项贷款承诺函的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225710433.PDF
+      命中词：回购
+   2. [603213] 镇洋发展　2026-12-07（仅日期）
+      浙江镇洋发展股份有限公司关于浙江沪杭甬高速公路股份有限公司换股吸收合并浙江镇洋发展股份有限公司暨关联交易事项镇洋转债申报回购请求权的第二次提
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225710432.PDF
+      命中词：回购
+   3. [300779] 惠城环保　2026-12-07（仅日期）
+      关于回购股份事项前十大股东及前十大无限售条件股东持股情况的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225708490.PDF
+      命中词：回购
+   4. [002146] 荣盛发展　2026-12-07（仅日期）
+      关于公司核心骨干人员增持公司股份计划实施完成的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225709693.PDF
+      命中词：增持
+   5. [001365] 天海电子　2026-12-07（仅日期）
+      关于部分董事及高级管理人员增持公司股份计划的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225707922.PDF
+      命中词：增持
+
+■ 分红（2 条）
+   1. [601988] 中国银行　2026-12-07（仅日期）
+      中国银行股份有限公司2026年半年度A股分红派息实施公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225710428.PDF
+      命中词：分红
+   2. [601328] 交通银行　2026-12-07（仅日期）
+      交通银行2026年半年度A股分红派息实施公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225710431.PDF
+      命中词：分红
+
+时间精度：15/15 条仅日期精度（巨潮未提供发布时刻，已按日期标注，未补零时零分）
+公告类条目请以 PDF 原文为准；金额与股数逐字比对。

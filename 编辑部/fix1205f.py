@@ -1,1 +1,16 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBzeXMKClAgPSAiMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDUubWQiCnMgPSBpby5vcGVuKFAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQpvcmlnID0gbGVuKHMpCgpvbGQgPSAiQ29pbkdsYXNz56ew6L+RMjTlsI/ml7blhajnvZE1MuS4h+S6uueIhuS7k+OAgemHkeminei/kTM45Lq/576O5YWD44CC6K+x5Zug5Li65ouF5b+n6YeP5a2Q6K6h566X5aiB6IOB546w5pyJ5Yqg5a+G5oqA5pyv77yM57qmNzIw5LiH5p6a5q+U54m55biB5a2Y5LqO5YWs6ZKl5bey5pq06Zyy5Zyw5Z2A44CB5Y2g5rWB6YCa6YeP6L+R5LiJ5YiG5LmL5LiA44CCIgpuZXcgPSAiQ29pbkdsYXNz56ew6L+RMjTlsI/ml7Y1MuS4h+S6uueIhuS7k+OAgemHkeminei/kTM45Lq/576O5YWD44CC6K+x5Zug5Li65ouF5b+n6YeP5a2Q6K6h566X5aiB6IOB5Yqg5a+G5oqA5pyv77yM57qmNzIw5LiH5p6a5q+U54m55biB5a2Y5LqO5YWs6ZKl5bey5pq06Zyy5Zyw5Z2A44CB5Y2g5q+U6L+R5LiJ5YiG5LmL5LiA44CCIgoKaWYgb2xkIG5vdCBpbiBzOgogICAgcHJpbnQoIk1JU1MiKTsgc3lzLmV4aXQoMSkKcyA9IHMucmVwbGFjZShvbGQsIG5ldywgMSkKCmlvLm9wZW4oUCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZShzKQpwcmludCgib2sgb3JpZz0lZCBuZXc9JWQiICUgKG9yaWcsIGxlbihzKSkp
+# -*- coding: utf-8 -*-
+import io, sys
+
+P = "05_归档/2026-12/新闻午报_2026-12-05.md"
+s = io.open(P, encoding="utf-8").read()
+orig = len(s)
+
+old = "CoinGlass称近24小时全网52万人爆仓、金额近38亿美元。诱因为担忧量子计算威胁现有加密技术，约720万枚比特币存于公钥已暴露地址、占流通量近三分之一。"
+new = "CoinGlass称近24小时52万人爆仓、金额近38亿美元。诱因为担忧量子计算威胁加密技术，约720万枚比特币存于公钥已暴露地址、占比近三分之一。"
+
+if old not in s:
+    print("MISS"); sys.exit(1)
+s = s.replace(old, new, 1)
+
+io.open(P, "w", encoding="utf-8").write(s)
+print("ok orig=%d new=%d" % (orig, len(s)))

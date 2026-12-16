@@ -1,1 +1,13 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gIjA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+WNiOaKpV8yMDI2LTEyLTA3Lm1kIgpzID0gaW8ub3BlbihwLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKCmFuY2hvciA9ICItICoq5YWo55CD5Y2V5py65a656YeP5pyA5aSnNTAw5YWG55Om5Yay5Ye75byP5rC06L2u5py66L2s6L2uIgppID0gcy5pbmRleChhbmNob3IpCmFkZCA9ICgiLSAqKuS4reWbveWVhumjnuWcqOiIquWxleetvue9suS4gOaJuUM5MTnjgIFDOTA56K6i5Y2V77yM57Sv6K6h6LaFMjUw5p62KirvvJrlm73oiKrjgIHlt53oiKrlkITnrb4yMOaetkM5MTnpq5jljp/lnovvvIzkuJzmtbfpm4blm6Lnrb4yMOaetkM5MTnvvIzljY7lpI/oiKrnqbrnrb4zMOaetkM5MDnnoa7orqTmhI/lkJHkuabvvJsiCiAgICAgICAi5rWm6ZO26YeR56ef562+MTAw5p62QzkxOeS5sOWNluWNj+iuru+8jOS4remTtumHkeenn+etvjYw5p6277yINTDmnrZDOTE544CBMTDmnrZDOTA577yJ44CC77yI5p2l5rqQ77yaW+S6uuawkei0ouiur8K35Lic5pa56LSi5a+MXShodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjA3Mzk0ODc5Mzg3Mi5odG1sKe+9nDEy5pyIN+aXpTEyOjIw77yJXG5cbiIpCnMgPSBzWzppXSArIGFkZCArIHNbaTpdCmlvLm9wZW4ocCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZShzKQpwcmludCgib2siKQ==
+# -*- coding: utf-8 -*-
+import io
+
+p = "05_归档/2026-12/新闻午报_2026-12-07.md"
+s = io.open(p, encoding="utf-8").read()
+
+anchor = "- **全球单机容量最大500兆瓦冲击式水轮机转轮"
+i = s.index(anchor)
+add = ("- **中国商飞在航展签署一批C919、C909订单，累计超250架**：国航、川航各签20架C919高原型，东海集团签20架C919，华夏航空签30架C909确认意向书；"
+       "浦银金租签100架C919买卖协议，中银金租签60架（50架C919、10架C909）。（来源：[人民财讯·东方财富](https://finance.eastmoney.com/a/202612073948793872.html)｜12月7日12:20）\n\n")
+s = s[:i] + add + s[i:]
+io.open(p, "w", encoding="utf-8").write(s)
+print("ok")

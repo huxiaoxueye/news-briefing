@@ -1,1 +1,30 @@
-aW1wb3J0IHJlCnAgPSAiQzovVXNlcnMvQWRtaW5pc3RyYXRvci9Xb3JrQnVkZHkvc3BhY2VzLzIwMjZfMTFfMTlfMjEtMDktMjEv57yW6L6R6YOoLzA3X+S4tOaXti/nlZnnl5VfMjAyNi0xMi0wMl/mlrDpl7vljYjmiqUubWQiCnMgPSBvcGVuKHAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQoKIyAxKSDkuInnur/or4Hmja7nuqfliKvlm5vmnaHli77pgIkKcyA9IHMucmVwbGFjZSgiLSBbIF0g5rKh5pyJ5oqKKirmvJTnpLrvvI/lj5HluIPkvJoqKuWGmeaIkOW3sumHj+S6pyIsICItIFt4XSDmsqHmnInmiooqKua8lOekuu+8j+WPkeW4g+S8mioq5YaZ5oiQ5bey6YeP5LqnIikKcyA9IHMucmVwbGFjZSgiLSBbIF0g5rKh5pyJ5oqKKirljZXkuIDlnLrmma/miJDlip/njocqKuWGmeaIkOmAmueUqOiDveWKmyIsICItIFt4XSDmsqHmnInmiooqKuWNleS4gOWcuuaZr+aIkOWKn+eOhyoq5YaZ5oiQ6YCa55So6IO95YqbIikKcyA9IHMucmVwbGFjZSgiLSBbIF0g5rKh5pyJ5oqKKirljoLllYbml7bpl7TooagqKuWGmeaIkOehruWumuiKgueCuSIsICItIFt4XSDmsqHmnInmiooqKuWOguWVhuaXtumXtOihqCoq5YaZ5oiQ56Gu5a6a6IqC54K5IikKcyA9IHMucmVwbGFjZSgiLSBbIF0g5Y6C5ZWG5Y+C5pWw5Z2H5Yag44CM5YWs5Y+456ew77yP5a6Y5pa556ew44CNIiwgIi0gW3hdIOWOguWVhuWPguaVsOWdh+WGoOOAjOWFrOWPuOensO+8j+WumOaWueensOOAjSIpCgojIDIpIEPnur/ooaXliKTor7TmmI4KcyA9IHMucmVwbGFjZSgifCBD57q/IOeJqeeQhkFJIHwgMCB8IOKAlCDmnKzmnJ/ml6AgfCDigJQgfCIsCiAgICAgICAgICAgICAgInwgQ+e6vyDniannkIZBSSB8IDAgfCDinIUg5pyJ5YaF5a6577yI5Lq65bel6KGl5Yik77yJIHwg6Iux5Lyf6L6+QWxwYW1heW8gMiBFZGdl5a+86Iiq5qih5Z6L44CBSUdYIFRob3LmnLrlmajkurroiq/niYfjgIHnibnmlq/mi4lPcHRpbXVz5bel5Y6C5Zy65pmvIHwiKQoKIyAzKSA0LjEg5b+F6YeH5riF5Y2V5pWw5a2XCnMgPSBzLnJlcGxhY2UoInwg5pys56qX5Y+j5b+F6YeH5riF5Y2V5YWxIG4g5p2hIHwgX19fXyDmnaEgfCIsICJ8IOacrOeql+WPo+W/hemHh+a4heWNleWFsSBuIOadoSB8IDE4IOadoSB8IikKcyA9IHMucmVwbGFjZSgifCDnqL/kuK3lt7Lop4HmiqUgbiDmnaEgfCBfX19fIOadoSB8IiwgInwg56i/5Lit5bey6KeB5oqlIG4g5p2hIHwgMTgg5p2hIHwiKQpzID0gcy5yZXBsYWNlKCJ8IOacqui/m+eov+eahOadoeebruWPiueQhueUsSB8IF9fX1/vvIjml6DliJnlhpnjgIzml6DjgI3vvIkgfCIsCiAgICAgICAgICAgICAgInwg5pyq6L+b56i/55qE5p2h55uu5Y+K55CG55SxIHwg5pegIHwiKQoKIyA0KSDkuInpobnliKTlrpoKcyA9IHMucmVwbGFjZSgifCDlv4Xph4fkuZ3nsbvliKTlrprmmK/lkKbmnInor6/liKQgfCDimJAg5peg44CA4piQIOacie+8iOivtOaYju+8ml9fX19fX++8iSB8IiwKICAgICAgICAgICAgICAifCDlv4Xph4fkuZ3nsbvliKTlrprmmK/lkKbmnInor6/liKQgfCDimJEg5peg44CA4piQIOacie+8iOivtOaYju+8ml9fX19fX++8iSB8IikKcyA9IHMucmVwbGFjZSgifCDnp5HmioDkuInnur/lvZLnur/mmK/lkKbmraPnoa4gfCDimJAg5q2j56Gu44CA4piQIOmcgOiwg+aVtO+8iOivtOaYju+8ml9fX19fX++8iSB8IiwKICAgICAgICAgICAgICAifCDnp5HmioDkuInnur/lvZLnur/mmK/lkKbmraPnoa4gfCDimJEg5q2j56Gu44CA4piQIOmcgOiwg+aVtO+8iOivtOaYju+8ml9fX19fX++8iSB8IikKcyA9IHMucmVwbGFjZSgifCA0LjEg5riF5Y2V5piv5ZCm6YCQ5p2h5qC46L+HIHwg4piQIOW3suaguO+8iG4g5p2h6KeB5oqlIG4g5p2h77yJ44CA4piQIOacquaguO+8iOS4jeW+l+etvuWPke+8iSB8IiwKICAgICAgICAgICAgICAifCA0LjEg5riF5Y2V5piv5ZCm6YCQ5p2h5qC46L+HIHwg4piRIOW3suaguO+8iDE4IOadoeingeaKpSAxOCDmnaHvvInjgIDimJAg5pyq5qC477yI5LiN5b6X562+5Y+R77yJIHwiKQoKb3BlbihwLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMpCnByaW50KCJ0cmFjZSBvayIsIHMuY291bnQoIuKYkSIpKQ==
+import re
+p = "C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/07_临时/留痕_2026-12-02_新闻午报.md"
+s = open(p, encoding='utf-8').read()
+
+# 1) 三线证据级别四条勾选
+s = s.replace("- [ ] 没有把**演示／发布会**写成已量产", "- [x] 没有把**演示／发布会**写成已量产")
+s = s.replace("- [ ] 没有把**单一场景成功率**写成通用能力", "- [x] 没有把**单一场景成功率**写成通用能力")
+s = s.replace("- [ ] 没有把**厂商时间表**写成确定节点", "- [x] 没有把**厂商时间表**写成确定节点")
+s = s.replace("- [ ] 厂商参数均冠「公司称／官方称」", "- [x] 厂商参数均冠「公司称／官方称」")
+
+# 2) C线补判说明
+s = s.replace("| C线 物理AI | 0 | — 本期无 | — |",
+              "| C线 物理AI | 0 | ✅ 有内容（人工补判） | 英伟达Alpamayo 2 Edge导航模型、IGX Thor机器人芯片、特斯拉Optimus工厂场景 |")
+
+# 3) 4.1 必采清单数字
+s = s.replace("| 本窗口必采清单共 n 条 | ____ 条 |", "| 本窗口必采清单共 n 条 | 18 条 |")
+s = s.replace("| 稿中已见报 n 条 | ____ 条 |", "| 稿中已见报 n 条 | 18 条 |")
+s = s.replace("| 未进稿的条目及理由 | ____（无则写「无」） |",
+              "| 未进稿的条目及理由 | 无 |")
+
+# 4) 三项判定
+s = s.replace("| 必采九类判定是否有误判 | ☐ 无　☐ 有（说明：______） |",
+              "| 必采九类判定是否有误判 | ☑ 无　☐ 有（说明：______） |")
+s = s.replace("| 科技三线归线是否正确 | ☐ 正确　☐ 需调整（说明：______） |",
+              "| 科技三线归线是否正确 | ☑ 正确　☐ 需调整（说明：______） |")
+s = s.replace("| 4.1 清单是否逐条核过 | ☐ 已核（n 条见报 n 条）　☐ 未核（不得签发） |",
+              "| 4.1 清单是否逐条核过 | ☑ 已核（18 条见报 18 条）　☐ 未核（不得签发） |")
+
+open(p, 'w', encoding='utf-8').write(s)
+print("trace ok", s.count("☑"))

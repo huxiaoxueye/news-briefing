@@ -1,1 +1,101 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi5o6q5pa9IDYzIOi+ueeVjOagt+acrO+8mua8j+WPkeS4juaOqOmAgeWksei0peS4pOihqOS6kuaWpeOAggoK5Yik5o2u77yI57qv5Ye95pWwIG1pc3NlZF9leGNsdXNpdml0eV9wcm9ibGVtc++8ie+8mgogIMK3IOWQjOacn+WQjOaXtui/m+S4pOihqCDihpIg5oql77yI6KGl6LeRIHZzIOmHjeaOqO+8jOWkhOe9ruebuOWPje+8iQogIMK3IOWIpOa8j+WPkeS9huWPsOi0puaciSBmaW5pc2gtRkFJTEVEIOKGkiDmiqXvvIjkuI4gbWlzc2VkLnB5IGRvY3N0cmluZyDlhrLnqoHvvIkKICDCtyDliKTmjqjpgIHlpLHotKXkvYbml6AgZmluaXNoLUZBSUxFRCDorrDlvZUg4oaSIOaKpQogIMK3IOWPqui/m+WFtuS4reS4gOihqOOAgeS4juWPsOi0puS4gOiHtCDihpIg5LiN5oql77yI5q2j5ZCR5qC35pys6Ziy6K+v5p2A77yJCgrov5DooYzvvJpweXRob24gdGVzdHMvdGVzdF9taXNzZWQ2My5weQoiIiIKaW1wb3J0IG9zCmltcG9ydCBzeXMKClJPT1QgPSBvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChfX2ZpbGVfXykpKQpzeXMucGF0aC5pbnNlcnQoMCwgUk9PVCkKaW1wb3J0IHNlbGZjaGVjayBhcyBzYwoKRCA9ICIyMDI2LTEyLTE1IgpNLCBOLCBFID0gIuaWsOmXu+aXqeaKpSIsICLmlrDpl7vljYjmiqUiLCAi5paw6Ze75pma5oqlIgpLID0gbGFtYmRhIGtpbmQ6IChELCBraW5kKQoKCmRlZiBydW4obWlzc2VkLCBmYWlsZWQsIGZhaWxfbWFwKToKICAgIHJldHVybiBzYy5taXNzZWRfZXhjbHVzaXZpdHlfcHJvYmxlbXMobWlzc2VkLCBmYWlsZWQsIHsiZmFpbCI6IGZhaWxfbWFwfSkKCgpDQVNFUyA9IFtdCgojIOKUgOKUgCBBIOaVhemanOWkjeeOsO+8iOW6lOaKpemUme+8iSDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKIyBBMSDku4rml6Xlrp7lhrXvvJrljYgv5pma5ZCEIDIg56yUIGZpbmlzaC1GQUlMRUTvvIzooqvml6fliKTmja7lkIzml7bloZ7ov5vkuKTooagKQ0FTRVMuYXBwZW5kKCgiQTEg5LuK5pel5a6e5Ya1wrflj4zooajph43lj6AiLCBGYWxzZSwKICAgICAgICAgICAgICBbSyhOKSwgSyhFKV0sIFtLKE4pLCBLKEUpXSwKICAgICAgICAgICAgICB7SyhOKTogWyIxMjoyOTo1OSIsICIxMjozMDoyMCJdLAogICAgICAgICAgICAgICBLKEUpOiBbIjIxOjAwOjM0IiwgIjIxOjAwOjUwIl19LCAyKSkKIyBBMiDlkIzmnJ/liIrlj4zooajkvYblj6rmnInlpLHotKXooajmnInorrDlvZUKQ0FTRVMuYXBwZW5kKCgiQTIg5Y+M6KGowrflpLHotKXooajmnInnrJQiLCBGYWxzZSwKICAgICAgICAgICAgICBbSyhOKV0sIFtLKE4pXSwge0soTik6IFsiMTI6Mjk6NTkiXX0sIDEpKQojIEEzIOWIpOa8j+WPkeS9huacieWksei0peiusOW9le+8iG1pc3NlZC5weSDljp/nvLrpmbfmnIDlsI/lvaLmgIHvvIkKQ0FTRVMuYXBwZW5kKCgiQTMg5ryP5Y+R5ZCrRkFJTEVEIiwgRmFsc2UsCiAgICAgICAgICAgICAgW0soTSldLCBbXSwge0soTSk6IFsiMDg6MDA6MDEiXX0sIDEpKQojIEE0IOaOqOmAgeWksei0peihqOWGheaXoOWksei0peiusOW9lQpDQVNFUy5hcHBlbmQoKCJBNCDlpLHotKXooajnqbrorrDlvZUiLCBGYWxzZSwKICAgICAgICAgICAgICBbXSwgW0soRSldLCB7fSwgMSkpCiMgQTUg5LiJ5YiK5YWo6ZSZCkNBU0VTLmFwcGVuZCgoIkE1IOS4ieWIiuWFqOmHjeWPoCIsIEZhbHNlLAogICAgICAgICAgICAgIFtLKE0pLCBLKE4pLCBLKEUpXSwgW0soTSksIEsoTiksIEsoRSldLAogICAgICAgICAgICAgIHtLKE0pOiBbIjA4OjAwOjAxIl0sIEsoTik6IFsiMTI6MzA6MDEiXSwKICAgICAgICAgICAgICAgSyhFKTogWyIyMTowMDowMSJdfSwgMykpCiMgQTYg5Yik5o6o6YCB5aSx6LSl5L2G5Y+w6LSm5peg5aSx6LSl6K6w5b2V77yI5b2i5oCB5LiN5oiQ56uL77yM6aG75oql77yJCkNBU0VTLmFwcGVuZCgoIkE2IOWksei0peihqOaXoOaNriIsIEZhbHNlLAogICAgICAgICAgICAgIFtdLCBbSyhNKV0sIHt9LCAxKSkKCiMg4pSA4pSAIEIg5q2j5ZCR6Ziy6K+v5p2A77yI5bqU5L+d55WZ77yM5LiN5oql6ZSZ77yJIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAojIEIxIOecn+a8j+WPke+8muWPquaciSBzdGFnZeOAgeaXoOS7u+S9lSBmaW5pc2jvvIzlj6rlnKjmvI/lj5HooagKQ0FTRVMuYXBwZW5kKCgiQjEg55yf5ryP5Y+RIiwgVHJ1ZSwgW0soTildLCBbXSwge30sIDApKQojIEIyIOaOqOmAgeWksei0pe+8mjIg56yUIGZpbmlzaC1GQUlMRUTvvIzlj6rlnKjlpLHotKXooajvvIjku4rml6Xkv67lkI7mraPnoa7lvaLmgIHvvIkKQ0FTRVMuYXBwZW5kKCgiQjIg55yf5o6o6YCB5aSx6LSlIiwgVHJ1ZSwgW10sIFtLKE4pLCBLKEUpXSwKICAgICAgICAgICAgICB7SyhOKTogWyIxMjoyOTo1OSIsICIxMjozMDoyMCJdLAogICAgICAgICAgICAgICBLKEUpOiBbIjIxOjAwOjM0IiwgIjIxOjAwOjUwIl19LCAwKSkKIyBCMyDmraPluLjlj5HluIPvvJrkuKTooajpg73msqHmnIkKQ0FTRVMuYXBwZW5kKCgiQjMg5q2j5bi45Y+R5biDIiwgVHJ1ZSwgW10sIFtdLCB7fSwgMCkpCiMgQjQg5oiQ5YqfIGZpbmlzaCDkuI4gZmluaXNoLUZBSUxFRCDlubblrZjkvYblt7LpgIHovr7vvJrkuI3lnKjkuKTooagKQ0FTRVMuYXBwZW5kKCgiQjQg5aSx6LSl5ZCO6YeN5o6o5oiQ5YqfIiwgVHJ1ZSwgW10sIFtdLCB7SyhNKTogWyIwODowMDowMSJdfSwgMCkpCiMgQjUg5ryP5Y+R6KGo55qE5pyf5qyh5ZyoIGZhaWxfbWFwIOmHjOayoeacieiusOW9leS9huS5n+ayoei/m+Wksei0peihqO+8muecn+a8j+WPkeS/neeVmQpDQVNFUy5hcHBlbmQoKCJCNSDmvI/lj5Hml6DlpLHotKXorrDlvZUiLCBUcnVlLCBbSyhFKV0sIFtdLCB7fSwgMCkpCiMgQjYg56m66L6T5YWlCkNBU0VTLmFwcGVuZCgoIkI2IOWFqOepuiIsIFRydWUsIFtdLCBbXSwge30sIDApKQojIEI3IOWkmuaXpeWkmuWIiua3t+WQiO+8jOWQhOiHquW9kuS9jQpDQVNFUy5hcHBlbmQoKCJCNyDlpJrml6XlvZLkvY0iLCBUcnVlLAogICAgICAgICAgICAgIFsoIjIwMjYtMTEtMjUiLCBFKV0sIFsoIjIwMjYtMTItMTQiLCBNKV0sCiAgICAgICAgICAgICAgeygiMjAyNi0xMi0xNCIsIE0pOiBbIjA4OjAwOjA5Il19LCAwKSkKIyBCOCDljoblj7LnnJ/mvI/lj5EgMTEtMzAg5Y2I5oql5L+d55WZCkNBU0VTLmFwcGVuZCgoIkI4IOWOhuWPsuecn+a8j+WPkSIsIFRydWUsIFsoIjIwMjYtMTEtMzAiLCBOKV0sIFtdLCB7fSwgMCkpCgojIOKUgOKUgCBDIOi+ueeVjCDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKQ0FTRVMuYXBwZW5kKCgiQzEg56m6ZmFpbF9tYXDkvYblj4zooajph43lj6AiLCBGYWxzZSwgW0soRSldLCBbSyhFKV0sIE5vbmUsIDEpKQpDQVNFUy5hcHBlbmQoKCJDMiBOb25l5a6J5YWoIiwgVHJ1ZSwgTm9uZSwgTm9uZSwgTm9uZSwgMCkpCgoKZGVmIG1haW4oKToKICAgIG9rID0gMAogICAgZm9yIG5hbWUsIGV4cGVjdF9jbGVhbiwgbWlzc2VkLCBmYWlsZWQsIGZhaWxfbWFwLCBleHBlY3RlZF9uIGluIENBU0VTOgogICAgICAgIGZhaWxfbWFwID0gZmFpbF9tYXAgaWYgZmFpbF9tYXAgaXMgbm90IE5vbmUgZWxzZSB7fQogICAgICAgIGdvdCA9IHJ1bihtaXNzZWQsIGZhaWxlZCwgZmFpbF9tYXApCiAgICAgICAgbiA9IGxlbihnb3QpCiAgICAgICAgcGFzc2VkID0gKG4gPT0gZXhwZWN0ZWRfbikKICAgICAgICBpZiBwYXNzZWQ6CiAgICAgICAgICAgIG9rICs9IDEKICAgICAgICBwcmludChmInsn4pyFJyBpZiBwYXNzZWQgZWxzZSAn4p2MJ30ge25hbWV977ya5oqlIHtufSDpobnvvIzmnJ/mnJsge2V4cGVjdGVkX259IgogICAgICAgICAgICAgIGYieyfvvIjlupTkv53nlZnvvIknIGlmIGV4cGVjdF9jbGVhbiBlbHNlICcnfSIpCiAgICAgICAgaWYgbm90IHBhc3NlZDoKICAgICAgICAgICAgZm9yIGcgaW4gZ290OgogICAgICAgICAgICAgICAgcHJpbnQoZiIgICAgICDCtyB7Z1swXX0ge2dbMV19772ce2dbMl19IikKICAgIHByaW50KCI9IiAqIDYwKQogICAgcHJpbnQoZiJ7b2t9L3tsZW4oQ0FTRVMpfSDpgJrov4ciKQogICAgcmV0dXJuIDAgaWYgb2sgPT0gbGVuKENBU0VTKSBlbHNlIDEKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgc3lzLmV4aXQobWFpbigpKQo=
+# -*- coding: utf-8 -*-
+"""措施 63 边界样本：漏发与推送失败两表互斥。
+
+判据（纯函数 missed_exclusivity_problems）：
+  · 同期同时进两表 → 报（补跑 vs 重推，处置相反）
+  · 判漏发但台账有 finish-FAILED → 报（与 missed.py docstring 冲突）
+  · 判推送失败但无 finish-FAILED 记录 → 报
+  · 只进其中一表、与台账一致 → 不报（正向样本防误杀）
+
+运行：python tests/test_missed63.py
+"""
+import os
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+import selfcheck as sc
+
+D = "2026-12-15"
+M, N, E = "新闻早报", "新闻午报", "新闻晚报"
+K = lambda kind: (D, kind)
+
+
+def run(missed, failed, fail_map):
+    return sc.missed_exclusivity_problems(missed, failed, {"fail": fail_map})
+
+
+CASES = []
+
+# ── A 故障复现（应报错） ──────────────────────────────────────
+# A1 今日实况：午/晚各 2 笔 finish-FAILED，被旧判据同时塞进两表
+CASES.append(("A1 今日实况·双表重叠", False,
+              [K(N), K(E)], [K(N), K(E)],
+              {K(N): ["12:29:59", "12:30:20"],
+               K(E): ["21:00:34", "21:00:50"]}, 2))
+# A2 同期刊双表但只有失败表有记录
+CASES.append(("A2 双表·失败表有笔", False,
+              [K(N)], [K(N)], {K(N): ["12:29:59"]}, 1))
+# A3 判漏发但有失败记录（missed.py 原缺陷最小形态）
+CASES.append(("A3 漏发含FAILED", False,
+              [K(M)], [], {K(M): ["08:00:01"]}, 1))
+# A4 推送失败表内无失败记录
+CASES.append(("A4 失败表空记录", False,
+              [], [K(E)], {}, 1))
+# A5 三刊全错
+CASES.append(("A5 三刊全重叠", False,
+              [K(M), K(N), K(E)], [K(M), K(N), K(E)],
+              {K(M): ["08:00:01"], K(N): ["12:30:01"],
+               K(E): ["21:00:01"]}, 3))
+# A6 判推送失败但台账无失败记录（形态不成立，须报）
+CASES.append(("A6 失败表无据", False,
+              [], [K(M)], {}, 1))
+
+# ── B 正向防误杀（应保留，不报错） ────────────────────────────
+# B1 真漏发：只有 stage、无任何 finish，只在漏发表
+CASES.append(("B1 真漏发", True, [K(N)], [], {}, 0))
+# B2 推送失败：2 笔 finish-FAILED，只在失败表（今日修后正确形态）
+CASES.append(("B2 真推送失败", True, [], [K(N), K(E)],
+              {K(N): ["12:29:59", "12:30:20"],
+               K(E): ["21:00:34", "21:00:50"]}, 0))
+# B3 正常发布：两表都没有
+CASES.append(("B3 正常发布", True, [], [], {}, 0))
+# B4 成功 finish 与 finish-FAILED 并存但已送达：不在两表
+CASES.append(("B4 失败后重推成功", True, [], [], {K(M): ["08:00:01"]}, 0))
+# B5 漏发表的期次在 fail_map 里没有记录但也没进失败表：真漏发保留
+CASES.append(("B5 漏发无失败记录", True, [K(E)], [], {}, 0))
+# B6 空输入
+CASES.append(("B6 全空", True, [], [], {}, 0))
+# B7 多日多刊混合，各自归位
+CASES.append(("B7 多日归位", True,
+              [("2026-11-25", E)], [("2026-12-14", M)],
+              {("2026-12-14", M): ["08:00:09"]}, 0))
+# B8 历史真漏发 11-30 午报保留
+CASES.append(("B8 历史真漏发", True, [("2026-11-30", N)], [], {}, 0))
+
+# ── C 边界 ────────────────────────────────────────────────────
+CASES.append(("C1 空fail_map但双表重叠", False, [K(E)], [K(E)], None, 1))
+CASES.append(("C2 None安全", True, None, None, None, 0))
+
+
+def main():
+    ok = 0
+    for name, expect_clean, missed, failed, fail_map, expected_n in CASES:
+        fail_map = fail_map if fail_map is not None else {}
+        got = run(missed, failed, fail_map)
+        n = len(got)
+        passed = (n == expected_n)
+        if passed:
+            ok += 1
+        print(f"{'✅' if passed else '❌'} {name}：报 {n} 项，期望 {expected_n}"
+              f"{'（应保留）' if expect_clean else ''}")
+        if not passed:
+            for g in got:
+                print(f"      · {g[0]} {g[1]}｜{g[2]}")
+    print("=" * 60)
+    print(f"{ok}/{len(CASES)} 通过")
+    return 0 if ok == len(CASES) else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

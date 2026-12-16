@@ -1,1 +1,36 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gIjA3X+S4tOaXti/ml6XlpI3nm5jljaFfMjAyNi0xMi5tZCIKcyA9IGlvLm9wZW4ocCwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpCgpvbGRfcm93ID0gInwgKirntK/orqHvvIgxMuaciO+8iSoqIHwgKio5LzE3KioiCmkgPSBzLmZpbmQob2xkX3JvdykKYXNzZXJ0IGkgPiAwCgpuZXdfcm93cyA9ICgKICAgICJ8IDIwMjYtMTItMDcg5pep5oqlIHwgKioxLzHvvIgwODowMDowNiBmaW5pc2gg5o6o6YCB5oiQ5Yqf77yM5pmaIDYg56eS77yM5ZyoIDEwIOWIhumSn+ehrOe6v+WGhe+8iSoqIHwgMS8xIHwgIgogICAgIjDvvI8w77yI5py65qOAIEEwL0Iw77ybNDMvNDMg5ZSv5LiA6ZO+5o6l5YWoIDIwMOOAgeWGheWuueehruiupCAzNy80M++8jDYg5p2h5beo5r2uIFBERiDpgJDku73pqowgYXBwbGljYXRpb24vcGRm77yJIHxcbiIKICAgICJ8IDIwMjYtMTItMDcg5Y2I5oqlIHwgKioxLzHvvIgxMjozMDowMiBmaW5pc2gg5o6o6YCB5oiQ5Yqf77yM5pmaIDIg56eS77yM5ZyoIDEwIOWIhumSn+ehrOe6v+WGhe+8iSoqIHwgMS8xIHwgIgogICAgIjDvvI8w77yI5py65qOAIEEwL0Iw77ybNTMvNTMg5ZSv5LiA6ZO+5o6l5YWoIDIwMOOAgeWGheWuueehruiupCA1MC81M++8jDMg5p2h5beo5r2uIFBERiDlt7LmoLjph5Hpop3ogqHmlbDvvIkgfFxuIgopCgpzID0gc1s6aV0gKyBuZXdfcm93cyArIHNbaTpdCgojIOabtOaWsOe0r+iuoeihjApzID0gcy5yZXBsYWNlKAogICAgInwgKirntK/orqHvvIgxMuaciO+8iSoqIHwgKio5LzE3KirjgIA8c3ViPuaMieWIiuacn+iuoe+8iDE3IOacn+S4u+ihjO+8jOihpee8lu+8j+mHjee8liA2IOihjOS4jemHjeWkjeiuoe+8ie+8m+iLpeaKiuihpee8luihjOS5n+W9k+eLrOeri+ihjOWImeS4uiAqKjkvMjMqKuOAgiIsCiAgICAifCAqKue0r+iuoe+8iDEy5pyI77yJKiogfCAqKjExLzE5KirjgIA8c3ViPuaMieWIiuacn+iuoe+8iDE5IOacn+S4u+ihjO+8jOihpee8lu+8j+mHjee8liA2IOihjOS4jemHjeWkjeiuoe+8ie+8m+iLpeaKiuihpee8luihjOS5n+W9k+eLrOeri+ihjOWImeS4uiAqKjExLzI1KirjgIIiCikKCnMgPSBzLnJlcGxhY2UoCiAgICAiMjAyNi0xMi0wNiAyMTowNSDooaXorrDvvJrmlrDlop4gMTItMDYg5pep5oql77yIMS8x77yJ5LiO5pma5oql77yIMC8x77yM5b6u5L+hIHJldCAtMiDmnKrpgIHovr7vvInkuKTooYzvvIzmlYUgOC8xNeKGkjkvMTfjgIE4LzIx4oaSOS8yM+OAgiIsCiAgICAiMjAyNi0xMi0wNiAyMTowNSDooaXorrDvvJrmlrDlop4gMTItMDYg5pep5oql77yIMS8x77yJ5LiO5pma5oql77yIMC8x77yM5b6u5L+hIHJldCAtMiDmnKrpgIHovr7vvInkuKTooYzvvIzmlYUgOC8xNeKGkjkvMTfjgIE4LzIx4oaSOS8yM+OAgiIKICAgICIyMDI2LTEyLTA3IDIwOjUwIOihpeiusO+8muaWsOWiniAxMi0wNyDml6nmiqXvvIgxLzHvvIwwODowMDowNu+8ieS4juWNiOaKpe+8iDEvMe+8jDEyOjMwOjAy77yJ5Lik6KGM77yM5pWFIDkvMTfihpIxMS8xOeOAgTkvMjPihpIxMS8yNeOAgiIKKQoKIyDnlZnnl5XnjoflkIzmraUKcyA9IHMucmVwbGFjZSgiPC9zdWI+IHwgKioyMy8yMyoqIHwgKiow77yPMCoqIHwiLCAiPC9zdWI+IHwgKioyNS8yNSoqIHwgKiow77yPMCoqIHwiKQoKaW8ub3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMpCnByaW50KCJvayIp
+# -*- coding: utf-8 -*-
+import io
+
+p = "07_临时/日复盘卡_2026-12.md"
+s = io.open(p, encoding="utf-8").read()
+
+old_row = "| **累计（12月）** | **9/17**"
+i = s.find(old_row)
+assert i > 0
+
+new_rows = (
+    "| 2026-12-07 早报 | **1/1（08:00:06 finish 推送成功，晚 6 秒，在 10 分钟硬线内）** | 1/1 | "
+    "0／0（机检 A0/B0；43/43 唯一链接全 200、内容确认 37/43，6 条巨潮 PDF 逐份验 application/pdf） |\n"
+    "| 2026-12-07 午报 | **1/1（12:30:02 finish 推送成功，晚 2 秒，在 10 分钟硬线内）** | 1/1 | "
+    "0／0（机检 A0/B0；53/53 唯一链接全 200、内容确认 50/53，3 条巨潮 PDF 已核金额股数） |\n"
+)
+
+s = s[:i] + new_rows + s[i:]
+
+# 更新累计行
+s = s.replace(
+    "| **累计（12月）** | **9/17**　<sub>按刊期计（17 期主行，补编／重编 6 行不重复计）；若把补编行也当独立行则为 **9/23**。",
+    "| **累计（12月）** | **11/19**　<sub>按刊期计（19 期主行，补编／重编 6 行不重复计）；若把补编行也当独立行则为 **11/25**。"
+)
+
+s = s.replace(
+    "2026-12-06 21:05 补记：新增 12-06 早报（1/1）与晚报（0/1，微信 ret -2 未送达）两行，故 8/15→9/17、8/21→9/23。",
+    "2026-12-06 21:05 补记：新增 12-06 早报（1/1）与晚报（0/1，微信 ret -2 未送达）两行，故 8/15→9/17、8/21→9/23。"
+    "2026-12-07 20:50 补记：新增 12-07 早报（1/1，08:00:06）与午报（1/1，12:30:02）两行，故 9/17→11/19、9/23→11/25。"
+)
+
+# 留痕率同步
+s = s.replace("</sub> | **23/23** | **0／0** |", "</sub> | **25/25** | **0／0** |")
+
+io.open(p, "w", encoding="utf-8").write(s)
+print("ok")

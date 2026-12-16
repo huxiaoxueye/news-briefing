@@ -1,1 +1,10 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnAgPSAnMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDgubWQnCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQphbmNob3IgPSAnLSAqKuWFqOWbvemmluaJueaYh+iFvjk1MERU6JC95Zyw5aSn5rm+5Yy6Jwphc3NlcnQgcy5jb3VudChhbmNob3IpID09IDEKbmV3ID0gJy0gKirlpKnmlbDmmbroiq/lj5HluIPln7rkuo5peGZpbGXnmoRHUFXlrZjlgqjnm7TpgJrmlrnmoYjvvIzplb/kuIrkuIvmlodUVEZU5pyA6auY5Yqg6YCfMjEuMzHlgI0qKu+8muaWueahiOWunueOsE5WTWUgU1NE5LiOR1BV5pi+5a2Y55u05Lyg44CB5LiN57uP5Li75py65YaF5a2Y5Lit6L2s77yM6IGa54SmUHJlZmlsbOWkjeeUqOeahOWkp+Wdl0tW5pCs6L+Q44CC5LiOTWluaU1heOi/keacn+W8gOa6kOeahE1GbGFzaEtW77yI6Z2i5ZCRRGVjb2RpbmfvvInlvaLmiJDmioDmnK/ot6/lvoTkupLooaXvvIzlhbHlkIzmjIflkJHpmY3kvY5IQk0vRFJBTeS+nei1lueahEtWIENhY2hl5YiG5bGC5L2T57O744CC77yI5p2l5rqQ77yaW+S4nOaWuei0ouWvjMK356eR5Yib5p2/5pel5oqlXShodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjA4Mzk0OTkwNTE3Mi5odG1sKe+9nDEy5pyIOOaXpTEyOjE577yJXG5cbicKcyA9IHMucmVwbGFjZShhbmNob3IsIG5ldyArIGFuY2hvcikKaW8ub3BlbihwLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMpCnByaW50KCdhZGRlZCcpCg==
+# -*- coding: utf-8 -*-
+import io
+p = '05_归档/2026-12/新闻午报_2026-12-08.md'
+s = io.open(p, encoding='utf-8').read()
+anchor = '- **全国首批昇腾950DT落地大湾区'
+assert s.count(anchor) == 1
+new = '- **天数智芯发布基于ixfile的GPU存储直通方案，长上下文TTFT最高加速21.31倍**：方案实现NVMe SSD与GPU显存直传、不经主机内存中转，聚焦Prefill复用的大块KV搬运。与MiniMax近期开源的MFlashKV（面向Decoding）形成技术路径互补，共同指向降低HBM/DRAM依赖的KV Cache分层体系。（来源：[东方财富·科创板日报](https://finance.eastmoney.com/a/202612083949905172.html)｜12月8日12:19）\n\n'
+s = s.replace(anchor, new + anchor)
+io.open(p, 'w', encoding='utf-8').write(s)
+print('added')

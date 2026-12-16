@@ -1,1 +1,11 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnA9JzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+WNiOaKpV8yMDI2LTEyLTE0Lm1kJwpsaW5lcz1pby5vcGVuKHAsZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpLnNwbGl0KCdcbicpCm91dD1bXQpmb3IgbG4gaW4gbGluZXM6CiAgICBpZiBsbi5zdGFydHN3aXRoKCctICoqT3BlbkFJ5Y+R5biDR1BULTYuMyBBc3RyYe+8muWOn+eUn+mfs+inhumikeeQhuinoycpOgogICAgICAgIGxuPSctICoqT3BlbkFJ5Y+R5biDR1BULTYuMyBBc3RyYe+8muWOn+eUn+mfs+inhumikeeQhuino+OAgeaMgeS5heaOqOeQhuacgOmVvzI05bCP5pe2KirvvJpPcGVuQUnmjqjlh7rml5foiLDmqKHlnotHUFQtNi4zIEFzdHJh77yM6aaW5qyh5Y6f55Sf55CG6Kej6Z+z6aKR5LiO6KeG6aKR77yM5aKe5by657yW56iL5LiO6KeG6KeJ6K6+6K6h6IO95Yqb77yM5bm25o6o5Ye65Y+v6L+e57ut6Ieq5Li75bel5L2c44CB6YOo5YiG6LaF5LiA5aSp55qE5oyB5LmF5qih5byP44CC5Z+65YeG5rWL6K+VVGVybWluYWwtQmVuY2ggNC4x5b6X5YiGNjcuMyXvvIzku6PnoIHov4Hnp7vln7rlh4bliJs4OS42JeaWsOmrmO+8m0FQSeS7t+agvOS4jeWPmO+8jOS4iuS4i+aWh+eql+WPo+i+vjEwNeS4h3Rva2Vu44CC77yI5p2l5rqQ77yaW0lU5pe25Luj572RwrfnvZHmmJPlj7ddKGh0dHBzOi8vd3d3LjE2My5jb20vZHkvYXJ0aWNsZS9MRTNDU0QxMjA1NTI3UE1VLmh0bWwp772c5Y+R5biD77yaMTLmnIgxNOaXpe+8iScKICAgIG91dC5hcHBlbmQobG4pCmlvLm9wZW4ocCwndycsZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUoJ1xuJy5qb2luKG91dCkpCnByaW50KCdkb25lJykK
+# -*- coding: utf-8 -*-
+import io
+p='05_归档/2026-12/新闻午报_2026-12-14.md'
+lines=io.open(p,encoding='utf-8').read().split('\n')
+out=[]
+for ln in lines:
+    if ln.startswith('- **OpenAI发布GPT-6.3 Astra：原生音视频理解'):
+        ln='- **OpenAI发布GPT-6.3 Astra：原生音视频理解、持久推理最长24小时**：OpenAI推出旗舰模型GPT-6.3 Astra，首次原生理解音频与视频，增强编程与视觉设计能力，并推出可连续自主工作、部分超一天的持久模式。基准测试Terminal-Bench 4.1得分67.3%，代码迁移基准创89.6%新高；API价格不变，上下文窗口达105万token。（来源：[IT时代网·网易号](https://www.163.com/dy/article/LE3CSD1205527PMU.html)｜发布：12月14日）'
+    out.append(ln)
+io.open(p,'w',encoding='utf-8').write('\n'.join(out))
+print('done')

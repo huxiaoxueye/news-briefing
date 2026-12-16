@@ -1,1 +1,33 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZSwgc3lzCnN5cy5wYXRoLmluc2VydCgwLCAnLicpCmZyb20gdGV4dG1ldHJpYyBpbXBvcnQgcGxhaW5fbGVuCgpwID0gJzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+aXqeaKpV8yMDI2LTEyLTExLm1kJwp0ID0gaW8ub3BlbihwLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKCkYgPSAoJy0gKirllYbliqHpg6jlsLHnvo7lsIbmtonljY7mtojmnoHms5XmoYjnurPlhaUyMDI36LSi5bm05Zu96Ziy5o6I5p2D5rOV5qGI562U6Zeu77ya5Z2a5Yaz5Y+N5a+577yM5b+F5bCG5Y+N5Yi2KirvvJonCiAgICAgJzEy5pyIMTDml6Xlj5HoqIDkurrmjIflh7rvvIznm7jlhbPms5XmoYjliqDkuKXoiq/niYflkoznrpflipvlr7nljY7lh7rlj6PnrqHliLbjgIHog4Hov6vnrKzkuInmlrnphY3lkIjnvo7lr7nljY7orr7pmZDjgIEnCiAgICAgJ+eCruWItuaJgOiwkyLmqKHlnovmj5Dlj5bmlLvlh7vooYzkuLoi77yM5oCn6LSo5p6B5YW25oG25Yqj77yb576O5pa55rOb5YyW5Zu95a625a6J5YWo44CB5rul5pa9IumVv+iHgueuoei+liLvvIwnCiAgICAgJ+S7peeri+azleWbuuWMlumZkOWItu+8jOWunui0qOaYr+WwhuWbveWGheazleWHjOmpvuS6juWbvemZheinhOWImeS5i+S4iuOAgu+8iOadpea6kO+8micKICAgICAnW+WFieaYjue9kV0oaHR0cHM6Ly93b3JsZC5nbXcuY24vMjAyNi0xMi8xMS9jb250ZW50XzM5MTQ4NDY0Lmh0bSnvvZwxMuaciDEx5pel77yJJykKCnByaW50KCdGIOadoScsIHBsYWluX2xlbihGKSkKCmxpbmVzID0gdC5zcGxpdCgnXG4nKQppMyA9IG5leHQoaSBmb3IgaSwgbCBpbiBlbnVtZXJhdGUobGluZXMpIGlmIGwuc3RhcnRzd2l0aCgnIyMg5LiJ44CB5a6P6KeC5pS/562WJykpCmozID0gaTMgKyAxCndoaWxlIG5vdCBsaW5lc1tqM10uc3RhcnRzd2l0aCgnLS0tJyk6CiAgICBqMyArPSAxCmszID0gajMgLSAxCndoaWxlIGxpbmVzW2szXS5zdHJpcCgpID09ICcnOgogICAgazMgLT0gMQpsaW5lcy5pbnNlcnQoazMgKyAxLCAnJykKbGluZXMuaW5zZXJ0KGszICsgMiwgRikKCnQyID0gJ1xuJy5qb2luKGxpbmVzKQp1cmxzID0gcmUuZmluZGFsbChyJ1xdXCgoaHR0cHM/Oi8vW14pXHNdKylcKScsIHQyKQp1bmlxID0gbGVuKHNldCh1cmxzKSkKdDIgPSByZS5zdWIocifvvIhcZCvmnaHllK/kuIDpk77mjqXlnYfov5Tlm54gMjAw77yJJywgJ++8iCVk5p2h5ZSv5LiA6ZO+5o6l5Z2H6L+U5ZueIDIwMO+8iScgJSB1bmlxLCB0MikKaW8ub3BlbihwLCAndycsIGVuY29kaW5nPSd1dGYtOCcsIG5ld2xpbmU9J1xuJykud3JpdGUodDIpCnByaW50KCfmnaHnm64nLCBsZW4ocmUuZmluZGFsbChyJ14tIFwqXConLCB0MiwgZmxhZ3M9cmUuTSkpLCAn6ZO+5o6lJywgbGVuKHVybHMpLCAn5ZSv5LiAJywgdW5pcSk=
+# -*- coding: utf-8 -*-
+import io, re, sys
+sys.path.insert(0, '.')
+from textmetric import plain_len
+
+p = '05_归档/2026-12/新闻早报_2026-12-11.md'
+t = io.open(p, encoding='utf-8').read()
+
+F = ('- **商务部就美将涉华消极法案纳入2027财年国防授权法案答问：坚决反对，必将反制**：'
+     '12月10日发言人指出，相关法案加严芯片和算力对华出口管制、胁迫第三方配合美对华设限、'
+     '炮制所谓"模型提取攻击行为"，性质极其恶劣；美方泛化国家安全、滥施"长臂管辖"，'
+     '以立法固化限制，实质是将国内法凌驾于国际规则之上。（来源：'
+     '[光明网](https://world.gmw.cn/2026-12/11/content_39148464.htm)｜12月11日）')
+
+print('F 条', plain_len(F))
+
+lines = t.split('\n')
+i3 = next(i for i, l in enumerate(lines) if l.startswith('## 三、宏观政策'))
+j3 = i3 + 1
+while not lines[j3].startswith('---'):
+    j3 += 1
+k3 = j3 - 1
+while lines[k3].strip() == '':
+    k3 -= 1
+lines.insert(k3 + 1, '')
+lines.insert(k3 + 2, F)
+
+t2 = '\n'.join(lines)
+urls = re.findall(r'\]\((https?://[^)\s]+)\)', t2)
+uniq = len(set(urls))
+t2 = re.sub(r'（\d+条唯一链接均返回 200）', '（%d条唯一链接均返回 200）' % uniq, t2)
+io.open(p, 'w', encoding='utf-8', newline='\n').write(t2)
+print('条目', len(re.findall(r'^- \*\*', t2, flags=re.M)), '链接', len(urls), '唯一', uniq)

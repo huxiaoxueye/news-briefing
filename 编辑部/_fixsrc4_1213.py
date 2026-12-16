@@ -1,1 +1,23 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KcCA9ICIwNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vmmZrmiqVfMjAyNi0xMi0xMy5tZCIKbGluZXMgPSBvcGVuKHAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKS5zcGxpdCgiXG4iKQoKZGVmIHJlcChsaW5lbm8sIG9sZCwgbmV3KToKICAgIGkgPSBsaW5lbm8gLSAxCiAgICBpZiBvbGQgbm90IGluIGxpbmVzW2ldOgogICAgICAgIHByaW50KCJXQVJOIOacquWRveS4reihjCIsIGxpbmVubywgb2xkWzo2MF0pCiAgICBlbHNlOgogICAgICAgIGxpbmVzW2ldID0gbGluZXNbaV0ucmVwbGFjZShvbGQsIG5ldykKCiMgNDkg5Liq5Lq65raI6LS56LS36LS05oGv77ya5paw5Y2O6LSi57uP5pep5oqlKOWFseeUqCkgLT4g6LSi5pS/6YOo5a6Y572R5LiT5paHCnJlcCg0OSwgIlvmlrDljY7otKLnu49dKGh0dHBzOi8vd3d3LmNuZmluLmNvbS95dy1sYi9kZXRhaWwvMjAyNjEyMTMvNDUwODI2MV8xLmh0bWwpIiwKICAgICAgICJb6LSi5pS/6YOoXShodHRwczovL3d3dy5tb2YuZ292LmNuL3poZW5nd3V4aW54aS9jYWl6aGVuZ3hpbndlbi8yMDI2MTIvdDIwMjYxMjEyXzQwMDYzOTYuaHRtKSIpCiMgNzMg5r2Y5bu65Lyf77ya5paw5Y2O6LSi57uP5pep5oqlKOWFseeUqCkgLT4g5LiK6K+B5oql5LiT5paHCnJlcCg3MywgIlvmlrDljY7otKLnu49dKGh0dHBzOi8vd3d3LmNuZmluLmNvbS95dy1sYi9kZXRhaWwvMjAyNjEyMTMvNDUwODI2MV8xLmh0bWwpIiwKICAgICAgICJb5LiK5rW36K+B5Yi45oqlwrfkuK3lm73or4HliLjnvZFdKGh0dHBzOi8vd3d3LmNuc3RvY2suY29tL2NvbW1vbkRldGFpbC84NDIwNDMpIikKIyA2MSDmtbfljZflsIHlhbPvvJpBMDRMQzgwMChXaW5k5LiH5b6X5qCH5rOoKSAtPiDor4HliLjml7bmiqXnm5jliY3kuJPmlocoMzUzOTg2Nywg5ZCr5rW35Y2X5bCB5YWzKQpyZXAoNjEsICJb6IW+6K6v5paw6Ze7wrfpmYblrrblmLTotKLnu4/ml6nppJBdKGh0dHBzOi8vbmV3cy5xcS5jb20vcmFpbi9hLzIwMjYxMjEzQTA0TEM4MDApIiwKICAgICAgICJb6IW+6K6v5paw6Ze7XShodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTIxM0EwQTc0UzAwKSIpCgpvcGVuKHAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUoIlxuIi5qb2luKGxpbmVzKSkKcHJpbnQoImRvbmUiKQo=
+# -*- coding: utf-8 -*-
+p = "05_归档/2026-12/新闻晚报_2026-12-13.md"
+lines = open(p, encoding="utf-8").read().split("\n")
+
+def rep(lineno, old, new):
+    i = lineno - 1
+    if old not in lines[i]:
+        print("WARN 未命中行", lineno, old[:60])
+    else:
+        lines[i] = lines[i].replace(old, new)
+
+# 49 个人消费贷贴息：新华财经早报(共用) -> 财政部官网专文
+rep(49, "[新华财经](https://www.cnfin.com/yw-lb/detail/20261213/4508261_1.html)",
+       "[财政部](https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261212_4006396.htm)")
+# 73 潘建伟：新华财经早报(共用) -> 上证报专文
+rep(73, "[新华财经](https://www.cnfin.com/yw-lb/detail/20261213/4508261_1.html)",
+       "[上海证券报·中国证券网](https://www.cnstock.com/commonDetail/842043)")
+# 61 海南封关：A04LC800(Wind万得标注) -> 证券时报盘前专文(3539867, 含海南封关)
+rep(61, "[腾讯新闻·陆家嘴财经早餐](https://news.qq.com/rain/a/20261213A04LC800)",
+       "[腾讯新闻](https://news.qq.com/rain/a/20261213A0A74S00)")
+
+open(p, "w", encoding="utf-8").write("\n".join(lines))
+print("done")

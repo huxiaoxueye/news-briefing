@@ -1,1 +1,48 @@
-cHVibGlzaC5weSB2Mi4xNeOAgOaooeW8j++8muW/q+mAn+mAmumBk+KRoOmDqOe9suWJjQ0KICDmiJDnqL/vvJowNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vljYjmiqVfMjAyNi0xMi0xNS5tZA0KICBbMTI6MDM6NDJdIOW8gOWniw0KDQpbMS8zXSDmiJDnqL/oh6rmo4ANCiAgJCBDOlxVc2Vyc1xBZG1pbmlzdHJhdG9yXFdvcmtCdWRkeVxzcGFjZXNcMjAyNl8xMV8xOV8yMS0wOS0yMVznvJbovpHpg6hcc2VsZmNoZWNrLnB5IDA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+WNiOaKpV8yMDI2LTEyLTE1Lm1kIC0tZml4LWxpbmtzDQogICAgc2VsZmNoZWNrLnB5IHYyLjgNCiAgICA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQ0KICAgIOOAiuaWsOmXu+WNiOaKpV8yMDI2LTEyLTE1Lm1k44CLDQogICAgICDnu5/orqHvvJoxMC8xMCDoioIg772cIOmAn+iniCA4IOadoSDvvZwg5p2l5rqQ5qCH5rOoIDUxIOWkhCDvvZwg6ZO+5o6lIDU577yI5ZSv5LiAIDQ277yJ772cIDExODA4IOWtlw0KICAgICAgKEMpIOadpea6kO+8muWQjOS4gOmTvuaOpeWkjeeUqCA1IOWkhO+8jOivt+ehruiupOavj+WkhOehruS4uuWQjOS4gOWHuuWkhO+8mmh0dHBzOi8vd3d3LnN0YXRzLmdvdi5jbi9zai96eGZiaGpkLzIwMjYxMi90MjAyNjEyMTVfMTk2NjA4NC5odG1sDQogICAgICAoQykg55So6K+N77ya5Ye6546w56aB55So6K+N44CM5o2u5oKJ44CNMSDlpIQNCiAgICAgIChDKSDplb/lj6XvvJoxMzUg5a2X6ZO66ZmI5Y+l77yI5pWw5a2X5a+G5bqmMCXjgIHml6DlubbliJfmoIforrDvvInvvIzlrpzmi4bvvJrlu7rooYzlub/kuJznnIHliIbooYzlhZrlp5Tlia/kuaborrDjgIHlia/ooYzplb/puqbmlofnm5vkuLvliqjmipXmoYjvvJrmja7kuK3lpK7nuqrlp5Tlm73lrrbnm5Hlp5TpqbvkuK3lm73lu7rorr7pk7booYzigKYNCiAgICAgIChDKSDplb/lj6XvvJoxMDEg5a2X6ZO66ZmI5Y+l77yI5pWw5a2X5a+G5bqmMTIl44CB5peg5bm25YiX5qCH6K6w77yJ77yM5a6c5ouG77ya55Ge5aOw56eR5oqAMy4yTVcvNC41TVfotoXpq5jlip/njofmtrLlhrdDRFXop4TmqKHljJbph4/kuqfkuqTku5jvvJoxMuaciDE15pel77yM55Ge4oCmDQogICAgICAoQykg6ZW/5Y+l77yaMTAyIOWtl+mTuumZiOWPpe+8iOaVsOWtl+WvhuW6pjQl44CB5peg5bm25YiX5qCH6K6w77yJ77yM5a6c5ouG77ya6LWb5Yqb5pav5Y+R5biD54mp55CGQUnlk4HniYxBSVJPQu+8jOmmluasvua2iOi0uee6p+acuuWZqOS6uuWNs+WwhuS6ruebuO+8mui1m+WKm+aWrzEy5pyIMTTml6XmraPigKYNCiAgICAgIChDKSDplb/lj6XvvJoxMTEg5a2X6ZO66ZmI5Y+l77yI5pWw5a2X5a+G5bqmMTAl44CB5peg5bm25YiX5qCH6K6w77yJ77yM5a6c5ouG77ya5LiH5Y2O5YyW5a2m5oufM+S6v+KAlDXkur/lhYPlm57otK3ogqHku73lubbms6jplIDvvJrkuIfljY7ljJblrablhazlkYrvvIzlhazlj7jmi5/ku6Xpm4bkuK3nq57ku7fkuqTmmJPmlrnlvI/lm57otK3igKYNCiAgICAgIChDKSDplb/lj6XvvJoxMTAg5a2X6ZO66ZmI5Y+l77yI5pWw5a2X5a+G5bqmMTAl44CB5peg5bm25YiX5qCH6K6w77yJ77yM5a6c5ouG77ya5raI6LS556iO5pS56Z2p55uY5Lit6JC95Zyw77ya5b6B5pS2546v6IqC5ZCO56e754K554eD6Zu25ZSu6aKY5p2Q77yMM+adoeS4u+e6v+WPl+WFs+azqO+8mui0ouaUv+mDqOOAgea1t+WFs+aAu+e9suOAgeKApg0KICAgICAgKEMpIOevh+W5he+8muOAjOWbveWGheimgemXu+OAjeWNleadoSAxOTgg5a2X77yM6LedIDIwMCDlrZfkuIrpmZDkuI3otrMgNSDlrZfvvIzooaXnqL/ml7bmnoHmmJPotoXpmZDvvJoxMeaciOWbveawkee7j+a1jui/kOihjOaIkOe7qeWNleWHuueCie+8jOeUn+S6p+S+m+e7meW5s+eos+WinuKApg0KICAgICAgKEMpIOevh+W5he+8muOAjOi0oue7j+aWsOmXu+OAjeWNleadoSAxOTYg5a2X77yM6LedIDIwMCDlrZfkuIrpmZDkuI3otrMgNSDlrZfvvIzooaXnqL/ml7bmnoHmmJPotoXpmZDvvJpB6IKh5Y2I55uY5LiJ5aSn5oyH5pWw6ZuG5L2T5LiL6LeM77yM5Lq65b2i5py65Zmo5Lq65qaC5b+16YCG5Yq/4oCmDQogICAgICAoQykg56+H5bmF77ya44CM5biC5Zy65Lyg6Ze744CN5Y2V5p2hIDE5NiDlrZfvvIzot50gMjAwIOWtl+S4iumZkOS4jei2syA1IOWtl++8jOihpeeov+aXtuaegeaYk+i2hemZkO+8muOAkOacuuaehOingueCueOAkemrmOW3peacuuWZqOS6uuW8oOWwj+mjnumihOa1izIwMzXlubTluILigKYNCiAgICA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQ0KICAgIOWFseaguOWvuSAxIOacn++8jEEg57qn6Zeu6aKYIDAg6aG5IO+9nCDlvoXkurrlt6XlpI3moLggMCDmnaEg772cIOWNj+iuruW+heaUuSAwIOadoQ0KDQpbMi8zXSDnlZnnl5XljZXnlJ/miJDvvIjlv4Xph4fkuZ3nsbvvvIvnp5HmioDkuInnur/vvIkNCiAgJCBDOlxVc2Vyc1xBZG1pbmlzdHJhdG9yXFdvcmtCdWRkeVxzcGFjZXNcMjAyNl8xMV8xOV8yMS0wOS0yMVznvJbovpHpg6hcdHJhY2UucHkgMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMTUubWQgLS13cml0ZQ0KICAgIFvlt7LlhpnlhaVdIEM6XFVzZXJzXEFkbWluaXN0cmF0b3JcV29ya0J1ZGR5XHNwYWNlc1wyMDI2XzExXzE5XzIxLTA5LTIxXOe8lui+kemDqFwwN1/kuLTml7Zc55WZ55eVXzIwMjYtMTItMTVf5paw6Ze75Y2I5oqlLm1kDQogICQgQzpcVXNlcnNcQWRtaW5pc3RyYXRvclxXb3JrQnVkZHlcc3BhY2VzXDIwMjZfMTFfMTlfMjEtMDktMjFc57yW6L6R6YOoXGRyYWZ0Y2hlY2sucHkgMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMTUubWQgLS1wbGFuDQogICAg5Y6L57yp6KeE5YiSICDmlrDpl7vljYjmiqVfMjAyNi0xMi0xNS5tZA0KICAgIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCiAgICAgIOKckyDml6DotoXpmZDmnaHnm67vvIzkuI3pnIDopoHljovnvKnjgIINCiAgICAgIOKTmCDlj6bmnIkgMyDmnaHotLTov5HkuIrpmZDvvIzooaXnqL/ml7bliKvlho3liqDlrZfvvJoNCiAgICAgICAgICDjgIzlm73lhoXopoHpl7vjgI0xOTgg5a2X77yI5LiK6ZmQIDIwMO+8ie+8mjEx5pyI5Zu95rCR57uP5rWO6L+Q6KGM5oiQ57up5Y2V5Ye654KJ77yM55Sf5Lqn5L6b57uZ5bmz56iz5aKe6ZW/44CB5Yqo6IO9DQogICAgICAgICAg44CM6LSi57uP5paw6Ze744CNMTk2IOWtl++8iOS4iumZkCAyMDDvvInvvJpB6IKh5Y2I55uY5LiJ5aSn5oyH5pWw6ZuG5L2T5LiL6LeM77yM5Lq65b2i5py65Zmo5Lq65qaC5b+16YCG5Yq/5rS76LeD77yaMQ0KICAgICAgICAgIOOAjOW4guWcuuS8oOmXu+OAjTE5NiDlrZfvvIjkuIrpmZAgMjAw77yJ77ya44CQ5py65p6E6KeC54K544CR6auY5bel5py65Zmo5Lq65byg5bCP6aOe6aKE5rWLMjAzNeW5tOW4guWcuue6pjcwDQoNClvmuLLmn5NdIOeUn+aIkOWFrOS8l+WPt+aWh+eroOmhtQ0KICAkIEM6XFVzZXJzXEFkbWluaXN0cmF0b3JcV29ya0J1ZGR5XHNwYWNlc1wyMDI2XzExXzE5XzIxLTA5LTIxXOe8lui+kemDqFxyZW5kZXJfYXJ0aWNsZS5weSAwNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vljYjmiqVfMjAyNi0xMi0xNS5tZCAtLWRpciBDOlxVc2Vyc1xBZG1pbmlzdHJhdG9yXFdvcmtCdWRkeVxzcGFjZXNcMjAyNl8xMV8xOV8yMS0wOS0yMVznvJbovpHpg6hcMDZf5paH56ug6aG1IC0taW5kZXgNCiAgICByZW5kZXJfYXJ0aWNsZS5weSB2Mi4w44CA5bey55Sf5oiQ77yaQzpcVXNlcnNcQWRtaW5pc3RyYXRvclxXb3JrQnVkZHlcc3BhY2VzXDIwMjZfMTFfMTlfMjEtMDktMjFc57yW6L6R6YOoXDA2X+aWh+eroOmhtVxub29uLTIwMjYtMTItMTUuaHRtbO+8iDUxLjQgS0LvvIkNCiAgICAgIOebruW9lemhteW3suabtOaWsO+8mkM6XFVzZXJzXEFkbWluaXN0cmF0b3JcV29ya0J1ZGR5XHNwYWNlc1wyMDI2XzExXzE5XzIxLTA5LTIxXOe8lui+kemDqFwwNl/mlofnq6DpobVcaW5kZXguaHRtbO+8iDY1IOacn++8iQ0KICDpk77mjqXvvJpodHRwczovL2RhaWx5LWJyaWVmLTgyOTk0LmFwcC53b3JrYnVkZHkuaG9zdC9ub29uLTIwMjYtMTItMTUuaHRtbD9zaGFyZWNvZGU9NzNFM0hSTzJRTg0KICBbMTI6MDM6NDRdIOmDqOe9suWJjeWujOaIkO+8jOeUqOaXtiAyLjJzIOKAlOKAlCDkuIvkuIDmraXvvJrlj5HluIPnq5nngrnvvIzlho3ot5EgLS1maW5pc2gNCg0KICDimqAg5pys5ZG95Luk5Yiw5q2k5Li65q2i77ya6aG16Z2i5bey5riy5p+T77yM5L2G44CQ6K+76ICF6L+Y5rKh5pS25Yiw44CR44CCDQogICAg6L+Y5beu5Lik5q2l77yM57y65LiA5q2l5Y2z562J5LqO5rKh5Y+R5biD77yaDQogICAgICDikaEg5Y+R5biD56uZ54K577yIc2l0ZXMg5Y+R5biDIDA2X+aWh+eroOmhte+8iQ0KICAgICAg4pGiIHB5dGhvbiBwdWJsaXNoLnB5ICIwNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vljYjmiqVfMjAyNi0xMi0xNS5tZCIgLS1maW5pc2gNCiAgICDmlLblt6XliY3lv4XpobvmoLjpqozvvIzpnZ4gMCDljbPkuLrmnKrlrozmiJDvvJoNCiAgICAgIHB5dGhvbiBwdWJsaXNoLnB5ICIwNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vljYjmiqVfMjAyNi0xMi0xNS5tZCIgLS1zdGF0dXMNCg==
+publish.py v2.15　模式：快速通道①部署前
+  成稿：05_归档/2026-12/新闻午报_2026-12-15.md
+  [12:03:42] 开始
+
+[1/3] 成稿自检
+  $ C:\Users\Administrator\WorkBuddy\spaces\2026_11_19_21-09-21\编辑部\selfcheck.py 05_归档/2026-12/新闻午报_2026-12-15.md --fix-links
+    selfcheck.py v2.8
+    ====================================================================
+    《新闻午报_2026-12-15.md》
+      统计：10/10 节 ｜ 速览 8 条 ｜ 来源标注 51 处 ｜ 链接 59（唯一 46）｜ 11808 字
+      (C) 来源：同一链接复用 5 处，请确认每处确为同一出处：https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966084.html
+      (C) 用词：出现禁用词「据悉」1 处
+      (C) 长句：135 字铺陈句（数字密度0%、无并列标记），宜拆：建行广东省分行党委副书记、副行长麦文盛主动投案：据中央纪委国家监委驻中国建设银行…
+      (C) 长句：101 字铺陈句（数字密度12%、无并列标记），宜拆：瑞声科技3.2MW/4.5MW超高功率液冷CDU规模化量产交付：12月15日，瑞…
+      (C) 长句：102 字铺陈句（数字密度4%、无并列标记），宜拆：赛力斯发布物理AI品牌AIROB，首款消费级机器人即将亮相：赛力斯12月14日正…
+      (C) 长句：111 字铺陈句（数字密度10%、无并列标记），宜拆：万华化学拟3亿—5亿元回购股份并注销：万华化学公告，公司拟以集中竞价交易方式回购…
+      (C) 长句：110 字铺陈句（数字密度10%、无并列标记），宜拆：消费税改革盘中落地：征收环节后移点燃零售题材，3条主线受关注：财政部、海关总署、…
+      (C) 篇幅：「国内要闻」单条 198 字，距 200 字上限不足 5 字，补稿时极易超限：11月国民经济运行成绩单出炉，生产供给平稳增…
+      (C) 篇幅：「财经新闻」单条 196 字，距 200 字上限不足 5 字，补稿时极易超限：A股午盘三大指数集体下跌，人形机器人概念逆势…
+      (C) 篇幅：「市场传闻」单条 196 字，距 200 字上限不足 5 字，补稿时极易超限：【机构观点】高工机器人张小飞预测2035年市…
+    ====================================================================
+    共核对 1 期，A 级问题 0 项 ｜ 待人工复核 0 条 ｜ 协议待改 0 条
+
+[2/3] 留痕单生成（必采九类＋科技三线）
+  $ C:\Users\Administrator\WorkBuddy\spaces\2026_11_19_21-09-21\编辑部\trace.py 05_归档/2026-12/新闻午报_2026-12-15.md --write
+    [已写入] C:\Users\Administrator\WorkBuddy\spaces\2026_11_19_21-09-21\编辑部\07_临时\留痕_2026-12-15_新闻午报.md
+  $ C:\Users\Administrator\WorkBuddy\spaces\2026_11_19_21-09-21\编辑部\draftcheck.py 05_归档/2026-12/新闻午报_2026-12-15.md --plan
+    压缩规划  新闻午报_2026-12-15.md
+    ----------------------------------------------------------------
+      ✓ 无超限条目，不需要压缩。
+      ⓘ 另有 3 条贴近上限，补稿时别再加字：
+          「国内要闻」198 字（上限 200）：11月国民经济运行成绩单出炉，生产供给平稳增长、动能
+          「财经新闻」196 字（上限 200）：A股午盘三大指数集体下跌，人形机器人概念逆势活跃：1
+          「市场传闻」196 字（上限 200）：【机构观点】高工机器人张小飞预测2035年市场约70
+
+[渲染] 生成公众号文章页
+  $ C:\Users\Administrator\WorkBuddy\spaces\2026_11_19_21-09-21\编辑部\render_article.py 05_归档/2026-12/新闻午报_2026-12-15.md --dir C:\Users\Administrator\WorkBuddy\spaces\2026_11_19_21-09-21\编辑部\06_文章页 --index
+    render_article.py v2.0　已生成：C:\Users\Administrator\WorkBuddy\spaces\2026_11_19_21-09-21\编辑部\06_文章页\noon-2026-12-15.html（51.4 KB）
+      目录页已更新：C:\Users\Administrator\WorkBuddy\spaces\2026_11_19_21-09-21\编辑部\06_文章页\index.html（65 期）
+  链接：https://daily-brief-82994.app.workbuddy.host/noon-2026-12-15.html?sharecode=73E3HRO2QN
+  [12:03:44] 部署前完成，用时 2.2s —— 下一步：发布站点，再跑 --finish
+
+  ⚠ 本命令到此为止：页面已渲染，但【读者还没收到】。
+    还差两步，缺一步即等于没发布：
+      ② 发布站点（sites 发布 06_文章页）
+      ③ python publish.py "05_归档/2026-12/新闻午报_2026-12-15.md" --finish
+    收工前必须核验，非 0 即为未完成：
+      python publish.py "05_归档/2026-12/新闻午报_2026-12-15.md" --status

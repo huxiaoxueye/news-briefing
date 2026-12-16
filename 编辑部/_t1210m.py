@@ -1,1 +1,40 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZQoKUCA9ICcwNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vljYjmiqVfMjAyNi0xMi0xMC5tZCcKcyA9IGlvLm9wZW4oUCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCmJlZm9yZSA9IGxlbihzKQoKTFEgPSAnXHUyMDFjJwpSUSA9ICdcdTIwMWQnCgojIC0tLS0gMS4g5Y2a6YCa6LSi5oqlIOKGkiDkuZ3jgIHlm73pmYXmlrDpl7sg5byA5aS0IC0tLS0KYW5jaG9yOSA9ICcjIyDkuZ3jgIHlm73pmYXmlrDpl7tcblxuJwphc3NlcnQgYW5jaG9yOSBpbiBzLCAnTUlTUyBhbmNob3I5JwoKYmNvbSA9ICgKICAgICctICoq5Y2a6YCa56ys5Zub6LSi5a2j6JCl5pS2MzU05Lq/576O5YWD5ZCM5q+U5aKeOTcl77yMQUnljYrlr7zkvZPmlLblhaXlpKflop4yNDUl77yM5LiK6LCDMjAyN+i0ouW5tEFJ5oyH5byV6IezMTI1MOS6v+e+juWFgyoq77yaJwogICAgJ+WNmumAmuW9k+WcsOaXtumXtDEy5pyIOeaXpeWFrOW4g+aIquiHszEx5pyIMeaXpeeahOesrOWbm+i0ouWto+WPiuWFqOW5tOS4mue7qe+8jOesrOWbm+i0ouWto+aUtuWFpTM1NOS6v+e+juWFg+OAgeWQjOavlOWinumVvzk3Je+8jCcKICAgICfpnZ5HQUFQ5pGK6JaE5q+P6IKh5pS255uKMy45Mee+juWFg+OAgeWQjOavlOWinumVv+e6pjEwMCXvvIxBSeWNiuWvvOS9k+aUtuWFpeWQjOavlOWkp+WinjI0NSXvvIzkuInpobnlnYfotoXliIbmnpDluIjpooTmnJ/jgIInCiAgICAn5YWs5Y+45ZCM5pe25bCGMjAyN+i0ouW5tEFJ5pS25YWl5oyH5byV5LiK6LCD6IezMTI1MOS6v+e+juWFg++8jOW5tuaOiOadg+iHszIwMjflubTmnKvmnIDpq5gyMDDkur/nvo7lhYPogqHnpajlm57otK3jgIInCiAgICAnQ0VP6ZmI56aP6Ziz5Zyo6LSi5oql55S16K+d5Lya5LiK56ew77yMMjAyN+i0ouW5tOWkp+mHj0xQU+acuuaIv+mFjeWll+WfuuacrOW3sue7j+mUgeWumu+8jOS8muWHuueOsOmDqOWIhuW7tui/n+S9huS4jeS8muWPkeeUn+Wkp+inhOaooeW7tuivr++8jCcKICAgICfmmbblnIbjgIHlhoXlrZjjgIHln7rmnb/kvpvnu5nlnYflt7LnurPlhaXmjpLkuqfjgILvvIjmnaXmupDvvJpb5LiK5rW36K+B5Yi45oqlwrfkuJzmlrnotKLlr4xdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMTAzOTUyMTM2MDQwLmh0bWwp772cMTLmnIgxMOaXpTEwOjQw77yJXG5cbicKKQpzID0gcy5yZXBsYWNlKGFuY2hvcjksIGFuY2hvcjkgKyBiY29tLCAxKQoKIyAtLS0tIDIuIOmHkeS7t+WPjOe6vyDihpIg5Zub44CB6KGM5Lia5Yqo5oCBIOWVhuWTgeacn+W4guadoeS5i+WJjSAtLS0tCmFuY2hvcjQgPSAnLSAqKuWbveWGheWVhuWTgeacn+W4guWNiOebmOWkmuaVsOS4iua2qO+8jOajleamiOayuea2qOi2hTIl44CBTFBH6LeM6LaFMiUqKicKYXNzZXJ0IGFuY2hvcjQgaW4gcywgJ01JU1MgYW5jaG9yNCcKCmdvbGQgPSAoCiAgICAnLSAqKuWbveWGhemHkemlsOWFi+S7t+WFqOe6v+S4iua2qOeqgeegtDExNDHlhYPvvIzlkIzmnJ/lm73pmYXnjrDotKfph5Hpk7bnm5jkuK3lpKfot4wqKu+8mjEy5pyIMTDml6Xlm73lhoXph5HppbDku7fmoLzlhajnur/kuIrosIPvvIwnCiAgICAn5ZGo5aSn56aP6Laz6YeR6aWw5ZOB5oqlMTE0MeWFgy/lhYvjgIHljZXml6XmtqgxMOWFg++8jOiAgeWHpOelpeaKpTExMznlhYMv5YWL44CB5Y2V5pel5raoMTTlhYPvvIzlkajnlJ/nlJ/miqUxMTM25YWDL+WFi+OAgea2qDEw5YWD77yMJwogICAgJ+a3seWcs+awtOi0nemHkeS7t+aKpTk2NOWFgy/lhYvjgILlm73lhoXpm7bllK7osIPku7fot5/pmo/liY3kuIDkuqTmmJPml6Xlm73pmYXph5Hku7fvvIzkuI7lvZPml6Xnm5jkuK3otbDlir/lrZjlnKjml7bmu57jgIInCiAgICAn5ZCM5pel5Zu96ZmF546w6LSn6YeR6ZO255uY5Lit5LiL5oyr77yM546w6LSn6buE6YeR5pel5YaF6LeM5bmF5LiA5bqm5omp5aSn6IezMiXmiqUzNzU2LjA2576O5YWDL+ebjuWPuO+8jOeOsOi0p+eZvemTtui3jDQl5oqlNDUuMDnnvo7lhYMv55uO5Y+477yMJwogICAgJ+WbvemZheayueS7t+WQjOatpei3s+awtO+8jOW4g+ayuei3jOegtDkw576O5YWD77yP5qG244CB576O5rK56LeM56C0ODLnvo7lhYPvvI/mobbjgILvvIjmnaXmupDvvJpb5Lic5pa56LSi5a+MXShodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjEwMzk1MjE2NDkxOS5odG1sKeOAgScKICAgICdb5Lic5pa56LSi5a+MXShodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjEwMzk1MjA5OTU0MS5odG1sKe+9nDEy5pyIMTDml6UxMTo1Me+8jzA5OjQ277yJXG5cbicKKQpzID0gcy5yZXBsYWNlKGFuY2hvcjQsIGdvbGQgKyBhbmNob3I0LCAxKQoKaW8ub3BlbihQLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMpCnByaW50KCflrZfmlbAnLCBiZWZvcmUsICctPicsIGxlbihzKSwgJ86UJywgbGVuKHMpIC0gYmVmb3JlKQ==
+# -*- coding: utf-8 -*-
+import io, re
+
+P = '05_归档/2026-12/新闻午报_2026-12-10.md'
+s = io.open(P, encoding='utf-8').read()
+before = len(s)
+
+LQ = '\u201c'
+RQ = '\u201d'
+
+# ---- 1. 博通财报 → 九、国际新闻 开头 ----
+anchor9 = '## 九、国际新闻\n\n'
+assert anchor9 in s, 'MISS anchor9'
+
+bcom = (
+    '- **博通第四财季营收354亿美元同比增97%，AI半导体收入大增245%，上调2027财年AI指引至1250亿美元**：'
+    '博通当地时间12月9日公布截至11月1日的第四财季及全年业绩，第四财季收入354亿美元、同比增长97%，'
+    '非GAAP摊薄每股收益3.91美元、同比增长约100%，AI半导体收入同比大增245%，三项均超分析师预期。'
+    '公司同时将2027财年AI收入指引上调至1250亿美元，并授权至2027年末最高200亿美元股票回购。'
+    'CEO陈福阳在财报电话会上称，2027财年大量LPS机房配套基本已经锁定，会出现部分延迟但不会发生大规模延误，'
+    '晶圆、内存、基板供给均已纳入排产。（来源：[上海证券报·东方财富](https://finance.eastmoney.com/a/202612103952136040.html)｜12月10日10:40）\n\n'
+)
+s = s.replace(anchor9, anchor9 + bcom, 1)
+
+# ---- 2. 金价双线 → 四、行业动态 商品期市条之前 ----
+anchor4 = '- **国内商品期市午盘多数上涨，棕榈油涨超2%、LPG跌超2%**'
+assert anchor4 in s, 'MISS anchor4'
+
+gold = (
+    '- **国内金饰克价全线上涨突破1141元，同期国际现货金银盘中大跌**：12月10日国内金饰价格全线上调，'
+    '周大福足金饰品报1141元/克、单日涨10元，老凤祥报1139元/克、单日涨14元，周生生报1136元/克、涨10元，'
+    '深圳水贝金价报964元/克。国内零售调价跟随前一交易日国际金价，与当日盘中走势存在时滞。'
+    '同日国际现货金银盘中下挫，现货黄金日内跌幅一度扩大至2%报3756.06美元/盎司，现货白银跌4%报45.09美元/盎司，'
+    '国际油价同步跳水，布油跌破90美元／桶、美油跌破82美元／桶。（来源：[东方财富](https://finance.eastmoney.com/a/202612103952164919.html)、'
+    '[东方财富](https://finance.eastmoney.com/a/202612103952099541.html)｜12月10日11:51／09:46）\n\n'
+)
+s = s.replace(anchor4, gold + anchor4, 1)
+
+io.open(P, 'w', encoding='utf-8').write(s)
+print('字数', before, '->', len(s), 'Δ', len(s) - before)

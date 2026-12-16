@@ -1,1 +1,34 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KcCA9ICcwNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vml6nmiqVfMjAyNi0xMi0xNS5tZCcKcyA9IG9wZW4ocCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCgojIDEuIFNTTCAtPiBodHRwCnMgPSBzLnJlcGxhY2UoJ2h0dHBzOi8vcG9saXRpY3MucGVvcGxlLmNvbS5jbi9uMS8yMDI2LzEyMTUvYzEwMjQtNDA4NTEyOTQuaHRtbCcsICdodHRwOi8vcG9saXRpY3MucGVvcGxlLmNvbS5jbi9uMS8yMDI2LzEyMTUvYzEwMjQtNDA4NTEyOTQuaHRtbCcpCnMgPSBzLnJlcGxhY2UoJ2h0dHBzOi8vbmV3cy5jaGluYS5jb20uY24vMjAyNi0xMi8xNS9jb250ZW50XzExODgxNDEzNy5zaHRtbCcsICdodHRwOi8vbmV3cy5jaGluYS5jb20uY24vMjAyNi0xMi8xNS9jb250ZW50XzExODgxNDEzNy5zaHRtbCcpCgojIDUuIOenkeWIm+adv+aXpeaKpSAtPiDotKLogZTnpL4KcyA9IHMucmVwbGFjZSgn77yIW+enkeWIm+adv+aXpeaKpV0oaHR0cHM6Ly93d3cuY2xzLmNuL2RldGFpbC8yNTYyMDcyKe+9nDEy5pyIMTXml6XvvIknLCAn77yIW+i0ouiBlOekvl0oaHR0cHM6Ly93d3cuY2xzLmNuL2RldGFpbC8yNTYyMDcyKe+9nDEy5pyIMTXml6XvvIknKQpzID0gcy5yZXBsYWNlKCfvvIjmnaXmupDvvJpb56eR5Yib5p2/5pel5oqlXShodHRwczovL3d3dy5jbHMuY24vZGV0YWlsLzI1NjIwNzIp772c5Y+R5biD77yaMTLmnIgxNeaXpe+8iScsICfvvIjmnaXmupDvvJpb6LSi6IGU56S+XShodHRwczovL3d3dy5jbHMuY24vZGV0YWlsLzI1NjIwNzIp772c5Y+R5biD77yaMTLmnIgxNeaXpe+8iScpCgojIDYuCnMgPSBzLnJlcGxhY2UoJ++8iOadpea6kO+8mlvnu4/mtY7lj4LogIPmiqVdKGh0dHA6Ly9qamNrYi54aW5odWFuZXQuY29tJywgJ++8iOadpea6kO+8mlvnu4/mtY7lj4LogIPmiqXCt+aWsOWNjue9kV0oaHR0cDovL2pqY2tiLnhpbmh1YW5ldC5jb20nKQoKIyA4LiDkuK3pmYXml63liJsgLT4g6LSi6IGU56S+CnMgPSBzLnJlcGxhY2UoJ++8iOadpea6kO+8mlvkuK3pmYXml63liJtdKGh0dHBzOi8vd3d3LnpqLWlubm9saWdodC5jb20vY24vbmV3c2luZm8vMjM2Lmh0bWwp772c5Y+R5biD77yaMTLmnIgxNeaXpe+8iScsICfvvIjmnaXmupDvvJpb6LSi6IGU56S+XShodHRwczovL3d3dy5jbHMuY24vZGV0YWlsLzI1NjIwNzMp772c5Y+R5biD77yaMTLmnIgxNeaXpe+8iScpCgojIDcuIOeos+W4giDnibnliKvlhbPms6ggc291cmNlCnMgPSBzLnJlcGxhY2UoJ++8iOadpea6kO+8mlvkuIrmtbfor4HliLjmiqVdKGh0dHBzOi8vd3d3LnN0Y24uY29tL2FydGljbGUvZGV0YWlsLzQzODA5MTIuaHRtbCnvvZzlj5HluIPvvJoxMuaciDE05pel77yJJywgJ++8iOadpea6kO+8mlvkuIrmtbfor4HliLjmiqVdKGh0dHBzOi8vcGFwZXIuY25zdG9jay5jb20vaHRtbC8yMDI2LTEyLzE1L2NvbnRlbnRfMjMwMTY4Ny5odG0p772c5Y+R5biD77yaMTLmnIgxNeaXpe+8iScpCgojIOmAn+iniOesrDbmnaEgdHJpbQpzID0gcy5yZXBsYWNlKCdEZWVwU2Vla+WPkeW4g1Y0LjEtRmxhc2gtMTIxNO+8jOmmluasoeaKq+mcsueUseiLseS8n+i+vkdQVeS4juWNjuS4uuaYh+iFvjk1MERU6IGU5ZCI6K6t57uD44CCJywgJ0RlZXBTZWVr5Y+R5biDVjQuMS1GbGFzaC0xMjE077yM5oqr6Zyy55Sx6Iux5Lyf6L6+R1BV5LiO5Y2O5Li65piH6IW+OTUwRFTogZTlkIjorq3nu4PjgIInKQoKIyA0LiDnibnliKvlhbPms6jnrKwz5p2h5pW05p2h5pu/5o2iCm9sZDNfc3RhcnQgPSAnLSAqKuiLseS8n+i+vuWIm+W5tOWGheaUtuebmOaWsOS9ju+8mkFJ5Lqk5piT5YaN5qCh5YeGKionCmxpbmVzID0gcy5zcGxpdCgnXG4nKQpmb3IgaSwgbCBpbiBlbnVtZXJhdGUobGluZXMpOgogICAgaWYgbC5zdGFydHN3aXRoKG9sZDNfc3RhcnQpOgogICAgICAgIGxpbmVzW2ldID0gJy0gKiroi7HkvJ/ovr7liJvlubTlhoXmlLbnm5jmlrDkvY7vvJpBSeS6pOaYk+WGjeagoeWHhioq77ya576O5Lic5pe26Ze0MTLmnIgxNOaXpe+8jOe+juiCoeS4ieWkp+aMh+aVsOmrmOW8gOS9jui1sOWdh+aUtui3jOi2hTEl77yM6LS55Z+O5Y2K5a+85L2T5oyH5pWw6LeM6LaFMyXvvIzoi7HkvJ/ovr7ot4zpgL4zJeWIm+W5tOWGheaUtuebmOaWsOS9ju+8jE1ldGHot4zotoU0Je+8jOW+rui9r+i3jOi2hTIl77yM54m55pav5ouJ5rao6LaFMyXvvIzms5Xmi4nnrKzmnKrmnaXmtqjotoUyMCXjgIJBSeehrOS7tuS4juWNiuWvvOS9k+aIkOS4uuaKm+WUruacgOmbhuS4reaWueWQke+8jOW4guWcuuato+S7jiLlj5nkuovlrprku7ci6L2s5ZCR5a+56LWE5pys5byA5pSv5LiO55uI5Yip5YWR546w55qE5qOA6aqM77yM55Sy6aqo5paH55uY5ZCO6LSi5oql6LaF6aKE5pyf5raoNCXjgILvvIjmnaXmupDvvJpb6LSi6IGU56S+wrfmlrDmtarotKLnu49dKGh0dHBzOi8vbmV3cy5zaW5hLmNvbS5jbi93LzIwMjYtMTItMTUvZG9jLWlua2VlZXZ2NDM3MDcwMi5zaHRtbCnvvZzlj5HluIPvvJoxMuaciDE15pel77yJJwogICAgICAgIGJyZWFrCnMgPSAnXG4nLmpvaW4obGluZXMpCm9wZW4ocCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzKQpwcmludCgnZG9uZScsIHMuY291bnQoJ+enkeWIm+adv+aXpeaKpScpLCBzLmNvdW50KCd6ai1pbm5vbGlnaHQnKSwgcy5jb3VudCgnc3Rjbi5jb20vYXJ0aWNsZS9kZXRhaWwvNDM4MDkxMicpKQo=
+# -*- coding: utf-8 -*-
+p = '05_归档/2026-12/新闻早报_2026-12-15.md'
+s = open(p, encoding='utf-8').read()
+
+# 1. SSL -> http
+s = s.replace('https://politics.people.com.cn/n1/2026/1215/c1024-40851294.html', 'http://politics.people.com.cn/n1/2026/1215/c1024-40851294.html')
+s = s.replace('https://news.china.com.cn/2026-12/15/content_118814137.shtml', 'http://news.china.com.cn/2026-12/15/content_118814137.shtml')
+
+# 5. 科创板日报 -> 财联社
+s = s.replace('（[科创板日报](https://www.cls.cn/detail/2562072)｜12月15日）', '（[财联社](https://www.cls.cn/detail/2562072)｜12月15日）')
+s = s.replace('（来源：[科创板日报](https://www.cls.cn/detail/2562072)｜发布：12月15日）', '（来源：[财联社](https://www.cls.cn/detail/2562072)｜发布：12月15日）')
+
+# 6.
+s = s.replace('（来源：[经济参考报](http://jjckb.xinhuanet.com', '（来源：[经济参考报·新华网](http://jjckb.xinhuanet.com')
+
+# 8. 中际旭创 -> 财联社
+s = s.replace('（来源：[中际旭创](https://www.zj-innolight.com/cn/newsinfo/236.html)｜发布：12月15日）', '（来源：[财联社](https://www.cls.cn/detail/2562073)｜发布：12月15日）')
+
+# 7. 稳市 特别关注 source
+s = s.replace('（来源：[上海证券报](https://www.stcn.com/article/detail/4380912.html)｜发布：12月14日）', '（来源：[上海证券报](https://paper.cnstock.com/html/2026-12/15/content_2301687.htm)｜发布：12月15日）')
+
+# 速览第6条 trim
+s = s.replace('DeepSeek发布V4.1-Flash-1214，首次披露由英伟达GPU与华为昇腾950DT联合训练。', 'DeepSeek发布V4.1-Flash-1214，披露由英伟达GPU与华为昇腾950DT联合训练。')
+
+# 4. 特别关注第3条整条替换
+old3_start = '- **英伟达创年内收盘新低：AI交易再校准**'
+lines = s.split('\n')
+for i, l in enumerate(lines):
+    if l.startswith(old3_start):
+        lines[i] = '- **英伟达创年内收盘新低：AI交易再校准**：美东时间12月14日，美股三大指数高开低走均收跌超1%，费城半导体指数跌超3%，英伟达跌逾3%创年内收盘新低，Meta跌超4%，微软跌超2%，特斯拉涨超3%，法拉第未来涨超20%。AI硬件与半导体成为抛售最集中方向，市场正从"叙事定价"转向对资本开支与盈利兑现的检验，甲骨文盘后财报超预期涨4%。（来源：[财联社·新浪财经](https://news.sina.com.cn/w/2026-12-15/doc-inkeeevv4370702.shtml)｜发布：12月15日）'
+        break
+s = '\n'.join(lines)
+open(p, 'w', encoding='utf-8').write(s)
+print('done', s.count('科创板日报'), s.count('zj-innolight'), s.count('stcn.com/article/detail/4380912'))

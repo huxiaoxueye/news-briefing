@@ -1,1 +1,14 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gciJDOlxVc2Vyc1xBZG1pbmlzdHJhdG9yXFdvcmtCdWRkeVxzcGFjZXNcMjAyNl8xMV8xOV8yMS0wOS0yMVznvJbovpHpg6hcMDdf5Li05pe2XOaXpeWkjeebmOWNoV8yMDI2LTExLm1kIgpzID0gaW8ub3BlbihwLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKCm9sZCA9ICJ8IDIwMjYtMTEtMzAg5Y2I5oqlIHwgMS8x77yIMTI6MTMg6JC955uY5a6a56i/77yM5pep5LqOIDEyOjI4IOehrOe6vyAxNSDliIbpkp/vvJsxMjozMCDlh4bngrnmjqjpgIHvvIkgfCAxLzEgfCAw77yPMO+8iOacuuajgCBBMC9CMO+8m0Mg57qn6Iul5bmy56+H5bmF5o6l6L+R5LiK6ZmQ77yJIHwiCm5ldyA9ICJ8IDIwMjYtMTEtMzAg5Y2I5oqlIHwgMS8x77yIMTI6MTMg6JC955uY5a6a56i/77yM5pep5LqOIDEyOjI4IOehrOe6vyAxNSDliIbpkp/vvJsxMjoyNSDooaXlhaXliJvmlrDoja/kuIDmnaHlkI7lpI3mo4Dph43muLLvvIwxMjozMCDlh4bngrnmjqjpgIHvvIkgfCAxLzEgfCAw77yPMO+8iOacuuajgCBBMC9CMO+8mzU3IOadoeWUr+S4gOmTvuaOpeWFqCAyMDDvvJtDIOe6p+iLpeW5suevh+W5heaOpei/keS4iumZkO+8iSB8IgoKYXNzZXJ0IG9sZCBpbiBzLCAicm93IG1pc3NpbmciCmFzc2VydCAiMTI6MjUg6KGl5YWl5Yib5paw6I2vIiBub3QgaW4gcwpzID0gcy5yZXBsYWNlKG9sZCwgbmV3LCAxKQppby5vcGVuKHAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUocykKcHJpbnQoIk9LIOWkjeebmOWNoeW3suabtOaWsCIp
+# -*- coding: utf-8 -*-
+import io
+
+p = r"C:\Users\Administrator\WorkBuddy\spaces\2026_11_19_21-09-21\编辑部\07_临时\日复盘卡_2026-11.md"
+s = io.open(p, encoding="utf-8").read()
+
+old = "| 2026-11-30 午报 | 1/1（12:13 落盘定稿，早于 12:28 硬线 15 分钟；12:30 准点推送） | 1/1 | 0／0（机检 A0/B0；C 级若干篇幅接近上限） |"
+new = "| 2026-11-30 午报 | 1/1（12:13 落盘定稿，早于 12:28 硬线 15 分钟；12:25 补入创新药一条后复检重渲，12:30 准点推送） | 1/1 | 0／0（机检 A0/B0；57 条唯一链接全 200；C 级若干篇幅接近上限） |"
+
+assert old in s, "row missing"
+assert "12:25 补入创新药" not in s
+s = s.replace(old, new, 1)
+io.open(p, "w", encoding="utf-8").write(s)
+print("OK 复盘卡已更新")

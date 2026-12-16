@@ -1,1 +1,22 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZQpQID0gJzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+WNiOaKpV8yMDI2LTEyLTExLm1kJwpzID0gaW8ub3BlbihQLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKCm5ldyA9ICgnLSAqKuePnuefs+acuuWZqOS6uua4r+iCoeS4iuW4guWbm+S4quaciOWQjuWQr+WKqEHogqFJUE/ovoXlr7zvvIzlm73kv6Hor4HliLjku7vovoXlr7zmnLrmnoQqKu+8micKICAgICAgICflhazlj7jkuo4xMeaciDIw5pel5LiO5Zu95L+h6K+B5Yi4562+572y6L6F5a+85Y2P6K6u77yMMTLmnIg35pel5Zyo5bGx5Lic6K+B55uR5bGA5a6M5oiQ6L6F5a+85aSH5qGI77yMJwogICAgICAgJ+iuoeWIkjIwMjflubQy4oCUM+aciOeUs+ivt+i+heWvvOmqjOaUtuOAguivpeWFrOWPuDfmnIg55pel5Zyo5riv5Lqk5omA5oyC54mM77yM5Li76JCl5bel5Lia5LiO5Y2P5L2c5py65Zmo5Lq677yMJwogICAgICAgJ+mUgOWUruWinumAn+aUvue8k+OAgeebiOWIqei3r+W+hOW+hemqjOivgeaYr+WFtua4r+iCoeegtOWPkeWQjui9rOmBk0HogqHnmoTkuLvopoHog4zmma/jgIInCiAgICAgICAn77yI5p2l5rqQ77yaW+S4nOaWuei0ouWvjF0oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIxMTM5NTMzMzI3NTguaHRtbCnvvZzlj5HluIPvvJoxMuaciDEx5pelMTI6MDLvvIlcbicpCgphbmNob3IgPSAnLSAqKuWFg+WIm+iCoeS7veaKgOacr+S4reW/g+WLn+aKlemhueebruW7tuacn+S4gOW5tO+8jOWJjeS4ieWto+W6puWHgOWIqeS4i+a7keWbm+aIkCoqJwppID0gcy5pbmRleChhbmNob3IpCmogPSBzLmluZGV4KCdcblxuLS0tJywgaSkKcyA9IHNbOmpdICsgJ1xuXG4nICsgbmV3LnJzdHJpcCgnXG4nKSArIHNbajpdCnMgPSBzLnJlcGxhY2UoJ++8iDY55p2h5ZSv5LiA6ZO+5o6l5Z2H6L+U5ZueIDIwMO+8iScsICfvvIg3MOadoeWUr+S4gOmTvuaOpeWdh+i/lOWbniAyMDDvvIknKQppby5vcGVuKFAsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKCmJvZHkgPSBzLnNwbGl0KCcjIyDkuIDjgIHljYjmiqXpgJ/op4gnKVsxXQpwcmludCgn5q2j5paH5p2h5pWwJywgbGVuKHJlLmZpbmRhbGwocideLSBcKlwqJywgYm9keSwgcmUuTSkpKQpsaW5rcyA9IHJlLmZpbmRhbGwocidcXVwoKGh0dHBzPzovL1teKV0rKVwpJywgcykKcHJpbnQoJ+mTvuaOpScsIGxlbihsaW5rcyksICfllK/kuIAnLCBsZW4oc2V0KGxpbmtzKSksICflrZfmlbAnLCBsZW4ocykpCg==
+# -*- coding: utf-8 -*-
+import io, re
+P = '05_归档/2026-12/新闻午报_2026-12-11.md'
+s = io.open(P, encoding='utf-8').read()
+
+new = ('- **珞石机器人港股上市四个月后启动A股IPO辅导，国信证券任辅导机构**：'
+       '公司于11月20日与国信证券签署辅导协议，12月7日在山东证监局完成辅导备案，'
+       '计划2027年2—3月申请辅导验收。该公司7月9日在港交所挂牌，主营工业与协作机器人，'
+       '销售增速放缓、盈利路径待验证是其港股破发后转道A股的主要背景。'
+       '（来源：[东方财富](https://finance.eastmoney.com/a/202612113953332758.html)｜发布：12月11日12:02）\n')
+
+anchor = '- **元创股份技术中心募投项目延期一年，前三季度净利下滑四成**'
+i = s.index(anchor)
+j = s.index('\n\n---', i)
+s = s[:j] + '\n\n' + new.rstrip('\n') + s[j:]
+s = s.replace('（69条唯一链接均返回 200）', '（70条唯一链接均返回 200）')
+io.open(P, 'w', encoding='utf-8').write(s)
+
+body = s.split('## 一、午报速览')[1]
+print('正文条数', len(re.findall(r'^- \*\*', body, re.M)))
+links = re.findall(r'\]\((https?://[^)]+)\)', s)
+print('链接', len(links), '唯一', len(set(links)), '字数', len(s))

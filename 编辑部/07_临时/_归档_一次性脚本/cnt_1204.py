@@ -1,1 +1,28 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi5oyJIHNlbGZjaGVjay5weSA4ayDmrrXlj6PlvoTnu5/orqHmr4/mnaHmraPmloflrZfmlbAiIiIKaW1wb3J0IHJlLCBzeXMsIGlvCnN5cy5zdGRvdXQgPSBpby5UZXh0SU9XcmFwcGVyKHN5cy5zdGRvdXQuYnVmZmVyLCBlbmNvZGluZz0ndXRmLTgnKQoKcGF0aCA9IHN5cy5hcmd2WzFdIGlmIGxlbihzeXMuYXJndikgPiAxIGVsc2UgciIwNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vml6nmiqVfMjAyNi0xMi0wNC5tZCIKYm9keSA9IG9wZW4ocGF0aCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCgpMSU1JVF9OT1JNQUwsIExJTUlUX0ZPQ1VTID0gMjAwLCAyNTAKY3VyID0gTm9uZQpmb3IgbG4sIGxpbmUgaW4gZW51bWVyYXRlKGJvZHkuc3BsaXQoJ1xuJyksIDEpOgogICAgbSA9IHJlLm1hdGNoKHIiXiMjXHMqW+S4gOS6jOS4ieWbm+S6lOWFreS4g+WFq+S5neWNgV0r44CBKC4rKSQiLCBsaW5lKQogICAgaWYgbToKICAgICAgICBjdXIgPSBtLmdyb3VwKDEpLnN0cmlwKCkKICAgICAgICBjb250aW51ZQogICAgbW0gPSByZS5tYXRjaChyIl5ccypbLSpdXHMrKC4rKSQiLCBsaW5lKQogICAgaWYgbm90IG1tIG9yIGN1ciBpcyBOb25lOgogICAgICAgIGNvbnRpbnVlCiAgICBpdCA9IG1tLmdyb3VwKDEpCiAgICBwbGFpbiA9IHJlLnN1YihyIlvvvIgoXVxzKlxbW15cXV0qXF1cKFteKV0qXClbXu+8iSldKlvvvIkpXSIsICIiLCBpdCkKICAgIHBsYWluID0gcmUuc3ViKHIiW++8iChdXHMqXFtbXlxdXSpcXVwoW14pXSpcKVxzKlvvvIkpXSIsICIiLCBwbGFpbikKICAgIHBsYWluID0gcmUuc3ViKHIiXFsoW15cXV0qKVxdXChbXildKlwpIiwgciJcMSIsIHBsYWluKQogICAgcGxhaW4gPSByZS5zdWIociJcKlwqfF9ffFsqYD5dIiwgIiIsIHBsYWluKQogICAgY2hhcnMgPSBsZW4ocmUuc3ViKHIiXHMiLCAiIiwgcGxhaW4pKQogICAgY2FwID0gTElNSVRfRk9DVVMgaWYgY3VyID09ICLnibnliKvlhbPms6giIGVsc2UgTElNSVRfTk9STUFMCiAgICBmbGFnID0gIk9WRVIiIGlmIGNoYXJzID4gY2FwIGVsc2UgKCJuZWFyIiBpZiBjaGFycyA+IGNhcCAqIDAuOSBlbHNlICJvayIpCiAgICBoZWFkID0gcmUuc3ViKHIiXCpcKnxbKmBdIiwgIiIsIGl0KVs6MjRdCiAgICBwcmludChmIntsbn1cdHtjaGFyc31cdHtjYXB9XHR7ZmxhZ31cdHtjdXJ9XHR7aGVhZH0iKQ==
+# -*- coding: utf-8 -*-
+"""按 selfcheck.py 8k 段口径统计每条正文字数"""
+import re, sys, io
+sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
+
+path = sys.argv[1] if len(sys.argv) > 1 else r"05_归档/2026-12/新闻早报_2026-12-04.md"
+body = open(path, encoding='utf-8').read()
+
+LIMIT_NORMAL, LIMIT_FOCUS = 200, 250
+cur = None
+for ln, line in enumerate(body.split('\n'), 1):
+    m = re.match(r"^##\s*[一二三四五六七八九十]+、(.+)$", line)
+    if m:
+        cur = m.group(1).strip()
+        continue
+    mm = re.match(r"^\s*[-*]\s+(.+)$", line)
+    if not mm or cur is None:
+        continue
+    it = mm.group(1)
+    plain = re.sub(r"[（(]\s*\[[^\]]*\]\([^)]*\)[^）)]*[）)]", "", it)
+    plain = re.sub(r"[（(]\s*\[[^\]]*\]\([^)]*\)\s*[）)]", "", plain)
+    plain = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", plain)
+    plain = re.sub(r"\*\*|__|[*`>]", "", plain)
+    chars = len(re.sub(r"\s", "", plain))
+    cap = LIMIT_FOCUS if cur == "特别关注" else LIMIT_NORMAL
+    flag = "OVER" if chars > cap else ("near" if chars > cap * 0.9 else "ok")
+    head = re.sub(r"\*\*|[*`]", "", it)[:24]
+    print(f"{ln}\t{chars}\t{cap}\t{flag}\t{cur}\t{head}")

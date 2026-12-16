@@ -1,1 +1,20 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZQpQID0gciJDOi9Vc2Vycy9BZG1pbmlzdHJhdG9yL1dvcmtCdWRkeS9zcGFjZXMvMjAyNl8xMV8xOV8yMS0wOS0yMS/nvJbovpHpg6gvMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDQubWQiCnMgPSBpby5vcGVuKFAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQpvbGQgPSAoIu+8muWFrOWPuEHogqHoh6oyMDI25bm0MTLmnIg05pel5byA5biC5pe26LW35YGc54mM77yMMTLmnIgz5pel5Li65pyA5ZCO5Lqk5piT5pel77yMIgogICAgICAgIumaj+WQjui/m+WFpeW8guiuruiCoeS4nOeOsOmHkemAieaLqeadg+eUs+aKpe+8iOihjOadg+S7tzEyLjk25YWDL+iCoe+8jOeUs+aKpeacnzEy5pyINOaXpeiHszEw5pel77yJ77yMIgogICAgICAgIuacgOWkp+WPl+iuqTExNDguMDHkuIfogqHvvIznlLHmtZnmsZ/nnIHkuqTpgJrmipXotYTpm4blm6Lmj5DkvpvjgIIiCiAgICAgICAi5o2i6IKh5q+U5L6LMeKItjEuMDkzMe+8jOmVh+a0i+aNouiCoeS7tzE0LjMz5YWDL+iCoeOAgeayquadreeUrOWPkeihjOS7tzEzLjEx5YWDL+iCoe+8myIKICAgICAgICLlkIjlubblrozmiJDlkI7plYfmtIvnu4jmraLkuIrluILlubbms6jplIDms5XkurrotYTmoLzjgILnjrDph5HpgInmi6nmnYPooYzmnYPku7fkvY7kuo7lgZzniYzliY0xNC43OeWFg++8jCIKICAgICAgICLlr7nlvILorq7ogqHkuJzlrp7pmYXmnoTmiJDmipjku7fpgIDlh7rjgIIiKQpuZXcgPSAoIu+8mjEy5pyIM+aXpeS4uuacgOWQjuS6pOaYk+aXpe+8jOS7iuaXpeW8gOW4gui1t+WBnOeJjO+8jOmaj+WQjui/m+WFpeW8guiuruiCoeS4nOeOsOmHkemAieaLqeadg+eUs+aKpe+8iOihjOadg+S7tzEyLjk25YWDL+iCoe+8jCIKICAgICAgICIxMuaciDTml6Xoh7MxMOaXpeeUs+aKpe+8jOacgOWkp+WPl+iuqTExNDguMDHkuIfogqHvvInjgILmjaLogqHmr5Tkvosx4oi2MS4wOTMx77yMIgogICAgICAgIumVh+a0i+aNouiCoeS7tzE0LjMz5YWD44CB5rKq5p2t55Ss5Y+R6KGM5Lu3MTMuMTHlhYPvvJvlkIjlubblrozmiJDlkI7plYfmtIvnu4jmraLkuIrluILlubbms6jplIDms5XkurrotYTmoLzjgIIiCiAgICAgICAi6KGM5p2D5Lu35L2O5LqO5YGc54mM5YmNMTQuNznlhYPvvIzlr7nlvILorq7ogqHkuJzmnoTmiJDmipjku7fpgIDlh7rjgIIiKQphc3NlcnQgcy5jb3VudChvbGQpID09IDEKcyA9IHMucmVwbGFjZShvbGQsIG5ldykKbiA9IGxlbihzZXQocmUuZmluZGFsbChyJ1xdXCgoaHR0cFteKV0rKVwpJywgcykpKQpzID0gcmUuc3ViKHIn77yIXGQr5p2h5ZSv5LiA6ZO+5o6l5Z2H6L+U5ZueIDIwMO+8iScsICfvvIglZOadoeWUr+S4gOmTvuaOpeWdh+i/lOWbniAyMDDvvIknICUgbiwgcykKaW8ub3BlbihQLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMpCnByaW50KCLljovnvKnlrozmiJAiLCBuKQ==
+# -*- coding: utf-8 -*-
+import io, re
+P = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻午报_2026-12-04.md"
+s = io.open(P, encoding="utf-8").read()
+old = ("：公司A股自2026年12月4日开市时起停牌，12月3日为最后交易日，"
+       "随后进入异议股东现金选择权申报（行权价12.96元/股，申报期12月4日至10日），"
+       "最大受让1148.01万股，由浙江省交通投资集团提供。"
+       "换股比例1∶1.0931，镇洋换股价14.33元/股、沪杭甬发行价13.11元/股；"
+       "合并完成后镇洋终止上市并注销法人资格。现金选择权行权价低于停牌前14.79元，"
+       "对异议股东实际构成折价退出。")
+new = ("：12月3日为最后交易日，今日开市起停牌，随后进入异议股东现金选择权申报（行权价12.96元/股，"
+       "12月4日至10日申报，最大受让1148.01万股）。换股比例1∶1.0931，"
+       "镇洋换股价14.33元、沪杭甬发行价13.11元；合并完成后镇洋终止上市并注销法人资格。"
+       "行权价低于停牌前14.79元，对异议股东构成折价退出。")
+assert s.count(old) == 1
+s = s.replace(old, new)
+n = len(set(re.findall(r'\]\((http[^)]+)\)', s)))
+s = re.sub(r'（\d+条唯一链接均返回 200）', '（%d条唯一链接均返回 200）' % n, s)
+io.open(P, "w", encoding="utf-8").write(s)
+print("压缩完成", n)

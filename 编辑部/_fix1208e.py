@@ -1,1 +1,14 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnAgPSAnMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDgubWQnCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQpvbGQgPSAn5rKq5oyH5raoMC45MCXmiqUzNjMyLjk554K577yM5Yib5Lia5p2/5oyH5raoMS45NiXjgIIqKiDnp5HliJs1MOa2qDMuMDcl77yM6LaFNTEwMOWPquS4quiCoeS4iua2qO+8jOWNiuaXpeaIkOS6pDk2ODLkur/lhYPjgIInCm5ldyA9ICfmsqrmjIfmtqgwLjkl5oqlMzYzMi45OeeCue+8jOWIm+S4muadv+aMh+a2qDEuOTYl44CCKiog56eR5YibNTDmtqgzLjA3Je+8jOi2hTUxMDDlj6rkuKrogqHkuIrmtqjvvIzljYrml6XmiJDkuqQ5Njgy5Lq/5YWD44CCJwphc3NlcnQgcy5jb3VudChvbGQpID09IDEKcyA9IHMucmVwbGFjZShvbGQsIG5ldykKaW8ub3BlbihwLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMpCnQgPSBpby5vcGVuKHAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQpmb3IgbGluZSBpbiB0LnNwbGl0KCdcbicpOgogICAgaWYgbGluZS5zdGFydHN3aXRoKCcxLiAqKkHogqHkuInlpKfmjIfmlbAnKToKICAgICAgICBjb3JlID0gbGluZS5zcGxpdCgn77yIWycpWzBdLnJlcGxhY2UoJyonLCcnKQogICAgICAgIHByaW50KGxlbihjb3JlKSkK
+# -*- coding: utf-8 -*-
+import io
+p = '05_归档/2026-12/新闻午报_2026-12-08.md'
+s = io.open(p, encoding='utf-8').read()
+old = '沪指涨0.90%报3632.99点，创业板指涨1.96%。** 科创50涨3.07%，超5100只个股上涨，半日成交9682亿元。'
+new = '沪指涨0.9%报3632.99点，创业板指涨1.96%。** 科创50涨3.07%，超5100只个股上涨，半日成交9682亿元。'
+assert s.count(old) == 1
+s = s.replace(old, new)
+io.open(p, 'w', encoding='utf-8').write(s)
+t = io.open(p, encoding='utf-8').read()
+for line in t.split('\n'):
+    if line.startswith('1. **A股三大指数'):
+        core = line.split('（[')[0].replace('*','')
+        print(len(core))

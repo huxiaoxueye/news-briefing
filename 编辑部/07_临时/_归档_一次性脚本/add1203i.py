@@ -1,1 +1,31 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IHJlLCBpbywgc3lzCgpwID0gciJDOi9Vc2Vycy9BZG1pbmlzdHJhdG9yL1dvcmtCdWRkeS9zcGFjZXMvMjAyNl8xMV8xOV8yMS0wOS0yMS/nvJbovpHpg6gvMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDMubWQiCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQpiZWZvcmVfbGVuID0gbGVuKHMpCmJlZm9yZV9saW5rcyA9IGxlbihyZS5maW5kYWxsKHIiXF1cKChodHRwcz86Ly9bXlwpXSspXCkiLCBzKSkKCiMg5o+S5Yiw5Zu95YaF6KaB6Ze756ys5LiA5p2h77yI6Iy25Y+Z77yJ5LmL5ZCOCmFuY2hvciA9ICItICoq5Lic6YOo5oiY5Yy657uE57uH5Yab5py65L2N5Lic5rW355u45YWz56m65Z+f5oiY5aSH5beh6IiqIgppID0gcy5maW5kKGFuY2hvcikKaWYgaSA8IDA6CiAgICBwcmludCgiYW5jaG9yIG1pc3NpbmciKTsgc3lzLmV4aXQoMSkKCm5ldyA9ICgiLSAqKuS5oOi/keW5s+WkjeS/oeOAjOivu+aHguS4reWbveS5i+WPi+OAje+8jDIwMjblubTjgIzor7vmh4LkuK3lm73jgI3lm73pmYXkvJrorq7lnKjlub/lt57pl63luZUqKu+8miIKICAgICAgICLlpI3kv6HmjIflh7ror7vmh4LkuK3lm73lhbPplK7opoHor7vmh4LkuK3lm73lhbHkuqflhZrjgIHor7vmh4LkuK3lm73lvI/njrDku6PljJbvvIzku4rlubTmmK/lu7rlhZoxMDXlkajlubTjgIEiCiAgICAgICAi44CM5Y2B5LqU5LqU44CN5byA5bGA5LmL5bm044CC5Lya6K6uMTLmnIgx5pel6IezM+aXpeS4vuWKnu+8jOS4uuesrDEw5qyh77yMNjAw5aSa5L2N5Lit5aSW5ZiJ5a6+5Y+C5Lya77yMIgogICAgICAgIuS4reWuo+mDqOmDqOmVv+adjuS5puejiuWuo+ivu+WkjeS/oeW5tuS9nOS4u+aXqOa8lOiusuOAgiIKICAgICAgICLvvIjmnaXmupDvvJpb5Lit5Zu9572RXShodHRwczovL25ld3MuY2hpbmEuY29tLmNuLzIwMjYtMTIvMDMvY29udGVudF8xMTg3OTg1NDguc2h0bWwp772c6KeB5oql77yaMTLmnIgz5pel77yJXG5cbiIpCgpzID0gc1s6aV0gKyBuZXcgKyBzW2k6XQoKdW5pcSA9IGxlbihzZXQocmUuZmluZGFsbChyIlxdXCgoaHR0cHM/Oi8vW15cKV0rKVwpIiwgcykpKQpzID0gcmUuc3ViKHIi77yIXGQr5p2h5ZSv5LiA6ZO+5o6l5Z2H6L+U5ZueIDIwMO+8iSIsICLvvIglZOadoeWUr+S4gOmTvuaOpeWdh+i/lOWbniAyMDDvvIkiICUgdW5pcSwgcykKaW8ub3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMpCgpjbnQgPSBzLmNvdW50KCLkuaDov5HlubPlpI3kv6HjgIzor7vmh4LkuK3lm73kuYvlj4vjgI0iKQpwcmludCgibGVuICVkIC0+ICVkIChkZWx0YSAlZCkiICUgKGJlZm9yZV9sZW4sIGxlbihzKSwgbGVuKHMpLWJlZm9yZV9sZW4pKQpwcmludCgibGlua3MgJWQgLT4gJWQgfCB1bmlxICVkIHwgY250ICVkIiAlIChiZWZvcmVfbGlua3MsIGxlbihyZS5maW5kYWxsKHIiXF1cKChodHRwcz86Ly9bXlwpXSspXCkiLCBzKSksIHVuaXEsIGNudCkpCmFzc2VydCBsZW4ocykgPiBiZWZvcmVfbGVuIGFuZCBjbnQgPT0gMQpwcmludCgiQVNTRVJUIE9LIik=
+# -*- coding: utf-8 -*-
+import re, io, sys
+
+p = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻午报_2026-12-03.md"
+s = io.open(p, encoding="utf-8").read()
+before_len = len(s)
+before_links = len(re.findall(r"\]\((https?://[^\)]+)\)", s))
+
+# 插到国内要闻第一条（茶叙）之后
+anchor = "- **东部战区组织军机位东海相关空域战备巡航"
+i = s.find(anchor)
+if i < 0:
+    print("anchor missing"); sys.exit(1)
+
+new = ("- **习近平复信「读懂中国之友」，2026年「读懂中国」国际会议在广州闭幕**："
+       "复信指出读懂中国关键要读懂中国共产党、读懂中国式现代化，今年是建党105周年、"
+       "「十五五」开局之年。会议12月1日至3日举办，为第10次，600多位中外嘉宾参会，"
+       "中宣部部长李书磊宣读复信并作主旨演讲。"
+       "（来源：[中国网](https://news.china.com.cn/2026-12/03/content_118798548.shtml)｜见报：12月3日）\n\n")
+
+s = s[:i] + new + s[i:]
+
+uniq = len(set(re.findall(r"\]\((https?://[^\)]+)\)", s)))
+s = re.sub(r"（\d+条唯一链接均返回 200）", "（%d条唯一链接均返回 200）" % uniq, s)
+io.open(p, "w", encoding="utf-8").write(s)
+
+cnt = s.count("习近平复信「读懂中国之友」")
+print("len %d -> %d (delta %d)" % (before_len, len(s), len(s)-before_len))
+print("links %d -> %d | uniq %d | cnt %d" % (before_links, len(re.findall(r"\]\((https?://[^\)]+)\)", s)), uniq, cnt))
+assert len(s) > before_len and cnt == 1
+print("ASSERT OK")

@@ -1,1 +1,36 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gIjA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+WNiOaKpV8yMDI2LTEyLTA3Lm1kIgpzID0gaW8ub3BlbihwLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKCm9sZCA9ICLlhazlj7jmiqvpnLLlt7LmlLbliLDnurPmlq/ovr7lhYvlt6XkvZzkurrlkZjorqTlrprlh73vvIzorqTlrprlhbbkuI3lho3mu6HotrPkuIrluILop4TliJnnrKw1NTUwKGEpKDIp5p2h5oyB57ut5LiK5biC6KaB5rGC77yI5q+P6IKh5pyA5L2O5Lmw5YWl5Lu3Mee+juWFg++8ieOAguWFrOWPuOensOWwhueUs+ivt+WQrOivgeS7peS6ieWPlue7p+e7reS4iuW4guOAgu+8iOadpea6kO+8mlvljY7lpI/ml7bmiqXCt+S4nOaWuei0ouWvjF0oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIwNzM5NDg3MzA4MjguaHRtbCnvvZwxMuaciDfml6UwOTo0Nu+8iSIKbmV3ID0gIuWFrOWPuOaKq+mcsuW3suaUtuWIsOe6s+aWr+i+vuWFi+W3peS9nOS6uuWRmOiupOWumuWHve+8jOiupOWumuWFtuS4jeWGjea7oei2s+S4iuW4guinhOWImeesrDU1NTAoYSkoMinmnaHmjIHnu63kuIrluILopoHmsYLvvIjmr4/ogqHmnIDkvY7kubDlhaXku7cx576O5YWD77yJ44CCN+aXpeS4iuWNiOi0vui3g+S6reWcqOaKlei1hOiAheWRqOaKpeS4reWbnuW6lOensO+8jOW3suaMieacn+WQkee6s+aWr+i+vuWFi+aPkOS6pOWQrOivgeeUs+ivt+OAgu+8iOadpea6kO+8mlvotKLpl7vCt+S4nOaWuei0ouWvjF0oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIwNzM5NDg3ODM3MjMuaHRtbCnvvZwxMuaciDfml6UxMTo0Oe+8iSIKaWYgb2xkIG5vdCBpbiBzOgogICAgcHJpbnQoIk1JU1MxIikKcyA9IHMucmVwbGFjZShvbGQsIG5ldykKCm9sZDIgPSAi5Y+M5pa55bey5oyJ5Y2P6K6u5omn6KGM77yM55uu5YmN5Lqn6IO95Y+v5ruh6Laz5L6b6LSn6ZyA5rGC44CC5ZCM5pyf5YWs5Y+456ew5Y+C6IKh5Lit56eR6Kem5pu85biD5bGA5p+U5oCn6Kem5oSf5p2Q5paZ77yM55u45YWz5p2Q5paZ5LuN5aSE56CU5Y+R6Zi25q6144CCIgpuZXcyID0gIuWPjOaWueW3suaMieWNj+iuruW8gOWxlemHj+S6p+WHhuWkh++8jOWQjue7reWwhuinhuiuouWNlemcgOaxguaJqeS6p+OAguWQjOacn+WFrOWPuOensOWPguiCoeS4reenkeinpuabvOW4g+WxgOaflOaAp+inpuaEn+adkOaWme+8jOebuOWFs+adkOaWmeS7jeWkhOeglOWPkemYtuauteOAgiIKaWYgb2xkMiBub3QgaW4gczoKICAgIHByaW50KCJNSVNTMiIpCnMgPSBzLnJlcGxhY2Uob2xkMiwgbmV3MikKcyA9IHMucmVwbGFjZSgi77yI5p2l5rqQ77yaW+WNl+aWuei0oue7j+e9kcK35Lic5pa56LSi5a+MXShodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjA3Mzk0ODc2MDQ2MC5odG1sKe+9nDEy5pyIN+aXpTEwOjU277yJIiwKICAgICAgICAgICAgICAi77yI5p2l5rqQ77yaW+WNl+aWuei0oue7j+e9kcK35Lic5pa56LSi5a+MXShodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjA3Mzk0ODc2MDQ2MC5odG1sKe+9nDEy5pyIN+aXpTEwOjU277ybW+aKlei1hOiAheWFs+ezu+iusOW9lV0oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIwNzM5NDg3ODQwMzMuaHRtbCnvvZwxMuaciDfml6UxMTo1MO+8iSIpCgphbmNob3IgPSAiLSAqKuS7iuWIm+mbhuWbouaLnzIuMTnkur/lhYPmlLbotK3luLjotZvnlLXmsJQ0Mi41JeiCoeadgyIKYWRkID0gIi0gKirlsbHkuJzot6/moaXlrZDlhazlj7jpooTkuK3moIczMi41NOS6v+WFg+mrmOmAn+mhueebrioq77ya5YWs5Y+45YWs5ZGK56ew77yM5a2Q5YWs5Y+45bGx5Lic55yB6Lev5qGl6ZuG5Zui6KKr56Gu5a6a5Li6Rzk5MTHmtY7ljZfpg73luILlnIjnjq/nur/pq5jpgJ/ljZfnjq/mrrXmjqfliLbmgKflt6XnqIvmlr3lt6XkuIDmoIfmrrXnrKzkuIDkuK3moIflgJnpgInkurrvvIzpooTmnJ/kuK3moIfku7czMi41NOS6v+WFg+OAguebruWJjeWwmuWkhOWFrOekuuacn++8jOiDveWQpuacgOe7iOS4reagh+W5tuetvue6puWtmOWcqOS4jeehruWumuaAp+OAgu+8iOadpea6kO+8mlvnlYzpnaLmlrDpl7vCt+S4nOaWuei0ouWvjF0oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIwNzM5NDg3ODQ1MzcuaHRtbCnvvZwxMuaciDfml6UxMTo0OO+8iVxuXG4iCmlmIGFuY2hvciBpbiBzOgogICAgcyA9IHMucmVwbGFjZShhbmNob3IsIGFkZCArIGFuY2hvciwgMSkKZWxzZToKICAgIHByaW50KCJNSVNTMyIpCgphbmNob3IyID0gIi0gKirmtbfovr7ogqHku73kuI7pmobln7rnu7/og73nrb7orqLlhYnkvI/ljaHmiaPnn63ovrnmoYbplb/mnJ/ph4fotK3ljY/orq4iCmFkZDIgPSAiLSAqKuWuueeZvuenkeaKgOilhOmYs+S4gOacnzIw5LiH5ZCo6ZKg55S15q2j5p6B5p2Q5paZ5LiA5L2T5YyW6aG555uu5byA5belKirvvJrlhazlj7gxMuaciDfml6Xlj5HluIPmtojmga/np7DvvIzpobnnm67lsIbmiZPpgJrigJznn7/kuqflhrbngrzigJTln7rnoYDljJblt6XigJTliY3pqbHkvZPljp/mlpnigJTmraPmnoHmnZDmlpnigJ3lhajkuqfkuJrpk77vvIzkvp3miZjopYTpmLPotYTmupDkuI7og73ogJfphY3lpZfpmY3kvY7ljZXkvY3miJDmnKzjgILvvIjmnaXmupDvvJpb5LiK5rW36K+B5Yi45oqlwrfkuJzmlrnotKLlr4xdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMDczOTQ4NzgzMzkwLmh0bWwp772cMTLmnIg35pelMTE6NDbvvIlcblxuIgppZiBhbmNob3IyIGluIHM6CiAgICBzID0gcy5yZXBsYWNlKGFuY2hvcjIsIGFkZDIgKyBhbmNob3IyLCAxKQplbHNlOgogICAgcHJpbnQoIk1JU1M0IikKCmlvLm9wZW4ocCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZShzKQpwcmludCgib2siKQ==
+# -*- coding: utf-8 -*-
+import io
+
+p = "05_归档/2026-12/新闻午报_2026-12-07.md"
+s = io.open(p, encoding="utf-8").read()
+
+old = "公司披露已收到纳斯达克工作人员认定函，认定其不再满足上市规则第5550(a)(2)条持续上市要求（每股最低买入价1美元）。公司称将申请听证以争取继续上市。（来源：[华夏时报·东方财富](https://finance.eastmoney.com/a/202612073948730828.html)｜12月7日09:46）"
+new = "公司披露已收到纳斯达克工作人员认定函，认定其不再满足上市规则第5550(a)(2)条持续上市要求（每股最低买入价1美元）。7日上午贾跃亭在投资者周报中回应称，已按期向纳斯达克提交听证申请。（来源：[财闻·东方财富](https://finance.eastmoney.com/a/202612073948783723.html)｜12月7日11:49）"
+if old not in s:
+    print("MISS1")
+s = s.replace(old, new)
+
+old2 = "双方已按协议执行，目前产能可满足供货需求。同期公司称参股中科触曼布局柔性触感材料，相关材料仍处研发阶段。"
+new2 = "双方已按协议开展量产准备，后续将视订单需求扩产。同期公司称参股中科触曼布局柔性触感材料，相关材料仍处研发阶段。"
+if old2 not in s:
+    print("MISS2")
+s = s.replace(old2, new2)
+s = s.replace("（来源：[南方财经网·东方财富](https://finance.eastmoney.com/a/202612073948760460.html)｜12月7日10:56）",
+              "（来源：[南方财经网·东方财富](https://finance.eastmoney.com/a/202612073948760460.html)｜12月7日10:56；[投资者关系记录](https://finance.eastmoney.com/a/202612073948784033.html)｜12月7日11:50）")
+
+anchor = "- **今创集团拟2.19亿元收购常赛电气42.5%股权"
+add = "- **山东路桥子公司预中标32.54亿元高速项目**：公司公告称，子公司山东省路桥集团被确定为G9911济南都市圈环线高速南环段控制性工程施工一标段第一中标候选人，预期中标价32.54亿元。目前尚处公示期，能否最终中标并签约存在不确定性。（来源：[界面新闻·东方财富](https://finance.eastmoney.com/a/202612073948784537.html)｜12月7日11:48）\n\n"
+if anchor in s:
+    s = s.replace(anchor, add + anchor, 1)
+else:
+    print("MISS3")
+
+anchor2 = "- **海达股份与隆基绿能签订光伏卡扣短边框长期采购协议"
+add2 = "- **容百科技襄阳一期20万吨钠电正极材料一体化项目开工**：公司12月7日发布消息称，项目将打通“矿产冶炼—基础化工—前驱体原料—正极材料”全产业链，依托襄阳资源与能耗配套降低单位成本。（来源：[上海证券报·东方财富](https://finance.eastmoney.com/a/202612073948783390.html)｜12月7日11:46）\n\n"
+if anchor2 in s:
+    s = s.replace(anchor2, add2 + anchor2, 1)
+else:
+    print("MISS4")
+
+io.open(p, "w", encoding="utf-8").write(s)
+print("ok")

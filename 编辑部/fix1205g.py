@@ -1,1 +1,22 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBzeXMKClAgPSAiMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDUubWQiCnMgPSBpby5vcGVuKFAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQpvID0gbGVuKHMpCgpvbGQgPSAoIi0gKirkuIrkuIDkuqTmmJPml6VB6IKh5pS+6YeP5LiL5oyr77yM5rKq5oyH6LeMMS4yNCXmiqUzNjE4LjY554K544CB5LiJ5biC5oiQ5LqkMjA0MDHkur/lhYPvvIzku4rml6XkvJHluIIqKu+8miIKICAgICAgICIxMuaciDTml6Xlj5flpJblm7TluILlnLrpm4bkvZPkuIvmjKvlvbHlk43vvIzkuIror4HmjIfmlbDmlLYzNjE4LjY554K56LeMMS4yNCXvvIzmt7Hor4HmiJDmjIcxMDcwMS4wNueCuei3jDMuMDMl77yMIgogICAgICAgIuWIm+S4muadv+aMhzIzNTQuMDnngrnot4w0LjQ4Je+8jOenkeWIm+e7vOaMhzE1MjYuMzLngrnot4wyLjc1JeOAguayqua3seWMl+S4ieW4guWFqOWkqeaIkOS6pDIwNDAx5Lq/5YWD44CB6L6D5YmN5LiA5Lqk5piT5pel5pS+6YeP57qmNDAwMOS6v+WFg++8jCIKICAgICAgICJBSeehrOS7tuerr+WGjemBreaKm+WUru+8jOi1hOmHkeaKseWboumTtuihjOOAgeeZvemFkuOAgeWutueUteetiemYsuW+oeadv+Wdl+OAgjEy5pyINeaXpeS4uuWRqOWFre+8jEHogqHkvJHluILjgIIiKQoKbmV3ID0gKCItICoq5LiK5LiA5Lqk5piT5pelQeiCoeaUvumHj+S4i+aMq++8jOayquaMh+i3jDEuMjQl5oqlMzYxOC42OeeCue+8jOS7iuaXpeS8keW4gioq77yaIgogICAgICAgIjEy5pyINOaXpeS4iuivgeaMh+aVsOaUtjM2MTguNjnngrnot4wxLjI0Je+8jOa3seivgeaIkOaMh+i3jDMuMDMl44CB5Yib5Lia5p2/5oyH6LeMNC40OCXvvJsiCiAgICAgICAi5rKq5rex5YyX5LiJ5biC5oiQ5LqkMjA0MDHkur/lhYPjgIHmlL7ph4/nuqY0MDAw5Lq/5YWD77yMQUnnoazku7bnq6/lho3pga3mipvllK7vvIzotYTph5HmirHlm6Lpk7booYzjgIHnmb3phZLjgIHlrrbnlLXjgIIiKQoKaWYgb2xkIG5vdCBpbiBzOgogICAgcHJpbnQoIk1JU1MiKTsgc3lzLmV4aXQoMSkKcyA9IHMucmVwbGFjZShvbGQsIG5ldywgMSkKCmlvLm9wZW4oUCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZShzKQpwcmludCgib2siLCBvLCAiLT4iLCBsZW4ocykp
+# -*- coding: utf-8 -*-
+import io, sys
+
+P = "05_归档/2026-12/新闻午报_2026-12-05.md"
+s = io.open(P, encoding="utf-8").read()
+o = len(s)
+
+old = ("- **上一交易日A股放量下挫，沪指跌1.24%报3618.69点、三市成交20401亿元，今日休市**："
+       "12月4日受外围市场集体下挫影响，上证指数收3618.69点跌1.24%，深证成指10701.06点跌3.03%，"
+       "创业板指2354.09点跌4.48%，科创综指1526.32点跌2.75%。沪深北三市全天成交20401亿元、较前一交易日放量约4000亿元，"
+       "AI硬件端再遭抛售，资金抱团银行、白酒、家电等防御板块。12月5日为周六，A股休市。")
+
+new = ("- **上一交易日A股放量下挫，沪指跌1.24%报3618.69点，今日休市**："
+       "12月4日上证指数收3618.69点跌1.24%，深证成指跌3.03%、创业板指跌4.48%；"
+       "沪深北三市成交20401亿元、放量约4000亿元，AI硬件端再遭抛售，资金抱团银行、白酒、家电。")
+
+if old not in s:
+    print("MISS"); sys.exit(1)
+s = s.replace(old, new, 1)
+
+io.open(P, "w", encoding="utf-8").write(s)
+print("ok", o, "->", len(s))

@@ -1,1 +1,157 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIC0qLSBjb2Rpbmc6IHV0Zi04IC0qLQoiIiIK5o6q5pa9IDMxIOi+ueeVjOagt+acrO+8mi0tZHJ5LXJ1biDkuI3lvpfooqvlvZPkvZzlj5HluIPvvIhmaW5pc2gtRFJZIOS4jeiuoeWHhuaXtueOh++8iQo9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KCuiDjOaZr++8mjExLTMwIOmqjOivgSAtLXN5bmMg6Zeo56aB5pe277yM5Zyo55yf5a6e5pma5oql5LiK6LeRIGAtLWZpbmlzaCAtLWRyeS1ydW5g77yMCiAgICAgIOaXpeW/l+eVmeS4i+S4ieeslOS4juecn+WunuWPkeW4g+aXoOazleWMuuWIhueahCBgZmluaXNoYO+8jGRheWJyaWVmIOaNruatpOaKpQogICAgICAi5pmaIDM1IOWIhumSnyLigJTigJQqKumqjOivgeWKqOS9nOaxoeafk+S6huaVsOaNruW6leW6p++8jOi/mOeUn+aIkOS6huS4gOS4quS4jeWtmOWcqOeahOS6i+Wunioq44CCCgrooqvmtYvngrnvvJoKICBBIOe7hCAgcHVibGlzaC5weSAgICAg4oCU4oCUIGRyeSDml7blhpkgZmluaXNoLURSWe+8jOmdniBkcnkg5pe25YaZIGZpbmlzaO+8iOa6kOeggee6p++8iQogIEIg57uEICBkYXlicmllZi5weSAgICDigJTigJQg6Kej5p6Q5pe2IDIxOjM1IOmCo+S4ieeslOS4jeW+l+aIkOS4uiLlj5HluIPml7bliLsiCiAgQyDnu4QgIHNlbGZjaGVjay5weSAgIOKAlOKAlCAtLW9udGltZSDlj6rorqQgZmluaXNo77yMZmluaXNoLURSWSDkuI3orqHlhaUKCuavj+e7hOmDveWQqyLlupTkv53nlZki5q2j5ZCR5qC35pys77ya55yf5a6eIGZpbmlzaCDlv4Xpobvku43ooqvor4bliKvkuLrlj5HluIPvvIwK5ZCm5YiZ562J5LqO5YWz5o6J5YeG5pe2546H57uf6K6h5YaS5YWF5L+u5aW944CCCiIiIgppbXBvcnQgb3MKaW1wb3J0IHJlCmltcG9ydCBzaHV0aWwKaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHN5cwppbXBvcnQgdGVtcGZpbGUKCkhFUkUgPSBvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChfX2ZpbGVfXykpKQpQWSA9IHN5cy5leGVjdXRhYmxlCm9rID0gZmFpbCA9IDAKQ0FTRSA9IDAKCgpkZWYgY2hlY2sobmFtZSwgY29uZCwgZGV0YWlsPSIiKToKICAgIGdsb2JhbCBvaywgZmFpbCwgQ0FTRQogICAgQ0FTRSArPSAxCiAgICBpZiBjb25kOgogICAgICAgIG9rICs9IDEKICAgICAgICBwcmludChmIiAg4pyFIHtDQVNFOjAyZH0ge25hbWV9IikKICAgIGVsc2U6CiAgICAgICAgZmFpbCArPSAxCiAgICAgICAgcHJpbnQoZiIgIOKdjCB7Q0FTRTowMmR9IHtuYW1lfeOAgHtkZXRhaWx9IikKCgojIC0tLS0tLS0tLS0gQSDnu4TvvJpwdWJsaXNoLnB5IOa6kOeggSAtLS0tLS0tLS0tCnByaW50KCJcbuOAkEEg57uE44CRcHVibGlzaC5wee+8mmRyeSDkuI3lvpforrAgZmluaXNoIikKc3JjID0gb3Blbihvcy5wYXRoLmpvaW4oSEVSRSwgInB1Ymxpc2gucHkiKSwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpCgojIDEgZHJ5IOWIhuaUr+WtmOWcqOS4lOWGmSBmaW5pc2gtRFJZCmNoZWNrKCJkcnkg5YiG5pSv5YaZIGZpbmlzaC1EUlkiLAogICAgICByZS5zZWFyY2gociJpZiBkcnk6XHMqXG5ccypsb2dfdGltaW5nXCguKj9maW5pc2gtRFJZIiwgc3JjLCBmbGFncz1yZS5TKSBpcyBub3QgTm9uZSkKCiMgMiDnnJ/lrp4gZmluaXNoIOS7jeWGmSBmaW5pc2jvvIjmraPlkJHvvJrkuI3lvpfmiornnJ/lj5HluIPkuZ/pmY3nuqfvvIkKY2hlY2soIumdniBkcnkg5LuN6K6wIGZpbmlzaO+8iOW6lOS/neeVme+8iSIsCiAgICAgIHJlLnNlYXJjaChyJ2xvZ190aW1pbmdcKGYiXHtkYXRldGltZVwubm93XChcKTolWS0lbS0lZCAlSDolTTolU1x9XFx0XHtvc1wucGF0aFwuYmFzZW5hbWVcKHNyY1wpXH1cXHRmaW5pc2hcXHQnLCBzcmMpIGlzIG5vdCBOb25lKQoKIyAzIGRyeSDliIbmlK/lhpnlrozlkI4gcmV0dXJu77yM5LiN5Lya5Lik5p2h6YO95YaZCm0gPSByZS5zZWFyY2gociJpZiBkcnk6XHMqXG5ccypsb2dfdGltaW5nXCguKj9maW5pc2gtRFJZLio/cmV0dXJuIDAiLCBzcmMsIGZsYWdzPXJlLlMpCmNoZWNrKCJkcnkg5YiG5pSv5YaZ5a6M5ZCOIHJldHVybu+8jOS4jeiQveS4pOadoSIsIG0gaXMgbm90IE5vbmUpCgojIDQgZHJ5IOWIhuaUr+S9jeS6jiBkb19wdXNoIOS5i+WQju+8iOaOqOmAgemCo+atpeacrOi6q+W3sueUsSBwdXNoX2NhcmQgLS1kcnktcnVuIOaMoeS9j++8iQppX3B1c2ggPSBzcmMuZmluZCgiaWYgbm90IGRvX3B1c2goc3JjLCB1cmwsIHB5LCBkcnkpIikKIyAyMDI2LTEyLTAyIOS/ru+8muWOn+WPliBmaW5pc2gtRFJZIOeahCoq6aaW5qyhKirlh7rnjrDkvY3nva7vvIzkvYYgc3RhdHVzX3JlcG9ydCgpCiMg5Zyo5paH5Lu25YmN6YOo5bCx5byV55So5LqG6K+l5a2X6Z2i6YeP77yM5a+86Ie0IjAgPCBpX3B1c2ggPCBpX2RyeSLlv4XnhLbkuLrlgYfigJTigJQKIyDmtYvnmoTmmK/kuIDkuKrkuI7liKTmja7ml6DlhbPnmoTlt6flkIjjgILmlLnkuLrlj6rlj5YgZG9fcHVzaCDkuYvlkI7nmoTnrKzkuIDlpITjgIIKaV9kcnkgPSBzcmMuZmluZCgiZmluaXNoLURSWSIsIGlfcHVzaCkKY2hlY2soImRyeSDliKTlrprlnKjmjqjpgIHkuYvlkI7vvIjpobrluo/mraPnoa7vvIkiLCAwIDwgaV9wdXNoIDwgaV9kcnkpCgojIC0tLS0tLS0tLS0gQiDnu4TvvJpkYXlicmllZiDop6PmnpAgLS0tLS0tLS0tLQpwcmludCgiXG7jgJBCIOe7hOOAkWRheWJyaWVmLnB577yaZmluaXNoLURSWSDkuI3lvpfmiJDkuLrlj5HluIPml7bliLsiKQoKU0FNUExFID0gIiIiMjAyNi0xMS0zMCAyMDo1MTozMVx05paw6Ze75pma5oqlXzIwMjYtMTEtMzAubWRcdHN0YWdlXHQ1LjVzXHRodHRwczovL3gvCjIwMjYtMTEtMzAgMjE6MjQ6NDNcdOaWsOmXu+aZmuaKpV8yMDI2LTExLTMwLm1kXHRmaW5pc2hcdDEuMXNcdGh0dHBzOi8veC8KMjAyNi0xMS0zMCAyMTozNTozNFx05paw6Ze75pma5oqlXzIwMjYtMTEtMzAubWRcdGZpbmlzaC1EUllcdDAuNnNcdGh0dHBzOi8veC8KMjAyNi0xMS0zMCAyMTozNTozOVx05paw6Ze75pma5oqlXzIwMjYtMTEtMzAubWRcdGZpbmlzaC1EUllcdDAuNXNcdGh0dHBzOi8veC8KMjAyNi0xMS0zMCAyMTozNTo0Nlx05paw6Ze75pma5oqlXzIwMjYtMTEtMzAubWRcdGZpbmlzaC1CTE9DS0VELVNZTkNcdDBzXHTpobXpnaLkuI7miJDnqL/mnaHnm67mlbDkuI3kuIDoh7QKMjAyNi0xMS0zMCAyMTozNTo1NFx05paw6Ze75pma5oqlXzIwMjYtMTEtMzAubWRcdGZpbmlzaC1EUllcdDAuNnNcdGh0dHBzOi8veC8KIiIiCgoKZGVmIHJ1bl9kYXlicmllZihsb2dfdGV4dCwgd2l0aF9wYXBlcj1UcnVlKToKICAgICIiIuaKiuagt+S+i+aXpeW/l+Whnui/myBkYXlicmllZiDlkIznm67lvZXnmoTkuLTml7blia/mnKznjq/looPph4zot5HjgIIKCiAgICB3aXRoX3BhcGVyPVRydWUg5pe26YCg5LiA5Lu95pyA566A5oiQ56i/77yM5ZCm5YiZIGRheWJyaWVmIOS8muWFiOWIpOOAjOacquWHuuWIiuOAje+8jAogICAg5qC55pys6LWw5LiN5Yiw6K+75Y+R5biD6K6w5b2V6YKj5LiA5q2l77yI6aaW54mI5qC35pys5bCx5piv5qC95Zyo6L+Z77yMNiDnu4TlhajlpLHotKXvvInjgIIKICAgICIiIgogICAgZCA9IHRlbXBmaWxlLm1rZHRlbXAoKQogICAgdHJ5OgogICAgICAgIGZvciBmIGluICgiZGF5YnJpZWYucHkiLCk6CiAgICAgICAgICAgIHNodXRpbC5jb3B5KG9zLnBhdGguam9pbihIRVJFLCBmKSwgZCkKICAgICAgICBvcy5tYWtlZGlycyhvcy5wYXRoLmpvaW4oZCwgIjA3X+S4tOaXtiIpLCBleGlzdF9vaz1UcnVlKQogICAgICAgIG9wZW4ob3MucGF0aC5qb2luKGQsICIwN1/kuLTml7YiLCAicHVibGlzaF90aW1pbmcubG9nIiksICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUobG9nX3RleHQpCiAgICAgICAgaWYgd2l0aF9wYXBlcjoKICAgICAgICAgICAgeW0gPSAiMDVf5b2S5qGjLyIgKyAiMjAyNi0xMSIKICAgICAgICAgICAgb3MubWFrZWRpcnMob3MucGF0aC5qb2luKGQsIHltKSwgZXhpc3Rfb2s9VHJ1ZSkKICAgICAgICAgICAgZm9yIGtpbmQgaW4gKCLmlrDpl7vml6nmiqUiLCAi5paw6Ze75Y2I5oqlIiwgIuaWsOmXu+aZmuaKpSIpOgogICAgICAgICAgICAgICAgb3Blbihvcy5wYXRoLmpvaW4oZCwgeW0sIGYie2tpbmR9XzIwMjYtMTEtMzAubWQiKSwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZSgKICAgICAgICAgICAgICAgICAgICAiIyDnqL9cblxuIyMg5LiA44CB6KaB6Ze7XG5cbi0g5p2l5rqQ77ya5paw5Y2O56S+77yIaHR0cHM6Ly94LzHvvIlcbiIpCiAgICAgICAgIyAyMDI2LTEyLTAyIOS/ru+8mmRheWJyaWVmIOS4jeW4puaXpeacn+WPguaVsOaXtuWPluOAjOS7iuWkqeOAje+8jOiAjOagt+acrOaXpeW/l+S4jumAoOeovwogICAgICAgICMg5Zu65a6a5YaZIDIwMjYtMTEtMzDjgILov4fkuoYgMTEtMzAg5qC35pys5bCx5YWo6YOo44CM5pyq5Ye65YiK44CN77yMMTIg57uE6YeMIDUg57uECiAgICAgICAgIyDpnZnpu5jlpLHnnJ/vvIjooajnjrDkuI3mmK/miqXplJnvvIzmmK8i5oql5LqG5Liq5Yir55qEIu+8ieOAguaYvuW8j+S8oOaXpeacn+Wvuem9kOagt+acrOOAggogICAgICAgIHIgPSBzdWJwcm9jZXNzLnJ1bihbUFksIG9zLnBhdGguam9pbihkLCAiZGF5YnJpZWYucHkiKSwgIjIwMjYtMTEtMzAiXSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlLCBlbmNvZGluZz0idXRmLTgiLCBlcnJvcnM9InJlcGxhY2UiKQogICAgICAgIHJldHVybiByLnN0ZG91dCArIHIuc3RkZXJyCiAgICBmaW5hbGx5OgogICAgICAgIHNodXRpbC5ybXRyZWUoZCwgaWdub3JlX2Vycm9ycz1UcnVlKQoKCm91dCA9IHJ1bl9kYXlicmllZihTQU1QTEUpCiMgNSDkuI3lvpfmiqUgMjE6MzXvvIjpgqPmmK8gZHJ5LXJ1biDml7bliLvvvIkKIyAyMDI2LTEyLTAyIOS/ru+8muS4jeiDveaWreiogCLlhajmlofml6AgMjE6MzUi4oCU4oCU44CM6JC955uY44CN5YiX5Y+W55qE5piv5paH5Lu2IG10aW1l77yMCiMg6YCg5Ye65p2l55qE5YGH56i/IG10aW1lIOWwseaYr+atpOWIu++8jOi3keeahOaXtumXtOaBsOmAoiAyMTozNSDlsLHkvJrlgYfpmLPmgKfjgIIKIyDlj6rlj5bjgIzlj5HluIMgSEg6TU3jgI3ov5nkuIDlrZfmrrXliKTmlq3vvIzkuI7liKTmja7lr7npvZDigJTigJTkuI3og73mlbTooYzlj5bvvIwKIyDlm6DkuLrlkIzkuIDooYzph4zml6LmnInjgIzokL3nm5ggMjE6MzXjgI3kuZ/mnInjgIzlj5HluIMgMjE6MjTjgI3jgIIKaW1wb3J0IHJlIGFzIF9yZQpwdWJfdGltZXMgPSBfcmUuZmluZGFsbChyIuWPkeW4gyAoXGR7Mn06XGR7Mn0pIiwgb3V0KQpjaGVjaygi5Y+R5biD5pe25Yi75Y+WIDIxOjI0IOiAjOmdniAyMTozNSIsCiAgICAgICIyMToyNCIgaW4gcHViX3RpbWVzIGFuZCAiMjE6MzUiIG5vdCBpbiBwdWJfdGltZXMsCiAgICAgIFtmIuaPkOWPluWIsOeahOWPkeW4g+aXtuWIu++8mntwdWJfdGltZXN9Il0pCgojIDYg5pmaIDI0IOWIhumSn++8iOebuOWvuSAyMTowMO+8ie+8jOS4jeaYryAzNSDliIbpkp8KY2hlY2soIuaZmiAyNCDliIbpkp/ogIzpnZ4gMzUg5YiG6ZKfIiwgIuaZmiAyNCDliIbpkp8iIGluIG91dCwgW2wgZm9yIGwgaW4gb3V0LnNwbGl0KCJcbiIpIGlmICLmmZoiIGluIGxdKQoKIyA3IOato+WQke+8muecn+WuniBmaW5pc2gg5LuN6KKr6K+G5Yir5Li644CM5pyJ5Y+R5biD6K6w5b2V44CNCiMgICAg5rOo5oSP5LiN6IO95pat6KiAIuWFqOaWh+aXoOOAjOaXoOWPkeW4g+iusOW9leOAjSLigJTigJTmoLfkvovph4zml6nmiqXvvI/ljYjmiqXmnKzlsLHmsqHmnIkgZmluaXNo77yMCiMgICAg5a6D5Lus5oqlIuaXoOWPkeW4g+iusOW9lSLmmK/lr7nnmoTjgILlj6rnnIvmmZrmiqXpgqPkuIDooYzjgIIKd2FuID0gW2wgZm9yIGwgaW4gb3V0LnNwbGl0KCJcbiIpIGlmICLmlrDpl7vmmZrmiqUiIGluIGwgYW5kICLlrZciIGluIGxdCndhbl9ibG9jayA9ICJcbiIuam9pbihvdXQuc3BsaXQoIlxuIilbb3V0LnNwbGl0KCJcbiIpLmluZGV4KHdhblswXSk6XVs6M10pIGlmIHdhbiBlbHNlICIiCmNoZWNrKCLnnJ/lrp4gZmluaXNoIOS7jeeul+W3suWPkeW4g++8iOW6lOS/neeVme+8iSIsICLml6Dlj5HluIPorrDlvZUiIG5vdCBpbiB3YW5fYmxvY2ssIHdhbl9ibG9jaykKCiMgOCDmraPlkJHvvJrlj6rmnIkgc3RhZ2Ug5rKh5pyJIGZpbmlzaCDml7bku43miqXjgIzml6Dlj5HluIPorrDlvZXjgI0Kb3V0MiA9IHJ1bl9kYXlicmllZigiMjAyNi0xMS0zMCAxMjoyNTo0Nlx05paw6Ze75Y2I5oqlXzIwMjYtMTEtMzAubWRcdHN0YWdlXHQzLjZzXHRodHRwczovL3gvXG4iKQpjaGVjaygi5Y+q5pyJIHN0YWdlIOS7jeaKpeaXoOWPkeW4g+iusOW9le+8iOW6lOS/neeVme+8iSIsICLml6Dlj5HluIPorrDlvZUiIGluIG91dDIsCiAgICAgIG91dDIuc3BsaXQoIlxuIilbMDo4XSkKCiMgOSDmraPlkJHvvJpmaW5pc2gtQkxPQ0tFRCDkuI3lvpfooqvlvZPmiJDlj5HluIMKb3V0MyA9IHJ1bl9kYXlicmllZigKICAgICIyMDI2LTExLTMwIDIwOjM1OjMyXHTmlrDpl7vmmZrmiqVfMjAyNi0xMS0zMC5tZFx0ZmluaXNoLUJMT0NLRURcdDBzXHTml6nlj5EgMjQg5YiG6ZKfXG4iKQpjaGVjaygiZmluaXNoLUJMT0NLRUQg5LiN566X5Y+R5biD77yI5bqU5L+d55WZ77yJIiwgIuaXoOWPkeW4g+iusOW9lSIgaW4gb3V0MyBvciAiMjEiIG5vdCBpbiBvdXQzLAogICAgICBvdXQzLnNwbGl0KCJcbiIpWzA6MTBdKQoKIyAxMCDlhaggZHJ5IOaXtuS4jeW+l+WHreepuumAoOWHuuWPkeW4g+aXtuWIuwpvdXQ0ID0gcnVuX2RheWJyaWVmKAogICAgIjIwMjYtMTEtMzAgMjE6MzU6MzRcdOaWsOmXu+aZmuaKpV8yMDI2LTExLTMwLm1kXHRmaW5pc2gtRFJZXHQwc1x0RFJZIFJVTlxuIikKY2hlY2soIuS7hSBmaW5pc2gtRFJZIOaXtuinhuS4uuaXoOWPkeW4gyIsICLml6Dlj5HluIPorrDlvZUiIGluIG91dDQsIG91dDQuc3BsaXQoIlxuIilbMDoxMF0pCgojIC0tLS0tLS0tLS0gQyDnu4TvvJpzZWxmY2hlY2sgLS1vbnRpbWUgLS0tLS0tLS0tLQpwcmludCgiXG7jgJBDIOe7hOOAkXNlbGZjaGVjay5weSAtLW9udGltZe+8muWPquiupCBmaW5pc2giKQpzYyA9IG9wZW4ob3MucGF0aC5qb2luKEhFUkUsICJzZWxmY2hlY2sucHkiKSwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpCmkgPSBzYy5maW5kKCdpZiBsZW4ocCkgPCAzIG9yIHBbMl0gIT0gImZpbmlzaCI6JykKc2VnID0gc2NbbWF4KDAsIGkgLSA1MDApOmkgKyAxMjBdCiMgMTEg5LuN5piv57K+56Gu562J5LqOIGZpbmlzaO+8iOS4jeaYryBzdGFydHN3aXRo77yJ77yMZmluaXNoLURSWSDoh6rliqjmjpLpmaQKY2hlY2soIuWIpOaNruS4uueyvuehruetieS6jiBmaW5pc2giLCAncFsyXSAhPSAiZmluaXNoIicgaW4gc2MpCiMgMTIg5pyJ5rOo6YeK6K+05piO5Li65L2V5o6S6ZmkCmNoZWNrKCLlt7Lms6jmmI7mjpLpmaQgZmluaXNoLURSWSDnmoTljp/lm6AiLCAiZmluaXNoLURSWSIgaW4gc2VnLCBzZWdbLTIwMDpdKQoKIyAtLS0tLS0tLS0tIOaxh+aAuyAtLS0tLS0tLS0tCnByaW50KGYiXG57Jz0nKjYwfVxu6YCa6L+HIHtva30g57uE44CA5aSx6LSlIHtmYWlsfSDnu4TjgIDlhbEge0NBU0V9IOe7hCIpCnN5cy5leGl0KDAgaWYgZmFpbCA9PSAwIGVsc2UgMSk=
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+措施 31 边界样本：--dry-run 不得被当作发布（finish-DRY 不计准时率）
+=====================================================================
+
+背景：11-30 验证 --sync 门禁时，在真实晚报上跑 `--finish --dry-run`，
+      日志留下三笔与真实发布无法区分的 `finish`，daybrief 据此报
+      "晚 35 分钟"——**验证动作污染了数据底座，还生成了一个不存在的事实**。
+
+被测点：
+  A 组  publish.py     —— dry 时写 finish-DRY，非 dry 时写 finish（源码级）
+  B 组  daybrief.py    —— 解析时 21:35 那三笔不得成为"发布时刻"
+  C 组  selfcheck.py   —— --ontime 只认 finish，finish-DRY 不计入
+
+每组都含"应保留"正向样本：真实 finish 必须仍被识别为发布，
+否则等于关掉准时率统计冒充修好。
+"""
+import os
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PY = sys.executable
+ok = fail = 0
+CASE = 0
+
+
+def check(name, cond, detail=""):
+    global ok, fail, CASE
+    CASE += 1
+    if cond:
+        ok += 1
+        print(f"  ✅ {CASE:02d} {name}")
+    else:
+        fail += 1
+        print(f"  ❌ {CASE:02d} {name}　{detail}")
+
+
+# ---------- A 组：publish.py 源码 ----------
+print("\n【A 组】publish.py：dry 不得记 finish")
+src = open(os.path.join(HERE, "publish.py"), encoding="utf-8").read()
+
+# 1 dry 分支存在且写 finish-DRY
+check("dry 分支写 finish-DRY",
+      re.search(r"if dry:\s*\n\s*log_timing\(.*?finish-DRY", src, flags=re.S) is not None)
+
+# 2 真实 finish 仍写 finish（正向：不得把真发布也降级）
+check("非 dry 仍记 finish（应保留）",
+      re.search(r'log_timing\(f"\{datetime\.now\(\):%Y-%m-%d %H:%M:%S\}\\t\{os\.path\.basename\(src\)\}\\tfinish\\t', src) is not None)
+
+# 3 dry 分支写完后 return，不会两条都写
+m = re.search(r"if dry:\s*\n\s*log_timing\(.*?finish-DRY.*?return 0", src, flags=re.S)
+check("dry 分支写完后 return，不落两条", m is not None)
+
+# 4 dry 分支位于 do_push 之后（推送那步本身已由 push_card --dry-run 挡住）
+i_push = src.find("if not do_push(src, url, py, dry)")
+# 2026-12-02 修：原取 finish-DRY 的**首次**出现位置，但 status_report()
+# 在文件前部就引用了该字面量，导致"0 < i_push < i_dry"必然为假——
+# 测的是一个与判据无关的巧合。改为只取 do_push 之后的第一处。
+i_dry = src.find("finish-DRY", i_push)
+check("dry 判定在推送之后（顺序正确）", 0 < i_push < i_dry)
+
+# ---------- B 组：daybrief 解析 ----------
+print("\n【B 组】daybrief.py：finish-DRY 不得成为发布时刻")
+
+SAMPLE = """2026-11-30 20:51:31\t新闻晚报_2026-11-30.md\tstage\t5.5s\thttps://x/
+2026-11-30 21:24:43\t新闻晚报_2026-11-30.md\tfinish\t1.1s\thttps://x/
+2026-11-30 21:35:34\t新闻晚报_2026-11-30.md\tfinish-DRY\t0.6s\thttps://x/
+2026-11-30 21:35:39\t新闻晚报_2026-11-30.md\tfinish-DRY\t0.5s\thttps://x/
+2026-11-30 21:35:46\t新闻晚报_2026-11-30.md\tfinish-BLOCKED-SYNC\t0s\t页面与成稿条目数不一致
+2026-11-30 21:35:54\t新闻晚报_2026-11-30.md\tfinish-DRY\t0.6s\thttps://x/
+"""
+
+
+def run_daybrief(log_text, with_paper=True):
+    """把样例日志塞进 daybrief 同目录的临时副本环境里跑。
+
+    with_paper=True 时造一份最简成稿，否则 daybrief 会先判「未出刊」，
+    根本走不到读发布记录那一步（首版样本就是栽在这，6 组全失败）。
+    """
+    d = tempfile.mkdtemp()
+    try:
+        for f in ("daybrief.py",):
+            shutil.copy(os.path.join(HERE, f), d)
+        os.makedirs(os.path.join(d, "07_临时"), exist_ok=True)
+        open(os.path.join(d, "07_临时", "publish_timing.log"), "w", encoding="utf-8").write(log_text)
+        if with_paper:
+            ym = "05_归档/" + "2026-11"
+            os.makedirs(os.path.join(d, ym), exist_ok=True)
+            for kind in ("新闻早报", "新闻午报", "新闻晚报"):
+                open(os.path.join(d, ym, f"{kind}_2026-11-30.md"), "w", encoding="utf-8").write(
+                    "# 稿\n\n## 一、要闻\n\n- 来源：新华社（https://x/1）\n")
+        # 2026-12-02 修：daybrief 不带日期参数时取「今天」，而样本日志与造稿
+        # 固定写 2026-11-30。过了 11-30 样本就全部「未出刊」，12 组里 5 组
+        # 静默失真（表现不是报错，是"报了个别的"）。显式传日期对齐样本。
+        r = subprocess.run([PY, os.path.join(d, "daybrief.py"), "2026-11-30"],
+                           capture_output=True, text=True, encoding="utf-8", errors="replace")
+        return r.stdout + r.stderr
+    finally:
+        shutil.rmtree(d, ignore_errors=True)
+
+
+out = run_daybrief(SAMPLE)
+# 5 不得报 21:35（那是 dry-run 时刻）
+# 2026-12-02 修：不能断言"全文无 21:35"——「落盘」列取的是文件 mtime，
+# 造出来的假稿 mtime 就是此刻，跑的时间恰逢 21:35 就会假阳性。
+# 只取「发布 HH:MM」这一字段判断，与判据对齐——不能整行取，
+# 因为同一行里既有「落盘 21:35」也有「发布 21:24」。
+import re as _re
+pub_times = _re.findall(r"发布 (\d{2}:\d{2})", out)
+check("发布时刻取 21:24 而非 21:35",
+      "21:24" in pub_times and "21:35" not in pub_times,
+      [f"提取到的发布时刻：{pub_times}"])
+
+# 6 晚 24 分钟（相对 21:00），不是 35 分钟
+check("晚 24 分钟而非 35 分钟", "晚 24 分钟" in out, [l for l in out.split("\n") if "晚" in l])
+
+# 7 正向：真实 finish 仍被识别为「有发布记录」
+#    注意不能断言"全文无「无发布记录」"——样例里早报／午报本就没有 finish，
+#    它们报"无发布记录"是对的。只看晚报那一行。
+wan = [l for l in out.split("\n") if "新闻晚报" in l and "字" in l]
+wan_block = "\n".join(out.split("\n")[out.split("\n").index(wan[0]):][:3]) if wan else ""
+check("真实 finish 仍算已发布（应保留）", "无发布记录" not in wan_block, wan_block)
+
+# 8 正向：只有 stage 没有 finish 时仍报「无发布记录」
+out2 = run_daybrief("2026-11-30 12:25:46\t新闻午报_2026-11-30.md\tstage\t3.6s\thttps://x/\n")
+check("只有 stage 仍报无发布记录（应保留）", "无发布记录" in out2,
+      out2.split("\n")[0:8])
+
+# 9 正向：finish-BLOCKED 不得被当成发布
+out3 = run_daybrief(
+    "2026-11-30 20:35:32\t新闻晚报_2026-11-30.md\tfinish-BLOCKED\t0s\t早发 24 分钟\n")
+check("finish-BLOCKED 不算发布（应保留）", "无发布记录" in out3 or "21" not in out3,
+      out3.split("\n")[0:10])
+
+# 10 全 dry 时不得凭空造出发布时刻
+out4 = run_daybrief(
+    "2026-11-30 21:35:34\t新闻晚报_2026-11-30.md\tfinish-DRY\t0s\tDRY RUN\n")
+check("仅 finish-DRY 时视为无发布", "无发布记录" in out4, out4.split("\n")[0:10])
+
+# ---------- C 组：selfcheck --ontime ----------
+print("\n【C 组】selfcheck.py --ontime：只认 finish")
+sc = open(os.path.join(HERE, "selfcheck.py"), encoding="utf-8").read()
+i = sc.find('if len(p) < 3 or p[2] != "finish":')
+seg = sc[max(0, i - 500):i + 120]
+# 11 仍是精确等于 finish（不是 startswith），finish-DRY 自动排除
+check("判据为精确等于 finish", 'p[2] != "finish"' in sc)
+# 12 有注释说明为何排除
+check("已注明排除 finish-DRY 的原因", "finish-DRY" in seg, seg[-200:])
+
+# ---------- 汇总 ----------
+print(f"\n{'='*60}\n通过 {ok} 组　失败 {fail} 组　共 {CASE} 组")
+sys.exit(0 if fail == 0 else 1)

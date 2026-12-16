@@ -1,1 +1,34 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZQoKcCA9IHIiQzovVXNlcnMvQWRtaW5pc3RyYXRvci9Xb3JrQnVkZHkvc3BhY2VzLzIwMjZfMTFfMTlfMjEtMDktMjEv57yW6L6R6YOoLzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+aZmuaKpV8yMDI2LTEyLTA2Lm1kIgpsaW5lcyA9IGlvLm9wZW4ocCwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpLnNwbGl0KCJcbiIpCgojIOmHkemAmueBte+8muebruaghyDiiYgxNzUg5a2X77yM5L+d55WZIDIwJS8zJS83Ljc15Lq/LzYuMDLkur8vNC4z5LiHL+Wto+S8nyvlpKfljY4v5LiK6K+JCmsxID0gIi0gKirph5HpgJrngbXnibnliKvku6Pooajkurror4norrzkuIDlrqHokL3liKQiCmkxID0gW2kgZm9yIGksIGwgaW4gZW51bWVyYXRlKGxpbmVzKSBpZiBsLnN0YXJ0c3dpdGgoazEpXVswXQpsaW5lc1tpMV0gPSAoCiItICoq6YeR6YCa54G154m55Yir5Luj6KGo5Lq66K+J6K685LiA5a6h6JC95Yik77ya5Y2O6KW/6K+B5Yi45om/5ouFMjAl44CB5YWJ5aSn6K+B5Yi45om/5ouFMyXov57luKbotKPku7vvvIzlkIjorqHotZTku5g3Ljc15Lq/5YWDKirvvJoiCiLljZfkuqzkuK3pmaIxMuaciDTml6XliKTlhrPvvIzljp/okaPkuovplb/lraPkvJ/kuI7lpKfljY7kvJrorqHluIjkuovliqHmiYDlr7nlhajpg6jlgLrliqHmib/mi4Xov57luKbotKPku7vvvIwiCiLkuInlrrbliLjllYbmjInov4fplJnnqIvluqbliIbmi4XvvIzljY7opb/or4HliLjlm6AyMDIw5bm05a6a5aKe6aG555uu5pyq5Yuk5YuJ5bC96LSj6KKr5YikMjAl44CB5YWJ5aSn6K+B5Yi46KKr5YikMyXjgIIiCiLph5HpgJrngbXpnIDotZTku5g0LjPkuIfkvZnlkI3mipXotYTogIU3Ljc15Lq/5YWD77yM5YmN5pyf5bey5YWI6KGM6LWU5LuYNi4wMuS6v+WFg++8m+acrOahiOS4uuS4gOWuoeWIpOWGs++8jOS7jeWPr+S4iuivieOAgiIKIu+8iOadpea6kO+8mlvkuJzmlrnotKLlr4xdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMDYzOTQ4NTcwNTU5Lmh0bWwp772cMTLmnIg25pelMjA6MTTvvJsiCiJb5Lic5pa56LSi5a+MXShodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjA2Mzk0ODU0NzQ0NC5odG1sKe+9nDEy5pyINuaXpTE2OjUw77yJIgopCgojIOayuei9ru+8muebruaghyDiiYgxODAg5a2X77yM5L+d55WZ5Lik6K+044CB6Ii55ZGY5a6J5YWo44CBMTMg5rW36YeM44CB5Lik5oiQ5Y6f5rK5CmsyID0gIi0gKirkuIDmsrnova7lnKjpmL/ogZTphYvosarlsJTotLnlnY7ku6XkuJwxM+a1t+mHjOWkhCIKaTIgPSBbaSBmb3IgaSwgbCBpbiBlbnVtZXJhdGUobGluZXMpIGlmIGwuc3RhcnRzd2l0aChrMildWzBdCmxpbmVzW2kyXSA9ICgKIi0gKirkuIDmsrnova7lnKjpmL/ogZTphYvosarlsJTotLnlnY7ku6XkuJwxM+a1t+mHjOWkhOmBreS4jeaYjumjnuihjOeJqeWHu+S4re+8jOS8iuacl+WGm+aWueWPpuensOS4gOayuei9ruinpumbt+i1t+eBqyoq77yaIgoi6Iux5Zu95rW35LiK6LS45piT6KGM5Yqo5Yqe5YWs5a6kMTLmnIg25pel6YCa5oql77yM6K+l6L2u6ZSa5rOK5pyf6Ze06KKr5Ye75Lit77yM6Ii55ZGY5YWo6YOo5a6J5YWo44CB5bey5a6M5oiQ5Lq65ZGY5riF54K577yM5pyq5oql5ZGK546v5aKD5rGh5p+T77yMIgoi55u45YWz5b2T5bGA5q2j6LCD5p+l77yb5ZCM5pel5LyK5pyX5Yab5pa556ew5LiA6ImY5rK56L2u5Zyo6ZyN5bCU5pyo5YW55rW35bOh5Lul5Lic6Kem6Zu36LW354Gr77yM5Lyk5Lqh5pyq5oqr6Zyy77yM5Lik5pa55Z2H5pyq6K+05piO5piv5ZCm5ZCM5LiA6LW35LqL5Lu244CCIgoi6K+l5rW35bOh5om/5ouF5YWo55CD57qm5Lik5oiQ5rW36L+Q5Y6f5rK544CC77yI5p2l5rqQ77yaW+S4nOaWuei0ouWvjF0oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIwNjM5NDg1NzA4MTkuaHRtbCnvvZwxMuaciDbml6UyMDoyNu+8myIKIlvkuJzmlrnotKLlr4xdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMDYzOTQ4NTYxMTQ3Lmh0bWwp772cMTLmnIg25pelMTg6MTHvvIkiCikKCnQyID0gIlxuIi5qb2luKGxpbmVzKQp1cmxzID0gc29ydGVkKHNldChyZS5maW5kYWxsKHInaHR0cHM/Oi8vW15cc++8iVwpXF0i77yM44CC77ybXSsnLCB0MikpKQp0MiA9IHJlLnN1YihyJ++8iFxkKyDmnaHllK/kuIDpk77mjqXlnYfov5Tlm54gMjAw77yJJywgJ++8iCVkIOadoeWUr+S4gOmTvuaOpeWdh+i/lOWbniAyMDDvvIknICUgbGVuKHVybHMpLCB0MikKaW8ub3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHQyKQpwcmludCgiT0siLCBpMSArIDEsIGkyICsgMSwgInVuaXEiLCBsZW4odXJscykp
+# -*- coding: utf-8 -*-
+import io, re
+
+p = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻晚报_2026-12-06.md"
+lines = io.open(p, encoding="utf-8").read().split("\n")
+
+# 金通灵：目标 ≈175 字，保留 20%/3%/7.75亿/6.02亿/4.3万/季伟+大华/上诉
+k1 = "- **金通灵特别代表人诉讼一审落判"
+i1 = [i for i, l in enumerate(lines) if l.startswith(k1)][0]
+lines[i1] = (
+"- **金通灵特别代表人诉讼一审落判：华西证券承担20%、光大证券承担3%连带责任，合计赔付7.75亿元**："
+"南京中院12月4日判决，原董事长季伟与大华会计师事务所对全部债务承担连带责任，"
+"三家券商按过错程度分担，华西证券因2020年定增项目未勤勉尽责被判20%、光大证券被判3%。"
+"金通灵需赔付4.3万余名投资者7.75亿元，前期已先行赔付6.02亿元；本案为一审判决，仍可上诉。"
+"（来源：[东方财富](https://finance.eastmoney.com/a/202612063948570559.html)｜12月6日20:14；"
+"[东方财富](https://finance.eastmoney.com/a/202612063948547444.html)｜12月6日16:50）"
+)
+
+# 油轮：目标 ≈180 字，保留两说、船员安全、13 海里、两成原油
+k2 = "- **一油轮在阿联酋豪尔费坎以东13海里处"
+i2 = [i for i, l in enumerate(lines) if l.startswith(k2)][0]
+lines[i2] = (
+"- **一油轮在阿联酋豪尔费坎以东13海里处遭不明飞行物击中，伊朗军方另称一油轮触雷起火**："
+"英国海上贸易行动办公室12月6日通报，该轮锚泊期间被击中，船员全部安全、已完成人员清点，未报告环境污染，"
+"相关当局正调查；同日伊朗军方称一艘油轮在霍尔木兹海峡以东触雷起火，伤亡未披露，两方均未说明是否同一起事件。"
+"该海峡承担全球约两成海运原油。（来源：[东方财富](https://finance.eastmoney.com/a/202612063948570819.html)｜12月6日20:26；"
+"[东方财富](https://finance.eastmoney.com/a/202612063948561147.html)｜12月6日18:11）"
+)
+
+t2 = "\n".join(lines)
+urls = sorted(set(re.findall(r'https?://[^\s）\)\]"，。；]+', t2)))
+t2 = re.sub(r'（\d+ 条唯一链接均返回 200）', '（%d 条唯一链接均返回 200）' % len(urls), t2)
+io.open(p, "w", encoding="utf-8").write(t2)
+print("OK", i1 + 1, i2 + 1, "uniq", len(urls))

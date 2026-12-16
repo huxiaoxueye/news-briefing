@@ -1,1 +1,20 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZQpQID0gciJDOi9Vc2Vycy9BZG1pbmlzdHJhdG9yL1dvcmtCdWRkeS9zcGFjZXMvMjAyNl8xMV8xOV8yMS0wOS0yMS/nvJbovpHpg6gvMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDQubWQiCnMgPSBpby5vcGVuKFAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQoKYW5jaG9yID0gIi0gKirosLfmrYzmi5/mipXotYQxNzDkur/nvo7lhYPlnKjkvZDmsrvkuprlt57mlrDlu7rmlbDmja7kuK3lv4Plm63ljLoiCmFkZCA9ICgiLSAqKuS6muWkquiCoeW4guWNiOmXtOWIhuWMlu+8muaXpee7jzIyNei3jDIl6IezNjAzNjguMDXngrnvvIzova/pk7bnm5jkuK3ot4wxMCXmirnljrvlubTlhoXmtqjluYUqKu+8miIKICAgICAgICLova/pk7bmnKzova7kuIvot4zkuI7lhbZBSei1hOS6p+aVnuWPo+mHjeS8sOebtOaOpeebuOWFs++8jCIKICAgICAgICLluILlnLrlr7lPcGVuQUnnm7jlhbPmjIHku5PnmoTkvLDlgLzliIbmraflnKjmlL7lpKfjgIIiCiAgICAgICAi5pel5pys6ZW/56uv5Yip546H6LWw6auY5LiO5pel5YWD5rOi5Yqo5ZCM5pe25Y6L5Yi25oiQ6ZW/6IKh77yMIgogICAgICAgIuS4jumfqeWbvUtPU1BJ5Yay6auY5Zue6JC95b2i5oiQ5ZCM5ZCR5pel6YG/6Zmp5oOF57uq44CCIgogICAgICAgIu+8iOadpea6kO+8mlvkuJzmlrnotKLlr4znvZFdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMDQzOTQ3NTMwMjk2Lmh0bWwp44CBIgogICAgICAgIlvkuJzmlrnotKLlr4znvZFdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMDQzOTQ3NTMwMTczLmh0bWwp772cMTE6NTPvvIlcblxuIikKYXNzZXJ0IHMuY291bnQoYW5jaG9yKSA9PSAxCnMgPSBzLnJlcGxhY2UoYW5jaG9yLCBhZGQgKyBhbmNob3IpCgpuID0gbGVuKHNldChyZS5maW5kYWxsKHInXF1cKChodHRwW14pXSspXCknLCBzKSkpCnMgPSByZS5zdWIocifvvIhcZCvmnaHllK/kuIDpk77mjqXlnYfov5Tlm54gMjAw77yJJywgJ++8iCVk5p2h5ZSv5LiA6ZO+5o6l5Z2H6L+U5ZueIDIwMO+8iScgJSBuLCBzKQppby5vcGVuKFAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUocykKcHJpbnQoIuihpeWFpeaXpeiCoeadoeebru+8jOWUr+S4gOmTvuaOpSIsIG4p
+# -*- coding: utf-8 -*-
+import io, re
+P = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻午报_2026-12-04.md"
+s = io.open(P, encoding="utf-8").read()
+
+anchor = "- **谷歌拟投资170亿美元在佐治亚州新建数据中心园区"
+add = ("- **亚太股市午间分化：日经225跌2%至60368.05点，软银盘中跌10%抹去年内涨幅**："
+       "软银本轮下跌与其AI资产敞口重估直接相关，"
+       "市场对OpenAI相关持仓的估值分歧在放大。"
+       "日本长端利率走高与日元波动同时压制成长股，"
+       "与韩国KOSPI冲高回落形成同向日避险情绪。"
+       "（来源：[东方财富网](https://finance.eastmoney.com/a/202612043947530296.html)、"
+       "[东方财富网](https://finance.eastmoney.com/a/202612043947530173.html)｜11:53）\n\n")
+assert s.count(anchor) == 1
+s = s.replace(anchor, add + anchor)
+
+n = len(set(re.findall(r'\]\((http[^)]+)\)', s)))
+s = re.sub(r'（\d+条唯一链接均返回 200）', '（%d条唯一链接均返回 200）' % n, s)
+io.open(P, "w", encoding="utf-8").write(s)
+print("补入日股条目，唯一链接", n)

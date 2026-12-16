@@ -1,1 +1,201 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIC0qLSBjb2Rpbmc6IHV0Zi04IC0qLQoiIiLmjqrmlr0gNDcg5LiT6aG56Ieq5qOA77yI5LqM77yJ77ya5YWs5ZGK57G75p2h55uu6aG76ZmE5rOV5a6a5oqr6Zyy5Y6f5paH77yIc2VsZmNoZWNrIDZr77yJCgrplIHlm5vku7bkuovvvJoKICDikaAgQSDogqHlhazlj7jlhazlkYrnsbvmnaHnm67nvLrlt6jmva4v5Lqk5piT5omA5Y6f5paHIOKGkiDlv4XpobvmiqUgQgogIOKRoSDotKfluIHmlL/nrZbjgIHmtbflpJbjgIHnm5HnrqHkvJrorq7kuI3lvpfor6/miqXvvIjlrp7mtYvor6/miqUgNyDmnaHnmoTmlZnorq3vvIkKICDikaIg5bey6ZmE5Y6f5paH55qE5p2h55uu5b+F6aG75pS+6KGMCiAg4pGjIOWIpOaNruW/hemhu+ecn+WunueUn+aViO+8iOi0n+WQkemqjOivge+8iQoK44CQ5a6e5rWL5qCh5YeG6L+H56iL4oCU4oCU5Yik5o2u5piv6K+V5Ye65p2l55qE77yM5LiN5piv5oOz5Ye65p2l55qE44CRCuWIneeJiOWPquaMieWFrOWRiuWKqOS9nOivjeWMuemFje+8jOivr+aKpSA3IOadoe+8mgogIOOAjOWkruihjOW8gOWxlemAhuWbnui0reOAje+8iOi0p+W4geaTjeS9nOS4jeaYr+WFrOWPuOWFrOWRiu+8iQogIOOAjOa1t+WkluaKlei1hOiAheWHj+aMgee+juWAuuOAje+8iOa1t+WkluS4u+S9k++8iQogIOOAjOmfqeWbveaUvuWuveWbnui0reeUs+aKpemZkOmineOAje+8iOa1t+Wkluebkeeuoe+8iQogIOOAjOWbveW6k+eOsOmHkeeuoeeQhuS4reagh+OAje+8iOi0ouaUv+mDqOaLm+aKleagh++8iQrnrKzkuozniYjliqDlhazlj7jlkI3lkI7nvIDnmb3lkI3ljZXvvIjogqHku70v56eR5oqAL+mbhuWbouKApu+8ie+8jOe7k+aenCoq5ryP5o6JKirntKvph5Hnn7/kuJrjgIEK5Lit6Iiq5YWJ55S14oCU4oCU55+/5Lia44CB5YWJ55S15LiN5Zyo5ZCO57yA6KGo6YeM44CCKirnmb3lkI3ljZXmmK/plJnnmoQqKu+8mgrlhazlj7jlkI3lkI7nvIDml6Dnqbfml6DlsL3vvIzpnaDmnprkuL7lv4XnhLbmvI/jgIIK56ys5LiJ54mI5pS555So44CMNiDkvY3ogqHnpajku6PnoIHjgI3miJbjgIwqKuWFrOWPuOWQjSoq77ya44CN566A5oql5YaZ5rOV6K+G5YirIEEg6IKh5Li75L2T77yMCuWRveS4rSA0NSDmnaHjgIHor6/miqUgMCDmnaHjgIIKCuOAkOWIpOaNruadpea6kOOAkeWFqOmDqOebtOaOpeW8leeUqCBzZWxmY2hlY2sg55qE5qih5Z2X57qn5q2j5YiZ77yM5LiN5Zyo5rWL6K+V5YaF6YeN5YaZ5LiA5Lu944CCCiIiIgppbXBvcnQgb3MKaW1wb3J0IHJlCmltcG9ydCBzeXMKCkJBU0UgPSBvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChfX2ZpbGVfXykpKQpzeXMucGF0aC5pbnNlcnQoMCwgQkFTRSkKCmltcG9ydCBzZWxmY2hlY2sgYXMgc2MgICMgbm9xYTogRTQwMgoKQ0FTRVMgPSBbXQoKCmRlZiBjaGVjayhuYW1lLCBjb25kLCBkZXRhaWw9IiIpOgogICAgQ0FTRVMuYXBwZW5kKChuYW1lLCBib29sKGNvbmQpLCBkZXRhaWwpKQoKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSDikaAg5q2j5ZCR77ya5b+F6aG75oqlCkJPRFlfTUlTUyA9ICIiIgojIyDkuIPjgIHlhazlj7jmlrDpl7sKCi0gKirplb/pkavnp5HmioAqKu+8muWuoeiurumAmui/hzI15Lq/5YWD6IezNTDkur/lhYPlm57otK3mlrnmoYjvvIzlm57otK3ku7fmoLzkuI3otoXov4c2My43OOWFgy/ogqHjgILvvIjmnaXmupDvvJpb6LSi6IGU56S+XShodHRwczovL3d3dy5jbHMuY24vZGV0YWlsLzI1Mzk1ODIp772c6KeB5oql77yaMTHmnIgyMOaXpeaXqemXtO+8iQotICoq57Sr6YeR55+/5LiaKirvvJrmi5/ku6UyMOS6v+WFg+iHszMw5Lq/5YWD5Zue6LStQeiCoeiCoeS7ve+8jOWbnui0reS7t+S4jei2hei/hzM15YWDL+iCoeOAgu+8iOadpea6kO+8mlvotKLogZTnpL5dKGh0dHBzOi8vd3d3LmNscy5jbi9kZXRhaWwvMjUzOTU4MinvvZzop4HmiqXvvJoxMeaciDIw5pel5pep6Ze077yJCiIiIgoKQk9EWV9PSyA9ICIiIgojIyDkuIPjgIHlhazlj7jmlrDpl7sKCi0gKirplb/pkavnp5HmioAqKu+8muWuoeiurumAmui/hzI15Lq/5YWD6IezNTDkur/lhYPlm57otK3mlrnmoYjjgILvvIjmnaXmupDvvJpb5beo5r2u6LWE6K6vXShodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDQvMTIyNTcwNzEzMS5QREYp772cMTHmnIgyMOaXpe+8iQoiIiIKCkJPRFlfTU9OID0gIiIiCiMjIOS4ieOAgeWuj+inguaUv+etlgoKLSAqKuWkruihjOW8gOWxlTM3OTXkur/lhYPpmpTlpJzpgIblm57otK0qKu+8jOWNleaXpeWHgOWbnuesvDY4ODDkur/lhYPjgILvvIjmnaXmupDvvJpb5ZCM6Iqx6aG6wrfph5HljYHmlbDmja5dKGh0dHBzOi8vbS4xMGpxa2EuY29tLmNuLzIwMjYxMTIwL2M2ODIwMzE0OTIuc2h0bWwp772cMTHmnIgyMOaXpe+8iQotICoq5rW35aSW576O5YC65oyB5LuT6ZSQ5YePKirvvJo55pyI5rW35aSW5oqV6LWE6ICF5oyB5pyJ576O5YC6546v5q+U5YePNzU15Lq/576O5YWD77yM5pel5pys44CB5Lit5Zu95aSn6ZmG44CB6Iux5Zu95ZCM5q2l5YeP5oyB44CC77yI5p2l5rqQ77yaW+i0ouiBlOekvl0oaHR0cHM6Ly93d3cuY2xzLmNuL2RldGFpbC8yNTM5MzgxKe+9nDEx5pyIMjDml6XvvIkKLSAqKumfqeWbvUtPU1BJ6LeM6LaFNSUqKu+8jOS6pOaYk+aJgOWQr+WKqFNJREVDQVLmnLrliLbvvJvpn6nmlrnmlL7lrr3lm57otK3nlLPmiqXpmZDpop3jgILvvIjmnaXmupDvvJpb56ys5LiA6LSi57uPwrfnvZHmmJNdKGh0dHBzOi8vd3d3LjE2My5jb20vZHkvYXJ0aWNsZS9YLmh0bWwp772cMTHmnIgyM+aXpe+8iQotIOi0ouaUv+mDqOOAgeS4reWbveS6uuawkemTtuihjOi/m+ihjOWbveW6k+eOsOmHkeeuoeeQhuWVhuS4mumTtuihjOWumuacn+WtmOasvuaLm+aKleagh++8jCoq5Lit5qCHKirmgLvph48xMDAw5Lq/5YWD44CC77yI5p2l5rqQ77yaW+S4reWbvemHkeiejeS/oeaBr+e9kV0oaHR0cHM6Ly93d3cuY25maW4uY29tL3gp772cMTHmnIgyMOaXpe+8iQoiIiIKCgpkZWYgX2lzc3Vlcyhib2R5LCB0bXBuYW1lPSJfNmtfdG1wLm1kIik6CiAgICAiIiLot5Egc2VsZmNoZWNrLmNoZWNrKCnvvIzov5Tlm54gaXNzdWVzIOWIl+ihqOOAggoKICAgIGNoZWNrKCkg6L+U5ZueIGRpY3TvvIhpc3N1ZXMgLyB3YXJucyAvIHN0YXRz77yJ77yM562+5ZCN5pivIGNoZWNrKHBhdGgp44CCCiAgICAiIiIKICAgIHAgPSBvcy5wYXRoLmpvaW4oQkFTRSwgIjA3X+S4tOaXtiIsIHRtcG5hbWUpCiAgICBvcy5tYWtlZGlycyhvcy5wYXRoLmRpcm5hbWUocCksIGV4aXN0X29rPVRydWUpCiAgICBoZWFkID0gKCIjIOaWsOmXu+WNiOaKpeOAgDIwMjblubQxMuaciDTml6XjgIDmmJ/mnJ/kupTjgIDlhpzljobljYHmnIjlu7/lha1cblxuIikKICAgIHRhaWwgPSAoIlxuLS0tXG5cbioq5aOw5piOKirvvJrmnKzmnJ/kuKXmoLzmiafooYzljYjmiqXml7bpl7Tnqpflj6PjgIIiCiAgICAgICAgICAgICLlhajpg6jpk77mjqXmiJDnqL/liY3lt7LlrozmiJAgR0VUIOmqjOa0u++8iDEg5p2h5ZSv5LiA6ZO+5o6l5Z2H6L+U5ZueIDIwMO+8ieOAgiIKICAgICAgICAgICAgIuacrOeugOaKpeS7heS+m+WPguiAg++8jOS4jeaehOaIkOaKlei1hOW7uuiuruOAglxuIikKICAgIHdpdGggb3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGY6CiAgICAgICAgZi53cml0ZShoZWFkICsgYm9keSArIHRhaWwpCiAgICB0cnk6CiAgICAgICAgcmVzID0gc2MuY2hlY2socCkKICAgIGZpbmFsbHk6CiAgICAgICAgaWYgb3MucGF0aC5leGlzdHMocCk6CiAgICAgICAgICAgIG9zLnJlbW92ZShwKQogICAgcmV0dXJuIHJlcy5nZXQoImlzc3VlcyIsIFtdKSBpZiBpc2luc3RhbmNlKHJlcywgZGljdCkgZWxzZSBbXQoKCmRlZiBfaGFzNmsoaXNzdWVzKToKICAgIHJldHVybiBbaSBmb3IgaSBpbiBpc3N1ZXMKICAgICAgICAgICAgaWYgaXNpbnN0YW5jZShpLCB0dXBsZSkgYW5kIGxlbihpKSA+PSAzCiAgICAgICAgICAgIGFuZCAi5YWs5ZGK57G75p2h55uu57y65rOV5a6a5oqr6Zyy5Y6f5paHIiBpbiBzdHIoaVsyXSldCgoKIyDliKTmja7mnKzouqvlv4XpobvlrZjlnKjkuJTpnZ7nqboKY2hlY2soIkNPTVBfQU5OIOWKqOS9nOivjeihqOmdnuepuiIsIGJvb2woc2MuQ09NUF9BTk4ucGF0dGVybikpCmNoZWNrKCJFWENMX0FOTiDmjpLpmaTor43ooajpnZ7nqboiLCBib29sKHNjLkVYQ0xfQU5OLnBhdHRlcm4pKQpjaGVjaygiQV9DT0RFIOWMuemFjSA2IOS9jeiCoeelqOS7o+eggSIsCiAgICAgIHNjLkFfQ09ERS5zZWFyY2goIumVv+mRq+enkeaKgO+8iDY4ODk4Me+8ieWbnui0rSIpIGlzIG5vdCBOb25lKQpjaGVjaygiQV9DT0RFIOS4jeWMuemFjSA1IOS9jeaIliA3IOS9jeaVsOWtlyIsCiAgICAgIHNjLkFfQ09ERS5zZWFyY2goIumHkeminTEyMzQ15YWDIikgaXMgTm9uZQogICAgICBhbmQgc2MuQV9DT0RFLnNlYXJjaCgi57yW5Y+3MTIzNDU2NyIpIGlzIE5vbmUpCmNoZWNrKCJBX0JPTEQg5Yy56YWN566A5oql5YaZ5rOV44CMKirlhazlj7jlkI0qKu+8muOAjSIsCiAgICAgIHNjLkFfQk9MRC5zZWFyY2goIi0gKirplb/pkavnp5HmioAqKu+8muWuoeiurumAmui/hyIpIGlzIG5vdCBOb25lKQpjaGVjaygiQV9CT0xEIOS4jeWMuemFjeaXoOWGkuWPt+eahOWKoOeylyIsCiAgICAgIHNjLkFfQk9MRC5zZWFyY2goIioq6ZW/6ZGr56eR5oqA5Zue6LSt5pa55qGIKirojrfpgJrov4ciKSBpcyBOb25lKQpjaGVjaygiQU5OX09SSUdJTiDorqTlt6jmva4gUERGIiwKICAgICAgc2MuQU5OX09SSUdJTi5zZWFyY2goCiAgICAgICAgICAiaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS94LlBERiIpIGlzIG5vdCBOb25lKQpjaGVjaygiQU5OX09SSUdJTiDorqTmsqrmt7HkuqTmmJPmiYAiLAogICAgICBzYy5BTk5fT1JJR0lOLnNlYXJjaCgiaHR0cHM6Ly93d3cuc3pzZS5jbi94IikgaXMgbm90IE5vbmUKICAgICAgYW5kIHNjLkFOTl9PUklHSU4uc2VhcmNoKCJodHRwczovL3d3dy5zc2UuY29tLmNuL3giKSBpcyBub3QgTm9uZSkKY2hlY2soIkFOTl9PUklHSU4g5LiN6K6k6LSi6IGU56S+IiwKICAgICAgc2MuQU5OX09SSUdJTi5zZWFyY2goImh0dHBzOi8vd3d3LmNscy5jbi9kZXRhaWwvMSIpIGlzIE5vbmUpCgojIOaOkumZpOivjeW/hemhu+ecn+eahOiDveaOkuaOieWbm+exu+ivr+aKpea6kApmb3IgdGFnLCB0eHQgaW4gWwogICAgKCLlpK7ooYzpgIblm57otK0iLCAi5aSu6KGM5byA5bGVMzc5NeS6v+WFg+malOWknOmAhuWbnui0rSIpLAogICAgKCLmtbflpJblh4/mjIHnvo7lgLoiLCAi5rW35aSW5oqV6LWE6ICF5oyB5pyJ576O5YC6546v5q+U5YePNzU15Lq/576O5YWD77yM5YeP5oyBIiksCiAgICAoIumfqeWbveWbnui0reeUs+aKpSIsICLpn6nlm71LT1NQSei3jOi2hTUl77yM5Lqk5piT5omA5ZCv5YqoU0lERUNBUu+8m+aUvuWuveWbnui0reeUs+aKpSIpLAogICAgKCLlm73lupPnjrDph5HkuK3moIciLCAi6LSi5pS/6YOo6L+b6KGM5Zu95bqT546w6YeR566h55CG5oub5oqV5qCH77yM5Lit5qCH5oC76YePMTAwMOS6v+WFgyIpLApdOgogICAgY2hlY2soIkVYQ0xfQU5OIOaOkumZpOOAjCVz44CNIiAlIHRhZywgc2MuRVhDTF9BTk4uc2VhcmNoKHR4dCkgaXMgbm90IE5vbmUpCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0g4pGhIOecn+Wunui/kOihjAp0cnk6CiAgICBfaV9taXNzID0gX2lzc3VlcyhCT0RZX01JU1MpCiAgICBfaV9vayA9IF9pc3N1ZXMoQk9EWV9PSykKICAgIF9pX21vbiA9IF9pc3N1ZXMoQk9EWV9NT04pCiAgICBfcmFuID0gVHJ1ZQpleGNlcHQgRXhjZXB0aW9uIGFzIGU6ICAgICAgICAgICAgICAgICAgICAgICMgbm9xYTogQkxFMDAxCiAgICBfcmFuID0gRmFsc2UKICAgIF9lcnIgPSAiJXM6ICVzIiAlICh0eXBlKGUpLl9fbmFtZV9fLCBlKQoKY2hlY2soInNlbGZjaGVjay5jaGVjaygpIOWPr+ato+W4uOiwg+eUqCIsIF9yYW4sICIiIGlmIF9yYW4gZWxzZSBfZXJyKQoKaWYgX3JhbjoKICAgIF9tID0gX2hhczZrKF9pX21pc3MpCiAgICBjaGVjaygi57y65Y6f5paH55qE5YWs5ZGK5p2h55uu5b+F6aG75oql5Ye6IiwgbGVuKF9tKSA+PSAyLCAi5a6e5oqlICVkIOadoSIgJSBsZW4oX20pKQogICAgY2hlY2soIuaKpeWHuuWGheWuueeCueWQjeWFt+S9k+WFrOWPuCIsCiAgICAgICAgICBhbnkoIumVv+mRq+enkeaKgCIgaW4gc3RyKHhbMl0pIG9yICLntKvph5Hnn7/kuJoiIGluIHN0cih4WzJdKSBmb3IgeCBpbiBfbSkpCiAgICBjaGVjaygi5oql5Ye65YaF5a6557uZ5Ye6IGNuZmVlZCDooaXmlZHmjIflvJUiLAogICAgICAgICAgYW55KCJjbmZlZWQiIGluIHN0cih4WzJdKSBmb3IgeCBpbiBfbSkpCiAgICBjaGVjaygi57y65Y6f5paH5YikIEIg5LiN5YikIEHvvIjkuI3lvpfpgLznvJbovpHliKDmnaHnm67vvIkiLAogICAgICAgICAgYWxsKHhbMF0gPT0gIkIiIGZvciB4IGluIF9tKSwgc3RyKFt4WzBdIGZvciB4IGluIF9tXSkpCgogICAgY2hlY2soIuW3sumZhOW3qOa9ruWOn+aWh+eahOadoeebruW/hemhu+aUvuihjCIsIGxlbihfaGFzNmsoX2lfb2spKSA9PSAwLAogICAgICAgICAgc3RyKF9oYXM2ayhfaV9vaykpKQoKICAgIF9tbSA9IF9oYXM2ayhfaV9tb24pCiAgICBjaGVjaygi6LSn5biB5pS/562W77yP5rW35aSW77yP55uR566h5Lya6K6u6Zu26K+v5oqlIiwgbGVuKF9tbSkgPT0gMCwKICAgICAgICAgICLor6/miqUgJWQg5p2h77yaJXMiICUgKGxlbihfbW0pLCBbc3RyKHhbMl0pWzo2MF0gZm9yIHggaW4gX21tXSkpCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0g4pGiIOi0n+WQkQojIOWIpOaNruW/hemhu+iDveWIpCBGYWxzZe+8muWFiOehruiupOWfuue6v++8jOWGjeehruiupOegtOWdj+WQjuecn+eahOWksei0peOAggpjaGVjaygi6LSf5ZCR5Z+657q/77yaRVhDTF9BTk4g5a+55pmu6YCa5YWs5Y+45YWs5ZGK5LiN5Yy56YWNIiwKICAgICAgc2MuRVhDTF9BTk4uc2VhcmNoKCLplb/pkavnp5HmioDlrqHorq7pgJrov4cyNeS6v+WFg+Wbnui0reaWueahiCIpIGlzIE5vbmUpCmNoZWNrKCLotJ/lkJHln7rnur/vvJpDT01QX0FOTiDlr7nml6DlhbPooYzkuI3ljLnphY0iLAogICAgICBzYy5DT01QX0FOTi5zZWFyY2goIuS7iuaXpeWkqeawlOaZtO+8jOawlOa4qSAxMiDmkYTmsI/luqYiKSBpcyBOb25lKQpjaGVjaygi6LSf5ZCR5Z+657q/77yaQU5OX09SSUdJTiDlr7nlqpLkvZPpobXkuI3ljLnphY0iLAogICAgICBzYy5BTk5fT1JJR0lOLnNlYXJjaCgiaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EveCIpIGlzIE5vbmUpCgojIOegtOWdj+aOkumZpOivjeihqOWQju+8jOi0p+W4geaUv+etluihjOW/hemhu+W8gOWni+ivr+aKpeKAlOKAlOivgeaYjuaOkumZpOivjeecn+eahOWcqOi1t+S9nOeUqApfb3JpZyA9IHNjLkVYQ0xfQU5OCnRyeToKICAgIHNjLkVYQ0xfQU5OID0gcmUuY29tcGlsZShyIuawuOS4jeWMuemFjVpaWiIpCiAgICBfaV9icm9rZW4gPSBfaXNzdWVzKEJPRFlfTU9OKSBpZiBfcmFuIGVsc2UgW10KICAgIF9icm9rZW5faGl0cyA9IGxlbihfaGFzNmsoX2lfYnJva2VuKSkKZmluYWxseToKICAgIHNjLkVYQ0xfQU5OID0gX29yaWcKCmNoZWNrKCLotJ/lkJHvvJrljrvmjonmjpLpmaTor43lkI7otKfluIHmlL/nrZbooYzlvIDlp4vor6/miqXvvIjor4HmmI7mjpLpmaTor43nnJ/lrp7nlJ/mlYjvvIkiLAogICAgICBfcmFuIGFuZCBfYnJva2VuX2hpdHMgPiAwLAogICAgICAi56C05Z2P5ZCO6K+v5oqlICVkIOadoSIgJSBfYnJva2VuX2hpdHMpCgojIOi/mOWOn+WQjuW/hemhu+aBouWkjembtuivr+aKpQppZiBfcmFuOgogICAgY2hlY2soIui/mOWOn+aOkumZpOivjeWQjuaBouWkjembtuivr+aKpSIsIGxlbihfaGFzNmsoX2lzc3VlcyhCT0RZX01PTikpKSA9PSAwKQoKCmRlZiBtYWluKCk6CiAgICBiYWQgPSAwCiAgICBwcmludCgi5o6q5pa9IDQ3IOS4k+mhueiHquajgO+8iOS6jO+8ie+8muWFrOWRiuexu+adoeebrumhu+mZhOazleWumuaKq+mcsuWOn+aWh++8iDZr77yJIikKICAgIHByaW50KCI9IiAqIDcwKQogICAgZm9yIG5hbWUsIG9rLCBkZXRhaWwgaW4gQ0FTRVM6CiAgICAgICAgaWYgb2s6CiAgICAgICAgICAgIHByaW50KCIgIOKchSAlcyIgJSBuYW1lKQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIGJhZCArPSAxCiAgICAgICAgICAgIHByaW50KCIgIOKclyAgJXMiICUgbmFtZSkKICAgICAgICAgICAgaWYgZGV0YWlsOgogICAgICAgICAgICAgICAgcHJpbnQoIiAgICAgICVzIiAlIGRldGFpbCkKICAgIG4gPSBsZW4oQ0FTRVMpCiAgICBwcmludCgiLSIgKiA3MCkKICAgIHByaW50KCLlhbEgJWQg6aG577ya6YCa6L+HICVk77yM5aSx6LSlICVkIiAlIChuLCBuIC0gYmFkLCBiYWQpKQogICAgaWYgYmFkOgogICAgICAgIHByaW50KCLinYwg5o6q5pa9IDQ377yINmvvvInmnKrpgJrov4ciKQogICAgICAgIHJldHVybiAxCiAgICBwcmludCgi4pyFIOaOquaWvSA0N++8iDZr77yJ5YWo6YOo6YCa6L+HIikKICAgIHJldHVybiAwCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHN5cy5leGl0KG1haW4oKSkK
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""措施 47 专项自检（二）：公告类条目须附法定披露原文（selfcheck 6k）
+
+锁四件事：
+  ① A 股公司公告类条目缺巨潮/交易所原文 → 必须报 B
+  ② 货币政策、海外、监管会议不得误报（实测误报 7 条的教训）
+  ③ 已附原文的条目必须放行
+  ④ 判据必须真实生效（负向验证）
+
+【实测校准过程——判据是试出来的，不是想出来的】
+初版只按公告动作词匹配，误报 7 条：
+  「央行开展逆回购」（货币操作不是公司公告）
+  「海外投资者减持美债」（海外主体）
+  「韩国放宽回购申报限额」（海外监管）
+  「国库现金管理中标」（财政部招投标）
+第二版加公司名后缀白名单（股份/科技/集团…），结果**漏掉**紫金矿业、
+中航光电——矿业、光电不在后缀表里。**白名单是错的**：
+公司名后缀无穷无尽，靠枚举必然漏。
+第三版改用「6 位股票代码」或「**公司名**：」简报写法识别 A 股主体，
+命中 45 条、误报 0 条。
+
+【判据来源】全部直接引用 selfcheck 的模块级正则，不在测试内重写一份。
+"""
+import os
+import re
+import sys
+
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, BASE)
+
+import selfcheck as sc  # noqa: E402
+
+CASES = []
+
+
+def check(name, cond, detail=""):
+    CASES.append((name, bool(cond), detail))
+
+
+# ---------------------------------------------------------------- ① 正向：必须报
+BODY_MISS = """
+## 七、公司新闻
+
+- **长鑫科技**：审议通过25亿元至50亿元回购方案，回购价格不超过63.78元/股。（来源：[财联社](https://www.cls.cn/detail/2539582)｜见报：11月20日早间）
+- **紫金矿业**：拟以20亿元至30亿元回购A股股份，回购价不超过35元/股。（来源：[财联社](https://www.cls.cn/detail/2539582)｜见报：11月20日早间）
+"""
+
+BODY_OK = """
+## 七、公司新闻
+
+- **长鑫科技**：审议通过25亿元至50亿元回购方案。（来源：[巨潮资讯](http://static.cninfo.com.cn/finalpage/2026-12-04/1225707131.PDF)｜11月20日）
+"""
+
+BODY_MON = """
+## 三、宏观政策
+
+- **央行开展3795亿元隔夜逆回购**，单日净回笼6880亿元。（来源：[同花顺·金十数据](https://m.10jqka.com.cn/20261120/c682031492.shtml)｜11月20日）
+- **海外美债持仓锐减**：9月海外投资者持有美债环比减755亿美元，日本、中国大陆、英国同步减持。（来源：[财联社](https://www.cls.cn/detail/2539381)｜11月20日）
+- **韩国KOSPI跌超5%**，交易所启动SIDECAR机制；韩方放宽回购申报限额。（来源：[第一财经·网易](https://www.163.com/dy/article/X.html)｜11月23日）
+- 财政部、中国人民银行进行国库现金管理商业银行定期存款招投标，**中标**总量1000亿元。（来源：[中国金融信息网](https://www.cnfin.com/x)｜11月20日）
+"""
+
+
+def _issues(body, tmpname="_6k_tmp.md"):
+    """跑 selfcheck.check()，返回 issues 列表。
+
+    check() 返回 dict（issues / warns / stats），签名是 check(path)。
+    """
+    p = os.path.join(BASE, "07_临时", tmpname)
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    head = ("# 新闻午报　2026年12月4日　星期五　农历十月廿六\n\n")
+    tail = ("\n---\n\n**声明**：本期严格执行午报时间窗口。"
+            "全部链接成稿前已完成 GET 验活（1 条唯一链接均返回 200）。"
+            "本简报仅供参考，不构成投资建议。\n")
+    with open(p, "w", encoding="utf-8") as f:
+        f.write(head + body + tail)
+    try:
+        res = sc.check(p)
+    finally:
+        if os.path.exists(p):
+            os.remove(p)
+    return res.get("issues", []) if isinstance(res, dict) else []
+
+
+def _has6k(issues):
+    return [i for i in issues
+            if isinstance(i, tuple) and len(i) >= 3
+            and "公告类条目缺法定披露原文" in str(i[2])]
+
+
+# 判据本身必须存在且非空
+check("COMP_ANN 动作词表非空", bool(sc.COMP_ANN.pattern))
+check("EXCL_ANN 排除词表非空", bool(sc.EXCL_ANN.pattern))
+check("A_CODE 匹配 6 位股票代码",
+      sc.A_CODE.search("长鑫科技（688981）回购") is not None)
+check("A_CODE 不匹配 5 位或 7 位数字",
+      sc.A_CODE.search("金额12345元") is None
+      and sc.A_CODE.search("编号1234567") is None)
+check("A_BOLD 匹配简报写法「**公司名**：」",
+      sc.A_BOLD.search("- **长鑫科技**：审议通过") is not None)
+check("A_BOLD 不匹配无冒号的加粗",
+      sc.A_BOLD.search("**长鑫科技回购方案**获通过") is None)
+check("ANN_ORIGIN 认巨潮 PDF",
+      sc.ANN_ORIGIN.search(
+          "http://static.cninfo.com.cn/finalpage/x.PDF") is not None)
+check("ANN_ORIGIN 认沪深交易所",
+      sc.ANN_ORIGIN.search("https://www.szse.cn/x") is not None
+      and sc.ANN_ORIGIN.search("https://www.sse.com.cn/x") is not None)
+check("ANN_ORIGIN 不认财联社",
+      sc.ANN_ORIGIN.search("https://www.cls.cn/detail/1") is None)
+
+# 排除词必须真的能排掉四类误报源
+for tag, txt in [
+    ("央行逆回购", "央行开展3795亿元隔夜逆回购"),
+    ("海外减持美债", "海外投资者持有美债环比减755亿美元，减持"),
+    ("韩国回购申报", "韩国KOSPI跌超5%，交易所启动SIDECAR；放宽回购申报"),
+    ("国库现金中标", "财政部进行国库现金管理招投标，中标总量1000亿元"),
+]:
+    check("EXCL_ANN 排除「%s」" % tag, sc.EXCL_ANN.search(txt) is not None)
+
+# ---------------------------------------------------------------- ② 真实运行
+try:
+    _i_miss = _issues(BODY_MISS)
+    _i_ok = _issues(BODY_OK)
+    _i_mon = _issues(BODY_MON)
+    _ran = True
+except Exception as e:                      # noqa: BLE001
+    _ran = False
+    _err = "%s: %s" % (type(e).__name__, e)
+
+check("selfcheck.check() 可正常调用", _ran, "" if _ran else _err)
+
+if _ran:
+    _m = _has6k(_i_miss)
+    check("缺原文的公告条目必须报出", len(_m) >= 2, "实报 %d 条" % len(_m))
+    check("报出内容点名具体公司",
+          any("长鑫科技" in str(x[2]) or "紫金矿业" in str(x[2]) for x in _m))
+    check("报出内容给出 cnfeed 补救指引",
+          any("cnfeed" in str(x[2]) for x in _m))
+    check("缺原文判 B 不判 A（不得逼编辑删条目）",
+          all(x[0] == "B" for x in _m), str([x[0] for x in _m]))
+
+    check("已附巨潮原文的条目必须放行", len(_has6k(_i_ok)) == 0,
+          str(_has6k(_i_ok)))
+
+    _mm = _has6k(_i_mon)
+    check("货币政策／海外／监管会议零误报", len(_mm) == 0,
+          "误报 %d 条：%s" % (len(_mm), [str(x[2])[:60] for x in _mm]))
+
+# ---------------------------------------------------------------- ③ 负向
+# 判据必须能判 False：先确认基线，再确认破坏后真的失败。
+check("负向基线：EXCL_ANN 对普通公司公告不匹配",
+      sc.EXCL_ANN.search("长鑫科技审议通过25亿元回购方案") is None)
+check("负向基线：COMP_ANN 对无关行不匹配",
+      sc.COMP_ANN.search("今日天气晴，气温 12 摄氏度") is None)
+check("负向基线：ANN_ORIGIN 对媒体页不匹配",
+      sc.ANN_ORIGIN.search("https://news.qq.com/rain/a/x") is None)
+
+# 破坏排除词表后，货币政策行必须开始误报——证明排除词真的在起作用
+_orig = sc.EXCL_ANN
+try:
+    sc.EXCL_ANN = re.compile(r"永不匹配ZZZ")
+    _i_broken = _issues(BODY_MON) if _ran else []
+    _broken_hits = len(_has6k(_i_broken))
+finally:
+    sc.EXCL_ANN = _orig
+
+check("负向：去掉排除词后货币政策行开始误报（证明排除词真实生效）",
+      _ran and _broken_hits > 0,
+      "破坏后误报 %d 条" % _broken_hits)
+
+# 还原后必须恢复零误报
+if _ran:
+    check("还原排除词后恢复零误报", len(_has6k(_issues(BODY_MON))) == 0)
+
+
+def main():
+    bad = 0
+    print("措施 47 专项自检（二）：公告类条目须附法定披露原文（6k）")
+    print("=" * 70)
+    for name, ok, detail in CASES:
+        if ok:
+            print("  ✅ %s" % name)
+        else:
+            bad += 1
+            print("  ✗  %s" % name)
+            if detail:
+                print("      %s" % detail)
+    n = len(CASES)
+    print("-" * 70)
+    print("共 %d 项：通过 %d，失败 %d" % (n, n - bad, bad))
+    if bad:
+        print("❌ 措施 47（6k）未通过")
+        return 1
+    print("✅ 措施 47（6k）全部通过")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

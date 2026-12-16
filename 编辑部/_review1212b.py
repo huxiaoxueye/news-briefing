@@ -1,1 +1,39 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi5aSN55uY5Y2h6KGl6K6w77ya6KGM6aaW5qCH54K55riy5p+TIGJ1ZyIiIgppbXBvcnQgaW8KClAgPSByIkM6L1VzZXJzL0FkbWluaXN0cmF0b3IvV29ya0J1ZGR5L3NwYWNlcy8yMDI2XzExXzE5XzIxLTA5LTIxL+e8lui+kemDqC8wN1/kuLTml7Yv5pel5aSN55uY5Y2hXzIwMjYtMTIubWQiCkwgPSBpby5vcGVuKFAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKS5zcGxpdCgiXG4iKQoKYWRkID0gKAoifCAyMDI2LTEyLTEyIHwg5pep5oqlwrfooaXorrAgfCAiCiIqKuivu+iAhSAwODowNSDmjIflh7rpooTop4jooYzpppblh7rnjrDpgJflj7cqKuKAlOKAlOa4suafk+WZqCBidWfvvIzpnZ7miJDnqL/pl67popjjgIIiCiJyZW5kZXJfYXJ0aWNsZS5weSDnrKwgNjgwIOihjOWPquWJpeihjOmmluWGkuWPt++8jOa8j+S6humAl+WPty/pob/lj7cv5YiG5Y+3L+WPpeWPt++8myIKIuaIkOeov+mHjCAxMDAg5aSE55So44CMKirvvJrjgI3ooqvliaXmjonjgIE4IOWkhOeUqOOAjCoq77yM44CN5YWo6YOo5ryP5Ye677yM6aG16Z2i5LiK5bCx5piv44CM77yM5Z+56IKy5r+A5Y+R5YaF6ZyA5r2c5Yqb4oCm44CN44CCIgoiKirlvbHlk40gNiDmnJ8qKu+8muacrOacnyA4IOWkhOOAgTExLTE5IOaZmuaKpSAyNuOAgTExLTIwIOWNiOaKpSAzNuOAgTExLTI4IOaXqeaKpSA144CBMTItMDcg5pep5oqlIDLjgIExMi0wOCDml6nmiqUgMe+8jOWFsSA3OCDlpITjgIIiCiLkv67lpI3lkI7lhajnq5nlpI3mo4AgMCDmrovnlZnvvIzph43muLLmn5PliY3lkI7mnaHnm67mlbDkuI7pk77mjqXmlbDpgJDmnJ/kuIDoh7TvvIg1Mi80OS83Mi81Mi83MCDmnaHvvIwyOC8yOC8xNC80My82MiDpk77mjqXvvInvvIzlj6rmlLnmoIfngrnmnKrliqjlhoXlrrnjgIIgfCAiCiLikaAqKui/meS4qiBidWcg6Iez5bCR5a2Y5Zyo5LqGIDIzIOWkqSoq77yIMTEtMTkg5pma5oql6LW377yJ77yM5pyf6Ze0IDU4IOacn+aWh+eroOmhteayoeacieS4gOacn+iiq+S6uuW3peeci+i/h+ihjOmmluKAlOKAlCIKIua4suafk+WZqOaKiuOAjOagh+mimCArIOato+aWh+OAjeaLhuaIkOS4pOS4quWdl++8jOaLhuWujOWQjueahOihlOaOpeWkhOaYryoq5LuO5p2l5rKh5Lq66aqM6L+H55qE55uy5Yy6KirjgIIiCiLikaEqKuacuuajgOafpeS4jeWIsOWugyoq77yac2VsZmNoZWNrLnB5IOmqjOeahOaYr+aIkOeovyBNYXJrZG93bu+8jE1hcmtkb3duIOmHjOOAjCoq77yM44CN5a6M5YWo5ZCI5rOV77yM6ZSZ6K+v5Y+q5ZyoIEhUTUwg5riy5p+T6Zi25q615Lqn55Sf44CCIgoi4pGiKioxMi0xMiDml6nmiqXkuKTmrKEgc3RhZ2XvvIvkuKTmrKHpg6jnvbLjgIE4IOadoemAn+iniOWFqOmDqOe7j+acuuajgCBBMC9CMCoq77yM5LuN54S25bim55eF5LiK57q/4oCU4oCUIgoiKipBMC9CMCDkuI7jgIzpk77mjqXlhaggMjAw44CN6YO95piv5oiQ56i/5bGC5oyH5qCH77yM6aG16Z2i5bGC5LiA5Liq6YO95rKh6aqMKirjgIIgfCAiCiLikaAqKuihjOmmluagh+eCueaYr+a4suafk+WxgueahOWbuuaciemjjumZqSoq77ya5qCH6aKY5LiO5q2j5paH5YiG5Z2X5ZCO77yM6KGU5o6l5qCH54K55b+F6aG75Yml56a777yM6ICM5Yml56a76KeE5YiZ5piv6YCQ5Liq5qCH54K55YaZ55qE77yI5YWI5YaZ5YaS5Y+344CB5ZCO6KGl6YCX5Y+377yJ4oCU4oCUIgoiKirmnprkuL7lvI/op4TliJnlv4XnhLbmvI/pobkqKuOAgiIKIuKRoSoq6L+Z57G76Zeu6aKY5Y+q6IO96Z2g6IKJ55y85Y+R546wKirvvJrmnKzmrKHmmK/or7vogIXmjIflh7rvvIzkuI3mmK/ku7vkvZXlt6XlhbfmiqXlh7rjgIIqKuaIkOeov+acuuajgOS4jumhtemdoua4suafk+aYr+S4pOWll+S4nOilv++8jOS4remXtOayoeacieWvuei0pioq44CCIgoi4pGiKirlhajnq5nmiavmj4/miJDmnKzmnoHkvY4qKu+8muS4gOadoSBncmVwIOWwseiDveaJq+WujCA1OCDmnJ/vvIwqKui/meexu+OAjOWFqOermeWQjOexu+e8uumZt+OAjeajgOafpeW6lOW9k+avj+asoeaUuea4suafk+WZqOWQjuWbuuWumui3keS4gOasoSoq77yM6ICM5LiN5piv562J6K+76ICF5pKe6KeB44CCIHwgIgoi4pGgcmVuZGVyX2FydGljbGUucHkg5Yml56a76KeE5YiZ5omp5Li644CM5YaS5Y+3L+mAl+WPty/pob/lj7cv5YiG5Y+3L+WPpeWPty/lj7nlj7cv6Zeu5Y+344CN5YWo6ZuG77yM5bm25Yqg44CM5Yml56m65YiZ5bm25Zue5qCH6aKY44CN55qE5L+d5oqk77yM6YG/5YWN5Ye6546w56m65q616JC977ybIgoi4pGhKirmlrDlop7pobXpnaLlsYLlm57lvZLmo4Dmn6UqKu+8muavj+asoSBzdGFnZSDlkI7ot5HkuIDmrKHlhajnq5nooYzpppbmoIfngrnmiavmj4/kuI7nqbogaXRlbS1iIOaJq+aPj++8jOS4pOiAhemdniAwIOWNs+S4jeW+l+mDqOe9su+8myIKIuKRoioq5riy5p+T5Zmo5pS55Yqo5ZCO5Zu65a6a5YWo56uZ6YeN5riy5p+T77yL5aSN5qOAKirvvIzmnKzmrKEgNiDmnJ/kuIDplK7ph43muLLmn5PjgIHpgJDmnJ/lr7nmr5TmnaHnm67mlbDkuI7pk77mjqXmlbDvvIzku6Pku7fkuI3liLAgMSDliIbpkp/vvJsiCiLikaPmiorjgIzpobXpnaLlsYLmo4Dmn6XjgI3lhpnov5vnrb7lj5HliY3noazmgKfpobrluo/vvIzkuI4gZHJhZnRjaGVja++8j2RpZmZjaGVja++8j3NlbGZjaGVjayDlubbliJcgfCIKKQoKaWR4ID0gTm9uZQpmb3IgaSwgbG4gaW4gZW51bWVyYXRlKEwpOgogICAgaWYgbG4uc3RhcnRzd2l0aCgifCAyMDI2LTEyLTEyIHwg5pep5oqlIHwiKToKICAgICAgICBpZHggPSBpICsgMQogICAgICAgIGJyZWFrCmlmIGlkeCBpcyBOb25lOgogICAgcmFpc2UgU3lzdGVtRXhpdCgi5pyq5om+5YiwIDIwMjYtMTItMTIg5pep5oql5LiJ6Zeu6KGMIikKTC5pbnNlcnQoaWR4LCBhZGQpCmlvLm9wZW4oUCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZSgiXG4iLmpvaW4oTCkpCnByaW50KCLlpI3nm5jljaHooaXorrDlt7LlhpnlhaUiKQo=
+# -*- coding: utf-8 -*-
+"""复盘卡补记：行首标点渲染 bug"""
+import io
+
+P = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/07_临时/日复盘卡_2026-12.md"
+L = io.open(P, encoding="utf-8").read().split("\n")
+
+add = (
+"| 2026-12-12 | 早报·补记 | "
+"**读者 08:05 指出预览行首出现逗号**——渲染器 bug，非成稿问题。"
+"render_article.py 第 680 行只剥行首冒号，漏了逗号/顿号/分号/句号；"
+"成稿里 100 处用「**：」被剥掉、8 处用「**，」全部漏出，页面上就是「，培育激发内需潜力…」。"
+"**影响 6 期**：本期 8 处、11-19 晚报 26、11-20 午报 36、11-28 早报 5、12-07 早报 2、12-08 早报 1，共 78 处。"
+"修复后全站复检 0 残留，重渲染前后条目数与链接数逐期一致（52/49/72/52/70 条，28/28/14/43/62 链接），只改标点未动内容。 | "
+"①**这个 bug 至少存在了 23 天**（11-19 晚报起），期间 58 期文章页没有一期被人工看过行首——"
+"渲染器把「标题 + 正文」拆成两个块，拆完后的衔接处是**从来没人验过的盲区**。"
+"②**机检查不到它**：selfcheck.py 验的是成稿 Markdown，Markdown 里「**，」完全合法，错误只在 HTML 渲染阶段产生。"
+"③**12-12 早报两次 stage＋两次部署、8 条速览全部经机检 A0/B0**，仍然带病上线——"
+"**A0/B0 与「链接全 200」都是成稿层指标，页面层一个都没验**。 | "
+"①**行首标点是渲染层的固有风险**：标题与正文分块后，衔接标点必须剥离，而剥离规则是逐个标点写的（先写冒号、后补逗号）——"
+"**枚举式规则必然漏项**。"
+"②**这类问题只能靠肉眼发现**：本次是读者指出，不是任何工具报出。**成稿机检与页面渲染是两套东西，中间没有对账**。"
+"③**全站扫描成本极低**：一条 grep 就能扫完 58 期，**这类「全站同类缺陷」检查应当每次改渲染器后固定跑一次**，而不是等读者撞见。 | "
+"①render_article.py 剥离规则扩为「冒号/逗号/顿号/分号/句号/叹号/问号」全集，并加「剥空则并回标题」的保护，避免出现空段落；"
+"②**新增页面层回归检查**：每次 stage 后跑一次全站行首标点扫描与空 item-b 扫描，两者非 0 即不得部署；"
+"③**渲染器改动后固定全站重渲染＋复检**，本次 6 期一键重渲染、逐期对比条目数与链接数，代价不到 1 分钟；"
+"④把「页面层检查」写进签发前硬性顺序，与 draftcheck／diffcheck／selfcheck 并列 |"
+)
+
+idx = None
+for i, ln in enumerate(L):
+    if ln.startswith("| 2026-12-12 | 早报 |"):
+        idx = i + 1
+        break
+if idx is None:
+    raise SystemExit("未找到 2026-12-12 早报三问行")
+L.insert(idx, add)
+io.open(P, "w", encoding="utf-8").write("\n".join(L))
+print("复盘卡补记已写入")

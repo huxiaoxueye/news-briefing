@@ -1,1 +1,22 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZQpQID0gciJDOi9Vc2Vycy9BZG1pbmlzdHJhdG9yL1dvcmtCdWRkeS9zcGFjZXMvMjAyNl8xMV8xOV8yMS0wOS0yMS/nvJbovpHpg6gvMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDQubWQiCnMgPSBpby5vcGVuKFAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQoKZGVmIFIobywgbiwgYz0xKToKICAgIGdsb2JhbCBzCiAgICBrID0gcy5jb3VudChvKQogICAgcHJpbnQoKCJPSyAiIGlmIGsgPT0gYyBlbHNlICJNSVNTICIpICsgc3RyKGspLCBvWzozNF0pCiAgICBpZiBrID09IGM6CiAgICAgICAgcyA9IHMucmVwbGFjZShvLCBuKQoKIyDlrZjlgqjnibnliKvlhbPms6ggMjUzIC0+IDI0NCDlt6blj7MKUigiRFJBTeeOsOi0p+S7t+i/nue7rTEw5Liq5pyI5Yi35paw5Y6G5Y+y5paw6auY44CBRERSNSAxNkdC5Y2V6aKX5oqlNTLnvo7lhYPvvJvkvYZOQU5E546w6LSn5Lu35Lik5ZGo5YaF6LeM57qmMjAl77yMVHJlbmRGb3JjZeaKiuWbm+Wto+W6pk5BTkTlkIjnuqbmtqjluYXku44xNSXigJQyMCXkuIvosIPoh7M4JeKAlDEzJe+8jOW5tumihOiuoTIwMjflubTkuIDlraPluqbovazot4zjgIIiLAogICJEUkFN546w6LSn5Lu36L+e57utMTDkuKrmnIjliLfmlrDljoblj7LmlrDpq5jjgIFERFI1IDE2R0LljZXpopfmiqU1Mue+juWFg++8m+S9hk5BTkTnjrDotKfkuKTlkajlhoXot4znuqYyMCXvvIxUcmVuZEZvcmNl5oqK5Zub5a2j5bqmTkFOROWQiOe6pua2qOW5heS7jjE1JeKAlDIwJeS4i+iwg+iHszgl4oCUMTMl77yM6aKE6K6hMjAyN+W5tOS4gOWto+W6pui9rOi3jOOAgiIpCgojIOmTvuaOpeaVsOaMieWunumZheWbnuWGmQpuID0gbGVuKHNldChyZS5maW5kYWxsKHInXF1cKChodHRwW14pXSspXCknLCBzKSkpCnMgPSByZS5zdWIocifvvIhcZCvmnaHllK/kuIDpk77mjqXlnYfov5Tlm54gMjAw77yJJywgJ++8iCVk5p2h5ZSv5LiA6ZO+5o6l5Z2H6L+U5ZueIDIwMO+8iScgJSBuLCBzKQoKaW8ub3BlbihQLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMpCnByaW50KCLllK/kuIDpk77mjqUiLCBuKQ==
+# -*- coding: utf-8 -*-
+import io, re
+P = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻午报_2026-12-04.md"
+s = io.open(P, encoding="utf-8").read()
+
+def R(o, n, c=1):
+    global s
+    k = s.count(o)
+    print(("OK " if k == c else "MISS ") + str(k), o[:34])
+    if k == c:
+        s = s.replace(o, n)
+
+# 存储特别关注 253 -> 244 左右
+R("DRAM现货价连续10个月刷新历史新高、DDR5 16GB单颗报52美元；但NAND现货价两周内跌约20%，TrendForce把四季度NAND合约涨幅从15%—20%下调至8%—13%，并预计2027年一季度转跌。",
+  "DRAM现货价连续10个月刷新历史新高、DDR5 16GB单颗报52美元；但NAND现货两周内跌约20%，TrendForce把四季度NAND合约涨幅从15%—20%下调至8%—13%，预计2027年一季度转跌。")
+
+# 链接数按实际回写
+n = len(set(re.findall(r'\]\((http[^)]+)\)', s)))
+s = re.sub(r'（\d+条唯一链接均返回 200）', '（%d条唯一链接均返回 200）' % n, s)
+
+io.open(P, "w", encoding="utf-8").write(s)
+print("唯一链接", n)

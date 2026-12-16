@@ -1,1 +1,18 @@
-aW1wb3J0IHJlLCBzeXMKcCA9IHN5cy5hcmd2WzFdCnQgPSBvcGVuKHAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQpzZWNzID0gWyhtLmdyb3VwKDEpLCBtLnN0YXJ0KCkpIGZvciBtIGluIHJlLmZpbmRpdGVyKHInXiMjIChbXiNcbl0rKSQnLCB0LCByZS5NKV0KZm9yIGksIChuYW1lLCBzdCkgaW4gZW51bWVyYXRlKHNlY3MpOgogICAgZW5kID0gc2Vjc1tpKzFdWzFdIGlmIGkrMSA8IGxlbihzZWNzKSBlbHNlIGxlbih0KQogICAgc2VnID0gdFtzdDplbmRdCiAgICBmb3IgbSBpbiByZS5maW5kaXRlcihyJ15ccypbLSpdXHMrKC4rKSQnLCBzZWcsIHJlLk0pOgogICAgICAgIGl0ID0gbS5ncm91cCgxKQogICAgICAgIHBsYWluID0gcmUuc3ViKHInW++8iChdXHMqXFtbXlxdXSpcXVwoW14pXSpcKVte77yJKV0qW++8iSldJywgJycsIGl0KQogICAgICAgIHBsYWluID0gcmUuc3ViKHInW++8iChdXHMqXFtbXlxdXSpcXVwoW14pXSpcKVxzKlvvvIkpXScsICcnLCBwbGFpbikKICAgICAgICBwbGFpbiA9IHJlLnN1YihyJ1xbKFteXF1dKilcXVwoW14pXSpcKScsIHInXDEnLCBwbGFpbikKICAgICAgICBwbGFpbiA9IHJlLnN1YihyJ1wqXCp8X198WypgPl0nLCAnJywgcGxhaW4pCiAgICAgICAgbiA9IGxlbihyZS5zdWIocidccycsICcnLCBwbGFpbikpCiAgICAgICAgY2FwID0gMjUwIGlmICfnibnliKvlhbPms6gnIGluIG5hbWUgZWxzZSAyMDAKICAgICAgICBmbGFnID0gJ09WRVInIGlmIG4gPiBjYXAgZWxzZSAoJ25lYXInIGlmIG4gPiBjYXAqMC45MjUgZWxzZSAnJykKICAgICAgICBpZiBmbGFnOgogICAgICAgICAgICBwcmludCgnJTRkICUtNXMgJS02cyAlcycgJSAobiwgZmxhZywgbmFtZVs6NV0sIGl0LnJlcGxhY2UoJyoqJywgJycpWzo0MF0pKQ==
+import re, sys
+p = sys.argv[1]
+t = open(p, encoding='utf-8').read()
+secs = [(m.group(1), m.start()) for m in re.finditer(r'^## ([^#\n]+)$', t, re.M)]
+for i, (name, st) in enumerate(secs):
+    end = secs[i+1][1] if i+1 < len(secs) else len(t)
+    seg = t[st:end]
+    for m in re.finditer(r'^\s*[-*]\s+(.+)$', seg, re.M):
+        it = m.group(1)
+        plain = re.sub(r'[（(]\s*\[[^\]]*\]\([^)]*\)[^）)]*[）)]', '', it)
+        plain = re.sub(r'[（(]\s*\[[^\]]*\]\([^)]*\)\s*[）)]', '', plain)
+        plain = re.sub(r'\[([^\]]*)\]\([^)]*\)', r'\1', plain)
+        plain = re.sub(r'\*\*|__|[*`>]', '', plain)
+        n = len(re.sub(r'\s', '', plain))
+        cap = 250 if '特别关注' in name else 200
+        flag = 'OVER' if n > cap else ('near' if n > cap*0.925 else '')
+        if flag:
+            print('%4d %-5s %-6s %s' % (n, flag, name[:5], it.replace('**', '')[:40]))

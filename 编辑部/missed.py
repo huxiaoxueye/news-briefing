@@ -1,1 +1,148 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIC0qLSBjb2Rpbmc6IHV0Zi04IC0qLQoiIiIK5ryP5Y+R5beh5qOAICBtaXNzZWQucHkgIHYxLjAgIO+8iDIwMjYtMTItMDQg5o6q5pa9IDM177yJCj09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0K5p+l5LiA5Lu25LqL77yaKirmnInmsqHmnInlk6rkuIDliIrvvIzpobXpnaLmuLLmn5PkuobvvIzor7vogIXljbTkuIDmnaHmsqHmlLbliLDjgIIqKgoK5Li65LuA5LmI5Y2V54us5YGa5LiA5Liq6ISa5pysCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0K6L+Z57G75LqL5pWF5bey57uP5Y+R55Sf5LiJ5qyh77yM5LiU5q+P5qyh6YO95pivIuS6i+WQjuW+iOS5heaJjeWPkeeOsCLvvJoKCiAgMTEtMjUg5pma5oqlICAgc3RhZ2UgNCDmrKHvvIzml6Dku7vkvZUgZmluaXNoCiAgMTEtMzAg5Y2I5oqlICAgc3RhZ2UgMTAg5qyh77yM5peg5Lu75L2VIGZpbmlzaO+8iOaIkOeovyAzM0tCIOWujOWlve+8iQogIDEyLTAyIOWNiOaKpSAgIDEyOjAzIHN0YWdl77yMMTk6NDAg5omN6KGl5Y+RIOKAlOKAlCDor7vogIUgNyDlsI/ml7YgMzcg5YiG5LiA5peg5omA6I63CgrkuInogIXnmoTlhbHlkIzlvaLmgIHvvJrlj7DotKbkuIrmnIkgc3RhZ2Ug6KGM77yM55yL6LW35p2lIua1geeoi+i3keS6hiLvvIwK5L2GIGZpbmlzaCDku47mnKrmiafooYzjgILogIwgc3RhZ2Ug55qE5oiQ5Yqf5L+h5Y+35p6B5YW25ZON5Lqu4oCU4oCUCumhtemdoiAyMDDjgIHmnLrmo4Dlhajnu7/jgIHpk77mjqXlj6/nlKjigJTigJQi5rKh5Y+RIui/meS7tuS6i+WNtOaYr+WujOWFqOmdmem7mOeahOOAggoKMTItMDEg5pma5oql5bey5Li65q2k56uL6L+HIGAtLXN0YXR1c2DvvIjmn6XlvZPlpKnov5nkuIDliIrvvInvvJsK5L2GIGAtLXN0YXR1c2Ag5pivKirljZXliIrjgIHljZXml6UqKueahOinhuinku+8jOWug+WbnuetlOS4jeS6hgoi5Y6G5Y+y5LiK5pyJ5rKh5pyJ5ZOq5LiA5YiK6KKr5oiR5ryP5o6J5LqGIuOAgua8j+WPkeaBsOaBsOaYr+malOWkqeaJjeaDs+W+l+i1t+adpeeahOS6i++8jArmiYDku6XpnIDopoHkuIDkuKrog73miavlhajph4/ljoblj7LnmoTlkb3ku6TjgIIKCuWIpOaNru+8iOaVheaEj+S/neWuiO+8jOWugeWPr+a8j+aKpeS4jeWPr+ivr+aKpe+8iQotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiAg5ryP5Y+RID0g6K+l5YiK5b2T5pel5Y+w6LSm6YeM5pyJIHN0YWdlIOihjO+8jOS9huayoeacieS7u+S9leaIkOWKn+aOqOmAgeihjAogICAgICAgICDvvIhmaW5pc2ggLyBmaW5pc2gtRlVMTEZMT1cgLyBmaW5pc2gtRElSRUNU77yJCgrlj6rorqQic3RhZ2Ug5a2Y5Zyo6ICM5o6o6YCB57y65bitIui/meS4gOenjeW9ouaAgeOAguS7peS4i+aDheWGtSoq5LiN566XKirmvI/lj5HvvJoKICDCtyBmaW5pc2gtQkxPQ0tFRCogIOmXqOemgeaLpuS4i+S6hu+8jOi/meaYr+iuvuiuoeWcqOW3peS9nO+8jOS4jeaYr+a8j+WPkQogIMK3IGZpbmlzaC1EUlkgICAgICAg5ryU57uD77yM5pys5p2l5bCx5rKh5omT566X5Y+RCiAgwrcgZmluaXNoLUZBSUxFRCAgICDmjqjkuobkvYblpLHotKXigJTigJTlroPkuI3mmK8i5rKh6LeRIu+8jOaYryLot5HkuobmsqHmiJAi77yMCiAgICAgICAgICAgICAgICAgICAgIOWkhOe9ruS4jeWQjO+8iOmHjeaOqCB2cyDooaXot5HvvInvvIzmlYXljZXni6znu5/orqHkuI3mt7fov5vmnaUKCueUqOazlQotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiAgcHl0aG9uIG1pc3NlZC5weSAgICAgICAgICAgIOaJq+WFqOmHj++8jOWIl+WHuuaJgOaciea8j+WPkeWIiuasoQogIHB5dGhvbiBtaXNzZWQucHkgLS1kYXlzIDcgICDlj6rnnIvov5EgNyDlpKkKICBweXRob24gbWlzc2VkLnB5IC0tcXVpZXQgICAg5Y+q6L6T5Ye65ryP5Y+R6aG577yI5peg5ryP5Y+R5pe25a6M5YWo6Z2Z6buY77yM5Y+v6L+bICYmIOmTvu+8iQoK6YCA5Ye656CB77yaMCA9IOaXoOa8j+WPke+8mzEgPSDmnInmvI/lj5HvvIjlj6/nm7TmjqXnlKjkuo7oh6rliqjljJblrojljavvvIkKIiIiCmltcG9ydCBvcwppbXBvcnQgcmUKaW1wb3J0IHN5cwpmcm9tIGNvbGxlY3Rpb25zIGltcG9ydCBkZWZhdWx0ZGljdApmcm9tIGRhdGV0aW1lIGltcG9ydCBkYXRldGltZSwgdGltZWRlbHRhCgpIRVJFID0gb3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChfX2ZpbGVfXykpClRJTUlOR19MT0cgPSBvcy5wYXRoLmpvaW4oSEVSRSwgIjA3X+S4tOaXtiIsICJwdWJsaXNoX3RpbWluZy5sb2ciKQpWRVJTSU9OID0gInYxLjAiCgojIOaIkOWKn+aOqOmAgeeahOWPsOi0puagh+iusOOAguWPquaciei/meS6m+aJjeS7o+ihqCLor7vogIXmlLbliLDkuoYi44CCClNFTlQgPSAoImZpbmlzaCIsICJmaW5pc2gtRlVMTEZMT1ciLCAiZmluaXNoLURJUkVDVCIpCiMg5bCd6K+V6L+H5L2G5rKh5oiQ44CC5Y2V54us57uf6K6h4oCU4oCU5a6D55qE5aSE572u5piv6YeN5o6o77yM5LiN5piv6KGl6LeR44CCClRSSUVEID0gKCJmaW5pc2gtRkFJTEVEIiwpCgoKZGVmIHNjYW4oZGF5cz1Ob25lKToKICAgICIiIuaJq+WPsOi0pu+8jOi/lOWbniAo5ryP5Y+R5YiX6KGoLCDlpLHotKXliJfooagsIOe7n+iuoSnjgIIiIiIKICAgIHN0Zywgc2VudCwgZmFpbCA9IGRlZmF1bHRkaWN0KGxpc3QpLCBkZWZhdWx0ZGljdChsaXN0KSwgZGVmYXVsdGRpY3QobGlzdCkKICAgIGlmIG5vdCBvcy5wYXRoLmlzZmlsZShUSU1JTkdfTE9HKToKICAgICAgICByZXR1cm4gW10sIFtdLCB7Im4iOiAwfQogICAgY3V0b2ZmID0gTm9uZQogICAgaWYgZGF5czoKICAgICAgICBjdXRvZmYgPSAoZGF0ZXRpbWUubm93KCkgLSB0aW1lZGVsdGEoZGF5cz1kYXlzKSkuc3RyZnRpbWUoIiVZLSVtLSVkIikKICAgIGZvciBsbiBpbiBvcGVuKFRJTUlOR19MT0csIGVuY29kaW5nPSJ1dGYtOCIpOgogICAgICAgIHAgPSBsbi5yc3RyaXAoIlxuIikuc3BsaXQoIlx0IikKICAgICAgICBpZiBsZW4ocCkgPCAzOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIG0gPSByZS5zZWFyY2gociIo5paw6Ze7W+aXqeWNiOaZml3miqUpXyhcZHs0fS1cZHsyfS1cZHsyfSkiLCBwWzFdKQogICAgICAgIGlmIG5vdCBtOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIGRheSwga2luZCA9IG0uZ3JvdXAoMiksIG0uZ3JvdXAoMSkKICAgICAgICBpZiBjdXRvZmYgYW5kIGRheSA8IGN1dG9mZjoKICAgICAgICAgICAgY29udGludWUKICAgICAgICBrID0gKGRheSwga2luZCkKICAgICAgICBpZiBwWzJdID09ICJzdGFnZSI6CiAgICAgICAgICAgIHN0Z1trXS5hcHBlbmQocFswXVsxMTpdKQogICAgICAgIGVsaWYgcFsyXSBpbiBTRU5UOgogICAgICAgICAgICBzZW50W2tdLmFwcGVuZChwWzBdWzExOl0pCiAgICAgICAgZWxpZiBwWzJdIGluIFRSSUVEOgogICAgICAgICAgICBmYWlsW2tdLmFwcGVuZChwWzBdWzExOl0pCiAgICAjIOOAkDIwMjYtMTItMTUg5o6q5pa9IDYz44CR5ryP5Y+R5LiO5o6o6YCB5aSx6LSl5b+F6aG75LqS5pal44CCCiAgICAjIOacrOWHveaVsCBkb2NzdHJpbmcg5pep5bCx5YaZ5piOIGZpbmlzaC1GQUlMRUTjgIzkuI3nrpfmvI/lj5HigKbigKblpITnva7kuI3lkIzvvIjph43mjqggdnMKICAgICMg6KGl6LeR77yJ77yM5pWF5Y2V54us57uf6K6h5LiN5re36L+b5p2l44CN77yM5L2G5Yik5o2uIGBrIG5vdCBpbiBzZW50YCDlj6rmjpLmiJDlip/mjqjpgIHvvIwKICAgICMg5rKh5o6SIGZpbmlzaC1GQUlMRUTvvJoxMi0xNSDljYjmiqXjgIHmmZrmiqXlkITmnIkgMiDnrJQgZmluaXNoLUZBSUxFROOAgembtuaIkOWKnwogICAgIyBmaW5pc2jvvIzkuo7mmK/lkIzml7bokL3ov5vmvI/lj5EgNCDliIrkuI7mjqjpgIHlpLHotKUgMiDliIrigJTigJTlkIzkuIDku7bkuovooqvmlbDkuKTpgY3vvIwKICAgICMg6L+Y6YWN5LqG55u45Y+N5aSE572u77yI6KGl6LeRIHZzIOmHjeaOqO+8ieOAguaMieaWh+aho+WOn+aEj+aOkumZpCBmYWls77yM5Lik6KGo5LqS5pal44CCCiAgICBtaXNzZWQgPSBzb3J0ZWQoayBmb3IgayBpbiBzdGcgaWYgayBub3QgaW4gc2VudCBhbmQgayBub3QgaW4gZmFpbCkKICAgIGZhaWxlZCA9IHNvcnRlZChrIGZvciBrIGluIGZhaWwgaWYgayBub3QgaW4gc2VudCkKICAgIHJldHVybiBtaXNzZWQsIGZhaWxlZCwgeyJzdGFnZSI6IHN0ZywgInNlbnQiOiBzZW50LCAiZmFpbCI6IGZhaWwsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAibiI6IGxlbihzdGcpfQoKCmRlZiBtYWluKCk6CiAgICBhcmdzID0gc3lzLmFyZ3ZbMTpdCiAgICBxdWlldCA9ICItLXF1aWV0IiBpbiBhcmdzCiAgICBkYXlzID0gTm9uZQogICAgZm9yIGksIGEgaW4gZW51bWVyYXRlKGFyZ3MpOgogICAgICAgIGlmIGEgPT0gIi0tZGF5cyIgYW5kIGkgKyAxIDwgbGVuKGFyZ3MpOgogICAgICAgICAgICB0cnk6CiAgICAgICAgICAgICAgICBkYXlzID0gaW50KGFyZ3NbaSArIDFdKQogICAgICAgICAgICBleGNlcHQgVmFsdWVFcnJvcjoKICAgICAgICAgICAgICAgIHByaW50KGYiICDinJcgLS1kYXlzIOWQjumhu+i3n+aVtOaVsO+8jOaUtuWIsO+8mnthcmdzW2kgKyAxXX0iKQogICAgICAgICAgICAgICAgcmV0dXJuIDIKICAgIGlmIGFueShhLnN0YXJ0c3dpdGgoIi0iKSBhbmQgYSBub3QgaW4gKCItLXF1aWV0IiwgIi0tZGF5cyIpCiAgICAgICAgICAgYW5kIG5vdCBhLmxzdHJpcCgiLSIpLmlzZGlnaXQoKSBmb3IgYSBpbiBhcmdzKToKICAgICAgICB1bmtub3duID0gW2EgZm9yIGEgaW4gYXJncyBpZiBhLnN0YXJ0c3dpdGgoIi0iKQogICAgICAgICAgICAgICAgICAgYW5kIGEgbm90IGluICgiLS1xdWlldCIsICItLWRheXMiKQogICAgICAgICAgICAgICAgICAgYW5kIG5vdCBhLmxzdHJpcCgiLSIpLmlzZGlnaXQoKV0KICAgICAgICBwcmludChmIiAg4pyXIOacquefpeWPguaVsO+8mnsn44CBJy5qb2luKHVua25vd24pfSIpCiAgICAgICAgcHJpbnQoIiAgICDlj6/nlKjvvJotLWRheXMgTu+8iOWPqueci+i/kSBOIOWkqe+8ie+8jy0tcXVpZXTvvIjml6DmvI/lj5Hml7bpnZnpu5jvvIkiKQogICAgICAgIHJldHVybiAyCgogICAgbWlzc2VkLCBmYWlsZWQsIHN0ID0gc2NhbihkYXlzKQogICAgc3BhbiA9IGYi6L+RIHtkYXlzfSDlpKkiIGlmIGRheXMgZWxzZSAi5YWo6YePIgoKICAgIGlmIHF1aWV0IGFuZCBub3QgbWlzc2VkIGFuZCBub3QgZmFpbGVkOgogICAgICAgIHJldHVybiAwCgogICAgcHJpbnQoZiLmvI/lj5Hlt6Hmo4AgIG1pc3NlZC5weSB7VkVSU0lPTn3jgIDojIPlm7TvvJp7c3Bhbn0iKQogICAgcHJpbnQoIj0iICogNjQpCiAgICBwcmludChmIiAg5omr6L+H5YiK5qyh77yae3N0WyduJ119IOS4qu+8iOWPsOi0pumHjOaciSBzdGFnZSDooYznmoTvvIkiKQoKICAgIGlmIG1pc3NlZDoKICAgICAgICBwcmludChmIlxuICDinJcg5ryP5Y+RIHtsZW4obWlzc2VkKX0g5YiKIOKAlOKAlCDpobXpnaLmuLLmn5PkuobvvIzor7vogIXkuIDmnaHmsqHmlLbliLDvvJoiKQogICAgICAgIGZvciBkYXksIGtpbmQgaW4gbWlzc2VkOgogICAgICAgICAgICBzID0gc3RbInN0YWdlIl1bKGRheSwga2luZCldCiAgICAgICAgICAgIHByaW50KGYiICAgIMK3IHtkYXl9IHtraW5kfeOAgHN0YWdlIHtsZW4ocyl9IOasoe+8iHtzWzBdfSDotbfvvIkiKQogICAgICAgIHByaW50KCIgICAg4oaSIOWkhOe9ru+8muehruiupOaIkOeov+aYr+WQpui/mOWcqO+8jOWcqOWImeihpei3kSBwdWJsaXNoLnB5IDznqL8+IC0tZmluaXNoIikKICAgICAgICBwcmludCgiICAgICAg77yI6L+H5pyf5YiK5qyh6aG75YqgIC0tZm9yY2UtZWFybHnvvIzlubblnKjlm57lpI3kuK3or7TmmI7mmK/ooaXlj5HvvIkiKQogICAgZWxzZToKICAgICAgICBwcmludCgiXG4gIOKchSDml6DmvI/lj5HvvJrmr4/kuKrot5Hov4cgc3RhZ2Ug55qE5YiK5qyh6YO95pyJ5oiQ5Yqf5o6o6YCB6K6w5b2VIikKCiAgICBpZiBmYWlsZWQ6CiAgICAgICAgcHJpbnQoZiJcbiAg4pqgIOaOqOmAgeWksei0peS4lOacquihpeaVkSB7bGVuKGZhaWxlZCl9IOWIiiDigJTigJQg5o6o5LqG5L2G5rKh5oiQ77yM6K+76ICF5ZCM5qC35rKh5pS25Yiw77yaIikKICAgICAgICBmb3IgZGF5LCBraW5kIGluIGZhaWxlZDoKICAgICAgICAgICAgZiA9IHN0WyJmYWlsIl1bKGRheSwga2luZCldCiAgICAgICAgICAgIHByaW50KGYiICAgIMK3IHtkYXl9IHtraW5kfeOAgOWksei0pSB7bGVuKGYpfSDmrKHvvIh7ZlswXX0g6LW377yJIikKICAgICAgICBwcmludCgiICAgIOKGkiDlpITnva7vvJrkuI7mvI/lj5HkuI3lkIzvvIzov5nmmK/pgJrpgZPpl67popjjgILnoa7orqTlvq7kv6HkvJror53lkI7ph43mjqjljbPlj6/jgIIiKQoKICAgIHJldHVybiAxIGlmIChtaXNzZWQgb3IgZmFpbGVkKSBlbHNlIDAKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgc3lzLmV4aXQobWFpbigpKQo=
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+漏发巡检  missed.py  v1.0  （2026-12-04 措施 35）
+================================================================
+查一件事：**有没有哪一刊，页面渲染了，读者却一条没收到。**
+
+为什么单独做一个脚本
+----------------------------------------------------------------
+这类事故已经发生三次，且每次都是"事后很久才发现"：
+
+  11-25 晚报   stage 4 次，无任何 finish
+  11-30 午报   stage 10 次，无任何 finish（成稿 33KB 完好）
+  12-02 午报   12:03 stage，19:40 才补发 —— 读者 7 小时 37 分一无所获
+
+三者的共同形态：台账上有 stage 行，看起来"流程跑了"，
+但 finish 从未执行。而 stage 的成功信号极其响亮——
+页面 200、机检全绿、链接可用——"没发"这件事却是完全静默的。
+
+12-01 晚报已为此立过 `--status`（查当天这一刊）；
+但 `--status` 是**单刊、单日**的视角，它回答不了
+"历史上有没有哪一刊被我漏掉了"。漏发恰恰是隔天才想得起来的事，
+所以需要一个能扫全量历史的命令。
+
+判据（故意保守，宁可漏报不可误报）
+----------------------------------------------------------------
+  漏发 = 该刊当日台账里有 stage 行，但没有任何成功推送行
+         （finish / finish-FULLFLOW / finish-DIRECT）
+
+只认"stage 存在而推送缺席"这一种形态。以下情况**不算**漏发：
+  · finish-BLOCKED*  门禁拦下了，这是设计在工作，不是漏发
+  · finish-DRY       演练，本来就没打算发
+  · finish-FAILED    推了但失败——它不是"没跑"，是"跑了没成"，
+                     处置不同（重推 vs 补跑），故单独统计不混进来
+
+用法
+----------------------------------------------------------------
+  python missed.py            扫全量，列出所有漏发刊次
+  python missed.py --days 7   只看近 7 天
+  python missed.py --quiet    只输出漏发项（无漏发时完全静默，可进 && 链）
+
+退出码：0 = 无漏发；1 = 有漏发（可直接用于自动化守卫）
+"""
+import os
+import re
+import sys
+from collections import defaultdict
+from datetime import datetime, timedelta
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+TIMING_LOG = os.path.join(HERE, "07_临时", "publish_timing.log")
+VERSION = "v1.0"
+
+# 成功推送的台账标记。只有这些才代表"读者收到了"。
+SENT = ("finish", "finish-FULLFLOW", "finish-DIRECT")
+# 尝试过但没成。单独统计——它的处置是重推，不是补跑。
+TRIED = ("finish-FAILED",)
+
+
+def scan(days=None):
+    """扫台账，返回 (漏发列表, 失败列表, 统计)。"""
+    stg, sent, fail = defaultdict(list), defaultdict(list), defaultdict(list)
+    if not os.path.isfile(TIMING_LOG):
+        return [], [], {"n": 0}
+    cutoff = None
+    if days:
+        cutoff = (datetime.now() - timedelta(days=days)).strftime("%Y-%m-%d")
+    for ln in open(TIMING_LOG, encoding="utf-8"):
+        p = ln.rstrip("\n").split("\t")
+        if len(p) < 3:
+            continue
+        m = re.search(r"(新闻[早午晚]报)_(\d{4}-\d{2}-\d{2})", p[1])
+        if not m:
+            continue
+        day, kind = m.group(2), m.group(1)
+        if cutoff and day < cutoff:
+            continue
+        k = (day, kind)
+        if p[2] == "stage":
+            stg[k].append(p[0][11:])
+        elif p[2] in SENT:
+            sent[k].append(p[0][11:])
+        elif p[2] in TRIED:
+            fail[k].append(p[0][11:])
+    # 【2026-12-15 措施 63】漏发与推送失败必须互斥。
+    # 本函数 docstring 早就写明 finish-FAILED「不算漏发……处置不同（重推 vs
+    # 补跑），故单独统计不混进来」，但判据 `k not in sent` 只排成功推送，
+    # 没排 finish-FAILED：12-15 午报、晚报各有 2 笔 finish-FAILED、零成功
+    # finish，于是同时落进漏发 4 刊与推送失败 2 刊——同一件事被数两遍，
+    # 还配了相反处置（补跑 vs 重推）。按文档原意排除 fail，两表互斥。
+    missed = sorted(k for k in stg if k not in sent and k not in fail)
+    failed = sorted(k for k in fail if k not in sent)
+    return missed, failed, {"stage": stg, "sent": sent, "fail": fail,
+                            "n": len(stg)}
+
+
+def main():
+    args = sys.argv[1:]
+    quiet = "--quiet" in args
+    days = None
+    for i, a in enumerate(args):
+        if a == "--days" and i + 1 < len(args):
+            try:
+                days = int(args[i + 1])
+            except ValueError:
+                print(f"  ✗ --days 后须跟整数，收到：{args[i + 1]}")
+                return 2
+    if any(a.startswith("-") and a not in ("--quiet", "--days")
+           and not a.lstrip("-").isdigit() for a in args):
+        unknown = [a for a in args if a.startswith("-")
+                   and a not in ("--quiet", "--days")
+                   and not a.lstrip("-").isdigit()]
+        print(f"  ✗ 未知参数：{'、'.join(unknown)}")
+        print("    可用：--days N（只看近 N 天）／--quiet（无漏发时静默）")
+        return 2
+
+    missed, failed, st = scan(days)
+    span = f"近 {days} 天" if days else "全量"
+
+    if quiet and not missed and not failed:
+        return 0
+
+    print(f"漏发巡检  missed.py {VERSION}　范围：{span}")
+    print("=" * 64)
+    print(f"  扫过刊次：{st['n']} 个（台账里有 stage 行的）")
+
+    if missed:
+        print(f"\n  ✗ 漏发 {len(missed)} 刊 —— 页面渲染了，读者一条没收到：")
+        for day, kind in missed:
+            s = st["stage"][(day, kind)]
+            print(f"    · {day} {kind}　stage {len(s)} 次（{s[0]} 起）")
+        print("    → 处置：确认成稿是否还在，在则补跑 publish.py <稿> --finish")
+        print("      （过期刊次须加 --force-early，并在回复中说明是补发）")
+    else:
+        print("\n  ✅ 无漏发：每个跑过 stage 的刊次都有成功推送记录")
+
+    if failed:
+        print(f"\n  ⚠ 推送失败且未补救 {len(failed)} 刊 —— 推了但没成，读者同样没收到：")
+        for day, kind in failed:
+            f = st["fail"][(day, kind)]
+            print(f"    · {day} {kind}　失败 {len(f)} 次（{f[0]} 起）")
+        print("    → 处置：与漏发不同，这是通道问题。确认微信会话后重推即可。")
+
+    return 1 if (missed or failed) else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

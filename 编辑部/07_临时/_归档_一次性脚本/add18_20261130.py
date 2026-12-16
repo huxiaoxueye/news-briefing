@@ -1,1 +1,21 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gciJDOlxVc2Vyc1xBZG1pbmlzdHJhdG9yXFdvcmtCdWRkeVxzcGFjZXNcMjAyNl8xMV8xOV8yMS0wOS0yMVznvJbovpHpg6hcMDVf5b2S5qGjXDIwMjYtMTFc5paw6Ze75Y2I5oqlXzIwMjYtMTEtMzAubWQiCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQoKYW5jaG9yID0gIi0gKirlpK7ooYwxMeaciDMw5pel5byA5bGVMTA4MzXkur/lhYPpmpTlpJzpgIblm57otK0iCml0ZW0gPSAoCiAgICAiLSAqKuWIm+aWsOiNr+amguW/tTEx5pyIMzDml6Xnm5jkuK3mi4nljYfvvIzpgJrljJbph5Hpqawx5YiG6ZKf55u057q/5rao5YGc6LWw5Ye6NuWkqTPmnb/vvIzpmL/mi4nkuIHmtqjotoUxNSXvvIwiCiAgICAi5aSq6b6Z6I2v5Lia44CB55+z6I2v5Yib5paw44CB5pit6KGN5paw6I2v44CB5aGe5Yqb5Yy755aX5rao6LaFNSXjgIIqKiDop6blj5HngrnkuLrohb7orq/nlJ/lkb3np5Hlrablrp7pqozlrqTkuLvlr7znmoQiCiAgICAiQUnoja/niannoJTnqbbnmbvkuIrjgIpOYXR1cmXjgIvkuLvliIrvvJrlhbZPUklEVFDlubPlj7Dku47lpLTorr7orqHlj4zpnbbngrnmsrvnlpfmgKflpJrogr3vvIzlhYjlr7zliIblrZDlnKgiCiAgICAi6IKl6IOW5bCP6byg5Lit5LqO546w5pyJ6I2v54mp5Y2B5YiG5LmL5LiA5pGp5bCU5YmC6YeP5LiL5YeP6YeN5LiO5pGE6aOf5oqR5Yi25pWI5p6c5LyY5LqO5Y+4576O5qC86bKB6IK944CCIgogICAgIu+8iOadpea6kO+8mlvor4HliLjml7bmiqXCt+e9keaYk10oaHR0cHM6Ly93d3cuMTYzLmNvbS9keS9hcnRpY2xlL0xDVlFLVjFLMDUzNDY5UkcuaHRtbCnvvZzml7bpl7TvvJoxMeaciDMw5pelMTDml7Y1OeWIhu+8iVxuIgopCgphc3NlcnQgYW5jaG9yIGluIHMsICJhbmNob3IgbWlzc2luZyIKYXNzZXJ0ICLliJvmlrDoja/mpoLlv7UxMeaciDMw5pelIiBub3QgaW4gcywgImFscmVhZHkgYWRkZWQiCgpzID0gcy5yZXBsYWNlKGFuY2hvciwgaXRlbSArIGFuY2hvciwgMSkKaW8ub3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMpCnByaW50KCJPSyDlt7LooaXlhaXliJvmlrDoja/mnaHnm64iKQ==
+# -*- coding: utf-8 -*-
+import io
+
+p = r"C:\Users\Administrator\WorkBuddy\spaces\2026_11_19_21-09-21\编辑部\05_归档\2026-11\新闻午报_2026-11-30.md"
+s = io.open(p, encoding="utf-8").read()
+
+anchor = "- **央行11月30日开展10835亿元隔夜逆回购"
+item = (
+    "- **创新药概念11月30日盘中拉升，通化金马1分钟直线涨停走出6天3板，阿拉丁涨超15%，"
+    "太龙药业、石药创新、昭衍新药、塞力医疗涨超5%。** 触发点为腾讯生命科学实验室主导的"
+    "AI药物研究登上《Nature》主刊：其ORIDTP平台从头设计双靶点治疗性多肽，先导分子在"
+    "肥胖小鼠中于现有药物十分之一摩尔剂量下减重与摄食抑制效果优于司美格鲁肽。"
+    "（来源：[证券时报·网易](https://www.163.com/dy/article/LCVQKV1K053469RG.html)｜时间：11月30日10时59分）\n"
+)
+
+assert anchor in s, "anchor missing"
+assert "创新药概念11月30日" not in s, "already added"
+
+s = s.replace(anchor, item + anchor, 1)
+io.open(p, "w", encoding="utf-8").write(s)
+print("OK 已补入创新药条目")

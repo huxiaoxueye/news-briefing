@@ -1,1 +1,10 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnAgPSAnMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDgubWQnCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQphbmNob3IgPSAnLSAqKui0ouaUv+mDqOaLn+S6jjEy5pyIOeaXpeWPkeihjDYwMOS6v+WFg+i0tOeOsOWbveWAuu+8jOacn+mZkDkx5aSpKionCmFzc2VydCBzLmNvdW50KGFuY2hvcikgPT0gMQpuZXcgPSAnLSAqKuW3peS/oemDqOetieS6lOmDqOmXqOWNsOWPkeOAiuS5s+WItuWTgeS6p+S4muaPkOi0qOWNh+e6p+aMh+WvvOaEj+ingeOAi++8jOWIsDIwMzDlubTlpbbmupDoh6rnu5nnjofnqLPlrprlnKg3MCXku6XkuIoqKu+8muinhOaooeS7peS4iuS8geS4mueos+WumuWltua6kOavlOS+i+i+vjkwJeS7peS4iuOAgeWFs+mUruWKn+iDveWfuuaWmeiHque7meeOh+aPkOWNh+iHszUwJeW3puWPs++8m+mHjeeCueS8geS4muWFs+mUruW3peW6j+aVsOaOp+WMlueOh+S4juaVsOWtl+WMlueglOWPkeW3peWFt+aZruWPiueOh+i2hTg1Je+8jOWNleS9jeS6p+WAvOS6jOawp+WMlueis+aOkuaUvumZjeS9jjIwJeW3puWPs+OAguebruagh+W5tOiQpeaUtui2hTEwMOS6v+WFg+S8geS4mjLoh7MxMOWutuOAgei2hTEwMDDkur/lhYPkvIHkuJoy6IezM+Wutu+8jOWltuexu+S6uuWdh+W5tOa2iOi0uemHj+i+vjQ35YWs5pak5Lul5LiK44CC77yI5p2l5rqQ77yaW+S4nOaWuei0ouWvjMK36LSi6IGU56S+XShodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjA4Mzk0OTkwNDA4Mi5odG1sKe+9nDEy5pyIOOaXpTEyOjEw77yJXG5cbicKcyA9IHMucmVwbGFjZShhbmNob3IsIG5ldyArIGFuY2hvcikKaW8ub3BlbihwLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMpCnByaW50KCdhZGRlZCcpCg==
+# -*- coding: utf-8 -*-
+import io
+p = '05_归档/2026-12/新闻午报_2026-12-08.md'
+s = io.open(p, encoding='utf-8').read()
+anchor = '- **财政部拟于12月9日发行600亿元贴现国债，期限91天**'
+assert s.count(anchor) == 1
+new = '- **工信部等五部门印发《乳制品产业提质升级指导意见》，到2030年奶源自给率稳定在70%以上**：规模以上企业稳定奶源比例达90%以上、关键功能基料自给率提升至50%左右；重点企业关键工序数控化率与数字化研发工具普及率超85%，单位产值二氧化碳排放降低20%左右。目标年营收超100亿元企业2至10家、超1000亿元企业2至3家，奶类人均年消费量达47公斤以上。（来源：[东方财富·财联社](https://finance.eastmoney.com/a/202612083949904082.html)｜12月8日12:10）\n\n'
+s = s.replace(anchor, new + anchor)
+io.open(p, 'w', encoding='utf-8').write(s)
+print('added')

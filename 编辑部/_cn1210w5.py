@@ -1,1 +1,31 @@
-aW1wb3J0IHVybGxpYi5yZXF1ZXN0LCB1cmxsaWIucGFyc2UsIGpzb24sIGRhdGV0aW1lCgpkZWYgcG9zdCh1cmwsIGRhdGEpOgogICAgYm9keSA9IHVybGxpYi5wYXJzZS51cmxlbmNvZGUoZGF0YSkuZW5jb2RlKCkKICAgIHJlcSA9IHVybGxpYi5yZXF1ZXN0LlJlcXVlc3QodXJsLCBkYXRhPWJvZHksIGhlYWRlcnM9ewogICAgICAgICdVc2VyLUFnZW50JzogJ01vemlsbGEvNS4wJywgJ0NvbnRlbnQtVHlwZSc6ICdhcHBsaWNhdGlvbi94LXd3dy1mb3JtLXVybGVuY29kZWQ7IGNoYXJzZXQ9VVRGLTgnLAogICAgICAgICdSZWZlcmVyJzogJ2h0dHA6Ly93d3cuY25pbmZvLmNvbS5jbi9uZXcvY29tbW9uVXJsP3VybD1kaXNjbG9zdXJlL2xpc3Qvbm90aWNlJywgJ0FjY2VwdCc6ICdhcHBsaWNhdGlvbi9qc29uJ30pCiAgICByZXR1cm4ganNvbi5sb2Fkcyh1cmxsaWIucmVxdWVzdC51cmxvcGVuKHJlcSwgdGltZW91dD0zMCkucmVhZCgpLmRlY29kZSgndXRmLTgnLCAnaWdub3JlJykpCgpkID0gcG9zdCgnaHR0cDovL3d3dy5jbmluZm8uY29tLmNuL25ldy9oaXNBbm5vdW5jZW1lbnQvcXVlcnknLCB7CiAgICAncGFnZU51bSc6IDEsICdwYWdlU2l6ZSc6IDMwLCAnY29sdW1uJzogJ3N6c2UnLCAndGFiTmFtZSc6ICdmdWxsdGV4dCcsCiAgICAnc3RvY2snOiAnNjAxOTE5LDk5MDAwMDQ3NjcnLCAnc2VEYXRlJzogJzIwMjYtMTItMTB+MjAyNi0xMi0xMScsICdzb3J0TmFtZSc6ICcnLCAnc29ydFR5cGUnOiAnJywKICAgICdpc0hMdGl0bGUnOiAndHJ1ZSd9KQpwcmludCgnY250JywgZC5nZXQoJ3RvdGFsQW5ub3VuY2VtZW50JykpCmZvciBhIGluIChkLmdldCgnYW5ub3VuY2VtZW50cycpIG9yIFtdKToKICAgIHR0ID0gYVsnYW5ub3VuY2VtZW50VGl0bGUnXS5yZXBsYWNlKCc8ZW0+JywgJycpLnJlcGxhY2UoJzwvZW0+JywgJycpCiAgICB0ID0gZGF0ZXRpbWUuZGF0ZXRpbWUuZnJvbXRpbWVzdGFtcChhWydhbm5vdW5jZW1lbnRUaW1lJ10gLyAxMDAwKQogICAgcHJpbnQoJyAgJywgdC5zdHJmdGltZSgnJW0tJWQgJUg6JU0nKSwgYVsnc2VjQ29kZSddLCB0dFs6NjBdLCAnfCcsCiAgICAgICAgICAnaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8lcy8lcy5QREYnICUgKHQuc3RyZnRpbWUoJyVZLSVtLSVkJyksIGFbJ2FkanVuY3RVcmwnXS5zcGxpdCgnLycpWy0xXS5yZXBsYWNlKCcuUERGJywgJycpKSkKCiMg55SoIHNlYXJjaGtleSDnsr7lh4blhazlj7jlkI0gKyDml6Dml6XmnJ/ov4fmu6TvvIzmo4Dmn6XlvZPml6XmiYDmnInkuK3ov5zmtbfmjqflhazlkYoKYmFzZSA9ICgnaHR0cDovL3d3dy5jbmluZm8uY29tLmNuL25ldy9mdWxsdGV4dFNlYXJjaC9mdWxsP3NlYXJjaGtleT0nICsgdXJsbGliLnBhcnNlLnF1b3RlKCfkuK3ov5zmtbfmjqcnKSArCiAgICAgICAgJyZzZGF0ZT0mZWRhdGU9JmlzZnVsbHRleHQ9ZmFsc2Umc29ydE5hbWU9bm90aGluZyZzb3J0VHlwZT1kZXNjJnBhZ2VOdW09MSZwYWdlU2l6ZT01MCcpCnJlcSA9IHVybGxpYi5yZXF1ZXN0LlJlcXVlc3QoYmFzZSwgaGVhZGVycz17J1VzZXItQWdlbnQnOiAnTW96aWxsYS81LjAnLCAnQWNjZXB0JzogJ2FwcGxpY2F0aW9uL2pzb24nLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICdSZWZlcmVyJzogJ2h0dHA6Ly93d3cuY25pbmZvLmNvbS5jbi8nfSkKZDIgPSBqc29uLmxvYWRzKHVybGxpYi5yZXF1ZXN0LnVybG9wZW4ocmVxLCB0aW1lb3V0PTMwKS5yZWFkKCkuZGVjb2RlKCd1dGYtOCcsICdpZ25vcmUnKSkKcHJpbnQoJ3NlYXJjaCB0b3RhbCcsIGQyLmdldCgndG90YWxBbm5vdW5jZW1lbnQnKSkKZm9yIGEgaW4gKGQyLmdldCgnYW5ub3VuY2VtZW50cycpIG9yIFtdKVs6MTJdOgogICAgdHQgPSBhWydhbm5vdW5jZW1lbnRUaXRsZSddLnJlcGxhY2UoJzxlbT4nLCAnJykucmVwbGFjZSgnPC9lbT4nLCAnJykKICAgIHQgPSBkYXRldGltZS5kYXRldGltZS5mcm9tdGltZXN0YW1wKGFbJ2Fubm91bmNlbWVudFRpbWUnXSAvIDEwMDApCiAgICBwcmludCgnICAnLCB0LnN0cmZ0aW1lKCclbS0lZCAlSDolTScpLCBhWydzZWNDb2RlJ10sIHR0Wzo2MF0p
+import urllib.request, urllib.parse, json, datetime
+
+def post(url, data):
+    body = urllib.parse.urlencode(data).encode()
+    req = urllib.request.Request(url, data=body, headers={
+        'User-Agent': 'Mozilla/5.0', 'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8',
+        'Referer': 'http://www.cninfo.com.cn/new/commonUrl?url=disclosure/list/notice', 'Accept': 'application/json'})
+    return json.loads(urllib.request.urlopen(req, timeout=30).read().decode('utf-8', 'ignore'))
+
+d = post('http://www.cninfo.com.cn/new/hisAnnouncement/query', {
+    'pageNum': 1, 'pageSize': 30, 'column': 'szse', 'tabName': 'fulltext',
+    'stock': '601919,9900004767', 'seDate': '2026-12-10~2026-12-11', 'sortName': '', 'sortType': '',
+    'isHLtitle': 'true'})
+print('cnt', d.get('totalAnnouncement'))
+for a in (d.get('announcements') or []):
+    tt = a['announcementTitle'].replace('<em>', '').replace('</em>', '')
+    t = datetime.datetime.fromtimestamp(a['announcementTime'] / 1000)
+    print('  ', t.strftime('%m-%d %H:%M'), a['secCode'], tt[:60], '|',
+          'http://static.cninfo.com.cn/finalpage/%s/%s.PDF' % (t.strftime('%Y-%m-%d'), a['adjunctUrl'].split('/')[-1].replace('.PDF', '')))
+
+# 用 searchkey 精准公司名 + 无日期过滤，检查当日所有中远海控公告
+base = ('http://www.cninfo.com.cn/new/fulltextSearch/full?searchkey=' + urllib.parse.quote('中远海控') +
+        '&sdate=&edate=&isfulltext=false&sortName=nothing&sortType=desc&pageNum=1&pageSize=50')
+req = urllib.request.Request(base, headers={'User-Agent': 'Mozilla/5.0', 'Accept': 'application/json',
+                                            'Referer': 'http://www.cninfo.com.cn/'})
+d2 = json.loads(urllib.request.urlopen(req, timeout=30).read().decode('utf-8', 'ignore'))
+print('search total', d2.get('totalAnnouncement'))
+for a in (d2.get('announcements') or [])[:12]:
+    tt = a['announcementTitle'].replace('<em>', '').replace('</em>', '')
+    t = datetime.datetime.fromtimestamp(a['announcementTime'] / 1000)
+    print('  ', t.strftime('%m-%d %H:%M'), a['secCode'], tt[:60])

@@ -1,1 +1,31 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZQpwID0gciJDOi9Vc2Vycy9BZG1pbmlzdHJhdG9yL1dvcmtCdWRkeS9zcGFjZXMvMjAyNl8xMV8xOV8yMS0wOS0yMS/nvJbovpHpg6gvMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDMubWQiCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQoKIyDpgJ/op4jmrrUKbSA9IHJlLnNlYXJjaChyIiMjIOS4gOOAgeWNiOaKpemAn+iniCguKj8pIyMg5LqM44CBIiwgcywgcmUuUykKc2VnID0gbS5ncm91cCgxKQppdGVtcyA9IHJlLmZpbmRhbGwociJeXGQrXC5ccyooLispJCIsIHNlZywgcmUuTSkKcHJpbnQoIumAn+iniOadoeaVsDoiLCBsZW4oaXRlbXMpKQpmb3IgbiwgaXQgaW4gZW51bWVyYXRlKGl0ZW1zLCAxKToKICAgIGJvZHkgPSByZS5zdWIociLvvIhcWy4qP1xdXChodHRwcz86Ly9bXlwpXStcKe+9nFte77yJXSrvvIkiLCAiIiwgaXQpLnN0cmlwKCkKICAgIHR4dCA9IHJlLnN1YihyIlsqI10iLCAiIiwgYm9keSkKICAgIHByaW50KCIgICVkLiAlZOWtlyIgJSAobiwgbGVuKHR4dCkpLCB0eHRbOjM0XSkKICAgIGlmIGxlbih0eHQpID4gODAgb3IgbGVuKHR4dCkgPCA0MDoKICAgICAgICBwcmludCgiICAgICDimqAg6LaF5Ye6IDQw4oCUNzAg5Yy66Ze0IikKCiMg5q2j5paH5p2h55uu5qCH6aKYCnRpdGxlcyA9IHJlLmZpbmRhbGwociJeLSBcKlwqKC4rPylcKlwq77yaIiwgcywgcmUuTSkKcHJpbnQoIlxu5q2j5paH5p2h55uu5pWwOiIsIGxlbih0aXRsZXMpKQojIOmAn+iniOWFs+mUruivjSAtPiDmraPmloflkb3kuK3nspfmn6UKa2V5cyA9IFsKICgi5rKq5oyHIiwgIjM2NjcuOTQiKSwgKCLpgIblm57otK0iLCAiNDUxMOS6vyIpLCAoIlBNSSIsICI1MS40IiksCiAoIuaxn+WNl+WMluW3pSIsICLljJfljJbogqHku70iKSwgKCLkvKbnkIYiLCAi5by65Yi25oCn5Zu95qCHIiksICgi5be06I+y54m5IiwgIjk25bKBIiksCiAoIumcjeWwlOacqOWFuSIsICI4Ny40NCIpLCAoIueUteWtkOW4gyIsICI3NjI4IiksCl0KcHJpbnQoIlxu6YCf6KeI4oaU5q2j5paH5a+55bqU57KX5p+l77yaIikKZm9yIGsgaW4ga2V5czoKICAgIGEgPSBhbnkoa1swXSBpbiB0IGZvciB0IGluIHRpdGxlcykKICAgIGIgPSBhbnkoa1sxXSBpbiB0IGZvciB0IGluIHRpdGxlcykKICAgIHByaW50KCIgICUtMTBzIOagh+mimOWQqyclcyc6JXMg5ZCrJyVzJzolcyIgJSAoa1swXSwga1swXSwgYSwga1sxXSwgYikp
+# -*- coding: utf-8 -*-
+import io, re
+p = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻午报_2026-12-03.md"
+s = io.open(p, encoding="utf-8").read()
+
+# 速览段
+m = re.search(r"## 一、午报速览(.*?)## 二、", s, re.S)
+seg = m.group(1)
+items = re.findall(r"^\d+\.\s*(.+)$", seg, re.M)
+print("速览条数:", len(items))
+for n, it in enumerate(items, 1):
+    body = re.sub(r"（\[.*?\]\(https?://[^\)]+\)｜[^）]*）", "", it).strip()
+    txt = re.sub(r"[*#]", "", body)
+    print("  %d. %d字" % (n, len(txt)), txt[:34])
+    if len(txt) > 80 or len(txt) < 40:
+        print("     ⚠ 超出 40—70 区间")
+
+# 正文条目标题
+titles = re.findall(r"^- \*\*(.+?)\*\*：", s, re.M)
+print("\n正文条目数:", len(titles))
+# 速览关键词 -> 正文命中粗查
+keys = [
+ ("沪指", "3667.94"), ("逆回购", "4510亿"), ("PMI", "51.4"),
+ ("江南化工", "北化股份"), ("伦理", "强制性国标"), ("巴菲特", "96岁"),
+ ("霍尔木兹", "87.44"), ("电子布", "7628"),
+]
+print("\n速览↔正文对应粗查：")
+for k in keys:
+    a = any(k[0] in t for t in titles)
+    b = any(k[1] in t for t in titles)
+    print("  %-10s 标题含'%s':%s 含'%s':%s" % (k[0], k[0], a, k[1], b))

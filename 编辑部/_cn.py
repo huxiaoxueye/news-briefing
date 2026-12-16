@@ -1,1 +1,17 @@
-aW1wb3J0IGpzb24sdXJsbGliLnJlcXVlc3QsdXJsbGliLnBhcnNlLHN5cwpkZWYgcG9zdCh1cmwsZGF0YSk6CiAgICByZXE9dXJsbGliLnJlcXVlc3QuUmVxdWVzdCh1cmwsZGF0YT11cmxsaWIucGFyc2UudXJsZW5jb2RlKGRhdGEpLmVuY29kZSgpLGhlYWRlcnM9eydVc2VyLUFnZW50JzonTW96aWxsYS81LjAnLCdDb250ZW50LVR5cGUnOidhcHBsaWNhdGlvbi94LXd3dy1mb3JtLXVybGVuY29kZWQnLCdSZWZlcmVyJzonaHR0cDovL3d3dy5jbmluZm8uY29tLmNuLyd9KQogICAgcmV0dXJuIGpzb24ubG9hZHModXJsbGliLnJlcXVlc3QudXJsb3BlbihyZXEsdGltZW91dD0xNSkucmVhZCgpLmRlY29kZSgndXRmLTgnLCdpZ25vcmUnKSkKZm9yIGNvZGUgaW4gc3lzLmFyZ3ZbMTpdOgogICAgdHJ5OgogICAgICAgIHI9cG9zdCgnaHR0cDovL3d3dy5jbmluZm8uY29tLmNuL25ldy9pbmZvcm1hdGlvbi90b3BTZWFyY2gvZGV0YWlsT2ZRdWVyeScseydrZXlXb3JkJzpjb2RlLCdtYXhOdW0nOicxMCd9KQogICAgICAgIHQ9ci5nZXQoJ2tleUJvYXJkTGlzdCcpIG9yIFtdCiAgICAgICAgaWYgbm90IHQ6IHByaW50KGNvZGUsJ25vLW9yZycpOyBjb250aW51ZQogICAgICAgIG9yZz10WzBdWydvcmdJZCddOyBuYW1lPXRbMF0uZ2V0KCdjYXRlZ29yeScpIG9yIHRbMF0uZ2V0KCd6d2pjJykKICAgICAgICBxPXBvc3QoJ2h0dHA6Ly93d3cuY25pbmZvLmNvbS5jbi9uZXcvaGlzQW5ub3VuY2VtZW50L3F1ZXJ5Jyx7J3BhZ2VOdW0nOicxJywncGFnZVNpemUnOiczMCcsJ2NvbHVtbic6J3N6c2UnLCd0YWJOYW1lJzonZnVsbHRleHQnLCdwbGF0ZSc6JycsJ3N0b2NrJzpjb2RlKycsJytvcmcsJ3NlYXJjaGtleSc6JycsJ3NlY0RhdGUnOicyMDI2LTEyLTA2fjIwMjYtMTItMDYnLCdjYXRlZ29yeSc6JycsJ3RyYWRlJzonJywnc2VEYXRlJzonJywnc29ydE5hbWUnOicnLCdzb3J0VHlwZSc6JycsJ2lzSEx0aXRsZSc6J3RydWUnfSkKICAgICAgICBhbm5zPXEuZ2V0KCdhbm5vdW5jZW1lbnRzJykgb3IgW10KICAgICAgICBwcmludCgnLS0nLGNvZGUsbmFtZSwnY291bnQnLGxlbihhbm5zKSkKICAgICAgICBmb3IgYSBpbiBhbm5zWzo2XToKICAgICAgICAgICAgcHJpbnQoJyAgICcsYS5nZXQoJ2Fubm91bmNlbWVudFRpdGxlJyksJ3wgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuLycrYS5nZXQoJ2FkanVuY3RVcmwnLCcnKSkKICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICBwcmludChjb2RlLCdFUlInLGUpCg==
+import json,urllib.request,urllib.parse,sys
+def post(url,data):
+    req=urllib.request.Request(url,data=urllib.parse.urlencode(data).encode(),headers={'User-Agent':'Mozilla/5.0','Content-Type':'application/x-www-form-urlencoded','Referer':'http://www.cninfo.com.cn/'})
+    return json.loads(urllib.request.urlopen(req,timeout=15).read().decode('utf-8','ignore'))
+for code in sys.argv[1:]:
+    try:
+        r=post('http://www.cninfo.com.cn/new/information/topSearch/detailOfQuery',{'keyWord':code,'maxNum':'10'})
+        t=r.get('keyBoardList') or []
+        if not t: print(code,'no-org'); continue
+        org=t[0]['orgId']; name=t[0].get('category') or t[0].get('zwjc')
+        q=post('http://www.cninfo.com.cn/new/hisAnnouncement/query',{'pageNum':'1','pageSize':'30','column':'szse','tabName':'fulltext','plate':'','stock':code+','+org,'searchkey':'','secDate':'2026-12-06~2026-12-06','category':'','trade':'','seDate':'','sortName':'','sortType':'','isHLtitle':'true'})
+        anns=q.get('announcements') or []
+        print('--',code,name,'count',len(anns))
+        for a in anns[:6]:
+            print('   ',a.get('announcementTitle'),'| http://static.cninfo.com.cn/'+a.get('adjunctUrl',''))
+    except Exception as e:
+        print(code,'ERR',e)

@@ -1,1 +1,9 @@
-aW1wb3J0IGlvCnA9JzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+WNiOaKpV8yMDI2LTEyLTEwLm1kJwpzPWlvLm9wZW4ocCxlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKYT0i5oiq6IezMTE6MzDljYjnm5jvvIzmsqrmjIfmiqUzNjczLjA454K55raoMS4wNSXvvIzmt7HmiJDmjIfmiqUxMDkxNy40OOeCuea2qDIuMzQl77yM5Yib5Lia5p2/5oyH5oqlMjM3OS45OOeCuea2qDMuMjgl77yM56eR5YibNTDmiqUxNDM4LjMz54K55raoNC4xNSXjgILkuKTluILljYrml6XmiJDkuqQxMDk4N+S6v+WFg++8jOi+g+S4iuaXpeaUvumHjzE4NTfkur/lhYPjgILlrZjlgqjoiq/niYfjgIHml4XmuLjjgIHnmb3phZLjgIFDUE/mtqjluYXlsYXliY3vvIzljYrlr7zkvZPorr7lpIfmnb/lnZfniIblj5HvvIzljJfmlrnljY7liJvjgIHmgZLov5DmmIzmtqjlgZzjgIIiCmI9IuaIquiHszExOjMw5Y2I55uY77yM5rKq5oyH5oqlMzY3My4wOOeCuea2qDEuMDUl77yM5rex5oiQ5oyH5raoMi4zNCXvvIzliJvkuJrmnb/mjIfmtqgzLjI4Je+8jOenkeWImzUw5raoNC4xNSXjgILkuKTluILljYrml6XmiJDkuqQxMDk4N+S6v+WFg++8jOi+g+S4iuaXpeaUvumHjzE4NTfkur/lhYPjgILlrZjlgqjoiq/niYfjgIHml4XmuLjjgIHnmb3phZLjgIFDUE/mtqjluYXlsYXliY3vvIzljYrlr7zkvZPorr7lpIfmnb/lnZfniIblj5HvvIzljJfmlrnljY7liJvjgIHmgZLov5DmmIzmtqjlgZzjgIIiCmFzc2VydCBhIGluIHMKcz1zLnJlcGxhY2UoYSxiKQppby5vcGVuKHAsJ3cnLGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMpCnByaW50KCdvaycpCg==
+import io
+p='05_归档/2026-12/新闻午报_2026-12-10.md'
+s=io.open(p,encoding='utf-8').read()
+a="截至11:30午盘，沪指报3673.08点涨1.05%，深成指报10917.48点涨2.34%，创业板指报2379.98点涨3.28%，科创50报1438.33点涨4.15%。两市半日成交10987亿元，较上日放量1857亿元。存储芯片、旅游、白酒、CPO涨幅居前，半导体设备板块爆发，北方华创、恒运昌涨停。"
+b="截至11:30午盘，沪指报3673.08点涨1.05%，深成指涨2.34%，创业板指涨3.28%，科创50涨4.15%。两市半日成交10987亿元，较上日放量1857亿元。存储芯片、旅游、白酒、CPO涨幅居前，半导体设备板块爆发，北方华创、恒运昌涨停。"
+assert a in s
+s=s.replace(a,b)
+io.open(p,'w',encoding='utf-8').write(s)
+print('ok')

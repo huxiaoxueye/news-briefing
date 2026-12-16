@@ -1,1 +1,36 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvClAgPSByIkM6L1VzZXJzL0FkbWluaXN0cmF0b3IvV29ya0J1ZGR5L3NwYWNlcy8yMDI2XzExXzE5XzIxLTA5LTIxL+e8lui+kemDqC8wN1/kuLTml7Yv55WZ55eVXzIwMjYtMTItMDFf5paw6Ze75pep5oqlLm1kIgpzID0gaW8ub3BlbihQLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKCiMgNC4xIOihqApzID0gcy5yZXBsYWNlKCJ8IOacrOeql+WPo+W/hemHh+a4heWNleWFsSBuIOadoSB8IF9fX18g5p2hIHwiLCAifCDmnKznqpflj6Plv4Xph4fmuIXljZXlhbEgbiDmnaEgfCAxNCDmnaEgfCIpCnMgPSBzLnJlcGxhY2UoInwg56i/5Lit5bey6KeB5oqlIG4g5p2hIHwgX19fXyDmnaEgfCIsICJ8IOeov+S4reW3suingeaKpSBuIOadoSB8IDE0IOadoSB8IikKcyA9IHMucmVwbGFjZSgKICAgICJ8IOacqui/m+eov+eahOadoeebruWPiueQhueUsSB8IF9fX1/vvIjml6DliJnlhpnjgIzml6DjgI3vvIkgfCIsCiAgICAifCDmnKrov5vnqL/nmoTmnaHnm67lj4rnkIbnlLEgfCDml6DjgILlj6bmnInkuInmnaHkuLrmnKzmrKHooaXlhYXph4fnvJblop7ooaXvvIjoi7HkvJ/ovr7ku6XoibLliJfnrpflipvjgIFBbnRocm9waWMg5qC85a+G56CB6K665paH44CBQW50aHJvcGljIOaOqOi/n+mihOiuree7g++8ie+8jOWdh+W3sui/m+eov++8jOacquiuoeWFpeS4iui/sCAxNCDmnaHln7rmlbAgfCIKKQoKIyA0LjIg5LiJ6aG55Yik5a6aCnMgPSBzLnJlcGxhY2UoCiAgICAifCDlv4Xph4fkuZ3nsbvliKTlrprmmK/lkKbmnInor6/liKQgfCDimJAg5peg44CA4piQIOacie+8iOivtOaYju+8ml9fX19fX++8iSB8IiwKICAgICJ8IOW/hemHh+S5neexu+WIpOWumuaYr+WQpuacieivr+WIpCB8IOKYkSDml6DjgIDimJAg5pyJ77yI6K+05piO77ya5pel5pys5aSu6KGM6KKr44CM5aSu6KGM44CN5YWz6ZSu6K+N6K+v5bm25YWl4pGg57G777yM5bey5Zyo5YmU6Zmk5qCP5aSE55CG77yM5LiN5b2x5ZON5Yik5a6a77yJIHwiCikKcyA9IHMucmVwbGFjZSgKICAgICJ8IOenkeaKgOS4iee6v+W9kue6v+aYr+WQpuato+ehriB8IOKYkCDmraPnoa7jgIDimJAg6ZyA6LCD5pW077yI6K+05piO77yaX19fX19f77yJIHwiLAogICAgInwg56eR5oqA5LiJ57q/5b2S57q/5piv5ZCm5q2j56GuIHwg4piRIOato+ehruOAgOKYkCDpnIDosIPmlbTvvIjor7TmmI7vvJroi7HkvJ/ovr7ku6XoibLliJfnrpflipvpg6jnvbLlvZIgQSDnur/vvIjnrpflipvln7rnoYDorr7mlr3vvIzml6DmnKzkvZPvvJvomb3lkKvmlbDmja7kuK3lv4PniannkIbpg6jnvbLvvIzkvYbkuLvkvZPmmK8gR1BVIOS+m+e7meS4juiuree7g+aOqOeQhuiDveWKm++8jOS4jeS9nCBDIOe6v++8ie+8m0FudGhyb3BpYyDmoLzlr4bnoIHorrrmlofkuI7mjqjov5/pooTorq3nu4PlnYfnuq/mlbDlrZfmlrnlkJHvvIzlvZIgQSDnur/vvJtCIOe6v+eUseenkeaKgOmDqOacuuWZqOS6uuS8pueQhuaMh+W8leOAgeWuh+agkeeOi+WFtOWFtOihqOaAgeWPiuWHuuWPo+euoeWItuimhueblu+8m0Mg57q/5pys5pyf5peg77yM5Yik5a6a5oiQ56uL77yJIHwiCikKcyA9IHMucmVwbGFjZSgKICAgICJ8IDQuMSDmuIXljZXmmK/lkKbpgJDmnaHmoLjov4cgfCDimJAg5bey5qC477yIbiDmnaHop4HmiqUgbiDmnaHvvInjgIDimJAg5pyq5qC477yI5LiN5b6X562+5Y+R77yJIHwiLAogICAgInwgNC4xIOa4heWNleaYr+WQpumAkOadoeaguOi/hyB8IOKYkSDlt7LmoLjvvIgxNCDmnaHop4HmiqUgMTQg5p2h77yJ44CA4piQIOacquaguO+8iOS4jeW+l+etvuWPke+8iSB8IgopCgojIOivgeaNrue6p+WIq+iHquajgOWbm+mhuQpzID0gcy5yZXBsYWNlKCItIFsgXSDmsqHmnInmiooqKua8lOekuu+8j+WPkeW4g+S8mioq5YaZ5oiQ5bey6YeP5LqnIiwgIi0gW3hdIOayoeacieaKiioq5ryU56S677yP5Y+R5biD5LyaKirlhpnmiJDlt7Lph4/kuqciKQpzID0gcy5yZXBsYWNlKCItIFsgXSDmsqHmnInmiooqKuWNleS4gOWcuuaZr+aIkOWKn+eOhyoq5YaZ5oiQ6YCa55So6IO95YqbIiwgIi0gW3hdIOayoeacieaKiioq5Y2V5LiA5Zy65pmv5oiQ5Yqf546HKirlhpnmiJDpgJrnlKjog73lipsiKQpzID0gcy5yZXBsYWNlKCItIFsgXSDmsqHmnInmiooqKuWOguWVhuaXtumXtOihqCoq5YaZ5oiQ56Gu5a6a6IqC54K5IiwgIi0gW3hdIOayoeacieaKiioq5Y6C5ZWG5pe26Ze06KGoKirlhpnmiJDnoa7lrproioLngrkiKQpzID0gcy5yZXBsYWNlKCItIFsgXSDljoLllYblj4LmlbDlnYflhqDjgIzlhazlj7jnp7DvvI/lrpjmlrnnp7DjgI0iLCAiLSBbeF0g5Y6C5ZWG5Y+C5pWw5Z2H5Yag44CM5YWs5Y+456ew77yP5a6Y5pa556ew44CNIikKCmlvLm9wZW4oUCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZShzKQpwcmludCgiNC4xIDE05p2hOiIsIHMuY291bnQoIjE0IOadoSIpKQpwcmludCgi5Yu+6YCJ5pWwOiIsIHMuY291bnQoIuKYkSIpLCAifCDmlrnmoYblt7Lli746Iiwgcy5jb3VudCgiW3hdIiksICJ8IOWJqeS9meepuuahhjoiLCBzLmNvdW50KCLimJAiKSwgcy5jb3VudCgiWyBdIikp
+# -*- coding: utf-8 -*-
+import io
+P = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/07_临时/留痕_2026-12-01_新闻早报.md"
+s = io.open(P, encoding="utf-8").read()
+
+# 4.1 表
+s = s.replace("| 本窗口必采清单共 n 条 | ____ 条 |", "| 本窗口必采清单共 n 条 | 14 条 |")
+s = s.replace("| 稿中已见报 n 条 | ____ 条 |", "| 稿中已见报 n 条 | 14 条 |")
+s = s.replace(
+    "| 未进稿的条目及理由 | ____（无则写「无」） |",
+    "| 未进稿的条目及理由 | 无。另有三条为本次补充采编增补（英伟达以色列算力、Anthropic 格密码论文、Anthropic 推迟预训练），均已进稿，未计入上述 14 条基数 |"
+)
+
+# 4.2 三项判定
+s = s.replace(
+    "| 必采九类判定是否有误判 | ☐ 无　☐ 有（说明：______） |",
+    "| 必采九类判定是否有误判 | ☑ 无　☐ 有（说明：日本央行被「央行」关键词误并入①类，已在剔除栏处理，不影响判定） |"
+)
+s = s.replace(
+    "| 科技三线归线是否正确 | ☐ 正确　☐ 需调整（说明：______） |",
+    "| 科技三线归线是否正确 | ☑ 正确　☐ 需调整（说明：英伟达以色列算力部署归 A 线（算力基础设施，无本体；虽含数据中心物理部署，但主体是 GPU 供给与训练推理能力，不作 C 线）；Anthropic 格密码论文与推迟预训练均纯数字方向，归 A 线；B 线由科技部机器人伦理指引、宇树王兴兴表态及出口管制覆盖；C 线本期无，判定成立） |"
+)
+s = s.replace(
+    "| 4.1 清单是否逐条核过 | ☐ 已核（n 条见报 n 条）　☐ 未核（不得签发） |",
+    "| 4.1 清单是否逐条核过 | ☑ 已核（14 条见报 14 条）　☐ 未核（不得签发） |"
+)
+
+# 证据级别自检四项
+s = s.replace("- [ ] 没有把**演示／发布会**写成已量产", "- [x] 没有把**演示／发布会**写成已量产")
+s = s.replace("- [ ] 没有把**单一场景成功率**写成通用能力", "- [x] 没有把**单一场景成功率**写成通用能力")
+s = s.replace("- [ ] 没有把**厂商时间表**写成确定节点", "- [x] 没有把**厂商时间表**写成确定节点")
+s = s.replace("- [ ] 厂商参数均冠「公司称／官方称」", "- [x] 厂商参数均冠「公司称／官方称」")
+
+io.open(P, "w", encoding="utf-8").write(s)
+print("4.1 14条:", s.count("14 条"))
+print("勾选数:", s.count("☑"), "| 方框已勾:", s.count("[x]"), "| 剩余空框:", s.count("☐"), s.count("[ ]"))

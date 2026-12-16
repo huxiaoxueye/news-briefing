@@ -1,1 +1,21 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gIjA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+WNiOaKpV8yMDI2LTEyLTA3Lm1kIgpzID0gaW8ub3BlbihwLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKCm9sZCA9ICgiLSAqKuaVmeiCsumDqOmDqOe9sjIwMjflsYrpq5jmoKHmr5XkuJrnlJ/lsLHkuJrvvIznqLPlrprmianlpKfljYflrabmi5vlvZXop4TmqKEqKu+8mumAmuefpeimgeaxguaKiuaMlua9nOaLk+Wyl+S9nOS4uuS4u+aUu+aWueWQke+8jOW7uuiuvumHjeeCueS6p+S4mumTvuS6uuaJjeS+m+mcgOWvueaOpeiBlOWQiOS9k++8jCIKICAgICAgICLnqLPlrprlhazlhbHpg6jpl6jlspfkvY3op4TmqKHvvIznqLPlrprmianlpKfljYflrabmi5vlvZXop4TmqKHvvJvlr7nlm7Dpmr7nvqTkvZPlhajpnaLlrp7ooYzigJwxMjI14oCd5biu5om25qih5byP77yIMeWQjee7k+WvueS6uuWRmOOAgTLmrKHkuKrmgKfljJbmjIflr7zjgIEy5qyh546w5Zy65o6o6I2Q44CBNeS4quWyl+S9jeaOqOmAge+8ie+8myIKICAgICAgICLokL3lrp7lsLHkuJrigJznuqLpu4TniYzigJ3mj5DnpLrliLbluqbjgILvvIjmnaXmupDvvJpb55WM6Z2i5paw6Ze7wrfkuJzmlrnotKLlr4xdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMDczOTQ4NzM0MDMxLmh0bWwp772cMTLmnIg35pelMTA6MTDvvIkiKQoKbmV3ID0gKCItICoq5pWZ6IKy6YOo6YOo572yMjAyN+WxiumrmOagoeavleS4mueUn+WwseS4mu+8jOaJqeWkp+ehleWjq+aLm+eUn+OAgeW8leWvvOWIsOS9juepuue7j+a1juS4juaVsOWtl+e7j+a1juWwseS4mioq77ya6YCa55+l6KaB5rGC5LiA5L2T5o6o6L+b5ouT5rig6YGT44CB5LyY5pyN5Yqh44CB5by65biu5Zuw44CB5L+D6YCC6YWN77yMIgogICAgICAgIuaJqeWkp+ehleWjq+eglOeptueUn+aLm+eUn+inhOaooeOAgeeslOivleaIkOe7qTHmnIjlupXliY3lj5HluIPvvIzkuJPljYfmnKzogIPor5U05pyI5bqV5YmN44CB56ys5LqM5a2m5aOr5a2m5L2N5oub5b2VN+aciOW6leWJjeWujOaIkO+8m+W8leWvvOavleS4mueUn+e7k+WQiOS4k+mVv+WIsOS9juepuue7j+a1juOAgeaVsOWtl+e7j+a1juOAgee7v+iJsue7j+a1juOAgemTtuWPkee7j+a1juetiemihuWfn+WwseS4muOAgiIKICAgICAgICLpgJrnn6XlkIzml7bopoHmsYLlkIjnkIbkvb/nlKhBSeWwseS4muaMh+WvvOW3peWFt++8jOmBv+WFjeeugOWNleS+nemdoOeul+azleaOqOiNkOWyl+S9jeOAgeetm+mAieeugOWOhuOAgu+8iOadpea6kO+8mlvljJfkuqzllYbmiqXCt+S4nOaWuei0ouWvjF0oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIwNzM5NDg3OTE0NzguaHRtbCnvvZwxMuaciDfml6UxMjoxM++8myIKICAgICAgICJb55WM6Z2i5paw6Ze7wrfkuJzmlrnotKLlr4xdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMDczOTQ4NzM0MDMxLmh0bWwp772cMTLmnIg35pelMTA6MTDvvIkiKQoKaWYgb2xkIG5vdCBpbiBzOgogICAgcHJpbnQoIk1JU1MiKQplbHNlOgogICAgcyA9IHMucmVwbGFjZShvbGQsIG5ldykKICAgIGlvLm9wZW4ocCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZShzKQogICAgcHJpbnQoIm9rIik=
+# -*- coding: utf-8 -*-
+import io
+
+p = "05_归档/2026-12/新闻午报_2026-12-07.md"
+s = io.open(p, encoding="utf-8").read()
+
+old = ("- **教育部部署2027届高校毕业生就业，稳定扩大升学招录规模**：通知要求把挖潜拓岗作为主攻方向，建设重点产业链人才供需对接联合体，"
+       "稳定公共部门岗位规模，稳定扩大升学招录规模；对困难群体全面实行“1225”帮扶模式（1名结对人员、2次个性化指导、2次现场推荐、5个岗位推送）；"
+       "落实就业“红黄牌”提示制度。（来源：[界面新闻·东方财富](https://finance.eastmoney.com/a/202612073948734031.html)｜12月7日10:10）")
+
+new = ("- **教育部部署2027届高校毕业生就业，扩大硕士招生、引导到低空经济与数字经济就业**：通知要求一体推进拓渠道、优服务、强帮困、促适配，"
+       "扩大硕士研究生招生规模、笔试成绩1月底前发布，专升本考试4月底前、第二学士学位招录7月底前完成；引导毕业生结合专长到低空经济、数字经济、绿色经济、银发经济等领域就业。"
+       "通知同时要求合理使用AI就业指导工具，避免简单依靠算法推荐岗位、筛选简历。（来源：[北京商报·东方财富](https://finance.eastmoney.com/a/202612073948791478.html)｜12月7日12:13；"
+       "[界面新闻·东方财富](https://finance.eastmoney.com/a/202612073948734031.html)｜12月7日10:10）")
+
+if old not in s:
+    print("MISS")
+else:
+    s = s.replace(old, new)
+    io.open(p, "w", encoding="utf-8").write(s)
+    print("ok")

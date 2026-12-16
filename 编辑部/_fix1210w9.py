@@ -1,1 +1,22 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZQpwID0gIjA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+aZmuaKpV8yMDI2LTEyLTEwLm1kIgpzID0gaW8ub3BlbihwLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKbiA9IDAKCiMgQue6pzZq77ya5bmz5Y+w6Ieq6YeH44CM5paw6Ze75aa544CN4oaSIOagh+OAjOiFvuiur+aWsOmXu+OAjQpjID0gcy5jb3VudCgi5paw5Y2O56S+wrfohb7orq/mlrDpl7siKQpzID0gcy5yZXBsYWNlKCLmlrDljY7npL7Ct+iFvuiur+aWsOmXuyIsICLohb7orq/mlrDpl7siKQpwcmludCgi5pu/5o2iIOaWsOWNjuekvsK36IW+6K6v5paw6Ze7IC0+6LaF6K6v5paw6Ze7IDoiLCBjKQpuICs9IGMKCiMgQue6pzZr77yaKlNU5Y+R5bGVICYg6YeR56eR6IKh5Lu9IOaUueaMguW3qOa9ruWOn+aWhwpvbGQgPSAiLSAqKipTVOWPkeWxleaUtuebmOS7tzAuOTnlhYPpppbmrKHkvY7kuo4x5YWD77yM6YeR56eR6IKh5Lu956ys5Zub5qyh5o+Q56S66Z2i5YC86YCA5biC6aOO6ZmpKirvvJoxMuaciDEw5pelKlNU5Y+R5bGV77yIMDAwODM477yJ5YWs5ZGK77yM5YWs5Y+46IKh56Wo5b2T5pel5pS255uY5Lu3MC45OeWFgy/ogqHvvIzpppbmrKHlh7rnjrDmlLbnm5jku7fkvY7kuo4x5YWD77yM5a2Y5Zyo5Y+v6IO95Zug6IKh5Lu35L2O5LqO6Z2i5YC86KKr57uI5q2i5LiK5biC55qE6aOO6Zmp44CC5ZCM5pel6YeR56eR6IKh5Lu95Y+R5biD56ys5Zub5qyh6aOO6Zmp5o+Q56S65YWs5ZGK77yM5piO56Gu5Zyo5rex5Lqk5omA5LuF5Y+R6KGMQeiCoeeahOWFrOWPuOi/nue7reS6jOWNgeS4quS6pOaYk+aXpeaUtuebmOS7t+Wdh+S9juS6jjHlhYPlsIbooqvnu4jmraLkuIrluILjgILvvIjmnaXmupDvvJpb5Lic5pa56LSi5a+MXShodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjEwMzk1MjUxOTQzNC5odG1sKe+9nDEy5pyIMTDml6UxOTozN++8iSIKbmV3ID0gIi0gKioqU1Tlj5HlsZXmlLbnm5jku7cwLjk55YWD6aaW5qyh6LeM56C0MeWFg++8jOmHkeenkeiCoeS7veesrOWbm+asoeaPkOekuumdouWAvOmAgOW4gumjjumZqSoq77yaMTLmnIgxMOaXpeebmOWQju+8jCpTVOWPkeWxle+8iDAwMDgzOO+8ieaKq+mcsumjjumZqeaPkOekuuWFrOWRiu+8jOWFrOWPuOiCoeelqOW9k+aXpeaUtuebmOS7tzAuOTnlhYMv6IKh77yM5Li66aaW5qyh5pS255uY5Lu35L2O5LqOMeWFg++8jOiLpei/nue7reS6jOWNgeS4quS6pOaYk+aXpeS9juS6jjHlhYPlsIbooqvnu4jmraLkuIrluILvvJvlhazlj7gyMDI15bm05pyr57uP5a6h6K6h5b2S5q+N5YeA6LWE5Lqn5Li6LTIuMDDkur/lhYPvvIzlt7LlkIzml7booqvlrp7mlr3pgIDluILpo47pmanorabnpLrkuI7lhbbku5bpo47pmanorabnpLrjgILlkIzml6Xph5Hnp5HogqHku73vvIgwMDA2NTbvvInmiqvpnLLnrKzlm5vmrKHpo47pmanmj5DnpLrvvIznp7DmiKroh7MxMuaciDEw5pel5bey6L+e57ut5Y2B5LqM5Liq5Lqk5piT5pel5pS255uY5Lu35L2O5LqOMeWFg+OAgu+8iOadpea6kO+8mlvlt6jmva7otYTorq/CtypTVOWPkeWxleWFrOWRil0oaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTExLzEyMjU3MTkxMTcuUERGKeOAgVvlt6jmva7otYTorq/Ct+mHkeenkeiCoeS7veWFrOWRil0oaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTExLzEyMjU3MTkzMjQuUERGKe+9nDEy5pyIMTDml6XvvIkiCmFzc2VydCBvbGQgaW4gcywgIlNU5Y+R5bGV5p2h5pyq5Yy56YWNIgpzID0gcy5yZXBsYWNlKG9sZCwgbmV3LCAxKQpwcmludCgiU1Tlj5HlsZXmnaHlt7LmjaLlt6jmva7ljp/mlociKQpuICs9IDEKCmlvLm9wZW4ocCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZShzKQpwcmludCgi5pS55Yqo54K5OiIsIG4pCg==
+# -*- coding: utf-8 -*-
+import io, re
+p = "05_归档/2026-12/新闻晚报_2026-12-10.md"
+s = io.open(p, encoding="utf-8").read()
+n = 0
+
+# B级6j：平台自采「新闻妹」→ 标「腾讯新闻」
+c = s.count("新华社·腾讯新闻")
+s = s.replace("新华社·腾讯新闻", "腾讯新闻")
+print("替换 新华社·腾讯新闻 ->超讯新闻 :", c)
+n += c
+
+# B级6k：*ST发展 & 金科股份 改挂巨潮原文
+old = "- ***ST发展收盘价0.99元首次低于1元，金科股份第四次提示面值退市风险**：12月10日*ST发展（000838）公告，公司股票当日收盘价0.99元/股，首次出现收盘价低于1元，存在可能因股价低于面值被终止上市的风险。同日金科股份发布第四次风险提示公告，明确在深交所仅发行A股的公司连续二十个交易日收盘价均低于1元将被终止上市。（来源：[东方财富](https://finance.eastmoney.com/a/202612103952519434.html)｜12月10日19:37）"
+new = "- ***ST发展收盘价0.99元首次跌破1元，金科股份第四次提示面值退市风险**：12月10日盘后，*ST发展（000838）披露风险提示公告，公司股票当日收盘价0.99元/股，为首次收盘价低于1元，若连续二十个交易日低于1元将被终止上市；公司2025年末经审计归母净资产为-2.00亿元，已同时被实施退市风险警示与其他风险警示。同日金科股份（000656）披露第四次风险提示，称截至12月10日已连续十二个交易日收盘价低于1元。（来源：[巨潮资讯·*ST发展公告](http://static.cninfo.com.cn/finalpage/2026-12-11/1225719117.PDF)、[巨潮资讯·金科股份公告](http://static.cninfo.com.cn/finalpage/2026-12-11/1225719324.PDF)｜12月10日）"
+assert old in s, "ST发展条未匹配"
+s = s.replace(old, new, 1)
+print("ST发展条已换巨潮原文")
+n += 1
+
+io.open(p, "w", encoding="utf-8").write(s)
+print("改动点:", n)

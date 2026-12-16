@@ -1,1 +1,19 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGpzb24sIHN1YnByb2Nlc3MsIHN5cywgdGltZSwgb3MKc2VlbiA9IHNldCgpCmxvZyA9IG9wZW4oJ19uMTIxNl93YXRjaC50eHQnLCAnYScsIGVuY29kaW5nPSd1dGYtOCcpCmVuZCA9IHRpbWUudGltZSgpICsgMjEgKiA2MCAgIyB+MjEgbWluCndoaWxlIHRpbWUudGltZSgpIDwgZW5kOgogICAgdHJ5OgogICAgICAgIG91dCA9IHN1YnByb2Nlc3MuY2hlY2tfb3V0cHV0KFtzeXMuZXhlY3V0YWJsZSwgJ2VtZmVlZC5weScsICctLWtpbmQnLCAn5pep5oqlJywgJy0tc291cmNlJywgJ+W/q+iurycsICctLWxpbWl0JywgJzQwJywgJy0tanNvbiddLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN0ZGVycj1zdWJwcm9jZXNzLkRFVk5VTEwsIHRpbWVvdXQ9NjApLmRlY29kZSgndXRmLTgnLCAnaWdub3JlJykKICAgICAgICBkID0ganNvbi5sb2FkcyhvdXQpCiAgICAgICAgZm9yIGkgaW4gZC5nZXQoJ2l0ZW1zJywgW10pOgogICAgICAgICAgICBpZiBpWyd0aW1lJ10gPiAnMjAyNi0xMi0xNiAwNzozMDowMCcgYW5kIGlbJ3VybCddIG5vdCBpbiBzZWVuOgogICAgICAgICAgICAgICAgc2Vlbi5hZGQoaVsndXJsJ10pCiAgICAgICAgICAgICAgICBsb2cud3JpdGUoJyVzIHwgJXMgfCAlc1xuJyAlIChpWyd0aW1lJ11bMTE6MTldLCBpWyd0aXRsZSddLCBpWyd1cmwnXSkpCiAgICAgICAgbG9nLmZsdXNoKCkKICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICBsb2cud3JpdGUoJ0VSUiAlc1xuJyAlIGUpOyBsb2cuZmx1c2goKQogICAgdGltZS5zbGVlcCgxMDApCmxvZy5jbG9zZSgpCg==
+# -*- coding: utf-8 -*-
+import json, subprocess, sys, time, os
+seen = set()
+log = open('_n1216_watch.txt', 'a', encoding='utf-8')
+end = time.time() + 21 * 60  # ~21 min
+while time.time() < end:
+    try:
+        out = subprocess.check_output([sys.executable, 'emfeed.py', '--kind', '早报', '--source', '快讯', '--limit', '40', '--json'],
+                                      stderr=subprocess.DEVNULL, timeout=60).decode('utf-8', 'ignore')
+        d = json.loads(out)
+        for i in d.get('items', []):
+            if i['time'] > '2026-12-16 07:30:00' and i['url'] not in seen:
+                seen.add(i['url'])
+                log.write('%s | %s | %s\n' % (i['time'][11:19], i['title'], i['url']))
+        log.flush()
+    except Exception as e:
+        log.write('ERR %s\n' % e); log.flush()
+    time.sleep(100)
+log.close()

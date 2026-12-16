@@ -1,1 +1,34 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gIjA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+aZmuaKpV8yMDI2LTEyLTEwLm1kIgpzID0gaW8ub3BlbihwLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKCiMgMSkg5q2j5paH77ya5Zu95YaF6KaB6Ze76aaW5p2h77yIMjA6Mzgg5ZWG5Yqh6YOo562U6K6w6ICF6Zeu77yJCmFuY2hvcl9ib2R5ID0gIlxuLS0tXG5cbiMjIOS4ieOAgeWuj+inguaUv+etliIKYWRkX2JvZHkgPSAoCiAgICAiXG4tICoq5ZWG5Yqh6YOo5bCx576O5Zu95Lya5bCG5raJ5Y2O5raI5p6B5rOV5qGI57qz5YWl44CKMjAyN+i0ouW5tOWbvemYsuaOiOadg+azleahiOOAi+etlOiusOiAhemXru+8muW8uueDiOS4jea7oeOAgeWdmuWGs+WPjeWvuSoq77yaIgogICAgIjEy5pyIMTDml6UyMDozOO+8jOWVhuWKoemDqOaWsOmXu+WPkeiogOS6uuensO+8jOe+juaWueWuoeiuruaWh+acrOe6s+WFpeOAiuehrOS7tuaKgOacr+aOp+WItuWkmui+ueWNj+WQjOazleahiOOAi+OAiuS6uuW3peaZuuiDveebkeeuoeazleahiOOAiyIKICAgICLjgIrov5znqIvorr/pl67lronlhajms5XmoYjjgIvjgIroiq/niYflronlhajms5XmoYjjgIvnrYnmtonljY7mtojmnoHms5XmoYjkuLvopoHlhoXlrrnvvIzlj6/og73lnKjku4rlubTlupXliY3mraPlvI/miJDms5XvvJvnm7jlhbPms5XmoYjmi5/ov5vkuIDmraXliqDkuKUiCiAgICAi6Iqv54mH5ZKM566X5Yqb5a+55Y2O5Ye65Y+j566h5Yi244CB6IOB6L+r56ys5LiJ5pa56YWN5ZCI6K6+6ZmQ77yM5bm254Ku5Yi25omA6LCT4oCc5qih5Z6L5o+Q5Y+W5pS75Ye76KGM5Li64oCd5aiB6IOB5Yi26KOB44CC5Y+R6KiA5Lq66KGo56S65Lit5pa55bCG5a+G5YiH5YWz5rOoIgogICAgIueri+azlei/m+Wxle+8jOWmgue+juaWueS4gOaEj+WtpOihjOW/heWwhuWdmuWGs+mHh+WPluaOquaWveS6iOS7peWPjeWItuOAgu+8iOadpea6kO+8mlvllYbliqHpg6jnvZHnq5nCt+S4nOaWuei0ouWvjF0iCiAgICAiKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMTAzOTUyNTU5NDQ4Lmh0bWwp772cMTLmnIgxMOaXpTIwOjM477yJXG4iCikKYXNzZXJ0IGFuY2hvcl9ib2R5IGluIHMKcyA9IHMucmVwbGFjZShhbmNob3JfYm9keSwgYWRkX2JvZHkgKyBhbmNob3JfYm9keSwgMSkKcHJpbnQoIuato+aWh+W3suihpeWVhuWKoemDqOetlOmXriIpCgojIDIpIOmAn+iniO+8muabv+aNouesrCA2IOadoe+8iOWVhuWTgeacn+i0p++8ieS4uuWVhuWKoemDqOetlOmXruKAlOKAlOWkp+S6i+S8mOWFiApvbGQ2ID0gKAogICAgIjYuICoq5Zu95YaF5ZWG5ZOB5pyf6LSnNDPmtqgxNui3jO+8jOWkmuaZtuehhea2qDMuMzkl44CB5qOV5qaI5rK55raoMy4yNCXpoobmtqjjgIIqKiDlj5HmlLnlp5TmnKzova7miJDlk4Hmsrnku7fmoLzmkIHmtYXvvIzkuLrlubTlhoXnrKzkuInmrKHjgIIiCiAgICAi77yIW+mHkeiejeeVjF0oaHR0cHM6Ly9tLmpyai5jb20uY24vbWFkYXB0ZXIvZmluYW5jZS8yMDI2LzEyLzEwMTUyODU5NDQ1Njg1LnNodG1sKe+9nDEy5pyIMTDml6XvvIkiCikKbmV3NiA9ICgKICAgICI2LiAqKuWVhuWKoemDqOWwsee+juWwhua2ieWNjua2iOaegeazleahiOe6s+WFpTIwMjfotKLlubTlm73pmLLmjojmnYPms5XmoYjnrZTpl67vvJrlvLrng4jkuI3mu6HjgIHlnZrlhrPlj43lr7njgIIqKiDmjIflhbbliqDkuKXoiq/niYfnrpflipvlr7nljY7nrqHliLbjgIIiCiAgICAi77yIW+WVhuWKoemDqOe9keermcK35Lic5pa56LSi5a+MXShodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjEwMzk1MjU1OTQ0OC5odG1sKe+9nDEy5pyIMTDml6UyMDozOO+8iSIKKQphc3NlcnQgb2xkNiBpbiBzCnMgPSBzLnJlcGxhY2Uob2xkNiwgbmV3NiwgMSkKcHJpbnQoIumAn+iniOesrDbmnaHlt7Lmm7/mjaIiKQoKaW8ub3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMp
+# -*- coding: utf-8 -*-
+import io
+
+p = "05_归档/2026-12/新闻晚报_2026-12-10.md"
+s = io.open(p, encoding="utf-8").read()
+
+# 1) 正文：国内要闻首条（20:38 商务部答记者问）
+anchor_body = "\n---\n\n## 三、宏观政策"
+add_body = (
+    "\n- **商务部就美国会将涉华消极法案纳入《2027财年国防授权法案》答记者问：强烈不满、坚决反对**："
+    "12月10日20:38，商务部新闻发言人称，美方审议文本纳入《硬件技术控制多边协同法案》《人工智能监管法案》"
+    "《远程访问安全法案》《芯片安全法案》等涉华消极法案主要内容，可能在今年底前正式成法；相关法案拟进一步加严"
+    "芯片和算力对华出口管制、胁迫第三方配合设限，并炮制所谓“模型提取攻击行为”威胁制裁。发言人表示中方将密切关注"
+    "立法进展，如美方一意孤行必将坚决采取措施予以反制。（来源：[商务部网站·东方财富]"
+    "(https://finance.eastmoney.com/a/202612103952559448.html)｜12月10日20:38）\n"
+)
+assert anchor_body in s
+s = s.replace(anchor_body, add_body + anchor_body, 1)
+print("正文已补商务部答问")
+
+# 2) 速览：替换第 6 条（商品期货）为商务部答问——大事优先
+old6 = (
+    "6. **国内商品期货43涨16跌，多晶硅涨3.39%、棕榈油涨3.24%领涨。** 发改委本轮成品油价格搁浅，为年内第三次。"
+    "（[金融界](https://m.jrj.com.cn/madapter/finance/2026/12/10152859445685.shtml)｜12月10日）"
+)
+new6 = (
+    "6. **商务部就美将涉华消极法案纳入2027财年国防授权法案答问：强烈不满、坚决反对。** 指其加严芯片算力对华管制。"
+    "（[商务部网站·东方财富](https://finance.eastmoney.com/a/202612103952559448.html)｜12月10日20:38）"
+)
+assert old6 in s
+s = s.replace(old6, new6, 1)
+print("速览第6条已替换")
+
+io.open(p, "w", encoding="utf-8").write(s)

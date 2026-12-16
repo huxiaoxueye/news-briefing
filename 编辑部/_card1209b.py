@@ -1,1 +1,13 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZQpQID0gciJDOi9Vc2Vycy9BZG1pbmlzdHJhdG9yL1dvcmtCdWRkeS9zcGFjZXMvMjAyNl8xMV8xOV8yMS0wOS0yMS/nvJbovpHpg6gvMDdf5Li05pe2L+aXpeWkjeebmOWNoV8yMDI2LTEyLm1kIgpzID0gaW8ub3BlbihQLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKCnJvdyA9ICgifCAyMDI2LTEyLTA5IOWNiOaKpSB8IOW+heetvuWPke+8iOWHhueCuSAxMjozMO+8iSB8IDEvMSB8IDDvvI8w77yI5b6FIGZpbmlzaCDlkI7lm57loavvvJrmnLrmo4AgQTDjgIHllK/kuIDpk77mjqUgNDcg5p2h5YWoIDIwMOOAgTYg5p2h5beo5r2uIFBERiDlt7LpgJDku73moLjph5Hpop3ogqHmlbDvvIkgfFxuIikKCm1hcmtlciA9ICJ8ICoq57Sv6K6h77yIMTLmnIjvvIkqKiB8IgppID0gcy5maW5kKG1hcmtlcikKYXNzZXJ0IGkgPiAwCnMgPSBzWzppXSArIHJvdyArIHNbaTpdCmlvLm9wZW4oUCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZShzKQpwcmludCgi5oyH5qCH6KGM5bey5o+S5YWlIik=
+# -*- coding: utf-8 -*-
+import io, re
+P = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/07_临时/日复盘卡_2026-12.md"
+s = io.open(P, encoding="utf-8").read()
+
+row = ("| 2026-12-09 午报 | 待签发（准点 12:30） | 1/1 | 0／0（待 finish 后回填：机检 A0、唯一链接 47 条全 200、6 条巨潮 PDF 已逐份核金额股数） |\n")
+
+marker = "| **累计（12月）** |"
+i = s.find(marker)
+assert i > 0
+s = s[:i] + row + s[i:]
+io.open(P, "w", encoding="utf-8").write(s)
+print("指标行已插入")

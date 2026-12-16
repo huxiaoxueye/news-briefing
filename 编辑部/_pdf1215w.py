@@ -1,1 +1,41 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IHN5cywgcmUKc3lzLnBhdGguaW5zZXJ0KDAsICcuJykKaW1wb3J0IGNuZmVlZCBhcyBDCmZyb20gZGF0ZXRpbWUgaW1wb3J0IGRhdGV0aW1lCgpkZWYgY2xlYW4ocyk6CiAgICByZXR1cm4gcmUuc3ViKHInPFtePl0rPicsICcnLCBzIG9yICcnKS5yZXBsYWNlKCcmbmJzcDsnLCAnICcpLnN0cmlwKCkKCmt3cyA9IFsn5rqQ5p2w56eR5oqAJywn5Yip5bCU5YyW5a2mJywn6KGM5LqR56eR5oqAJywn56We5bee5pWw56CBJywn5Y2X5Lqa5paw5p2QJywn5a6H5qCR56eR5oqAJywn55m+5Yip5aSp5oGSJywKICAgICAgICflpKnnjpvmmbrmjqcnLCfljY7np6bnp5HmioAnLCfkuK3lm73kuK3lhrYnLCfpnIfoo5Xnp5HmioAnLCfplb/kv6Hnp5HmioAnLCfkuK3ml5fmlrDmnZAnLCflpKnlh4bnp5HmioAnLAogICAgICAgJ+S4nOaWueeUteawlCcsJ+mrmOaWsOWFtCcsJ+emvuebm+aWsOadkCcsJ+ilv+mDqOWIm+S4micsJ+a2qumZteamqOiPnCcsJ+aVj+iKr+iCoeS7vSddCnRhcmdldHMgPSB7CiAn5rqQ5p2w56eR5oqAJzpbJ+iuouWNlScsJ+mHh+i0rSddLCfliKnlsJTljJblraYnOlsn6L2s6K6pJ10sJ+ihjOS6keenkeaKgCc6Wyflm57otK0nXSwn56We5bee5pWw56CBJzpbJ+mUgOWUruWQiOWQjCcsJ+S4reaghyddLAogJ+WNl+S6muaWsOadkCc6Wyfopobpk5zmnb8nLCfmipXlu7onXSwn5a6H5qCR56eR5oqAJzpbJ+eOsOmHkeeuoeeQhiddLCfnmb7liKnlpKnmgZInOlsn56qB56C05oCnJywn5Yib5paw6I2vJywn5Li05bqK6K+V6aqMJ10sCiAn5aSp546b5pm65o6nJzpbJ+S6lOWFq+aZuuiDvScsJ+aRmOeJjCddLCfljY7np6bnp5HmioAnOlsn56eR5oqA5Yib5paw5YC6J10sJ+S4reWbveS4reWGtic6WyfmlrDnrb4nXSwKICfpnIfoo5Xnp5HmioAnOlsn55S15rGg57uT5p6E5Lu2J10sJ+mVv+S/oeenkeaKgCc6Wyflop7mjIEnXSwn5Lit5peX5paw5p2QJzpbJ+WFieWIu+acuicsJ+W8guW4uOazouWKqCddLAogJ+WkqeWHhuenkeaKgCc6WyfpgJ3kuJYnLCfmjqfliLbmnYMnXSwn5Lic5pa555S15rCUJzpbJ+i9rOiuqScsJ+aMgueJjCddLCfpq5jmlrDlhbQnOlsn5Yib6IGUJywn5pS26LStJ10sCiAn56a+55ub5paw5p2QJzpbJ+eGoOefpSddLCfopb/pg6jliJvkuJonOlsn5Y2X6YOo6ZOB6LevJywn5aKe6LWEJ10sJ+a2qumZteamqOiPnCc6WyfprZToiosnXSwn5pWP6Iqv6IKh5Lu9JzpbJ+WPkeihjCddLAp9CmZvciBrdyBpbiBrd3M6CiAgICB0cnk6CiAgICAgICAgZCA9IEMuX3Bvc3QoeydzZWFyY2hrZXknOiBrdywgJ3BhZ2VOdW0nOiAxfSkKICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICBwcmludChrdywgJ0VSUicsIGUpOyBjb250aW51ZQogICAgZ290ID0gRmFsc2UKICAgIGZvciB4IGluIChkLmdldCgnYW5ub3VuY2VtZW50cycpIG9yIFtdKToKICAgICAgICB0ID0gY2xlYW4oeC5nZXQoJ2Fubm91bmNlbWVudFRpdGxlJykpCiAgICAgICAgdHMgPSB4LmdldCgnYW5ub3VuY2VtZW50VGltZScpCiAgICAgICAgdHJ5OgogICAgICAgICAgICBkdCA9IGRhdGV0aW1lLmZyb210aW1lc3RhbXAoaW50KHRzKS8xMDAwKS5zdHJmdGltZSgnJVktJW0tJWQnKQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgICAgIGR0ID0gJz8nCiAgICAgICAgaWYgZHQgbm90IGluICgnMjAyNi0xMi0xNScsJzIwMjYtMTItMTYnKToKICAgICAgICAgICAgY29udGludWUKICAgICAgICBpZiBhbnkodyBpbiB0IGZvciB3IGluIHRhcmdldHMuZ2V0KGt3LCBbXSkpOgogICAgICAgICAgICBwcmludCgnJXN8JXN8JXN8JXMnICUgKGt3LCBkdCwgdFs6NTBdLCBDLlBERl9CQVNFICsgeC5nZXQoJ2FkanVuY3RVcmwnLCcnKSkpCiAgICAgICAgICAgIGdvdCA9IFRydWUKICAgICAgICAgICAgYnJlYWsKICAgIGlmIG5vdCBnb3Q6CiAgICAgICAgcHJpbnQoa3cgKyAnfCDml6Dnsr7noa7lkb3kuK0nKQo=
+# -*- coding: utf-8 -*-
+import sys, re
+sys.path.insert(0, '.')
+import cnfeed as C
+from datetime import datetime
+
+def clean(s):
+    return re.sub(r'<[^>]+>', '', s or '').replace('&nbsp;', ' ').strip()
+
+kws = ['源杰科技','利尔化学','行云科技','神州数码','南亚新材','宇树科技','百利天恒',
+       '天玛智控','华秦科技','中国中冶','震裕科技','长信科技','中旗新材','天准科技',
+       '东方电气','高新兴','禾盛新材','西部创业','涪陵榨菜','敏芯股份']
+targets = {
+ '源杰科技':['订单','采购'],'利尔化学':['转让'],'行云科技':['回购'],'神州数码':['销售合同','中标'],
+ '南亚新材':['覆铜板','投建'],'宇树科技':['现金管理'],'百利天恒':['突破性','创新药','临床试验'],
+ '天玛智控':['五八智能','摘牌'],'华秦科技':['科技创新债'],'中国中冶':['新签'],
+ '震裕科技':['电池结构件'],'长信科技':['增持'],'中旗新材':['光刻机','异常波动'],
+ '天准科技':['逝世','控制权'],'东方电气':['转让','挂牌'],'高新兴':['创联','收购'],
+ '禾盛新材':['熠知'],'西部创业':['南部铁路','增资'],'涪陵榨菜':['魔芋'],'敏芯股份':['发行'],
+}
+for kw in kws:
+    try:
+        d = C._post({'searchkey': kw, 'pageNum': 1})
+    except Exception as e:
+        print(kw, 'ERR', e); continue
+    got = False
+    for x in (d.get('announcements') or []):
+        t = clean(x.get('announcementTitle'))
+        ts = x.get('announcementTime')
+        try:
+            dt = datetime.fromtimestamp(int(ts)/1000).strftime('%Y-%m-%d')
+        except Exception:
+            dt = '?'
+        if dt not in ('2026-12-15','2026-12-16'):
+            continue
+        if any(w in t for w in targets.get(kw, [])):
+            print('%s|%s|%s|%s' % (kw, dt, t[:50], C.PDF_BASE + x.get('adjunctUrl','')))
+            got = True
+            break
+    if not got:
+        print(kw + '| 无精确命中')

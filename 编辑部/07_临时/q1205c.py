@@ -1,1 +1,35 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi5oyJ5YWs5Y+45ZCN5p+l5beo5r2u5YWs5ZGK77yM5Y+WIFBERiDnm7Tpk77vvIgxMi0wNSDml6nmiqXooaXlvZXnlKjvvIkiIiIKaW1wb3J0IGpzb24sIHN5cywgdXJsbGliLnJlcXVlc3QKCkggPSB7CiAgICAiVXNlci1BZ2VudCI6ICJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgQ2hyb21lLzEyMC4wIiwKICAgICJSZWZlcmVyIjogImh0dHA6Ly93d3cuY25pbmZvLmNvbS5jbi9uZXcvY29tbW9uVXJsP3VybD1kaXNjbG9zdXJlL2xpc3Qvbm90aWNlIiwKICAgICJYLVJlcXVlc3RlZC1XaXRoIjogIlhNTEh0dHBSZXF1ZXN0IiwKICAgICJDb250ZW50LVR5cGUiOiAiYXBwbGljYXRpb24veC13d3ctZm9ybS11cmxlbmNvZGVkOyBjaGFyc2V0PVVURi04IiwKICAgICJBY2NlcHQiOiAiYXBwbGljYXRpb24vanNvbiwgdGV4dC9qYXZhc2NyaXB0LCAqLyo7IHE9MC4wMSIsCn0KVVJMID0gImh0dHA6Ly93d3cuY25pbmZvLmNvbS5jbi9uZXcvaGlzQW5ub3VuY2VtZW50L3F1ZXJ5IgoKCmRlZiBwb3N0KGtleSwgc2U9IjIwMjYtMTItMDR+MjAyNi0xMi0wNSIpOgogICAgYm9keSA9IHsKICAgICAgICAicGFnZU51bSI6IDEsICJwYWdlU2l6ZSI6IDMwLCAiY29sdW1uIjogInN6c2UiLCAidGFiTmFtZSI6ICJmdWxsdGV4dCIsCiAgICAgICAgInBsYXRlIjogIiIsICJzdG9jayI6ICIiLCAic2VhcmNoa2V5Ijoga2V5LCAic2VjaWQiOiAiIiwgImNhdGVnb3J5IjogIiIsCiAgICAgICAgInRyYWRlIjogIiIsICJzZURhdGUiOiBzZSwgInNvcnROYW1lIjogIiIsICJzb3J0VHlwZSI6ICIiLCAiaXNITHRpdGxlIjogInRydWUiLAogICAgfQogICAgZGF0YSA9ICImIi5qb2luKGYie2t9PXt1cmxsaWIucGFyc2UucXVvdGUoc3RyKHYpKX0iIGZvciBrLCB2IGluIGJvZHkuaXRlbXMoKSkuZW5jb2RlKCkKICAgIHJlcSA9IHVybGxpYi5yZXF1ZXN0LlJlcXVlc3QoVVJMLCBkYXRhPWRhdGEsIGhlYWRlcnM9SCkKICAgIHJldHVybiBqc29uLmxvYWRzKHVybGxpYi5yZXF1ZXN0LnVybG9wZW4ocmVxLCB0aW1lb3V0PTMwKS5yZWFkKCkuZGVjb2RlKCJ1dGYtOCIpKQoKCmZvciBrZXkgaW4gc3lzLmFyZ3ZbMTpdOgogICAgdHJ5OgogICAgICAgIGQgPSBwb3N0KGtleSkKICAgICAgICBhbm5zID0gZC5nZXQoImFubm91bmNlbWVudHMiKSBvciBbXQogICAgICAgIHByaW50KGYiXG49PT0ge2tleX0gIHRvdGFsPXtkLmdldCgndG90YWxSZWNvcmROdW0nKX0gPT09IikKICAgICAgICBmb3IgYSBpbiBhbm5zWzo4XToKICAgICAgICAgICAgcHJpbnQoZiIgIHthWydhbm5vdW5jZW1lbnRUaXRsZSddfSIpCiAgICAgICAgICAgIHByaW50KGYiICAgIGh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi97YVsnYWRqdW5jdFVybCddfSIpCiAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6CiAgICAgICAgcHJpbnQoa2V5LCAiRVJSIiwgZSk=
+# -*- coding: utf-8 -*-
+"""按公司名查巨潮公告，取 PDF 直链（12-05 早报补录用）"""
+import json, sys, urllib.request
+
+H = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0",
+    "Referer": "http://www.cninfo.com.cn/new/commonUrl?url=disclosure/list/notice",
+    "X-Requested-With": "XMLHttpRequest",
+    "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
+    "Accept": "application/json, text/javascript, */*; q=0.01",
+}
+URL = "http://www.cninfo.com.cn/new/hisAnnouncement/query"
+
+
+def post(key, se="2026-12-04~2026-12-05"):
+    body = {
+        "pageNum": 1, "pageSize": 30, "column": "szse", "tabName": "fulltext",
+        "plate": "", "stock": "", "searchkey": key, "secid": "", "category": "",
+        "trade": "", "seDate": se, "sortName": "", "sortType": "", "isHLtitle": "true",
+    }
+    data = "&".join(f"{k}={urllib.parse.quote(str(v))}" for k, v in body.items()).encode()
+    req = urllib.request.Request(URL, data=data, headers=H)
+    return json.loads(urllib.request.urlopen(req, timeout=30).read().decode("utf-8"))
+
+
+for key in sys.argv[1:]:
+    try:
+        d = post(key)
+        anns = d.get("announcements") or []
+        print(f"\n=== {key}  total={d.get('totalRecordNum')} ===")
+        for a in anns[:8]:
+            print(f"  {a['announcementTitle']}")
+            print(f"    http://static.cninfo.com.cn/{a['adjunctUrl']}")
+    except Exception as e:
+        print(key, "ERR", e)

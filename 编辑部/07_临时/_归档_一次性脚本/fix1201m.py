@@ -1,1 +1,22 @@
-aW1wb3J0IGlvCnAgPSByJ0M6L1VzZXJzL0FkbWluaXN0cmF0b3IvV29ya0J1ZGR5L3NwYWNlcy8yMDI2XzExXzE5XzIxLTA5LTIxL+e8lui+kemDqC8wNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vljYjmiqVfMjAyNi0xMi0wMS5tZCcKcyA9IGlvLm9wZW4ocCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCnJlcCA9IFsKICgnW+avj+aXpee7j+a1juaWsOmXu10oaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjEyMDFBMDVLSTQwMCknLCAnW+avj+aXpee7j+a1juaWsOmXu8K36IW+6K6v5paw6Ze7XShodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTIwMUEwNUtJNDAwKScpLAogKCdb5q+P5pel57uP5rWO5paw6Ze7XShodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTIwMUEwN0hDOTAwKScsICdb5q+P5pel57uP5rWO5paw6Ze7wrfohb7orq/mlrDpl7tdKGh0dHBzOi8vbmV3cy5xcS5jb20vcmFpbi9hLzIwMjYxMjAxQTA3SEM5MDApJyksCiAoJ1votKLogZTnpL5dKGh0dHBzOi8vbmV3cy5xcS5jb20vcmFpbi9hLzIwMjYxMjAxQTA1TTdVMDApJywgJ1votKLogZTnpL7Ct+iFvuiur+aWsOmXu10oaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjEyMDFBMDVNN1UwMCknKSwKICgnW+S6uuawkee9kV0oaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjEyMDFBMDdBOVQwMCknLCAnW+S6uuawkee9kcK36IW+6K6v5paw6Ze7XShodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTIwMUEwN0E5VDAwKScpLAogKCdb5aSu5bm/572RXShodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTIwMUEwNEVYRTAwKScsICdb5aSu5bm/572Rwrfohb7orq/mlrDpl7tdKGh0dHBzOi8vbmV3cy5xcS5jb20vcmFpbi9hLzIwMjYxMjAxQTA0RVhFMDApJyksCiAoJ1vpqbHliqjkuK3lm71dKGh0dHBzOi8vbmV3cy5xcS5jb20vcmFpbi9hLzIwMjYxMjAxQTA1MlhSMDApJywgJ1vpqbHliqjkuK3lm73Ct+iFvuiur+aWsOmXu10oaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjEyMDFBMDUyWFIwMCknKSwKICgnW+e7j+a1juWPguiAg+aKpV0oaHR0cHM6Ly9uZXdzLnl1bm5hbi5jbi9zeXN0ZW0vMjAyNi8xMi8wMS8wMzQyMDcyMDYuc2h0bWwpJywgJ1vnu4/mtY7lj4LogIPmiqXCt+S6keWNl+e9kV0oaHR0cHM6Ly9uZXdzLnl1bm5hbi5jbi9zeXN0ZW0vMjAyNi8xMi8wMS8wMzQyMDcyMDYuc2h0bWwpJyksCiAoJ1vljY7ms7Dor4HliLhdKGh0dHBzOi8vd3d3LjE2My5jb20vZHkvYXJ0aWNsZS9MRDIxU1FEUTA1NTY4VzBBLmh0bWwpJywgJ1vljY7ms7Dor4HliLjCt+e9keaYk10oaHR0cHM6Ly93d3cuMTYzLmNvbS9keS9hcnRpY2xlL0xEMjFTUURRMDU1NjhXMEEuaHRtbCknKSwKICgnW+WFieWkp+acn+i0p10oaHR0cHM6Ly9maW5hbmNlLnNpbmEuY29tLmNuL21vbmV5L2Z1dHVyZS9mbW5ld3MvMjAyNi0xMi0wMS9kb2MtaW5rYXF2c2szMDkwMDc2LnNodG1sKScsICdb5YWJ5aSn5pyf6LSnwrfmlrDmtarotKLnu49dKGh0dHBzOi8vZmluYW5jZS5zaW5hLmNvbS5jbi9tb25leS9mdXR1cmUvZm1uZXdzLzIwMjYtMTItMDEvZG9jLWlua2FxdnNrMzA5MDA3Ni5zaHRtbCknKSwKICgnW+enkeWIm+adv+aXpeaKpV0oaHR0cHM6Ly93d3cuY2xzLmNuL3RlbGVncmFwaCknLCAnW+enkeWIm+adv+aXpeaKpcK36LSi6IGU56S+XShodHRwczovL3d3dy5jbHMuY24vdGVsZWdyYXBoKScpLAogKCdb6K+B5Yi45pe25oqlXShodHRwczovL3d3dy4xNjMuY29tL2R5L2FydGljbGUvTEQyRlBIREQwNTM0NjlSRy5odG1sKScsICdb6K+B5Yi45pe25oqlwrfnvZHmmJNdKGh0dHBzOi8vd3d3LjE2My5jb20vZHkvYXJ0aWNsZS9MRDJGUEhERDA1MzQ2OVJHLmh0bWwpJyksCl0KZm9yIGEsIGIgaW4gcmVwOgogICAgcyA9IHMucmVwbGFjZShhLCBiKQppby5vcGVuKHAsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKaW1wb3J0IHJlCnByaW50KCd1bmlxdWU6JywgbGVuKHNldChyZS5maW5kYWxsKHInXF1cKChodHRwW14pXSopXCknLCBzKSkpKQpwcmludCgndG90YWw6JywgbGVuKHJlLmZpbmRhbGwocidcXVwoKGh0dHBbXildKilcKScsIHMpKSk=
+import io
+p = r'C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻午报_2026-12-01.md'
+s = io.open(p, encoding='utf-8').read()
+rep = [
+ ('[每日经济新闻](https://news.qq.com/rain/a/20261201A05KI400)', '[每日经济新闻·腾讯新闻](https://news.qq.com/rain/a/20261201A05KI400)'),
+ ('[每日经济新闻](https://news.qq.com/rain/a/20261201A07HC900)', '[每日经济新闻·腾讯新闻](https://news.qq.com/rain/a/20261201A07HC900)'),
+ ('[财联社](https://news.qq.com/rain/a/20261201A05M7U00)', '[财联社·腾讯新闻](https://news.qq.com/rain/a/20261201A05M7U00)'),
+ ('[人民网](https://news.qq.com/rain/a/20261201A07A9T00)', '[人民网·腾讯新闻](https://news.qq.com/rain/a/20261201A07A9T00)'),
+ ('[央广网](https://news.qq.com/rain/a/20261201A04EXE00)', '[央广网·腾讯新闻](https://news.qq.com/rain/a/20261201A04EXE00)'),
+ ('[驱动中国](https://news.qq.com/rain/a/20261201A052XR00)', '[驱动中国·腾讯新闻](https://news.qq.com/rain/a/20261201A052XR00)'),
+ ('[经济参考报](https://news.yunnan.cn/system/2026/12/01/034207206.shtml)', '[经济参考报·云南网](https://news.yunnan.cn/system/2026/12/01/034207206.shtml)'),
+ ('[华泰证券](https://www.163.com/dy/article/LD21SQDQ05568W0A.html)', '[华泰证券·网易](https://www.163.com/dy/article/LD21SQDQ05568W0A.html)'),
+ ('[光大期货](https://finance.sina.com.cn/money/future/fmnews/2026-12-01/doc-inkaqvsk3090076.shtml)', '[光大期货·新浪财经](https://finance.sina.com.cn/money/future/fmnews/2026-12-01/doc-inkaqvsk3090076.shtml)'),
+ ('[科创板日报](https://www.cls.cn/telegraph)', '[科创板日报·财联社](https://www.cls.cn/telegraph)'),
+ ('[证券时报](https://www.163.com/dy/article/LD2FPHDD053469RG.html)', '[证券时报·网易](https://www.163.com/dy/article/LD2FPHDD053469RG.html)'),
+]
+for a, b in rep:
+    s = s.replace(a, b)
+io.open(p, 'w', encoding='utf-8').write(s)
+import re
+print('unique:', len(set(re.findall(r'\]\((http[^)]*)\)', s))))
+print('total:', len(re.findall(r'\]\((http[^)]*)\)', s)))

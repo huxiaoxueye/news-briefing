@@ -1,1 +1,33 @@
-aW1wb3J0IHN5cywgdXJsbGliLnJlcXVlc3QKCnVybHMgPSAiIiJodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDcvMTIyNTcxMDQ1MC5QREYKaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MTA0MjguUERGCmh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0wNy8xMjI1NzEwNDUxLnBkZgpodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDcvMTIyNTcwOTc0MC5QREYKaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MTA0NDMuUERGCmh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0wNy8xMjI1NzEwNDM4LlBERgpodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDcvMTIyNTcxMDQyNy5QREYKaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MDk2OTQuUERGCmh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0wNy8xMjI1NzA4OTMyLlBERgpodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDUvMTIyNTcxMDI5MS5QREYKaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MTA0NDYuUERGCmh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0wNy8xMjI1NzEwNDM1LlBERgpodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDcvMTIyNTcwODUwMy5QREYKaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MTA0NDEuUERGCmh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0wNy8xMjI1NzA3OTIyLlBERgpodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDcvMTIyNTcxMDQzMy5QREYiIiIuc3BsaXQoKQoKT0sgPSAwCmZvciB1IGluIHVybHM6CiAgICB0cnk6CiAgICAgICAgcmVxID0gdXJsbGliLnJlcXVlc3QuUmVxdWVzdCh1LCBoZWFkZXJzPXsnVXNlci1BZ2VudCc6ICdNb3ppbGxhLzUuMCd9KQogICAgICAgIHIgPSB1cmxsaWIucmVxdWVzdC51cmxvcGVuKHJlcSwgdGltZW91dD0yMCkKICAgICAgICBkYXRhID0gci5yZWFkKCkKICAgICAgICBjdCA9IHIuaGVhZGVycy5nZXQoJ0NvbnRlbnQtVHlwZScsICcnKQogICAgICAgIGdvb2QgPSByLnN0YXR1cyA9PSAyMDAgYW5kIGInJVBERicgaW4gZGF0YVs6MjAwXQogICAgICAgIHByaW50KCgnT0sgJyBpZiBnb29kIGVsc2UgJ0JBRCcpLCByLnN0YXR1cywgY3QsIGxlbihkYXRhKSwgdSkKICAgICAgICBpZiBnb29kOgogICAgICAgICAgICBPSyArPSAxCiAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6CiAgICAgICAgcHJpbnQoJ0VSUicsIHUsIGUpCnByaW50KCfpgJrov4cgJWQvJWQnICUgKE9LLCBsZW4odXJscykpKQ==
+import sys, urllib.request
+
+urls = """http://static.cninfo.com.cn/finalpage/2026-12-07/1225710450.PDF
+http://static.cninfo.com.cn/finalpage/2026-12-07/1225710428.PDF
+http://static.cninfo.com.cn/finalpage/2026-12-07/1225710451.pdf
+http://static.cninfo.com.cn/finalpage/2026-12-07/1225709740.PDF
+http://static.cninfo.com.cn/finalpage/2026-12-07/1225710443.PDF
+http://static.cninfo.com.cn/finalpage/2026-12-07/1225710438.PDF
+http://static.cninfo.com.cn/finalpage/2026-12-07/1225710427.PDF
+http://static.cninfo.com.cn/finalpage/2026-12-07/1225709694.PDF
+http://static.cninfo.com.cn/finalpage/2026-12-07/1225708932.PDF
+http://static.cninfo.com.cn/finalpage/2026-12-05/1225710291.PDF
+http://static.cninfo.com.cn/finalpage/2026-12-07/1225710446.PDF
+http://static.cninfo.com.cn/finalpage/2026-12-07/1225710435.PDF
+http://static.cninfo.com.cn/finalpage/2026-12-07/1225708503.PDF
+http://static.cninfo.com.cn/finalpage/2026-12-07/1225710441.PDF
+http://static.cninfo.com.cn/finalpage/2026-12-07/1225707922.PDF
+http://static.cninfo.com.cn/finalpage/2026-12-07/1225710433.PDF""".split()
+
+OK = 0
+for u in urls:
+    try:
+        req = urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'})
+        r = urllib.request.urlopen(req, timeout=20)
+        data = r.read()
+        ct = r.headers.get('Content-Type', '')
+        good = r.status == 200 and b'%PDF' in data[:200]
+        print(('OK ' if good else 'BAD'), r.status, ct, len(data), u)
+        if good:
+            OK += 1
+    except Exception as e:
+        print('ERR', u, e)
+print('通过 %d/%d' % (OK, len(urls)))

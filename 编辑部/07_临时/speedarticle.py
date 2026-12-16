@@ -1,1 +1,95 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi56ys5LqM6L2u77ya5LuO5b2S5qGj56i/5Lu25oq955yf5a6e5q2j5paH6ZO+5o6l77yM5rWL5q2j5paH6aG16YCf5bqm5LiO5Y+v55So5oCn44CCCgrpppbpobXlv6sg4omgIOato+aWh+mhteWPr+eUqOOAgummlumhtSAyMDAg5Lmf5Y+v6IO95piv5Y+N54is56m65aOz6aG144CCCuacrOi9ruWPqueci+eov+S7tumHjOecn+WunuW8leeUqOi/h+eahOmTvuaOpe+8jOaMieWfn+WQjeiBmuWQiOOAggoiIiIKaW1wb3J0IG9zLCByZSwgZ2xvYiwganNvbiwgdGltZSwgc3NsLCBjb2xsZWN0aW9ucywgdXJsbGliLnJlcXVlc3QsIHVybGxpYi5wYXJzZSwgc3RhdGlzdGljcywgcmFuZG9tCgpST09UID0gb3MucGF0aC5kaXJuYW1lKG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKSkKQVJDSCA9IG9zLnBhdGguam9pbihST09ULCAiMDVf5b2S5qGjIikKVUEgPSAoIk1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAiCiAgICAgICIoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMjYuMC4wLjAgU2FmYXJpLzUzNy4zNiIpCkNUWCA9IHNzbC5jcmVhdGVfZGVmYXVsdF9jb250ZXh0KCkKQ1RYLmNoZWNrX2hvc3RuYW1lID0gRmFsc2UKQ1RYLnZlcmlmeV9tb2RlID0gc3NsLkNFUlRfTk9ORQoKTElOS19SRSA9IHJlLmNvbXBpbGUociJcWyhbXlxdXHxdezEsNDB9KVxdXCgoaHR0cHM/Oi8vW15cKVxzXSspXCkiKQoKIyDmlLbpm4bmr4/kuKrln5/lkI3nmoTnnJ/lrp7mraPmlofpk77mjqUKYnlfZG9tID0gY29sbGVjdGlvbnMuZGVmYXVsdGRpY3QobGlzdCkKZm9yIHN1YiBpbiAoIjIwMjYtMTEiLCAiMjAyNi0xMiIpOgogICAgZCA9IG9zLnBhdGguam9pbihBUkNILCBzdWIpCiAgICBpZiBub3Qgb3MucGF0aC5pc2RpcihkKToKICAgICAgICBjb250aW51ZQogICAgZm9yIGYgaW4gc29ydGVkKGdsb2IuZ2xvYihvcy5wYXRoLmpvaW4oZCwgIioubWQiKSkpOgogICAgICAgIHR4dCA9IG9wZW4oZiwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpCiAgICAgICAgZm9yIGxhYmVsLCB1cmwgaW4gTElOS19SRS5maW5kYWxsKHR4dCk6CiAgICAgICAgICAgIGhvc3QgPSB1cmxsaWIucGFyc2UudXJscGFyc2UodXJsKS5uZXRsb2MubG93ZXIoKQogICAgICAgICAgICBpZiBob3N0LnN0YXJ0c3dpdGgoInd3dy4iKToKICAgICAgICAgICAgICAgIGhvc3QgPSBob3N0WzQ6XQogICAgICAgICAgICBieV9kb21baG9zdF0uYXBwZW5kKChsYWJlbCwgdXJsKSkKCiMg5Y+q5rWL56i/5Lu25byV55SoIOKJpTMg5qyh55qE5Z+f5ZCN77yM5q+P5Z+f5ZCN5oq9IDIg5p2h5LiN5ZCM6ZO+5o6lCnRhcmdldHMgPSBbKGgsIHYpIGZvciBoLCB2IGluIGJ5X2RvbS5pdGVtcygpIGlmIGxlbih2KSA+PSAzXQp0YXJnZXRzLnNvcnQoa2V5PWxhbWJkYSB4OiAtbGVuKHhbMV0pKQp0YXJnZXRzID0gdGFyZ2V0c1s6NDBdCgpyYW5kb20uc2VlZCgyMDI2MTIwNSkKcHJpbnQoIj0iICogOTIpCnByaW50KCLmraPmlofpobXlrp7mtYvvvJrmr4/ln5/lkI3mir0gMiDmnaHnqL/ku7bnnJ/lrp7lvJXnlKjov4fnmoTpk77mjqUiKQpwcmludCgiPSIgKiA5MikKcHJpbnQoIiUtMjZzICU2cyAlOHMgJThzICU3cyAgJXMiICUgKCLln5/lkI0iLCAi5byV55SoIiwgIuS4reS9jeiAl+aXtiIsICLkuK3kvY3lrZfoioIiLCAi5Y+v55So546HIiwgIuWIpOWumiIpKQoKcm93cyA9IFtdCmZvciBob3N0LCBpdGVtcyBpbiB0YXJnZXRzOgogICAgIyDlj5bmnIDmlrDvvIjliJfooajlsL7pg6jvvInnmoQgMiDmnaEKICAgIHBpY2sgPSBpdGVtc1stMjpdIGlmIGxlbihpdGVtcykgPj0gMiBlbHNlIGl0ZW1zCiAgICB0cywgc2l6ZXMsIG9rcywgbm90ZXMgPSBbXSwgW10sIDAsIFtdCiAgICBmb3IgbGFiZWwsIHVybCBpbiBwaWNrOgogICAgICAgIHRyeToKICAgICAgICAgICAgcmVxID0gdXJsbGliLnJlcXVlc3QuUmVxdWVzdCh1cmwsIGhlYWRlcnM9eyJVc2VyLUFnZW50IjogVUF9KQogICAgICAgICAgICB0MCA9IHRpbWUucGVyZl9jb3VudGVyKCkKICAgICAgICAgICAgd2l0aCB1cmxsaWIucmVxdWVzdC51cmxvcGVuKHJlcSwgdGltZW91dD0yMCwgY29udGV4dD1DVFgpIGFzIHI6CiAgICAgICAgICAgICAgICBib2R5ID0gci5yZWFkKCkKICAgICAgICAgICAgICAgIGNvZGUgPSByLmdldGNvZGUoKQogICAgICAgICAgICBlbCA9IHRpbWUucGVyZl9jb3VudGVyKCkgLSB0MAogICAgICAgICAgICB0cy5hcHBlbmQoZWwpCiAgICAgICAgICAgIHNpemVzLmFwcGVuZChsZW4oYm9keSkpCiAgICAgICAgICAgICMg5Y+v55So5Yik5a6a77yaMjAwIOS4lOWtl+iKguaVsOi2s+Wkn++8iOaOkumZpOWPjeeIrOepuuWjs++8iQogICAgICAgICAgICBpZiBjb2RlID09IDIwMCBhbmQgbGVuKGJvZHkpID4gMzAwMDoKICAgICAgICAgICAgICAgIG9rcyArPSAxCiAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICBub3Rlcy5hcHBlbmQoIiVzLyVkQiIgJSAoY29kZSwgbGVuKGJvZHkpKSkKICAgICAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6CiAgICAgICAgICAgIG5vdGVzLmFwcGVuZCh0eXBlKGUpLl9fbmFtZV9fKQogICAgICAgIHRpbWUuc2xlZXAoMC4xKQogICAgbWVkX3QgPSBzdGF0aXN0aWNzLm1lZGlhbih0cykgaWYgdHMgZWxzZSBOb25lCiAgICBtZWRfcyA9IGludChzdGF0aXN0aWNzLm1lZGlhbihzaXplcykpIGlmIHNpemVzIGVsc2UgMAogICAgcmF0ZSA9IG9rcyAvIGxlbihwaWNrKSAqIDEwMAogICAgaWYgbWVkX3QgaXMgTm9uZToKICAgICAgICB2ZXJkaWN0ID0gIuKclyDkuI3lj6/ovr4iCiAgICBlbGlmIHJhdGUgPCAxMDA6CiAgICAgICAgdmVyZGljdCA9ICLimqAg6YOo5YiG5byC5bi477yaIiArICI7Ii5qb2luKG5vdGVzKQogICAgZWxpZiBtZWRfdCA+PSAyLjA6CiAgICAgICAgdmVyZGljdCA9ICLilrMg5YGP5oWiIgogICAgZWxzZToKICAgICAgICB2ZXJkaWN0ID0gIuKckyIKICAgIHJvd3MuYXBwZW5kKChob3N0LCBsZW4oaXRlbXMpLCBtZWRfdCwgbWVkX3MsIHJhdGUsIHZlcmRpY3QpKQogICAgcHJpbnQoIiUtMjZzICU2ZCAlOHMgJThkICU2LjBmJSUgICVzIiAlICgKICAgICAgICBob3N0LCBsZW4oaXRlbXMpLAogICAgICAgICgiJS4yZnMiICUgbWVkX3QpIGlmIG1lZF90IGVsc2UgIuWksei0pSIsCiAgICAgICAgbWVkX3MsIHJhdGUsIHZlcmRpY3QpKQoKcHJpbnQoKQpwcmludCgiPSIgKiA5MikKcHJpbnQoIuW8guW4uOa4heWNle+8iOmcgOWkhOeQhu+8iSIpCnByaW50KCI9IiAqIDkyKQpiYWQgPSBbciBmb3IgciBpbiByb3dzIGlmIG5vdCByWzVdLnN0YXJ0c3dpdGgoIuKckyIpXQppZiBub3QgYmFkOgogICAgcHJpbnQoIuaXoCIpCmZvciBob3N0LCBuLCB0LCBzLCByYXRlLCB2IGluIGJhZDoKICAgIHByaW50KCIlLTI2cyDlvJXnlKglM2Qg5p2hICAlcyIgJSAoaG9zdCwgbiwgdikpCgp3aXRoIG9wZW4oIjA3X+S4tOaXti9zcGVlZF9hcnRpY2xlLmpzb24iLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGY6CiAgICBqc29uLmR1bXAocm93cywgZiwgZW5zdXJlX2FzY2lpPUZhbHNlLCBpbmRlbnQ9MSkK
+# -*- coding: utf-8 -*-
+"""第二轮：从归档稿件抽真实正文链接，测正文页速度与可用性。
+
+首页快 ≠ 正文页可用。首页 200 也可能是反爬空壳页。
+本轮只看稿件里真实引用过的链接，按域名聚合。
+"""
+import os, re, glob, json, time, ssl, collections, urllib.request, urllib.parse, statistics, random
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ARCH = os.path.join(ROOT, "05_归档")
+UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+      "(KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36")
+CTX = ssl.create_default_context()
+CTX.check_hostname = False
+CTX.verify_mode = ssl.CERT_NONE
+
+LINK_RE = re.compile(r"\[([^\]\|]{1,40})\]\((https?://[^\)\s]+)\)")
+
+# 收集每个域名的真实正文链接
+by_dom = collections.defaultdict(list)
+for sub in ("2026-11", "2026-12"):
+    d = os.path.join(ARCH, sub)
+    if not os.path.isdir(d):
+        continue
+    for f in sorted(glob.glob(os.path.join(d, "*.md"))):
+        txt = open(f, encoding="utf-8").read()
+        for label, url in LINK_RE.findall(txt):
+            host = urllib.parse.urlparse(url).netloc.lower()
+            if host.startswith("www."):
+                host = host[4:]
+            by_dom[host].append((label, url))
+
+# 只测稿件引用 ≥3 次的域名，每域名抽 2 条不同链接
+targets = [(h, v) for h, v in by_dom.items() if len(v) >= 3]
+targets.sort(key=lambda x: -len(x[1]))
+targets = targets[:40]
+
+random.seed(20261205)
+print("=" * 92)
+print("正文页实测：每域名抽 2 条稿件真实引用过的链接")
+print("=" * 92)
+print("%-26s %6s %8s %8s %7s  %s" % ("域名", "引用", "中位耗时", "中位字节", "可用率", "判定"))
+
+rows = []
+for host, items in targets:
+    # 取最新（列表尾部）的 2 条
+    pick = items[-2:] if len(items) >= 2 else items
+    ts, sizes, oks, notes = [], [], 0, []
+    for label, url in pick:
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            t0 = time.perf_counter()
+            with urllib.request.urlopen(req, timeout=20, context=CTX) as r:
+                body = r.read()
+                code = r.getcode()
+            el = time.perf_counter() - t0
+            ts.append(el)
+            sizes.append(len(body))
+            # 可用判定：200 且字节数足够（排除反爬空壳）
+            if code == 200 and len(body) > 3000:
+                oks += 1
+            else:
+                notes.append("%s/%dB" % (code, len(body)))
+        except Exception as e:
+            notes.append(type(e).__name__)
+        time.sleep(0.1)
+    med_t = statistics.median(ts) if ts else None
+    med_s = int(statistics.median(sizes)) if sizes else 0
+    rate = oks / len(pick) * 100
+    if med_t is None:
+        verdict = "✗ 不可达"
+    elif rate < 100:
+        verdict = "⚠ 部分异常：" + ";".join(notes)
+    elif med_t >= 2.0:
+        verdict = "△ 偏慢"
+    else:
+        verdict = "✓"
+    rows.append((host, len(items), med_t, med_s, rate, verdict))
+    print("%-26s %6d %8s %8d %6.0f%%  %s" % (
+        host, len(items),
+        ("%.2fs" % med_t) if med_t else "失败",
+        med_s, rate, verdict))
+
+print()
+print("=" * 92)
+print("异常清单（需处理）")
+print("=" * 92)
+bad = [r for r in rows if not r[5].startswith("✓")]
+if not bad:
+    print("无")
+for host, n, t, s, rate, v in bad:
+    print("%-26s 引用%3d 条  %s" % (host, n, v))
+
+with open("07_临时/speed_article.json", "w", encoding="utf-8") as f:
+    json.dump(rows, f, ensure_ascii=False, indent=1)

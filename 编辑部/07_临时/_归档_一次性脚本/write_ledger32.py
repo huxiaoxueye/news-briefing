@@ -1,1 +1,63 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi5oqK5o6q5pa9IDMyIOWGmeWFpemUmeaDheWPsOi0pu+8iDIwMjYtMTItMDHvvInjgIIKCuS4iuS4gOi9rueahOaVmeiure+8mui/veWKoOihjOemgeeUqOaVtOihjCBvbGRfc3RyaW5nIOabv+aNou+8iOabvuimhuebluaOquaWvSAyOO+8jzMw77yJ44CCCuaVheacrOasoeaMieihjOe0ouW8leaPkuWFpe+8jOWGmeWujOeri+WNs+Wbnuivu+agoemqjOWIl+aVsOS4juaAu+adoeaVsOOAggoiIiIKaW1wb3J0IHJlCgpQID0gciJDOi9Vc2Vycy9BZG1pbmlzdHJhdG9yL1dvcmtCdWRkeS9zcGFjZXMvMjAyNl8xMV8xOV8yMS0wOS0yMS/nvJbovpHpg6gvMDRf5qih5p2/LzA0X+mUmeaDheWPsOi0pi5tZCIKClJPVzMyID0gKAogICAgInwgMzIgfCAqKuWFseeUqOmTvuaOpeW/hemhu+mFjeW+l+S4iuWug+aUr+aSkeeahOmCo+S4gOadoe+8muaWsOWinuacuuajgCA2ZuOAjOi1hOS6p+aXj+mUmemFjeOAjSoqICIKICAgICJ8IDIwMjYtMTItMDEgfCDotKjmjqfmgLvnm5EgfCAqKuW3suiQveWcsO+8iHYyLjcg5aKe6YeP77yMNmbvvIkqKiB8ICIKICAgICIxMi0wMSDml6nmiqXkuIDmnaHlh6Tlh7Dpk77mjqXooqsgNCDkuKrmraPmlofmnaHnm67lhbHnlKjvvIzlrp7pmYXmoIfpopjmmK/jgIrnvo7ogqHlrZjlgqjoiq/niYfpvpnlpLTvvIzogZToooLkuIrmtqjjgIvigJTigJQiCiAgICAiKirmmK/mraPluLjkuJPmlofvvIzkuI3mmK/msYfnvJbpobUqKu+8jDZk77yI5oyJ5qCH5rOo5ZCN77yJ5LiOIDZl77yI5oyJ5qCH6aKY5YOP5LiN5YOP5rGH57yW77yJKirlj4zlj4zmlL7ooYwqKu+8myIKICAgICLlj6/lroPooqvnlKjmnaXmlK/mkpHjgIzllYblk4HluILlnLrvvJpXVEnljp/msrnot4wwLjgyJeOAgUNPTUVY6buE6YeR6LeMMC40MiXjgIFDT01FWOeZvemTtjEx5pyI57Sv6LeMMTIuMTIl44CN4oCU4oCUIgogICAgIuivu+iAheeCueW8gOWVhuWTgeihjOaDheeci+WIsOiKr+eJh+iCoe+8jCoq562J5LqO5rKh5pyJ5Ye65aSEKirjgIIiCiAgICAi6L+Z5piv44CM5Y2V6ZO+5aSN55So44CN6L+e57ut56ysIDQg5aSp5Ye6546w77yIMTEtMjgg5oqlIDI1IOWkhOOAgTExLTI5IOaKpSA1IOWkhOOAgTExLTMwIOaXqeaZmuWQhCA3IOWkhOOAgTEyLTAxIOaKpSA1IOWkhO+8ie+8jCIKICAgICLmjInop4TojIPjgIzov57nu60gMyDlpKnlkIznsbvnm7TmjqXnq4vpobnjgI3ml6nlt7LliLDmnJ/jgIIiCiAgICAi5qC55Zug77yaNmUg5Y+q6Zeu44CM6ZO+5o6l5pys6Lqr5piv5LiN5piv5rGH57yW44CN77yM5rKh6Zeu44CMKirov5nmnaHpk77mjqXphY3lvpfkuIrlroPmlK/mkpHnmoTov5nkuIDmnaHlkJcqKuOAjeKAlOKAlCIKICAgICLliKTmja7mjILlnKjmoIfpopjnibnlvoHkuIrvvIzogIznnJ/nm7jlnKjmnaHnm67kuI7moIfpopjnmoQqKuW9kuWxnuWFs+ezuyoq5LiK44CCIgogICAgIuW3suWunueOsO+8mmBzZWxmY2hlY2sucHlgIOaWsOWiniBgX3RvcGljX21pc21hdGNoKClgIOe6r+WHveaVsO+8i2BfZmFtaWxpZXNfb2YoKWAg6LWE5Lqn5peP6K+N6KGo77yMIgogICAgIuWQjOS4gOmTvuaOpeiiqyDiiaUyIOS4quato+aWh+adoeebruWFseeUqOOAgeS4lOafkOadoeebruS4juagh+mimOeahOaXjyoq5a6M5YWo5LiN55u45LqkKirljbPliKQgQiIKICAgICLvvIjpgJ/op4jkuI3orqHjgIHmjILlpJrpk77kuI3lvZLlm6DjgIHlvZLkuI3lh7rml4/ot7Pov4fvvIzlroHlj6/mvI/miqXkuI3or6/mnYDvvInvvJsiCiAgICAi5ZCM5pe26KGlIGBBR0dfUEFUYCDmvI/or43jgIzml6nnj63ovabvvI/mmZrnj63ovabvvI/otKLnu4/ml6XmiqXvvI/luILlnLrml6XmiqXjgI3jgIIiCiAgICAiKirliKTmja7ooqvlrp7ot5HlkKbmjonkuKTmrKHvvIzov5nkuKTmrKHmr5Tnu5Pmnpzmm7TlgLzlvpforrAqKu+8miIKICAgICJ2MSDnlKjkuK3mlocgYmlncmFtIOaWh+Wtl+mHjeWQiCDihpIg5pep5oql6K+v5p2AIDIg5p2h77yI44CM44CK5a+55aSW5oqV6LWE566h55CG5Yqe5rOV44CL5LuK5pel5pa96KGM44CN6YWN5qCH6aKY44CM5LiA5om55paw6KeE5byA5aeL5pa96KGM44CN77yMIgogICAgIuivreS5ieWFqOWvueOAgeWtl+mdouWHoOS5juS4jemHjeWQiO+8jCoq5a2X6Z2i6YeN5ZCI5LiN562J5LqO6K+d6aKY55u45YWzKirvvInvvJsiCiAgICAidjIg55SoIDE0IOS4quW5tuWIl+adv+Wdl+OAgeS4pOmbhuWQiOS4jeebuOS6pOWNs+aKpSDihpIg5LuN6K+v5p2AIDEg5p2h77yI44CM5Lq65rCR5biB5Lit6Ze05Lu344CN5LiO44CM6LSn5biB5biC5Zy65pel5oql44CN6KKr5b2T5oiQ5Lik5Liq5p2/5Z2X77yMIgogICAgIuWunumZheWQjOS4gOevh+aXpeaKpeWwseWQq+S4remXtOS7t++8jCoq5bm25YiX5p2/5Z2X5LmL6Ze05rKh5pyJ6L+R5Lqy5YWz57O7KirvvInvvJsiCiAgICAidjMg5b2S5peP77yI5ZWG5ZOB5ZCE5ZOB56eN5ZCM5peP44CB5rGH546H5LiO5Yip546H5ZCM5peP44CB576O6IKh5LiO5Y2K5a+85L2T5ZCM5peP77yJ5omN5peg6K+v5p2A44CCIgogICAgIumqjOivge+8mioqMTQg57uE6L6555WM5qC35pys5YWo6YCa6L+HKirvvIzlkKsgMTAg57uE5bqU5L+d55WZ5q2j5ZCRIgogICAgIu+8iOWFtuS4rSAyIOe7hOato+aYryB2MSDlrp7ot5Hor6/mnYDnmoTnnJ/lrp7lvaLmgIHvvIzlj6blkKvmoIfpopjlvZLkuI3lh7rml4/jgIHlj6ogMSDmnaHlvJXnlKjjgIHmjILlpJrpk77jgIHpgJ/op4jph43lpI3jgIHnuq/nu7zov7DmnaHnm67vvInvvJsiCiAgICAi5pep5oql5a6e6LeR5oqT5Ye6IDIg5aSE55yf6ZSZ6YWN77yI5Yek5Yew44CM5ZWG5ZOB5biC5Zy644CN44CB57uP57qs5pep54+t6L2m44CM5LyK5ouJ5YWL5Y6f5rK56YWN6aKd44CN77yJ44CBMCDor6/mnYDvvJsiCiAgICAiMjgg5pyf5YWo6YeP5Zue5b2SIEEg57qn5LuNIDDjgIIiCiAgICAiKirmoLfmnKzoh6ror4HkuIDmrKEqKu+8mummlueJiOagt+acrCAyIOaIkeaKiuacn+acm+WGmeaIkOOAjOaUvuihjOOAje+8jOWunui3keaKpeWHuuKAlOKAlCIKICAgICLlpI3mn6Xnoa7orqTmiqXlvpflr7nvvIjmpbzluILngrnlvIDnnIvliLDpgIblm57otK3lhazlkYrnoa7lrp7kuI3mmK/lh7rlpITvvInvvIzmmK/mtYvkvovlhpnplJnkuI3mmK/op4TliJnplJnvvIwiCiAgICAi5LiO5o6q5pa9IDI244CM5rWL5L6L5pys6Lqr5Lmf6aG75qC45a+544CN5ZCM5p2hIHwiCikKCmxpbmVzID0gb3BlbihQLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkuc3BsaXQoIlxuIikKaWR4ID0gW2kgZm9yIGksIGwgaW4gZW51bWVyYXRlKGxpbmVzKSBpZiBsLnN0YXJ0c3dpdGgoInwgMjggfCIpXQppZiBub3QgaWR4OgogICAgcmFpc2UgU3lzdGVtRXhpdCgi5pyq5om+5Yiw5o6q5pa9IDI4IOihjO+8jOWBnOatou+8iOS4jeWBmueMnOa1i+aAp+aPkuWFpe+8iSIpCmxhc3QgPSBpZHhbLTFdCnByaW50KGYi5pyr5p2h5Zyo56ysIHtsYXN0KzF9IOihjO+8mntsaW5lc1tsYXN0XVs6NDZdfSIpCmxpbmVzLmluc2VydChsYXN0ICsgMSwgUk9XMzIpCm9wZW4oUCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZSgiXG4iLmpvaW4obGluZXMpKQpwcmludCgi5bey5o+S5YWl5o6q5pa9IDMyIikKCiMg5Zue6K+75qCh6aqMCnMyID0gb3BlbihQLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKcm93cyA9IFtsIGZvciBsIGluIHMyLnNwbGl0KCJcbiIpIGlmIHJlLm1hdGNoKHIiXlx8XHMqXGQrXHMqXHwiLCBsKV0KYmFkID0gW10KZm9yIHIgaW4gcm93czoKICAgIG4gPSBsZW4oci5zdHJpcCgpLnN0cmlwKCJ8Iikuc3BsaXQoInwiKSkKICAgIGlmIG4gIT0gNjoKICAgICAgICBiYWQuYXBwZW5kKChuLCByWzo0MF0pKQpwcmludChmIuaOquaWveihqOihjOaVsO+8mntsZW4ocm93cyl9IikKcHJpbnQoZiLliJfmlbDlvILluLjvvJp7bGVuKGJhZCl9IOWkhCIgKyAoZiIgLT4ge2JhZH0iIGlmIGJhZCBlbHNlICIiKSkKbnVtcyA9IFtyLnNwbGl0KCJ8IilbMV0uc3RyaXAoKSBmb3IgciBpbiByb3dzXQpwcmludChmIuacq+WwvuWbm+S4quadoeWPt++8mntudW1zWy00Ol19IikKcHJpbnQoZiIzMiDlnKjooajlhoXvvJp7JzMyJyBpbiBudW1zfSIp
+# -*- coding: utf-8 -*-
+"""把措施 32 写入错情台账（2026-12-01）。
+
+上一轮的教训：追加行禁用整行 old_string 替换（曾覆盖措施 28／30）。
+故本次按行索引插入，写完立即回读校验列数与总条数。
+"""
+import re
+
+P = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/04_模板/04_错情台账.md"
+
+ROW32 = (
+    "| 32 | **共用链接必须配得上它支撑的那一条：新增机检 6f「资产族错配」** "
+    "| 2026-12-01 | 质控总监 | **已落地（v2.7 增量，6f）** | "
+    "12-01 早报一条凤凰链接被 4 个正文条目共用，实际标题是《美股存储芯片龙头，联袂上涨》——"
+    "**是正常专文，不是汇编页**，6d（按标注名）与 6e（按标题像不像汇编）**双双放行**；"
+    "可它被用来支撑「商品市场：WTI原油跌0.82%、COMEX黄金跌0.42%、COMEX白银11月累跌12.12%」——"
+    "读者点开商品行情看到芯片股，**等于没有出处**。"
+    "这是「单链复用」连续第 4 天出现（11-28 报 25 处、11-29 报 5 处、11-30 早晚各 7 处、12-01 报 5 处），"
+    "按规范「连续 3 天同类直接立项」早已到期。"
+    "根因：6e 只问「链接本身是不是汇编」，没问「**这条链接配得上它支撑的这一条吗**」——"
+    "判据挂在标题特征上，而真相在条目与标题的**归属关系**上。"
+    "已实现：`selfcheck.py` 新增 `_topic_mismatch()` 纯函数＋`_families_of()` 资产族词表，"
+    "同一链接被 ≥2 个正文条目共用、且某条目与标题的族**完全不相交**即判 B"
+    "（速览不计、挂多链不归因、归不出族跳过，宁可漏报不误杀）；"
+    "同时补 `AGG_PAT` 漏词「早班车／晚班车／财经日报／市场日报」。"
+    "**判据被实跑否掉两次，这两次比结果更值得记**："
+    "v1 用中文 bigram 文字重合 → 早报误杀 2 条（「《对外投资管理办法》今日施行」配标题「一批新规开始施行」，"
+    "语义全对、字面几乎不重合，**字面重合不等于话题相关**）；"
+    "v2 用 14 个并列板块、两集合不相交即报 → 仍误杀 1 条（「人民币中间价」与「货币市场日报」被当成两个板块，"
+    "实际同一篇日报就含中间价，**并列板块之间没有近亲关系**）；"
+    "v3 归族（商品各品种同族、汇率与利率同族、美股与半导体同族）才无误杀。"
+    "验证：**14 组边界样本全通过**，含 10 组应保留正向"
+    "（其中 2 组正是 v1 实跑误杀的真实形态，另含标题归不出族、只 1 条引用、挂多链、速览重复、纯综述条目）；"
+    "早报实跑抓出 2 处真错配（凤凰「商品市场」、经纬早班车「伊拉克原油配额」）、0 误杀；"
+    "28 期全量回归 A 级仍 0。"
+    "**样本自证一次**：首版样本 2 我把期望写成「放行」，实跑报出——"
+    "复查确认报得对（楼市点开看到逆回购公告确实不是出处），是测例写错不是规则错，"
+    "与措施 26「测例本身也须核对」同条 |"
+)
+
+lines = open(P, encoding="utf-8").read().split("\n")
+idx = [i for i, l in enumerate(lines) if l.startswith("| 28 |")]
+if not idx:
+    raise SystemExit("未找到措施 28 行，停止（不做猜测性插入）")
+last = idx[-1]
+print(f"末条在第 {last+1} 行：{lines[last][:46]}")
+lines.insert(last + 1, ROW32)
+open(P, "w", encoding="utf-8").write("\n".join(lines))
+print("已插入措施 32")
+
+# 回读校验
+s2 = open(P, encoding="utf-8").read()
+rows = [l for l in s2.split("\n") if re.match(r"^\|\s*\d+\s*\|", l)]
+bad = []
+for r in rows:
+    n = len(r.strip().strip("|").split("|"))
+    if n != 6:
+        bad.append((n, r[:40]))
+print(f"措施表行数：{len(rows)}")
+print(f"列数异常：{len(bad)} 处" + (f" -> {bad}" if bad else ""))
+nums = [r.split("|")[1].strip() for r in rows]
+print(f"末尾四个条号：{nums[-4:]}")
+print(f"32 在表内：{'32' in nums}")

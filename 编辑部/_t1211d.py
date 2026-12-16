@@ -1,1 +1,34 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBzeXMKc3lzLnBhdGguaW5zZXJ0KDAsIHIiQzpcVXNlcnNcQWRtaW5pc3RyYXRvclxXb3JrQnVkZHlcc3BhY2VzXDIwMjZfMTFfMTlfMjEtMDktMjFc57yW6L6R6YOoIikKZnJvbSB0ZXh0bWV0cmljIGltcG9ydCBwbGFpbl9sZW4KClAgPSByIkM6XFVzZXJzXEFkbWluaXN0cmF0b3JcV29ya0J1ZGR5XHNwYWNlc1wyMDI2XzExXzE5XzIxLTA5LTIxXOe8lui+kemDqFwwNV/lvZLmoaNcMjAyNi0xMlzmlrDpl7vml6nmiqVfMjAyNi0xMi0xMS5tZCIKcyA9IGlvLm9wZW4oUCwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpCgojIDEpIOeri+aWsOiDvea6kCBQREYg5pel5pyfIDEyLTEwIC0+IDEyLTExCnMgPSBzLnJlcGxhY2UoImh0dHBzOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMTAvMTIyNTcxODU1MC5QREYiLAogICAgICAgICAgICAgICJodHRwczovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTExLzEyMjU3MTg1NTAuUERGIikKCiMgMikg5Lit5paw572RIDQwNCAtPiDor4HliLjml7bmiqUKcyA9IHMucmVwbGFjZSgi77yI5p2l5rqQ77yaW+S4reWbveaWsOmXu+e9kV0oaHR0cHM6Ly93d3cuY2hpbmFuZXdzLmNvbS5jbi9nai8yMDI2LTEyLzEwLzEwNzQ2NjA0LnNodG1sKe+9nDEy5pyIMTDml6XvvIkiLAogICAgICAgICAgICAgICLvvIjmnaXmupDvvJpb6K+B5Yi45pe25oqlXShodHRwczovL3d3dy5zdGNuLmNvbS9hcnRpY2xlL2RldGFpbC80Mzc2MTI2Lmh0bWwp772cMTLmnIgxMOaXpe+8iSIpCgojIDMpIOazleayu+e9kSBTU0wgLT4gaHR0cApzID0gcy5yZXBsYWNlKCJodHRwczovL3d3dy5sZWdhbGRhaWx5LmNvbS5jbi9pbmRleC9jb250ZW50LzIwMjYtMTIvMTAvY29udGVudF85NTA2NjQzLmh0bWwiLAogICAgICAgICAgICAgICJodHRwOi8vd3d3LmxlZ2FsZGFpbHkuY29tLmNuL2luZGV4L2NvbnRlbnQvMjAyNi0xMi8xMC9jb250ZW50Xzk1MDY2NDMuaHRtbCIpCgojIDQpIOaWh+acq+WUr+S4gOmTvuaOpeaVsApzID0gcy5yZXBsYWNlKCI0M+adoeWUr+S4gOmTvuaOpeWdh+i/lOWbniAyMDAiLCAiMzfmnaHllK/kuIDpk77mjqXlnYfov5Tlm54gMjAwIikKCiMgNSkg5Lyg6Ze76IqC5Yqg6K2m56S6Cm9sZCA9ICItICoq6Lev6YCP77yaRGVlcFNlZWvlr7vmsYLnuqYyNTAw5Lq/576O5YWD5Lyw5YC877yM6K6h5YiS5piO5bm0MuaciOWIneWJjeaPkOS6pOS4iuW4gueUs+ivtyoqIgppZHggPSBzLmZpbmQob2xkKQppZiBpZHggPCAwOgogICAgcHJpbnQoIk1JU1Mg5Lyg6Ze75p2hIikKZWxzZToKICAgIGVuZCA9IHMuZmluZCgiXG4iLCBpZHgpCiAgICBzID0gc1s6ZW5kXSArICJcblxuKuacrOiKguWGheWuueWdh+acque7j+adg+Wogea4oOmBk+ivgeWunu+8jOS7heWPjeaYoOW4guWcuua1geS8oOS/oeaBr++8jOivt+WLv+aNruatpOWGs+etluOAgioiICsgc1tlbmQ6XQoKaW8ub3BlbihQLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMpCnByaW50KCJvayIp
+# -*- coding: utf-8 -*-
+import io, sys
+sys.path.insert(0, r"C:\Users\Administrator\WorkBuddy\spaces\2026_11_19_21-09-21\编辑部")
+from textmetric import plain_len
+
+P = r"C:\Users\Administrator\WorkBuddy\spaces\2026_11_19_21-09-21\编辑部\05_归档\2026-12\新闻早报_2026-12-11.md"
+s = io.open(P, encoding="utf-8").read()
+
+# 1) 立新能源 PDF 日期 12-10 -> 12-11
+s = s.replace("https://static.cninfo.com.cn/finalpage/2026-12-10/1225718550.PDF",
+              "https://static.cninfo.com.cn/finalpage/2026-12-11/1225718550.PDF")
+
+# 2) 中新网 404 -> 证券时报
+s = s.replace("（来源：[中国新闻网](https://www.chinanews.com.cn/gj/2026-12/10/10746604.shtml)｜12月10日）",
+              "（来源：[证券时报](https://www.stcn.com/article/detail/4376126.html)｜12月10日）")
+
+# 3) 法治网 SSL -> http
+s = s.replace("https://www.legaldaily.com.cn/index/content/2026-12/10/content_9506643.html",
+              "http://www.legaldaily.com.cn/index/content/2026-12/10/content_9506643.html")
+
+# 4) 文末唯一链接数
+s = s.replace("43条唯一链接均返回 200", "37条唯一链接均返回 200")
+
+# 5) 传闻节加警示
+old = "- **路透：DeepSeek寻求约2500亿美元估值，计划明年2月初前提交上市申请**"
+idx = s.find(old)
+if idx < 0:
+    print("MISS 传闻条")
+else:
+    end = s.find("\n", idx)
+    s = s[:end] + "\n\n*本节内容均未经权威渠道证实，仅反映市场流传信息，请勿据此决策。*" + s[end:]
+
+io.open(P, "w", encoding="utf-8").write(s)
+print("ok")

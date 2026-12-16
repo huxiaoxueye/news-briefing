@@ -1,1 +1,55 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi57uG57KS5bqm5Y6L57yp77ya5LuO5pyr5bC+5oyJIumAl+WPty/liIblj7cv5Y+l5Y+3IuWIh+WIhueahOeJh+autemAkOS4quWIoO+8jOWkn+eUqOWNs+WBnOOAggrkv53nlZnpppblj6XliY3oi6XlubLniYfmrrXvvIznu53kuI3liKDlr7zor63kuLvlubLjgIIiIiIKaW1wb3J0IHJlLCBzeXMKCnAgPSBzeXMuYXJndlsxXQpsaW5lcyA9IG9wZW4ocCwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpLnNwbGl0KCJcbiIpCkNBUF9OLCBDQVBfRiA9IDIwMCwgMjUwCm91dCwgY2hhbmdlZCA9IFtdLCBbXQpjdXJfc2VjID0gIiIKCgpkZWYgcGxlbihpdCk6CiAgICB0ID0gcmUuc3ViKHIiW++8iChdXHMqXFtbXlxdXSpcXVwoW14pXSpcKVte77yJKV0qW++8iSldIiwgIiIsIGl0KQogICAgdCA9IHJlLnN1YihyIlvvvIgoXVxzKlxbW15cXV0qXF1cKFteKV0qXClccypb77yJKV0iLCAiIiwgdCkKICAgIHQgPSByZS5zdWIociJcWyhbXlxdXSopXF1cKFteKV0qXCkiLCByIlwxIiwgdCkKICAgIHQgPSByZS5zdWIociJcKlwqfF9ffFsqYD5dIiwgIiIsIHQpCiAgICByZXR1cm4gbGVuKHJlLnN1YihyIlxzIiwgIiIsIHQpKQoKCmZvciBsbiBpbiBsaW5lczoKICAgIG0gPSByZS5tYXRjaChyIl4jI1xzKlvkuIDkuozkuInlm5vkupTlha3kuIPlhavkuZ3ljYFdK+OAgSguKykkIiwgbG4pCiAgICBpZiBtOgogICAgICAgIGN1cl9zZWMgPSBtLmdyb3VwKDEpLnN0cmlwKCk7IG91dC5hcHBlbmQobG4pOyBjb250aW51ZQogICAgbW0gPSByZS5tYXRjaChyIl4oXHMqWy0qXVxzKykoLispJCIsIGxuKQogICAgaWYgbm90IG1tIG9yIGN1cl9zZWMgPT0gIuaZmuaKpemAn+iniCI6CiAgICAgICAgb3V0LmFwcGVuZChsbik7IGNvbnRpbnVlCgogICAgY2FwID0gQ0FQX0YgaWYgY3VyX3NlYyA9PSAi54m55Yir5YWz5rOoIiBlbHNlIENBUF9OCiAgICBib2R5ID0gbW0uZ3JvdXAoMikKICAgIGlmIHBsZW4oYm9keSkgPD0gY2FwOgogICAgICAgIG91dC5hcHBlbmQobG4pOyBjb250aW51ZQoKICAgIHNtID0gcmUuc2VhcmNoKHIi77yI5p2l5rqQW++8mjpdLiokIiwgYm9keSkKICAgIHNyYywgY29yZSA9ICIiLCBib2R5CiAgICBpZiBzbToKICAgICAgICBzcmMsIGNvcmUgPSBzbS5ncm91cCgwKSwgYm9keVs6c20uc3RhcnQoKV0KCiAgICBmcmFncyA9IFt4IGZvciB4IGluIHJlLnNwbGl0KHIiKD88PVvvvIzjgILvvJvjgIFdKSIsIGNvcmUpIGlmIHhdCiAgICAjIOS/neaKpOW6lee6v++8muiHs+WwkeS/neeVmeWJjSA0IOS4queJh+aute+8iOagh+mimOWPpeS4u+W5su+8iQogICAgZ3VhcmQgPSBtYXgoNCwgaW50KGxlbihmcmFncykgKiAwLjQ1KSkKICAgIHdoaWxlIGxlbihmcmFncykgPiBndWFyZCBhbmQgcGxlbigiIi5qb2luKGZyYWdzKSArIHNyYykgPiBjYXA6CiAgICAgICAgZnJhZ3MucG9wKCkKICAgIGNvcmVfbmV3ID0gIiIuam9pbihmcmFncykucnN0cmlwKCLvvIzjgIHvvJsgIikKICAgIGlmIG5vdCBjb3JlX25ldy5lbmRzd2l0aCgoIuOAgiIsICLvvIkiLCAi4oCdIikpOgogICAgICAgIGNvcmVfbmV3ICs9ICLjgIIiCiAgICBpZiBjb3JlX25ldy5lbmRzd2l0aCgi77ybIik6CiAgICAgICAgY29yZV9uZXcgPSBjb3JlX25ld1s6LTFdICsgIuOAgiIKICAgIGNoYW5nZWQuYXBwZW5kKChwbGVuKGJvZHkpLCBwbGVuKGNvcmVfbmV3ICsgc3JjKSwgY29yZV9uZXdbLTE4Ol0pKQogICAgb3V0LmFwcGVuZChtbS5ncm91cCgxKSArIGNvcmVfbmV3ICsgc3JjKQoKb3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKCJcbiIuam9pbihvdXQpKQpwcmludCgi5Y6L57ypICVkIOadoe+8miIgJSBsZW4oY2hhbmdlZCkpCmZvciBhLCBiLCB0IGluIGNoYW5nZWQ6CiAgICBwcmludCgiICAlM2QgLT4gJTNkICDlsL7pg6g64oCmJXMiICUgKGEsIGIsIHQpKQ==
+# -*- coding: utf-8 -*-
+"""细粒度压缩：从末尾按"逗号/分号/句号"切分的片段逐个删，够用即停。
+保留首句前若干片段，绝不删导语主干。"""
+import re, sys
+
+p = sys.argv[1]
+lines = open(p, encoding="utf-8").read().split("\n")
+CAP_N, CAP_F = 200, 250
+out, changed = [], []
+cur_sec = ""
+
+
+def plen(it):
+    t = re.sub(r"[（(]\s*\[[^\]]*\]\([^)]*\)[^）)]*[）)]", "", it)
+    t = re.sub(r"[（(]\s*\[[^\]]*\]\([^)]*\)\s*[）)]", "", t)
+    t = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", t)
+    t = re.sub(r"\*\*|__|[*`>]", "", t)
+    return len(re.sub(r"\s", "", t))
+
+
+for ln in lines:
+    m = re.match(r"^##\s*[一二三四五六七八九十]+、(.+)$", ln)
+    if m:
+        cur_sec = m.group(1).strip(); out.append(ln); continue
+    mm = re.match(r"^(\s*[-*]\s+)(.+)$", ln)
+    if not mm or cur_sec == "晚报速览":
+        out.append(ln); continue
+
+    cap = CAP_F if cur_sec == "特别关注" else CAP_N
+    body = mm.group(2)
+    if plen(body) <= cap:
+        out.append(ln); continue
+
+    sm = re.search(r"（来源[：:].*$", body)
+    src, core = "", body
+    if sm:
+        src, core = sm.group(0), body[:sm.start()]
+
+    frags = [x for x in re.split(r"(?<=[，。；、])", core) if x]
+    # 保护底线：至少保留前 4 个片段（标题句主干）
+    guard = max(4, int(len(frags) * 0.45))
+    while len(frags) > guard and plen("".join(frags) + src) > cap:
+        frags.pop()
+    core_new = "".join(frags).rstrip("，、； ")
+    if not core_new.endswith(("。", "）", "”")):
+        core_new += "。"
+    if core_new.endswith("；"):
+        core_new = core_new[:-1] + "。"
+    changed.append((plen(body), plen(core_new + src), core_new[-18:]))
+    out.append(mm.group(1) + core_new + src)
+
+open(p, "w", encoding="utf-8").write("\n".join(out))
+print("压缩 %d 条：" % len(changed))
+for a, b, t in changed:
+    print("  %3d -> %3d  尾部:…%s" % (a, b, t))

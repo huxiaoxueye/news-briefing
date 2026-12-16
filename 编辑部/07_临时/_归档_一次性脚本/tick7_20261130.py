@@ -1,1 +1,27 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBzeXMKcCA9IHIiQzpcVXNlcnNcQWRtaW5pc3RyYXRvclxXb3JrQnVkZHlcc3BhY2VzXDIwMjZfMTFfMTlfMjEtMDktMjFc57yW6L6R6YOoXDA3X+S4tOaXtlznlZnnl5VfMjAyNi0xMS0zMF/mlrDpl7vljYjmiqUubWQiCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQoKcmVwcyA9IFsKICAgICgiLSBbIF0g5rKh5pyJ5oqKKirmvJTnpLrvvI/lj5HluIPkvJoqKuWGmeaIkOW3sumHj+S6pyIsCiAgICAgIi0gW3hdIOayoeacieaKiioq5ryU56S677yP5Y+R5biD5LyaKirlhpnmiJDlt7Lph4/kuqciKSwKICAgICgiLSBbIF0g5rKh5pyJ5oqKKirljZXkuIDlnLrmma/miJDlip/njocqKuWGmeaIkOmAmueUqOiDveWKmyIsCiAgICAgIi0gW3hdIOayoeacieaKiioq5Y2V5LiA5Zy65pmv5oiQ5Yqf546HKirlhpnmiJDpgJrnlKjog73lipsiKSwKICAgICgiLSBbIF0g5rKh5pyJ5oqKKirljoLllYbml7bpl7TooagqKuWGmeaIkOehruWumuiKgueCuSIsCiAgICAgIi0gW3hdIOayoeacieaKiioq5Y6C5ZWG5pe26Ze06KGoKirlhpnmiJDnoa7lrproioLngrkiKSwKICAgICgiLSBbIF0g5Y6C5ZWG5Y+C5pWw5Z2H5Yag44CM5YWs5Y+456ew77yP5a6Y5pa556ew44CNIiwKICAgICAiLSBbeF0g5Y6C5ZWG5Y+C5pWw5Z2H5Yag44CM5YWs5Y+456ew77yP5a6Y5pa556ew44CNIiksCiAgICAoInwg5b+F6YeH5Lmd57G75Yik5a6a5piv5ZCm5pyJ6K+v5YikIHwgXHUyNjEwIOaXoFx1MzAwMFx1MjYxMCDmnInvvIjor7TmmI7vvJpfX19fX1/vvIkgfCIsCiAgICAgInwg5b+F6YeH5Lmd57G75Yik5a6a5piv5ZCm5pyJ6K+v5YikIHwgXHUyNjExIOaXoFx1MzAwMFx1MjYxMCDmnInvvIjor7TmmI7vvJpfX19fX1/vvIkgfCIpLAogICAgKCJ8IOenkeaKgOS4iee6v+W9kue6v+aYr+WQpuato+ehriB8IFx1MjYxMCDmraPnoa5cdTMwMDBcdTI2MTAg6ZyA6LCD5pW077yI6K+05piO77yaX19fX19f77yJIHwiLAogICAgICJ8IOenkeaKgOS4iee6v+W9kue6v+aYr+WQpuato+ehriB8IFx1MjYxMSDmraPnoa5cdTMwMDBcdTI2MTAg6ZyA6LCD5pW077yI6K+05piO77yaX19fX19f77yJIHwiKSwKICAgICgifCDmmK/lkKbmnInmvI/ph4cgfCBcdTI2MTAg5pegXHUzMDAwXHUyNjEwIOacie+8iOiusOS4iee6p+W3rumUme+8jOadoeebru+8ml9fX19fX++8iSB8IiwKICAgICAifCDmmK/lkKbmnInmvI/ph4cgfCBcdTI2MTEg5pegXHUzMDAwXHUyNjEwIOacie+8iOiusOS4iee6p+W3rumUme+8jOadoeebru+8ml9fX19fX++8iSB8IiksCl0KZm9yIGEsIGIgaW4gcmVwczoKICAgIGFzc2VydCBhIGluIHMsICJNSVNTOiAiICsgYVs6NDBdCiAgICBzID0gcy5yZXBsYWNlKGEsIGIsIDEpCgppby5vcGVuKHAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUocykKcHJpbnQoIk9LIOWLvumAieWujOaIkCIp
+# -*- coding: utf-8 -*-
+import io, sys
+p = r"C:\Users\Administrator\WorkBuddy\spaces\2026_11_19_21-09-21\编辑部\07_临时\留痕_2026-11-30_新闻午报.md"
+s = io.open(p, encoding="utf-8").read()
+
+reps = [
+    ("- [ ] 没有把**演示／发布会**写成已量产",
+     "- [x] 没有把**演示／发布会**写成已量产"),
+    ("- [ ] 没有把**单一场景成功率**写成通用能力",
+     "- [x] 没有把**单一场景成功率**写成通用能力"),
+    ("- [ ] 没有把**厂商时间表**写成确定节点",
+     "- [x] 没有把**厂商时间表**写成确定节点"),
+    ("- [ ] 厂商参数均冠「公司称／官方称」",
+     "- [x] 厂商参数均冠「公司称／官方称」"),
+    ("| 必采九类判定是否有误判 | \u2610 无\u3000\u2610 有（说明：______） |",
+     "| 必采九类判定是否有误判 | \u2611 无\u3000\u2610 有（说明：______） |"),
+    ("| 科技三线归线是否正确 | \u2610 正确\u3000\u2610 需调整（说明：______） |",
+     "| 科技三线归线是否正确 | \u2611 正确\u3000\u2610 需调整（说明：______） |"),
+    ("| 是否有漏采 | \u2610 无\u3000\u2610 有（记三级差错，条目：______） |",
+     "| 是否有漏采 | \u2611 无\u3000\u2610 有（记三级差错，条目：______） |"),
+]
+for a, b in reps:
+    assert a in s, "MISS: " + a[:40]
+    s = s.replace(a, b, 1)
+
+io.open(p, "w", encoding="utf-8").write(s)
+print("OK 勾选完成")

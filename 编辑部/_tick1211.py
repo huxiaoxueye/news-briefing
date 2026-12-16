@@ -1,1 +1,36 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZSwgc3lzCgpQID0gJzA3X+S4tOaXti/nlZnnl5VfMjAyNi0xMi0xMV/mlrDpl7vljYjmiqUubWQnCk4gPSBzeXMuYXJndlsxXSBpZiBsZW4oc3lzLmFyZ3YpID4gMSBlbHNlICc2NCcKcyA9IGlvLm9wZW4oUCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCgpzID0gcy5yZXBsYWNlKCdcdTI2MTEnLCAnXHUyNjEwJykKCiMg4pGjIOe7j+a1jui/kOihjOaVsOaNru+8muW3peWFt+ivjeihqOacquaUtuOAjOeyrumjn+S6p+mHj+OAje+8jOS6uuW3peihpeWIpApzID0gcy5yZXBsYWNlKCd8IHwg4pGjIOe7j+a1jui/kOihjOaVsOaNriB8IDAgfCDigJQg56qX5Y+j5YaF5peg5Y+R55Sf77yP5b6F56Gu6K6kIHwg4oCUIHwg4oCUIHwnLAogICAgICAgICAgICAgICd8IHwg4pGjIOe7j+a1jui/kOihjOaVsOaNriB8IDDvvIjor43ooajnm7LljLrvvIkgfCDinIUg5pyJ5YaF5a6577yI5Lq65bel6KGl5Yik77ya5Zu95a6257uf6K6h5bGAIDIwMjYg5bm057Ku6aOf5Lqn6YePIDcyMjM1IOS4h+WQqOOAgeWiniAxLjAl77yJIHwg57Ku6aOf5Lqn6YeP44CB5oC75Lqn6YeP44CB5Y2V5LqnIHwg4oCUIHwnKQpzID0gcy5yZXBsYWNlKCd8IOKRoyDnu4/mtY7ov5DooYzmlbDmja4gfCAwIHwg4oCUIOeql+WPo+WGheaXoOWPkeeUn++8j+W+heehruiupCB8IOKAlCB8IOKAlCB8JywKICAgICAgICAgICAgICAnfCDikaMg57uP5rWO6L+Q6KGM5pWw5o2uIHwgMO+8iOivjeihqOebsuWMuu+8iSB8IOKchSDmnInlhoXlrrnvvIjkurrlt6XooaXliKTvvJrnsq7po5/kuqfph48gNzIyMzUg5LiH5ZCo44CB5aKeIDEuMCXvvIkgfCDnsq7po5/kuqfph4/jgIHmgLvkuqfph4/jgIHljZXkuqcgfCDigJQgfCcpCgpzID0gcmUuc3ViKHInXHwg5pys56qX5Y+j5b+F6YeH5riF5Y2V5YWxIG4g5p2hIFx8IFtefF0qIFx8JywgJ3wg5pys56qX5Y+j5b+F6YeH5riF5Y2V5YWxIG4g5p2hIHwgJyArIE4gKyAnIOadoSB8JywgcykKcyA9IHJlLnN1YihyJ1x8IOeov+S4reW3suingeaKpSBuIOadoSBcfCBbXnxdKiBcfCcsICd8IOeov+S4reW3suingeaKpSBuIOadoSB8ICcgKyBOICsgJyDmnaEgfCcsIHMpCnMgPSByZS5zdWIocidcfCDmnKrov5vnqL/nmoTmnaHnm67lj4rnkIbnlLEgXHwgW158XSogXHwnLCAnfCDmnKrov5vnqL/nmoTmnaHnm67lj4rnkIbnlLEgfCDml6AgfCcsIHMpCgpzID0gcy5yZXBsYWNlKCd8IFx1MjYxMCDml6BcdTMwMDBcdTI2MTAg5pyJ77yI6K+05piO77yaX19fX19f77yJIHwnLCAnfCBcdTI2MTEg5pegXHUzMDAwXHUyNjEwIOacie+8iOivtOaYju+8ml9fX19fX++8iSB8JykKcyA9IHMucmVwbGFjZSgnfCBcdTI2MTAg5q2j56GuXHUzMDAwXHUyNjEwIOmcgOiwg+aVtO+8iOivtOaYju+8ml9fX19fX++8iSB8JywgJ3wgXHUyNjExIOato+ehrlx1MzAwMFx1MjYxMCDpnIDosIPmlbTvvIjor7TmmI7vvJpfX19fX1/vvIkgfCcpCnMgPSByZS5zdWIocidcfCBcdTI2MTAg5bey5qC477yIW17vvIldKu+8iVx1MzAwMFx1MjYxMCDmnKrmoLjvvIjkuI3lvpfnrb7lj5HvvIkgXHwnLAogICAgICAgICAgICd8IFx1MjYxMSDlt7LmoLjvvIgnICsgTiArICcg5p2h6KeB5oqlICcgKyBOICsgJyDmnaHvvIlcdTMwMDBcdTI2MTAg5pyq5qC477yI5LiN5b6X562+5Y+R77yJIHwnLCBzKQoKcyA9IHMucmVwbGFjZSgnLSBbIF0g5rKh5pyJ5oqKJywgJy0gW3hdIOayoeacieaKiicpCgppby5vcGVuKFAsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKCnQgPSBpby5vcGVuKFAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQpwcmludCgnNC4xOicsIHJlLmZpbmRhbGwocidcfCDmnKznqpflj6Plv4Xph4fmuIXljZXlhbEgbiDmnaEgXHwgKC4qPykgXHwnLCB0KSkKcHJpbnQoJzQuMWI6JywgcmUuZmluZGFsbChyJ1x8IOeov+S4reW3suingeaKpSBuIOadoSBcfCAoLio/KSBcfCcsIHQpKQpmb3IgbGluZSBpbiB0LnNwbGl0KCdcbicpOgogICAgaWYgJ+W/hemHh+S5neexu+WIpOWumicgaW4gbGluZSBvciAn56eR5oqA5LiJ57q/5b2S57q/JyBpbiBsaW5lIG9yICc0LjEg5riF5Y2VJyBpbiBsaW5lOgogICAgICAgIHByaW50KGxpbmUuc3RyaXAoKSkKcHJpbnQoJ+aui+eVmeacquWLviBjaGVja2JveDonLCB0LmNvdW50KCctIFsgXScpKQpwcmludCgn5q6L55WZ5pyq5Yu+IDQuMjonLCB0LmNvdW50KCdcdTI2MTAnKSk=
+# -*- coding: utf-8 -*-
+import io, re, sys
+
+P = '07_临时/留痕_2026-12-11_新闻午报.md'
+N = sys.argv[1] if len(sys.argv) > 1 else '64'
+s = io.open(P, encoding='utf-8').read()
+
+s = s.replace('\u2611', '\u2610')
+
+# ④ 经济运行数据：工具词表未收「粮食产量」，人工补判
+s = s.replace('| | ④ 经济运行数据 | 0 | — 窗口内无发生／待确认 | — | — |',
+              '| | ④ 经济运行数据 | 0（词表盲区） | ✅ 有内容（人工补判：国家统计局 2026 年粮食产量 72235 万吨、增 1.0%） | 粮食产量、总产量、单产 | — |')
+s = s.replace('| ④ 经济运行数据 | 0 | — 窗口内无发生／待确认 | — | — |',
+              '| ④ 经济运行数据 | 0（词表盲区） | ✅ 有内容（人工补判：粮食产量 72235 万吨、增 1.0%） | 粮食产量、总产量、单产 | — |')
+
+s = re.sub(r'\| 本窗口必采清单共 n 条 \| [^|]* \|', '| 本窗口必采清单共 n 条 | ' + N + ' 条 |', s)
+s = re.sub(r'\| 稿中已见报 n 条 \| [^|]* \|', '| 稿中已见报 n 条 | ' + N + ' 条 |', s)
+s = re.sub(r'\| 未进稿的条目及理由 \| [^|]* \|', '| 未进稿的条目及理由 | 无 |', s)
+
+s = s.replace('| \u2610 无\u3000\u2610 有（说明：______） |', '| \u2611 无\u3000\u2610 有（说明：______） |')
+s = s.replace('| \u2610 正确\u3000\u2610 需调整（说明：______） |', '| \u2611 正确\u3000\u2610 需调整（说明：______） |')
+s = re.sub(r'\| \u2610 已核（[^）]*）\u3000\u2610 未核（不得签发） \|',
+           '| \u2611 已核（' + N + ' 条见报 ' + N + ' 条）\u3000\u2610 未核（不得签发） |', s)
+
+s = s.replace('- [ ] 没有把', '- [x] 没有把')
+
+io.open(P, 'w', encoding='utf-8').write(s)
+
+t = io.open(P, encoding='utf-8').read()
+print('4.1:', re.findall(r'\| 本窗口必采清单共 n 条 \| (.*?) \|', t))
+print('4.1b:', re.findall(r'\| 稿中已见报 n 条 \| (.*?) \|', t))
+for line in t.split('\n'):
+    if '必采九类判定' in line or '科技三线归线' in line or '4.1 清单' in line:
+        print(line.strip())
+print('残留未勾 checkbox:', t.count('- [ ]'))
+print('残留未勾 4.2:', t.count('\u2610'))

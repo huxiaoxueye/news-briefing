@@ -1,1 +1,7 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KcCA9ICIwN1/kuLTml7Yv5pel5aSN55uY5Y2hXzIwMjYtMTEubWQiCnMgPSBvcGVuKHAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQpzID0gcy5yZXBsYWNlKCLikaIg5Lya6YeN55Sf5oiQ55WZ55eV5Y2V77yM5Yeh5piv6KGl56i/5ZCO6YeN6LeRIHN0YWdlIiwgIuKRomAtLXN0YWdlYCDkvJrph43nlJ/miJDnlZnnl5XljZXvvIzlh6HmmK/ooaXnqL/lkI7ph43ot5Egc3RhZ2UiKQpzID0gcy5yZXBsYWNlKCLlhpnlroznq4vljbMgIOWkjeafpe+8jOS4jemdoCBoaXQg6K6h5pWw6Ieq6K+BIiwgIuWGmeWujOeri+WNsyBgZGlhZ2Ag5aSN5p+l77yM5LiN6Z2gIGhpdCDorqHmlbDoh6ror4EiKQpvcGVuKHAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUocykKcHJpbnQoImZpeGVkIikK
+# -*- coding: utf-8 -*-
+p = "07_临时/日复盘卡_2026-11.md"
+s = open(p, encoding="utf-8").read()
+s = s.replace("③ 会重生成留痕单，凡是补稿后重跑 stage", "③`--stage` 会重生成留痕单，凡是补稿后重跑 stage")
+s = s.replace("写完立即  复查，不靠 hit 计数自证", "写完立即 `diag` 复查，不靠 hit 计数自证")
+open(p, "w", encoding="utf-8").write(s)
+print("fixed")

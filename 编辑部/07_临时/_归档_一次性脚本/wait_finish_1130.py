@@ -1,1 +1,28 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi562J5Yiw5YeG54K5IDA4OjAwOjAwIOWQjueri+WNs+aJp+ihjCBwdWJsaXNoLnB5IC0tZmluaXNo44CCIiIiCmltcG9ydCBkYXRldGltZQppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgc3lzCmltcG9ydCB0aW1lCgpUQVJHRVQgPSBkYXRldGltZS5kYXRldGltZS5ub3coKS5yZXBsYWNlKGhvdXI9OCwgbWludXRlPTAsIHNlY29uZD0wLCBtaWNyb3NlY29uZD0wKQoKd2hpbGUgVHJ1ZToKICAgIG5vdyA9IGRhdGV0aW1lLmRhdGV0aW1lLm5vdygpCiAgICBsZWZ0ID0gKFRBUkdFVCAtIG5vdykudG90YWxfc2Vjb25kcygpCiAgICBpZiBsZWZ0IDw9IDA6CiAgICAgICAgYnJlYWsKICAgIHRpbWUuc2xlZXAobWluKGxlZnQsIDMwKSkKCnByaW50KCdbV0FJVF0g5Yiw6L6+5YeG54K5JywgZGF0ZXRpbWUuZGF0ZXRpbWUubm93KCkuc3RyZnRpbWUoJyVIOiVNOiVTJyksIGZsdXNoPVRydWUpCgpyID0gc3VicHJvY2Vzcy5ydW4oCiAgICBbc3lzLmV4ZWN1dGFibGUsICdwdWJsaXNoLnB5JywgJzA1X+W9kuahoy8yMDI2LTExL+aWsOmXu+aXqeaKpV8yMDI2LTExLTMwLm1kJywgJy0tZmluaXNoJ10sCiAgICBjd2Q9cidDOlxVc2Vyc1xBZG1pbmlzdHJhdG9yXFdvcmtCdWRkeVxzcGFjZXNcMjAyNl8xMV8xOV8yMS0wOS0yMVznvJbovpHpg6gnLAogICAgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlLCBlbmNvZGluZz0ndXRmLTgnLCBlcnJvcnM9J3JlcGxhY2UnLAopCnByaW50KHIuc3Rkb3V0KQppZiByLnN0ZGVycjoKICAgIHByaW50KCctLS0gU1RERVJSIC0tLScpCiAgICBwcmludChyLnN0ZGVycikKcHJpbnQoJ1tFWElUXScsIHIucmV0dXJuY29kZSwgZGF0ZXRpbWUuZGF0ZXRpbWUubm93KCkuc3RyZnRpbWUoJyVIOiVNOiVTJyksIGZsdXNoPVRydWUp
+# -*- coding: utf-8 -*-
+"""等到准点 08:00:00 后立即执行 publish.py --finish。"""
+import datetime
+import subprocess
+import sys
+import time
+
+TARGET = datetime.datetime.now().replace(hour=8, minute=0, second=0, microsecond=0)
+
+while True:
+    now = datetime.datetime.now()
+    left = (TARGET - now).total_seconds()
+    if left <= 0:
+        break
+    time.sleep(min(left, 30))
+
+print('[WAIT] 到达准点', datetime.datetime.now().strftime('%H:%M:%S'), flush=True)
+
+r = subprocess.run(
+    [sys.executable, 'publish.py', '05_归档/2026-11/新闻早报_2026-11-30.md', '--finish'],
+    cwd=r'C:\Users\Administrator\WorkBuddy\spaces\2026_11_19_21-09-21\编辑部',
+    capture_output=True, text=True, encoding='utf-8', errors='replace',
+)
+print(r.stdout)
+if r.stderr:
+    print('--- STDERR ---')
+    print(r.stderr)
+print('[EXIT]', r.returncode, datetime.datetime.now().strftime('%H:%M:%S'), flush=True)

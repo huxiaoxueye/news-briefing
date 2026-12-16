@@ -1,1 +1,39 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IHJlLCBpbwoKcCA9IHIiQzovVXNlcnMvQWRtaW5pc3RyYXRvci9Xb3JrQnVkZHkvc3BhY2VzLzIwMjZfMTFfMTlfMjEtMDktMjEv57yW6L6R6YOoLzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+WNiOaKpV8yMDI2LTEyLTAzLm1kIgpzID0gaW8ub3BlbihwLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKYmVmb3JlID0gbGVuKHMpCgpkZWYgcmVwbGFjZV9saW5lKHN0YXJ0X21hcmtlciwgbmV3X3RleHQpOgogICAgZ2xvYmFsIHMKICAgIGkgPSBzLmZpbmQoc3RhcnRfbWFya2VyKQogICAgYXNzZXJ0IGkgPj0gMCwgc3RhcnRfbWFya2VyWzoyMF0KICAgIGogPSBzLmZpbmQoIlxuXG4iLCBpKQogICAgcyA9IHNbOmldICsgbmV3X3RleHQgKyBzW2o6XQoKcmVwbGFjZV9saW5lKCItICoq5Zu95YaF5ZWG5ZOB5pyf5biC5Y2I55uY5aSa5pWw5LiK5raoIiwKICItICoq5Zu95YaF5ZWG5ZOB5pyf5biC5Y2I55uY5aSa5pWw5LiK5rao77yM6ZKv5rao6LaFOSXjgIHmsqrpk7bmtqjotoU2Je+8jOeHg+ayuee6uOa1hui3jOi2hTIlKirvvJoiCiAi5oiq6IezMTE6MzDvvIzpk4LmtqjotoU1JeOAgeeis+mFuOmUgua2qOi2hTQl77yM5rKq6ZSh44CB6Iuv5LmZ54Ov44CB5rCi5rCn5YyW6ZSC44CB5aSa5pm256GF5rao6LaFMiXvvIwiCiAi5rKq6ZOc44CB5rKq6YeR44CB546755KD5rao6LaFMSXvvJvot4zluYXmlrnpnaLnh4PmsrnjgIHnurjmtYbjgIHoi7nmnpzot4zotoUyJe+8jOayqumVjeOAgeaypemdkuOAgeayqumTnei3jOi2hTEl44CCIgogIui0temHkeWxnuS4jumTguaXj+mHkeWxnuWQjOatpeaLieWNh++8jOmSr+OAgemTguOAgeayqumTtumihua2qOWFqOW4guWcuuOAgiIKICLvvIjmnaXmupDvvJpb5Lit5Zu96K+B5Yi4572RXShodHRwczovL3d3dy5jbnN0b2NrLmNvbS9jb21tb25EZXRhaWwvODM3NzczKe+9nOWPkeW4g++8mjEy5pyIM+aXpSAxMTozMOWNiOebmO+8iSIpCgpyZXBsYWNlX2xpbmUoIi0gKirmuK/ogqHljYjnm5jmgZLmjIfot4wwLjg0JSIsCiAiLSAqKua4r+iCoeWNiOebmOaBkuaMh+i3jDAuODQl5oqlMjI0NzIuMzjngrnvvIzmgZLnlJ/np5HmioDot4wwLjY5Je+8jOeUn+eJqeWMu+iNr+mAhuWKv+i1sOW8uioq77yaIgogIuWbveS8geaMh+aVsOi3jDEuMjIl77yM56eR572R6IKh5pmu6LeM77yM5bCP57Gz44CB576O5Zui44CB55m+5bqm6LeM6LaFMiXvvJvlurfmlrnnlJ/nianmtqjotoU4Jemihui3ke+8jCIKICLljZrlvanogqHlj5fot6jlooPotYzljZrpmLLmsrvmnaHkvovlh7rngonljovliLbvvIzmsLjliKnmvrPpl6jot4zotoUzJe+8jOeQhuaDs+axvei9pui3jOi/kTMl44CCIgogIu+8iOadpea6kO+8mlvmlrDmtarotKLnu49dKGh0dHBzOi8vZmluYW5jZS5zaW5hLmNvbS5jbi9zdG9jay9oa3N0b2NrL21hcmtldGFsZXJ0cy8yMDI2LTEyLTAzL2RvYy1pbmthdnFlazkwNDI4NDkuc2h0bWwp772c5Y+R5biD77yaMTLmnIgz5pelIDEyOjAw5Y2I6Ze05pS255uY77yJIikKCnVuaXEgPSBsZW4oc2V0KHJlLmZpbmRhbGwociJcXVwoKGh0dHBzPzovL1teXCldKylcKSIsIHMpKSkKcyA9IHJlLnN1YihyIu+8iFxkK+adoeWUr+S4gOmTvuaOpeWdh+i/lOWbniAyMDDvvIkiLCAi77yIJWTmnaHllK/kuIDpk77mjqXlnYfov5Tlm54gMjAw77yJIiAlIHVuaXEsIHMpCmlvLm9wZW4ocCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZShzKQpwcmludCgibGVuICVkIC0+ICVkIHwgdW5pcSAlZCIgJSAoYmVmb3JlLCBsZW4ocyksIHVuaXEpKQpmb3IgbSBpbiByZS5maW5kaXRlcihyIl4tIFwqXCoo5Zu95YaF5ZWG5ZOB5pyf5biC5Y2I55uY5aSa5pWw5LiK5raofOa4r+iCoeWNiOebmOaBkuaMhykiLCBzLCByZS5NKToKICAgIGkgPSBtLnN0YXJ0KCk7IGogPSBzLmZpbmQoIlxuXG4iLCBpKQogICAgc2VnID0gc1tpOmpdCiAgICBib2R5ID0gcmUuc3ViKHIi77yI5p2l5rqQ77yaLio/77yJJCIsICIiLCBzZWcpCiAgICBib2R5ID0gcmUuc3ViKHIiXlwtIFwqXCouKz9cKlwq77yaIiwgIiIsIGJvZHkpCiAgICBwcmludChtLmdyb3VwKDEpLCAi5q2j5paH57qmIiwgbGVuKGJvZHkpLCAi5a2XIikKYXNzZXJ0IGxlbihzKSA8IGJlZm9yZQpwcmludCgiQVNTRVJUIE9LIik=
+# -*- coding: utf-8 -*-
+import re, io
+
+p = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻午报_2026-12-03.md"
+s = io.open(p, encoding="utf-8").read()
+before = len(s)
+
+def replace_line(start_marker, new_text):
+    global s
+    i = s.find(start_marker)
+    assert i >= 0, start_marker[:20]
+    j = s.find("\n\n", i)
+    s = s[:i] + new_text + s[j:]
+
+replace_line("- **国内商品期市午盘多数上涨",
+ "- **国内商品期市午盘多数上涨，钯涨超9%、沪银涨超6%，燃油纸浆跌超2%**："
+ "截至11:30，铂涨超5%、碳酸锂涨超4%，沪锡、苯乙烯、氢氧化锂、多晶硅涨超2%，"
+ "沪铜、沪金、玻璃涨超1%；跌幅方面燃油、纸浆、苹果跌超2%，沪镍、沥青、沪铝跌超1%。"
+ "贵金属与铂族金属同步拉升，钯、铂、沪银领涨全市场。"
+ "（来源：[中国证券网](https://www.cnstock.com/commonDetail/837773)｜发布：12月3日 11:30午盘）")
+
+replace_line("- **港股午盘恒指跌0.84%",
+ "- **港股午盘恒指跌0.84%报22472.38点，恒生科技跌0.69%，生物医药逆势走强**："
+ "国企指数跌1.22%，科网股普跌，小米、美团、百度跌超2%；康方生物涨超8%领跑，"
+ "博彩股受跨境赌博防治条例出炉压制，永利澳门跌超3%，理想汽车跌近3%。"
+ "（来源：[新浪财经](https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-03/doc-inkavqek9042849.shtml)｜发布：12月3日 12:00午间收盘）")
+
+uniq = len(set(re.findall(r"\]\((https?://[^\)]+)\)", s)))
+s = re.sub(r"（\d+条唯一链接均返回 200）", "（%d条唯一链接均返回 200）" % uniq, s)
+io.open(p, "w", encoding="utf-8").write(s)
+print("len %d -> %d | uniq %d" % (before, len(s), uniq))
+for m in re.finditer(r"^- \*\*(国内商品期市午盘多数上涨|港股午盘恒指)", s, re.M):
+    i = m.start(); j = s.find("\n\n", i)
+    seg = s[i:j]
+    body = re.sub(r"（来源：.*?）$", "", seg)
+    body = re.sub(r"^\- \*\*.+?\*\*：", "", body)
+    print(m.group(1), "正文约", len(body), "字")
+assert len(s) < before
+print("ASSERT OK")

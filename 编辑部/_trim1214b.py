@@ -1,1 +1,15 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KcCA9ICcwNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vml6nmiqVfMjAyNi0xMi0xNC5tZCcKdCA9IG9wZW4ocCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCnJlcHMgPSBbCigi5Zu95Lqn5ZOB54mM5Ye66LSnMTYyMC4x5LiH6YOo77yM5LiL6ZmNMzAuMyXvvIzljaDmr5Q3Ny41Je+8jOaZuuiDveaJi+acuuWHuui0pzE5ODYuMeS4h+mDqOOAgeS4i+mZjTMwLjkl44CCIiwKICLlm73kuqflk4HniYzlh7rotKcxNjIwLjHkuIfpg6jvvIzkuIvpmY0zMC4zJe+8jOWNoOavlDc3LjUl44CCIiksCigi5b2T5Zyw5pe26Ze0MTLmnIgxMeaXpe+8jOS4gOWwgeiHtE9wZW5BSeS4jkFudGhyb3BpY+eahOWFrOW8gOS/oeWPkeW4g++8jOaIquiHszEz5pel6IGU572y6ICF6LaFMjAw5Lq677yM5YyF5ousMjAxNeW5tOWbvueBteWlluW+l+S4u+OAgeWFrOmSpeWvhueggeWtpuWFiOmpsU1hcnRpbiBIZWxsbWFu44CC5q2k5YmNQW50aHJvcGlj5pu05pawQ2xhdWRl55So5oi35pS/562W77yM56aB5q2i5qih5Z6L5Zue562U5a+G56CB5a2m55u45YWz5pWw5a2m6Zeu6aKY77yMT3BlbkFJ5Lqm5aKe6K6+57G75Ly86ZmQ5Yi244CC5a2m6ICF56ew77yM6ZmQ5Yi25YmK5byx5YW25rWL6K+V5LqS6IGU572R5Yqg5a+G57O757uf55qE6IO95Yqb77yM6KaB5rGC5ZCR5ZCI5qC856CU56m25Lq65ZGY6ICM6Z2e5pmu6YCa5YWs5LyX5oGi5aSN6K6/6Zeu44CCIiwKICLlvZPlnLDml7bpl7QxMuaciDEx5pel77yM5LiA5bCB6Ie0T3BlbkFJ5LiOQW50aHJvcGlj55qE5YWs5byA5L+h5Y+R5biD77yM5oiq6IezMTPml6XogZTnvbLogIXotoUyMDDkurrvvIzlkKsyMDE15bm05Zu+54G15aWW5b6X5Li7TWFydGluIEhlbGxtYW7jgILmraTliY1BbnRocm9waWPmm7TmlrBDbGF1ZGXnlKjmiLfmlL/nrZbvvIznpoHmraLmqKHlnovlm57nrZTlr4bnoIHlrabnm7jlhbPmlbDlrabpl67popjvvIxPcGVuQUnkuqblop7orr7nsbvkvLzpmZDliLbjgILlrabogIXnp7DpmZDliLbliYrlvLHlhbbmtYvor5XliqDlr4bns7vnu5/nmoTog73lipvvvIzopoHmsYLlkJHlkIjmoLznoJTnqbbkurrlkZjmgaLlpI3orr/pl67jgIIiKSwKXQpmb3IgYSwgYiBpbiByZXBzOgogICAgaWYgYSBub3QgaW4gdDoKICAgICAgICBwcmludCgnTUlTUzonLCBhWzozMF0pCiAgICB0ID0gdC5yZXBsYWNlKGEsIGIpCm9wZW4ocCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZSh0KQpwcmludCgnZG9uZScpCg==
+# -*- coding: utf-8 -*-
+p = '05_归档/2026-12/新闻早报_2026-12-14.md'
+t = open(p, encoding='utf-8').read()
+reps = [
+("国产品牌出货1620.1万部，下降30.3%，占比77.5%，智能手机出货1986.1万部、下降30.9%。",
+ "国产品牌出货1620.1万部，下降30.3%，占比77.5%。"),
+("当地时间12月11日，一封致OpenAI与Anthropic的公开信发布，截至13日联署者超200人，包括2015年图灵奖得主、公钥密码学先驱Martin Hellman。此前Anthropic更新Claude用户政策，禁止模型回答密码学相关数学问题，OpenAI亦增设类似限制。学者称，限制削弱其测试互联网加密系统的能力，要求向合格研究人员而非普通公众恢复访问。",
+ "当地时间12月11日，一封致OpenAI与Anthropic的公开信发布，截至13日联署者超200人，含2015年图灵奖得主Martin Hellman。此前Anthropic更新Claude用户政策，禁止模型回答密码学相关数学问题，OpenAI亦增设类似限制。学者称限制削弱其测试加密系统的能力，要求向合格研究人员恢复访问。"),
+]
+for a, b in reps:
+    if a not in t:
+        print('MISS:', a[:30])
+    t = t.replace(a, b)
+open(p, 'w', encoding='utf-8').write(t)
+print('done')

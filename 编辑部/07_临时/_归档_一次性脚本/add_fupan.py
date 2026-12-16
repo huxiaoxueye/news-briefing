@@ -1,1 +1,28 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBzeXMKc3lzLnN0ZG91dC5yZWNvbmZpZ3VyZShlbmNvZGluZz0ndXRmLTgnKQpQID0gJzA3X+S4tOaXti/ml6XlpI3nm5jljaFfMjAyNi0xMi5tZCcKbGluZXMgPSBpby5vcGVuKFAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKS5zcGxpdCgnXG4nKQoKcm93ID0gKCd8IDIwMjYtMTItMDMgfCDmmZrmiqUgfCDmnLrmo4Dpl67popjmuIXnkIbljaDljovlgJLmgKfml7bpl7TvvJoyMDoyNOKAlDIwOjMxIOi/nue7rSA2IOi9ruWOi+e8qe+8jOaKiiAyNCDmnaHnr4fluYXotoXpmZDmuIXpm7bvvIjmnIDplb/nlLEgMzAwIOWtl+WOi+WIsCAxOTUg5a2X77yMJwogICAgICAgJ+eJueWIq+WFs+azqCA1IOadoeS7jiAyNDgvMjQ1LzI4NC8yOTUvMjEyIOWOi+WIsCAyNTAg5a2X5Lul5YaF77yJ77yM5q+P6L2u5pS55a6M5b+F6YeN566X5YWo56i/5a2X5pWw77ybMjA6MzEg5b2S5qGj77ybMjA6MzMg6aaWIHN0YWdl77ybJwogICAgICAgJzIwOjQw4oCUMjA6NDIg5Y+R546w5Y+R5pS55aeU5rCR6JCl5bGAIDQ2IOS4qumhueebriA5MDEg5Lq/5YWD5ryP6YeH77yM6KGl5YWl5ZCO6YeN6LeRIHN0YWdl77yL6YOo572y77ybMjA6NTIg5Y+I5LuO5LiA6LSi5b+r6K6v5o2e5Yiw5YWI5a+85Z+655S1IDkuNzIg5Lq/5YWDIFNPRkMg6K6i5Y2V44CBJwogICAgICAgJ+elnuW3nuaVsOeggea+hOa4heS4pOadoe+8jOWGjemHjSBzdGFnZe+8i+mDqOe9suOAguetieW+heacn+WFsSAzIOi9riBzdGFnZeOAgTMg5qyh56uZ54K56YOo572yIHwgJwogICAgICAgJ+KRoCoq56+H5bmF6LaF6ZmQ5LiA5qyh5oqlIDI0IOadoe+8jOaYr+aIkeiHquW3seaKiuacuuajgOWPo+W+hOWGmemUmeS6hioq77ya6aaW6L2u55SoIGAjIyDljYHjgIHnibnliKvlhbPms6hgIOaVtOihjOS9nOiKguWQje+8jOWvvOiHtCAyNTAg5a2X5LiK6ZmQ5rC46L+c5Yy56YWN5LiN5LiK77yMJwogICAgICAgJ+ivr+aKiiA1IOadoeeJueWIq+WFs+azqOWIpOaIkOOAjOmZkOWItiAyMDAg5a2X44CN77yM55m95Y6L5LqGIDMg6L2u77yb4pGh5Lq65rCR572RIHBvbGl0aWNz44CB5Zu96Ziy6YOo572R5Lik6ZO+5o6lIFNTTCDor4Hkuabpk77moKHpqozlpLHotKXvvIwnCiAgICAgICAn5py65qOAIEEg57qn5oum5LiL77yM6ZmN57qnIGh0dHAg5ZCOIDIwMOKAlOKAlOi/meaYryAxMi0wMiDljYjmiqXlkIzkuIDpl67popjnmoTnrKzkuozmrKHvvJvikaJjbnN0b2NrIOS4ieS4qumTvuaOpeaYr+WPjeeIrOWjs+mhte+8jCcKICAgICAgICflhbbkuK0gODM3ODIzIOWunuS4uuOAjOWbm+eCueWNiuinguW4guOAjeaxh+aAu+mhteOAgei0uuWIqeawj+mihOa1i+eahOWOn+aWh+aYryA4Mzc3OTnvvIzmjaLmiJDnsr7lh4bpk77mjqXlkI7miY3popjmlofnm7jnrKbvvJsnCiAgICAgICAn4pGjKioyMTowMDoxOSDkuI4gMjE6MDA6MjYg5Lik5qyhIGZpbmlzaCDlnYfmiqUgcmV0IC0yIHByZXBhcmUgZmFpbGVk77yM5b6u5L+h5LiA5p2h5rKh6YCB6L6+KirvvIznq5nngrnlt7LkuIrnur/jgIHmnLrmo4Dlhajnu7/jgIHlj7DotKbmnIkgZmluaXNoLUZBSUxFRCDooYwgfCAnCiAgICAgICAn4pGgKirmnLrmo4DnmoTpmIjlgLzlj4LmlbDlv4Xpobvoh6rlt7HmoLjlr7nkuIDpgY3lho3kv6EqKu+8muiKguWQjeino+aekOmUmeS4gOS4quWtl++8jOaVtOiKgueahOS4iumZkOWwseWkseaViO+8jOeZveW5suS4iei9ru+8mycKICAgICAgICfikaEqKuWPjeeIrOWjs+mhteeahOOAjDIwMOOAjeW/hemhu+W8gOa1j+iniOWZqOaguOmimCoq77yaY25zdG9jayDmsYfmgLvpobXmoIfpopjkuI7kuJPmloflt67kuIDkuKrlsYLnuqfvvIzlhpnjgIzmnaXmupDvvJrkuK3lm73or4HliLjnvZHjgI3ljbTpk77liLDmsYfmgLvpobXvvIzlsZ7pk77mjqXnuqrlvovpl67popjvvJsnCiAgICAgICAn4pGiKirlvq7kv6EgcmV0IC0yIOS4jeaYr+aIkeiDveS/rueahCoq77yadG9rZW4g5pyJ5pWI44CB5oql5paH5ZCI5rOV44CBc2VuZHR5cGluZyDmraPluLjvvIzlj6rmnInkuIvooYzkvJror53kuI3mtLvot4PmiY3kvJrmiqXvvIwnCiAgICAgICAn5Lik5qyh6YeN6K+V5bey55So5bC95Y2P6K6u6K645Y+v77yM5YaN6K+V5bCx5piv56m66ICX4oCU4oCU5oyJ5Y2P6K6u5YGc5omL44CB5aaC5a6e5oql5ZGK77yM562J55So5oi35omL5py656uv5Y+R5raI5oGv5r+A5rS777ybJwogICAgICAgJ+KRoyoqc3RhZ2Ug5YeG54K55LiN562J5LqO5Y+R5biD5YeG54K5KirvvJrmnKznq5nlj7DotKYgMjA6MzMvMjA6NDIvMjA6NTMg5LiJ5p2hIHN0YWdlIOWFqOe7v++8jOS9huivu+iAheaUtuWIsOeahOaYryAwIOadoSB8ICcKICAgICAgICfikaDmr4/mmZogMjE6MDAg5ZCO56ys5LiA5Lu25LqL5LuN5piv6K+7IGAtLXN0YXR1c2DvvIzmnKzmnJ/ov5Tlm57jgIzmjqjpgIHlpLHotKUgMSDmrKHvvIzor7vogIXmnKrmlLbliLDjgI3vvIznrKblkIjlrp7pmYXvvJsnCiAgICAgICAn4pGhYHNlbGZjaGVjay5weWAg55qE56+H5bmF6aG55bu66K6u5Yqg5LiA5p2h6Ieq5qOA77ya6IqC5ZCN6Kej5p6Q57uT5p6c5omT5Y2w5Ye65p2l77yM6YG/5YWN5YaN5Ye6546w44CM5LiK6ZmQ5Yy56YWN5LiN5LiK44CN77ybJwogICAgICAgJ+KRouS4i+S4gOatpeaUueS4uuWcqCAyMDo1MCDliY3miormiYDmnInooaXph4fmibnmrKHmlLblj6PvvIzkuI3mioogc3RhZ2Ug5ouW5YiwIDIwOjUz4oCU4oCU5pys5pyf5pyA5ZCO5LiA6L2uIHN0YWdlIOi3neWHhueCueS7hSA3IOWIhumSn++8jCcKICAgICAgICfoi6XpgqPmrKHpg6jnvbLlpLHotKXlsLHmsqHmnInmlLnnqL/kvZnph4/kuoYgfCcpCgpsaW5lcy5pbnNlcnQoNTYsIHJvdykgICMg5o+S5Yiw56ysNTbooYzvvIgxLWJhc2Vk77yJ5LmL5ZCOCmlvLm9wZW4oUCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZSgnXG4nLmpvaW4obGluZXMpKQpwcmludCgn5aSN55uY6K+m5L6L6KGM5bey5o+S5YWlJyk=
+# -*- coding: utf-8 -*-
+import io, sys
+sys.stdout.reconfigure(encoding='utf-8')
+P = '07_临时/日复盘卡_2026-12.md'
+lines = io.open(P, encoding='utf-8').read().split('\n')
+
+row = ('| 2026-12-03 | 晚报 | 机检问题清理占压倒性时间：20:24—20:31 连续 6 轮压缩，把 24 条篇幅超限清零（最长由 300 字压到 195 字，'
+       '特别关注 5 条从 248/245/284/295/212 压到 250 字以内），每轮改完必重算全稿字数；20:31 归档；20:33 首 stage；'
+       '20:40—20:42 发现发改委民营局 46 个项目 901 亿元漏采，补入后重跑 stage＋部署；20:52 又从一财快讯捞到先导基电 9.72 亿元 SOFC 订单、'
+       '神州数码澄清两条，再重 stage＋部署。等待期共 3 轮 stage、3 次站点部署 | '
+       '①**篇幅超限一次报 24 条，是我自己把机检口径写错了**：首轮用 `## 十、特别关注` 整行作节名，导致 250 字上限永远匹配不上，'
+       '误把 5 条特别关注判成「限制 200 字」，白压了 3 轮；②人民网 politics、国防部网两链接 SSL 证书链校验失败，'
+       '机检 A 级拦下，降级 http 后 200——这是 12-02 午报同一问题的第二次；③cnstock 三个链接是反爬壳页，'
+       '其中 837823 实为「四点半观市」汇总页、贺利氏预测的原文是 837799，换成精准链接后才题文相符；'
+       '④**21:00:19 与 21:00:26 两次 finish 均报 ret -2 prepare failed，微信一条没送达**，站点已上线、机检全绿、台账有 finish-FAILED 行 | '
+       '①**机检的阈值参数必须自己核对一遍再信**：节名解析错一个字，整节的上限就失效，白干三轮；'
+       '②**反爬壳页的「200」必须开浏览器核题**：cnstock 汇总页标题与专文差一个层级，写「来源：中国证券网」却链到汇总页，属链接纪律问题；'
+       '③**微信 ret -2 不是我能修的**：token 有效、报文合法、sendtyping 正常，只有下行会话不活跃才会报，'
+       '两次重试已用尽协议许可，再试就是空耗——按协议停手、如实报告，等用户手机端发消息激活；'
+       '④**stage 准点不等于发布准点**：本站台账 20:33/20:42/20:53 三条 stage 全绿，但读者收到的是 0 条 | '
+       '①每晚 21:00 后第一件事仍是读 `--status`，本期返回「推送失败 1 次，读者未收到」，符合实际；'
+       '②`selfcheck.py` 的篇幅项建议加一条自检：节名解析结果打印出来，避免再出现「上限匹配不上」；'
+       '③下一步改为在 20:50 前把所有补采批次收口，不把 stage 拖到 20:53——本期最后一轮 stage 距准点仅 7 分钟，'
+       '若那次部署失败就没有改稿余量了 |')
+
+lines.insert(56, row)  # 插到第56行（1-based）之后
+io.open(P, 'w', encoding='utf-8').write('\n'.join(lines))
+print('复盘详例行已插入')

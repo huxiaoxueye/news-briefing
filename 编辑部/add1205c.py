@@ -1,1 +1,22 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZSwgc3lzCgpQID0gIjA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+WNiOaKpV8yMDI2LTEyLTA1Lm1kIgpzID0gaW8ub3BlbihQLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKbyA9IGxlbihzKQoKYW5jaG9yID0gIi0gKirlsI/puY/msYflpKnkuI7ljbDlsLzpubDoiKrnrb7nvbLmiJjnlaXlkIjkvZzlpIflv5jlvZXvvIzpo57ooYzmsb3ovabluIPlsYDkuJzljZfkupoqKiIKYWRkID0gKCItICoq5Zu95a6257qn6ISR5py65o6l5Y+j5pWw5o2u5Lit5b+D56255bu65ZCv5Yqo77yM5Li05riv5a6e6aqM5a6k54m15aS05bu66K6+KirvvJoiCiAgICAgICAiMTLmnIg15pel5rWm5rGf5Yib5paw6K665Z2bMjAyNuiEkeacuuaOpeWPo+Wkp+S8muW8gOW5leW8j+S4iuWuo+W4g+WQr+WKqOetueW7uuOAguivpeS4reW/g+WumuS9jeiEkeacuuaVsOaNruaguOW/g+WfuuehgOiuvuaWve+8jCIKICAgICAgICLkvp3miZjpq5jmgKfog73nrpflipvlupXluqfjgIHoh6rkuLvlj6/mjqfmlbDmja7msrvnkIbkvZPns7vkuI7ooYzkuJrnuqflj6/kv6HmlbDmja7nqbrpl7TvvIzmsYfogZrlpJrmqKHmgIHjgIHlhajnsbvlnovohJHmnLrmjqXlj6PkuLTluorkuI7np5HnoJTmlbDmja7vvIwiCiAgICAgICAi5o+Q5L6b5pWw5o2u5YWo55Sf5ZG95ZGo5pyf566h55CG44CB6ZqQ56eB6K6h566X5Y2P5ZCM5YiG5p6Q44CB6ISR5py65o6l5Y+j5Z+65bqn5qih5Z6L6K6t57uD562J5LiA56uZ5byP5pyN5Yqh44CCIgogICAgICAgIu+8iOadpea6kO+8mlvkuJzmlrnotKLlr4xdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMDUzOTQ4MzkzNzg1Lmh0bWwp772cMTLmnIg15pelMTI6MDPvvIlcblxuIikKaWYgYW5jaG9yIG5vdCBpbiBzOgogICAgcHJpbnQoIk1JU1MiKTsgc3lzLmV4aXQoMSkKcyA9IHMucmVwbGFjZShhbmNob3IsIGFkZCArIGFuY2hvciwgMSkKCm4gPSBsZW4oc2V0KHJlLmZpbmRhbGwociJcXVwoKGh0dHBbXildKylcKSIsIHMpKSkKcyA9IHJlLnN1YihyIlxkK+adoeWUr+S4gOmTvuaOpSIsIHN0cihuKSArICLmnaHllK/kuIDpk77mjqUiLCBzKQoKaW8ub3BlbihQLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMpCnByaW50KCJvayBvcmlnPSVkIG5ldz0lZCBsaW5rcz0lZCIgJSAobywgbGVuKHMpLCBuKSk=
+# -*- coding: utf-8 -*-
+import io, re, sys
+
+P = "05_归档/2026-12/新闻午报_2026-12-05.md"
+s = io.open(P, encoding="utf-8").read()
+o = len(s)
+
+anchor = "- **小鹏汇天与印尼鹰航签署战略合作备忘录，飞行汽车布局东南亚**"
+add = ("- **国家级脑机接口数据中心筹建启动，临港实验室牵头建设**："
+       "12月5日浦江创新论坛2026脑机接口大会开幕式上宣布启动筹建。该中心定位脑机数据核心基础设施，"
+       "依托高性能算力底座、自主可控数据治理体系与行业级可信数据空间，汇聚多模态、全类型脑机接口临床与科研数据，"
+       "提供数据全生命周期管理、隐私计算协同分析、脑机接口基座模型训练等一站式服务。"
+       "（来源：[东方财富](https://finance.eastmoney.com/a/202612053948393785.html)｜12月5日12:03）\n\n")
+if anchor not in s:
+    print("MISS"); sys.exit(1)
+s = s.replace(anchor, add + anchor, 1)
+
+n = len(set(re.findall(r"\]\((http[^)]+)\)", s)))
+s = re.sub(r"\d+条唯一链接", str(n) + "条唯一链接", s)
+
+io.open(P, "w", encoding="utf-8").write(s)
+print("ok orig=%d new=%d links=%d" % (o, len(s), n))

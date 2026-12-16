@@ -1,1 +1,10 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KcCA9ICcwNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vml6nmiqVfMjAyNi0xMi0xNi5tZCcKcyA9IG9wZW4ocCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCmFuY2hvciA9ICItICoq5Lmg6L+R5bmz5Lya6KeB5be06KW/5oC757uf5Y2i5ouJKioiCm5ldyA9ICItICoq44CK5rGC5piv44CL5bCG5Y+R6KGo5Lmg6L+R5bmz6YeN6KaB5paH56ug44CK5omO5omO5a6e5a6e5bu66K6+546w5Luj5YyW5Lqn5Lia5L2T57O744CLKirvvJoxMuaciDE25pel5Ye654mI55qE56ysMjTmnJ/jgIrmsYLmmK/jgIvmnYLlv5flsIblj5HooajkuK3lhbHkuK3lpK7mgLvkuaborrDjgIHlm73lrrbkuLvluK3jgIHkuK3lpK7lhpvlp5TkuLvluK3kuaDov5HlubPnmoTph43opoHmlofnq6DjgIrmiY7miY7lrp7lrp7lu7rorr7njrDku6PljJbkuqfkuJrkvZPns7vjgIvvvIzns7vkuaDov5HlubPmgLvkuaborrAyMDE35bm0MTDmnIjoh7MyMDI25bm0MeaciOacn+mXtOacieWFs+mHjeimgeiuuui/sOeahOiKguW9leOAguaWh+eroOaMh+WHuu+8jOeOsOS7o+WMluS6p+S4muS9k+ezu+W6lOWFt+Wkh+aZuuiDveWMluOAgee7v+iJsuWMluOAgeiejeWQiOWMluS4ieS4quWfuuacrOeJueW+ge+8jOespuWQiOWujOaVtOaAp+OAgeWFiOi/m+aAp+OAgeWuieWFqOaAp+S4ieS4quWfuuacrOimgeaxgu+8m+mqqOW5suaYr+WFiOi/m+WItumAoOS4mu+8jOimgeS/neaMgeWItumAoOS4muWQiOeQhuavlOmHjeOAgeWkp+WKm+WPkeWxleWFiOi/m+WItumAoOS4muOAgu+8iOadpea6kO+8mlvkurrmsJHnvZFdKGh0dHBzOi8vcG9saXRpY3MucGVvcGxlLmNvbS5jbi9uMS8yMDI2LzEyMTUvYzEwMDEtNDA4NTE4OTYuaHRtbCnvvZzlj5HluIPvvJoxMuaciDE15pel77yJXG5cbiIKYXNzZXJ0IGFuY2hvciBpbiBzCnMgPSBzLnJlcGxhY2UoYW5jaG9yLCBuZXcgKyBhbmNob3IsIDEpCnMgPSBzLnJlcGxhY2UoJ++8iDQ15p2h5ZSv5LiA6ZO+5o6l5Z2H6L+U5ZueIDIwMO+8iScsICfvvIg0NuadoeWUr+S4gOmTvuaOpeWdh+i/lOWbniAyMDDvvIknKQpvcGVuKHAsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKcHJpbnQoJ29rJykK
+# -*- coding: utf-8 -*-
+p = '05_归档/2026-12/新闻早报_2026-12-16.md'
+s = open(p, encoding='utf-8').read()
+anchor = "- **习近平会见巴西总统卢拉**"
+new = "- **《求是》将发表习近平重要文章《扎扎实实建设现代化产业体系》**：12月16日出版的第24期《求是》杂志将发表中共中央总书记、国家主席、中央军委主席习近平的重要文章《扎扎实实建设现代化产业体系》，系习近平总书记2017年10月至2026年1月期间有关重要论述的节录。文章指出，现代化产业体系应具备智能化、绿色化、融合化三个基本特征，符合完整性、先进性、安全性三个基本要求；骨干是先进制造业，要保持制造业合理比重、大力发展先进制造业。（来源：[人民网](https://politics.people.com.cn/n1/2026/1215/c1001-40851896.html)｜发布：12月15日）\n\n"
+assert anchor in s
+s = s.replace(anchor, new + anchor, 1)
+s = s.replace('（45条唯一链接均返回 200）', '（46条唯一链接均返回 200）')
+open(p, 'w', encoding='utf-8').write(s)
+print('ok')

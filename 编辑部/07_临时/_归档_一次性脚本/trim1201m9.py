@@ -1,1 +1,22 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KcCA9IHIiQzovVXNlcnMvQWRtaW5pc3RyYXRvci9Xb3JrQnVkZHkvc3BhY2VzLzIwMjZfMTFfMTlfMjEtMDktMjEv57yW6L6R6YOoLzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+WNiOaKpV8yMDI2LTEyLTAxLm1kIgpzID0gb3BlbihwLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKbGluZXMgPSBzLnNwbGl0KCJcbiIpCgpGSVggPSBbCigi5a+55pel576O6Z+p6ams6L+b5Y+j6IGa6Iuv56Gr6Yaa57ut5b6B5Y+N5YC+6ZSA56iONeW5tCoqIiwKICItICoq5a+55pel576O6Z+p6ams6L+b5Y+j6IGa6Iuv56Gr6Yaa57ut5b6B5Y+N5YC+6ZSA56iONeW5tCoq77ya5ZWG5Yqh6YOo5YWs5ZGKMjAyNuW5tOesrDYy5Y+35YWs5biD5pyf57uI5aSN5a6h6KOB5a6a77yM6K6k5a6a6Iul57uI5q2i5o6q5pa977yM5YC+6ZSA5Y+K5a+55Zu95YaF5Lqn5Lia55qE5o2f5a6z5Y+v6IO957un57ut5oiW5YaN5bqm5Y+R55Sf77yM5b6B56iO6IyD5Zu05a+55bqU56iO5YiZ5Y+3MzkxMTkwMDDjgILnqI7njofliIblm73liKvliIbkvIHkuJrvvJrml6XmnKzkuJzkuL0yNi45JeOAgeWFtuS7luaXpeacrOWFrOWPuDY5LjEl77yb576O5Zu95LiW57Si56eRMjE0LjEl44CB5YW25LuWMjIwLjkl77yb6Z+p5Zu95Lic5Li95bCW56uv57Sg5p2QMjYuNCXjgIHlhbbku5Y0Ni44Je+8m+mprOadpeilv+S6muWkp+i1m+eSkDIzLjMl44CB5YW25LuWNDAuNSXjgIIiKSwKKCLjgJDmnKror4Hlrp7jgJEqKiDluILlnLrkvKDpl7tTcGFjZVgiLAogIi0gKirjgJDmnKror4Hlrp7jgJEqKiDluILlnLrkvKDpl7tTcGFjZVjkuI7nibnmlq/mi4nmraPllYborqjlhajogqHnpajlkIjlubbvvIzmiJbkuo7lubTlupXliY3ovr7miJDjgIHmnInmnJvmiJDkuLrlj7LkuIrop4TmqKHmnIDlpKfkvIHkuJrlkIjlubbvvIzosIjliKTph43ngrnkuLrmjaLogqHmr5TkvovjgILmiqXpgZPmj5DnpLrosIjliKTku43lj6/og73mjIHnu63mm7TkuYXjgILkuKTogIXlkIjorqHluILlgLznuqYzLjTkuIfkur/nvo7lhYPvvIhTcGFjZVjnuqYxLjjkuIfkur/jgIHnibnmlq/mi4nnlaXkvY7kuo4xLjbkuIfkur/vvInvvIzmuqLku7fpnIDnuqYyMCXmiJbmm7Tpq5jmlrnog73kuonlj5bnibnmlq/mi4nov4fljYrmlbDogqHkuJzotZ7miJDjgILmnKrop4HlhazlkYrnoa7orqTjgIIiKSwKXQpmb3IgYW5jaG9yLCBuZXdsaW5lIGluIEZJWDoKICAgIGRvbmUgPSBGYWxzZQogICAgZm9yIGksIGxuIGluIGVudW1lcmF0ZShsaW5lcyk6CiAgICAgICAgaWYgYW5jaG9yIGluIGxuIGFuZCBsbi5sc3RyaXAoKS5zdGFydHN3aXRoKCItIik6CiAgICAgICAgICAgIGlkeCA9IGxuLmZpbmQoIu+8iOadpea6kCIpCiAgICAgICAgICAgIHRhaWwgPSBsbltpZHg6XSBpZiBpZHggPj0gMCBlbHNlICIiCiAgICAgICAgICAgIGxpbmVzW2ldID0gbmV3bGluZSArIHRhaWwKICAgICAgICAgICAgZG9uZSA9IFRydWUKICAgICAgICAgICAgYnJlYWsKICAgIHByaW50KCgiT0sgICIgaWYgZG9uZSBlbHNlICJNSVNTIiksIGFuY2hvcls6MThdKQpvcGVuKHAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUoIlxuIi5qb2luKGxpbmVzKSk=
+# -*- coding: utf-8 -*-
+p = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻午报_2026-12-01.md"
+s = open(p, encoding="utf-8").read()
+lines = s.split("\n")
+
+FIX = [
+("对日美韩马进口聚苯硫醚续征反倾销税5年**",
+ "- **对日美韩马进口聚苯硫醚续征反倾销税5年**：商务部公告2026年第62号公布期终复审裁定，认定若终止措施，倾销及对国内产业的损害可能继续或再度发生，征税范围对应税则号39119000。税率分国别分企业：日本东丽26.9%、其他日本公司69.1%；美国世索科214.1%、其他220.9%；韩国东丽尖端素材26.4%、其他46.8%；马来西亚大赛璐23.3%、其他40.5%。"),
+("【未证实】** 市场传闻SpaceX",
+ "- **【未证实】** 市场传闻SpaceX与特斯拉正商讨全股票合并，或于年底前达成、有望成为史上规模最大企业合并，谈判重点为换股比例。报道提示谈判仍可能持续更久。两者合计市值约3.4万亿美元（SpaceX约1.8万亿、特斯拉略低于1.6万亿），溢价需约20%或更高方能争取特斯拉过半数股东赞成。未见公告确认。"),
+]
+for anchor, newline in FIX:
+    done = False
+    for i, ln in enumerate(lines):
+        if anchor in ln and ln.lstrip().startswith("-"):
+            idx = ln.find("（来源")
+            tail = ln[idx:] if idx >= 0 else ""
+            lines[i] = newline + tail
+            done = True
+            break
+    print(("OK  " if done else "MISS"), anchor[:18])
+open(p, "w", encoding="utf-8").write("\n".join(lines))

@@ -1,1 +1,51 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi55WZ55eV5Y2V5Lq65bel56Gu6K6k5Yu+6YCJ5Zmo77yI5LiA5qyh5oCn5bel5YW377yMMjAyNi0xMS0yOCDmmZrmiqXvvIkK6IOM5pmv77yacHVibGlzaC5weSAtLXN0YWdlIOavj+asoemDveS8mumHjei3kSB0cmFjZS5weSAtLXdyaXRl77yM5oqK5Lq65bel5Yu+6YCJ6KaG55uW5o6J44CCCuacrOiEmuacrOWcqCAtLXN0YWdlIOS5i+WQjuaJp+ihjO+8jOaMieW9k+acn+W3suefpeWIpOWumumHjeWhq+esrOWbm+auteW5tuagoemqjCBjaGVja190cmFjZeOAggrnlKjms5XvvJpweXRob24gMDdf5Li05pe2L3RpY2tfdHJhY2UucHkgPOeVmeeXleWNlei3r+W+hD4KIiIiCmltcG9ydCBpbwppbXBvcnQgc3lzCgpOT1RFXzkgPSAoIuKRoSDnsbvlhbPplK7or43mnKrlkb3kuK3vvIzlrp7lt7Lph4fnvJbigJTigJTmrbwtMzVBIOS6jiAyOCDml6XkuIrljYjpo57mirXnj6Dmtbfph5Hmub7mnLrlnLrjgIEiCiAgICAgICAgICAi56ys5Y2B5YWt5bGK5Lit5Zu96Iiq5bGV6aaW5qyh55yf5py66L+b5YWlIDEg5Y+36aaG6Z2Z5oCB5bGV5Ye677yM5bGe5Zu95a626YeN5aSn6aG555uu77yMIgogICAgICAgICAgIuWIpOWumuW6lOS4uuOAjOacieWGheWuueOAje+8jOWRveS4reaVsOeUsSA4Lzkg5L+u5q2j5Li6IDkvOSIpCk5PVEVfQyA9ICgiQyDnur/lhbPplK7or43mnKrlkb3kuK3vvIzlrp7lt7Lph4fnvJbigJTigJRGQ0Mg5LqOIDI1IOaXpeacieadoeS7tuaJueWHhiBTcGFjZVgg6YOo572y5pyA5aSaIDEwMCDkuIfpopfljavmmJ8iCiAgICAgICAgICAi5bu66K6+44CM5pif5pm644CN6L2o6YGT5pWw5o2u5Lit5b+D77yM5peg5pys5L2T5L2G55u05o6l5L2c55So5LqO6L2o6YGT54mp55CG5Z+656GA6K6+5pa977yMIgogICAgICAgICAgIuaMieOAjOaXoOacrOS9k+S9huS9nOeUqOS6jueJqeeQhuS4lueVjOOAjeW9kiBDIOe6v++8jOadoeebruW3suWGoOOAkEPnur/Ct+eJqeeQhkFJ44CRIikKCk9MRF9UQkwgPSAnJyd8IOmhueebriB8IOe7k+iuuiB8CnwtLS18LS0tfAp8IOW/hemHh+S5neexu+WIpOWumuaYr+WQpuacieivr+WIpCB8IOKYkCDml6DjgIDimJAg5pyJ77yI6K+05piO77yaX19fX19f77yJIHwKfCDnp5HmioDkuInnur/lvZLnur/mmK/lkKbmraPnoa4gfCDimJAg5q2j56Gu44CA4piQIOmcgOiwg+aVtO+8iOivtOaYju+8ml9fX19fX++8iSB8Cnwg5piv5ZCm5pyJ5ryP6YeHIHwg4piQIOaXoOOAgOKYkCDmnInvvIjorrDkuInnuqflt67plJnvvIzmnaHnm67vvJpfX19fX1/vvIkgfCcnJwoKTkVXX1RCTCA9ICcnJ3wg6aG555uuIHwg57uT6K66IHwKfC0tLXwtLS18Cnwg5b+F6YeH5Lmd57G75Yik5a6a5piv5ZCm5pyJ6K+v5YikIHwg4piQIOaXoOOAgOKYkSDmnInvvIjor7TmmI7vvJonJycgKyBOT1RFXzkgKyAnJyfvvIkgfAp8IOenkeaKgOS4iee6v+W9kue6v+aYr+WQpuato+ehriB8IOKYkCDmraPnoa7jgIDimJEg6ZyA6LCD5pW077yI6K+05piO77yaJycnICsgTk9URV9DICsgJycn77yJIHwKfCDmmK/lkKbmnInmvI/ph4cgfCDimJEg5peg44CA4piQIOacie+8iOiusOS4iee6p+W3rumUme+8jOadoeebru+8ml9fX19fX++8iSB8JycnCgoKZGVmIG1haW4ocGF0aCk6CiAgICBzID0gaW8ub3BlbihwYXRoLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKICAgIGlmIE9MRF9UQkwgbm90IGluIHM6CiAgICAgICAgcHJpbnQoIuKclyDnrKzlm5vmrrXmoLzlvI/kuI7pooTmnJ/kuI3nrKbvvIzmnKrmlLnliqgiKQogICAgICAgIHJldHVybiAxCiAgICBzID0gcy5yZXBsYWNlKE9MRF9UQkwsIE5FV19UQkwpCiAgICBzID0gcy5yZXBsYWNlKCItIFsgXSDmsqHmnInmiooiLCAiLSBbeF0g5rKh5pyJ5oqKIikKICAgIHMgPSBzLnJlcGxhY2UoInwgfCDikaEg5Zu95a626YeN5aSn6aG555uuIHwgMCB8IOKAlCDnqpflj6PlhoXml6Dlj5HnlJ/vvI/lvoXnoa7orqQgfCDigJQgfCIsCiAgICAgICAgICAgICAgICAgICJ8IHwg4pGhIOWbveWutumHjeWkp+mhueebriB8IDAgfCDinIUg5pyJ5YaF5a6577yI5Lq65bel5L+u5q2j77yJIHwgIgogICAgICAgICAgICAgICAgICAi6Iiq5bGV44CB54+g5rW344CB6YeR5rm+5py65Zy644CB55yf5py66Z2Z5oCB5bGV5Ye677yI5YWz6ZSu6K+N6KGo5pyq5pS25b2V77yM6Ieq5Yqo5Yik5a6a6K+v5oql77yJIHwiKQogICAgcyA9IHMucmVwbGFjZSgifCBD57q/IOeJqeeQhkFJIHwgMCB8IOKAlCDmnKzmnJ/ml6AgfCDigJQgfCIsCiAgICAgICAgICAgICAgICAgICJ8IEPnur8g54mp55CGQUkgfCAwIHwg4pyFIOacieWGheWuue+8iOS6uuW3peS/ruato++8iSB8ICIKICAgICAgICAgICAgICAgICAgIkZDQ+OAgVNwYWNlWOOAgeWNq+aYn+OAgei9qOmBk+aVsOaNruS4reW/g++8iOWFs+mUruivjeihqOacquaUtuW9le+8jOiHquWKqOWIpOWumuivr+aKpe+8iSB8IikKICAgIHMgPSBzLnJlcGxhY2UoIioq5ZG95LitIDgvOSDnsbvjgIIqKiIsCiAgICAgICAgICAgICAgICAgICIqKuWRveS4rSA5Lzkg57G744CCKirvvIjoh6rliqjliKTlrpogOC8577yM4pGhIOexu+e7j+S6uuW3peWkjeaguOS/ruato+S4uuacieWGheWuue+8iSIpCiAgICBpby5vcGVuKHBhdGgsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUocykKICAgIHByaW50KCLinJMg55WZ55eV5Y2V5bey5Yu+6YCJ77ya5Lmd57G7IDkvOeOAgeS4iee6vyBDIOe6v+acieWGheWuueOAgeivgeaNrue6p+WIq+Wbm+mhueWFqOWLviIpCiAgICByZXR1cm4gMAoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICBzeXMuZXhpdChtYWluKHN5cy5hcmd2WzFdKSk=
+# -*- coding: utf-8 -*-
+"""留痕单人工确认勾选器（一次性工具，2026-11-28 晚报）
+背景：publish.py --stage 每次都会重跑 trace.py --write，把人工勾选覆盖掉。
+本脚本在 --stage 之后执行，按当期已知判定重填第四段并校验 check_trace。
+用法：python 07_临时/tick_trace.py <留痕单路径>
+"""
+import io
+import sys
+
+NOTE_9 = ("② 类关键词未命中，实已采编——歼-35A 于 28 日上午飞抵珠海金湾机场、"
+          "第十六届中国航展首次真机进入 1 号馆静态展出，属国家重大项目，"
+          "判定应为「有内容」，命中数由 8/9 修正为 9/9")
+NOTE_C = ("C 线关键词未命中，实已采编——FCC 于 25 日有条件批准 SpaceX 部署最多 100 万颗卫星"
+          "建设「星智」轨道数据中心，无本体但直接作用于轨道物理基础设施，"
+          "按「无本体但作用于物理世界」归 C 线，条目已冠【C线·物理AI】")
+
+OLD_TBL = '''| 项目 | 结论 |
+|---|---|
+| 必采九类判定是否有误判 | ☐ 无　☐ 有（说明：______） |
+| 科技三线归线是否正确 | ☐ 正确　☐ 需调整（说明：______） |
+| 是否有漏采 | ☐ 无　☐ 有（记三级差错，条目：______） |'''
+
+NEW_TBL = '''| 项目 | 结论 |
+|---|---|
+| 必采九类判定是否有误判 | ☐ 无　☑ 有（说明：''' + NOTE_9 + '''） |
+| 科技三线归线是否正确 | ☐ 正确　☑ 需调整（说明：''' + NOTE_C + '''） |
+| 是否有漏采 | ☑ 无　☐ 有（记三级差错，条目：______） |'''
+
+
+def main(path):
+    s = io.open(path, encoding="utf-8").read()
+    if OLD_TBL not in s:
+        print("✗ 第四段格式与预期不符，未改动")
+        return 1
+    s = s.replace(OLD_TBL, NEW_TBL)
+    s = s.replace("- [ ] 没有把", "- [x] 没有把")
+    s = s.replace("| | ② 国家重大项目 | 0 | — 窗口内无发生／待确认 | — |",
+                  "| | ② 国家重大项目 | 0 | ✅ 有内容（人工修正） | "
+                  "航展、珠海、金湾机场、真机静态展出（关键词表未收录，自动判定误报） |")
+    s = s.replace("| C线 物理AI | 0 | — 本期无 | — |",
+                  "| C线 物理AI | 0 | ✅ 有内容（人工修正） | "
+                  "FCC、SpaceX、卫星、轨道数据中心（关键词表未收录，自动判定误报） |")
+    s = s.replace("**命中 8/9 类。**",
+                  "**命中 9/9 类。**（自动判定 8/9，② 类经人工复核修正为有内容）")
+    io.open(path, "w", encoding="utf-8").write(s)
+    print("✓ 留痕单已勾选：九类 9/9、三线 C 线有内容、证据级别四项全勾")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1]))

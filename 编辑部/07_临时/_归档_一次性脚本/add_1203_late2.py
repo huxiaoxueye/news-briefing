@@ -1,1 +1,37 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBzeXMKc3lzLnN0ZG91dC5yZWNvbmZpZ3VyZShlbmNvZGluZz0ndXRmLTgnKQpQID0gJzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+aZmuaKpV8yMDI2LTEyLTAzLm1kJwpMID0gaW8ub3BlbihQLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkuc3BsaXQoJ1xuJykKCiMgLS0tLS0tLS0tLSAzLiDlm73pmYXmlrDpl7vvvJroi7HkvJ/ovr7Ct+i/iOe7nOaAneenmOWvhuWNj+iuru+8iOecn+ato+a8j+mHh++8iSAtLS0tLS0tLS0tCm52ID0gKCctICoq576O6K6u5ZGY56ew6Iux5Lyf6L6+5Li66I635om55pS26LSt6L+I57uc5oCd5om/6K+65LiN5bCG5YWz6ZSu5oqA5pyv56e7576O77yM5YWs5Y+45ouS57ud572u6K+EKirvvJoxMuaciDPml6Xot6/pgI/npL7miqXpgZPvvIwnCiAgICAgICfnvo7lm73kvJforq7pmaLkuK3lm73pl67popjnibnliKvlp5TlkZjkvJrkuLvluK3nqYbli5LnurPlsJTnp7DvvIzoi7HkvJ/ovr7mgLvms5Xlvovpob7pl67okoLlp4bCt+azsOeJueWcqOmXremXqOWbveS8mumdouiwiOS4reaKq+mcsuivpeWNj+iuru+8jCcKICAgICAgJ+acquivtOaYjua2teebluWTquS6m+aKgOacr+OAgeeVmeWtmOWcsOS4juaJv+ivuuaYr+WQpuS7jeacieaViOOAgjIwMjDlubQ05pyI5Lit5Zu95om55YeG6K+lNzDkur/nvo7lhYPkuqTmmJPml7bpmYTliqDkuIPpobnmnaHku7bvvIwnCiAgICAgICflhbbkuK3kuKTpobnkv53lr4bvvJsyMDI05bm0MTLmnIjkuK3lm73lkK/liqjlj43lnoTmlq3osIPmn6XvvIzkuZ3kuKrmnIjlkI7liJ3mraXorqTlrprov53lj43lj43lnoTmlq3ms5XkuI7lubbotK3mibnlh4bmnaHmrL7vvIzmnIDnu4jnu5PmnpzmnKrlhazluIPjgIInCiAgICAgICfvvIjmnaXmupDvvJpb5Lit6LSi572RXShodHRwczovL3d3dy5jZmkuY24vcDIwMjYxMjAzMDAwNTE5Lmh0bWwp772cMTLmnIgz5pel77yJJykKCmlkeCA9IE5vbmUKZm9yIGksIGwgaW4gZW51bWVyYXRlKEwpOgogICAgaWYgbC5zdGFydHN3aXRoKCctICoq6KW/54+t54mZ5Lq65rCR5YWa5LiO5ZG85aOw5YWa5ZCv5Yqo57uE6ZiB6LCI5YikJyk6CiAgICAgICAgaWR4ID0gaQogICAgICAgIGJyZWFrCmFzc2VydCBpZHgsICfopb/nj63niZnplJrngrnmnKrmib7liLAnCkwuaW5zZXJ0KGlkeCwgbnYpCgojIC0tLS0tLS0tLS0gNC4g5Zu96ZmF5paw6Ze777yaVGVyYWZhYiDku43lsIbnrb7lt6jpop3orr7lpIflkIjlkIzvvIjml6nmiqXlj6rmiqXlu7bor6/kuI7oi7HnibnlsJTku6Plt6XvvIzmnKzmnaHkuLrlj43lkJHlop7ph4/vvIkgLS0tLS0tLS0tLQp0ZiA9ICgnLSAqKlRlcmFmYWLov5vluqblu7bov5/kvYbkuI3osIPml7bpl7TooajvvIzmi5/lkJHpmL/mlq/puqborqLotK3mnIDlpJoxMDDlj7BFVVbjgIHmgLvpop3miJbovr40MDDkur/nvo7lhYMqKu+8mjEy5pyIM+aXpei0ouiBlOekvuaKpemBk++8jCcKICAgICAgJ+iHs+WwkeS4gOWPsOWOn+WumuS7iuW5tOW6leS6pOS7mOeahEVVVuW3suaOqOi/n+iHszIwMjflubTliJ3vvJtUZXJhZmFi5ZGK55+l6Zi/5pav6bqmMjAzMOW5tOWJjeaIlumcgDEwMOWPsO+8jOWNleWPsOe6pjTkur/nvo7lhYPjgIInCiAgICAgICfpmL/mlq/puqYyMDI15bm05YWo55CD5LuF5Lqk5LuYNDjlj7DvvIzlhoXpg6jpooTmtYvmnKrnurPlhaXor6XorqLljZXjgIJUZXJhZmFi55uu5qCHMjAyN+W5tOS4reivleS6p+OAgTIwMjjlubTkuInlraPluqbph4/kuqfvvIwnCiAgICAgICcyMDMy5bm05pyI5LqnMTAw5LiH54mH5pm25ZyG44CC77yI5p2l5rqQ77yaW+iFvuiur+aWsOmXu10oaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjEyMDNBMDdMSlIwMCnvvZwxMuaciDPml6XvvIknKQoKaWR4MiA9IE5vbmUKZm9yIGksIGwgaW4gZW51bWVyYXRlKEwpOgogICAgaWYgbC5zdGFydHN3aXRoKCctICoq5Yqg5rKZ5by66ZmN6Zuo6Ie0MeWQjeWEv+erpeatu+S6oScpOgogICAgICAgIGlkeDIgPSBpCiAgICAgICAgYnJlYWsKYXNzZXJ0IGlkeDIsICfliqDmspnplJrngrnmnKrmib7liLAnCkwuaW5zZXJ0KGlkeDIsIHRmKQoKaW8ub3BlbihQLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKCdcbicuam9pbihMKSkKcHJpbnQoJ+W3suihpeWFpei/iOe7nOaAneOAgVRlcmFmYWIg5Lik5p2hJyk=
+# -*- coding: utf-8 -*-
+import io, sys
+sys.stdout.reconfigure(encoding='utf-8')
+P = '05_归档/2026-12/新闻晚报_2026-12-03.md'
+L = io.open(P, encoding='utf-8').read().split('\n')
+
+# ---------- 3. 国际新闻：英伟达·迈络思秘密协议（真正漏采） ----------
+nv = ('- **美议员称英伟达为获批收购迈络思承诺不将关键技术移美，公司拒绝置评**：12月3日路透社报道，'
+      '美国众议院中国问题特别委员会主席穆勒纳尔称，英伟达总法律顾问蒂姆·泰特在闭门国会面谈中披露该协议，'
+      '未说明涵盖哪些技术、留存地与承诺是否仍有效。2020年4月中国批准该70亿美元交易时附加七项条件，'
+      '其中两项保密；2024年12月中国启动反垄断调查，九个月后初步认定违反反垄断法与并购批准条款，最终结果未公布。'
+      '（来源：[中财网](https://www.cfi.cn/p20261203000519.html)｜12月3日）')
+
+idx = None
+for i, l in enumerate(L):
+    if l.startswith('- **西班牙人民党与呼声党启动组阁谈判'):
+        idx = i
+        break
+assert idx, '西班牙锚点未找到'
+L.insert(idx, nv)
+
+# ---------- 4. 国际新闻：Terafab 仍将签巨额设备合同（早报只报延误与英特尔代工，本条为反向增量） ----------
+tf = ('- **Terafab进度延迟但不调时间表，拟向阿斯麦订购最多100台EUV、总额或达400亿美元**：12月3日财联社报道，'
+      '至少一台原定今年底交付的EUV已推迟至2027年初；Terafab告知阿斯麦2030年前或需100台，单台约4亿美元。'
+      '阿斯麦2025年全球仅交付48台，内部预测未纳入该订单。Terafab目标2027年中试产、2028年三季度量产，'
+      '2032年月产100万片晶圆。（来源：[腾讯新闻](https://news.qq.com/rain/a/20261203A07LJR00)｜12月3日）')
+
+idx2 = None
+for i, l in enumerate(L):
+    if l.startswith('- **加沙强降雨致1名儿童死亡'):
+        idx2 = i
+        break
+assert idx2, '加沙锚点未找到'
+L.insert(idx2, tf)
+
+io.open(P, 'w', encoding='utf-8').write('\n'.join(L))
+print('已补入迈络思、Terafab 两条')

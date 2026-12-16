@@ -1,1 +1,21 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnAgPSAnMDdf5Li05pe2L+aXpeWkjeebmOWNoV8yMDI2LTEyLm1kJwpzID0gaW8ub3BlbihwLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKCm9sZF9jdW0gPSBzW3MuaW5kZXgoJ3wgKirntK/orqHvvIgxMuaciO+8iSoqIHwgKioxMy8yMSoqJyk6XQpvbGRfY3VtID0gb2xkX2N1bVs6b2xkX2N1bS5pbmRleCgnXG4nKV0KCm5ld19yb3cgPSAoJ3wgMjAyNi0xMi0wOCDmmZrmiqUgfCAqKl9fU1RBVFVTX18qKiB8IDEvMSB8IDDvvI8w77yI5py65qOAIEEwL0Iw77ybNDkvNDkg5ZSv5LiA6ZO+5o6l5YWoIDIwMOOAgeWGheWuueehruiupCA0OS80OeOAgeW+heWkjeaguCAw44CB5YGH5rS76ZO+IDDvvJsnCiAgICAgICAgICAgJzEwLzEwIOiKguOAgemAn+iniCA4IOadoeOAgeato+aWhyA1MyDmnaHjgIHmnaXmupDmoIfms6ggNTMg5aSE44CBMTIsNTIwIOWtl++8iSB8JykKCm5ld19jdW0gPSBvbGRfY3VtLnJlcGxhY2UoJyoqMTMvMjEqKicsICcqKjE0LzIyKionKS5yZXBsYWNlKCcqKjEzLzI3KionLCAnKioxNC8yOCoqJykKbmV3X2N1bSA9IG5ld19jdW0ucmVwbGFjZSgn44CBMTIvMjbihpIxMy8yN+OAgicsCiAgICAgICAgICAgICAgICAgICAgICAgICAgJ+OAgTEyLzI24oaSMTMvMjfvvJsyMDI2LTEyLTA4IDIxOjBYIOWGjeihpSAxMi0wOCDmmZrmiqXkuIDooYzvvIwxMy8yMeKGkjE0LzIy44CBMTMvMjfihpIxNC8yOOOAgicpCgpzID0gcy5yZXBsYWNlKG9sZF9jdW0gKyAnXG4nLCBuZXdfcm93LnJlcGxhY2UoJ19fU1RBVFVTX18nLCAn5b6F5aGrJykgKyAnXG4nICsgbmV3X2N1bSArICdcbicpCmlvLm9wZW4ocCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzKQpwcmludCgncm93cyBvaycpCmZvciBsIGluIHMuc3BsaXQoJ1xuJyk6CiAgICBpZiAnMjAyNi0xMi0wOCDmmZrmiqUnIGluIGwgb3IgJ+e0r+iuoe+8iDEy5pyI77yJJyBpbiBsOgogICAgICAgIHByaW50KGxbOjE1MF0p
+# -*- coding: utf-8 -*-
+import io
+p = '07_临时/日复盘卡_2026-12.md'
+s = io.open(p, encoding='utf-8').read()
+
+old_cum = s[s.index('| **累计（12月）** | **13/21**'):]
+old_cum = old_cum[:old_cum.index('\n')]
+
+new_row = ('| 2026-12-08 晚报 | **__STATUS__** | 1/1 | 0／0（机检 A0/B0；49/49 唯一链接全 200、内容确认 49/49、待复核 0、假活链 0；'
+           '10/10 节、速览 8 条、正文 53 条、来源标注 53 处、12,520 字） |')
+
+new_cum = old_cum.replace('**13/21**', '**14/22**').replace('**13/27**', '**14/28**')
+new_cum = new_cum.replace('、12/26→13/27。',
+                          '、12/26→13/27；2026-12-08 21:0X 再补 12-08 晚报一行，13/21→14/22、13/27→14/28。')
+
+s = s.replace(old_cum + '\n', new_row.replace('__STATUS__', '待填') + '\n' + new_cum + '\n')
+io.open(p, 'w', encoding='utf-8').write(s)
+print('rows ok')
+for l in s.split('\n'):
+    if '2026-12-08 晚报' in l or '累计（12月）' in l:
+        print(l[:150])

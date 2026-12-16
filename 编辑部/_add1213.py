@@ -1,1 +1,31 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KcCA9ICIwNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vml6nmiqVfMjAyNi0xMi0xMy5tZCIKcyA9IG9wZW4ocCwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpCml0ZW0gPSAiLSAqKuaIkeWbvemmluS4quWbveWutue6p+mZhuebuOmhteWyqeayueekuuiMg+WMuue0r+iuoeS6p+ayueeqgeegtDcwMOS4h+WQqCoq77ya5o2u5Lit5Zu955+z5rK5MTLmnIgxMuaXpea2iOaBr++8jOaWsOeWhuWQieacqOiQqOWwlOWbveWutue6p+mZhuebuOmhteWyqeayueekuuiMg+WMuue0r+iuoeS6p+ayueeqgeegtDcwMOS4h+WQqO+8jOagh+W/l+aIkeWbvemZhuebuOmhteWyqeayueW8gOWPkei/iOWFpeeos+WumuinhOaooeS6p+WHuuaWsOmYtuaute+8jOS4uuWbveWutuiDvea6kOWuieWFqOWGjea3u+aUr+aSkeOAgu+8iOadpea6kO+8mlvkuJzmlrnotKLlr4xdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMTMzOTU0MjcxMjQyLmh0bWwp772c5Y+R5biD77yaMTLmnIgxM+aXpTA3OjEy77yJXG4iCmFuY2hvciA9ICItICoq5Y2X5rC05YyX6LCD44CB5rC05Yip562J6YeN5aSn5bel56iL5oyB57ut5Y+R5oyl5pWI55uKKioiCmxpbmVzID0gcy5zcGxpdCgiXG4iKQpvdXQgPSBbXQppbnNlcnRlZCA9IEZhbHNlCmZvciBsbiBpbiBsaW5lczoKICAgIG91dC5hcHBlbmQobG4pCiAgICBpZiBsbi5zdGFydHN3aXRoKGFuY2hvcik6CiAgICAgICAgIyDlnKjor6XmnaHlj4rpmo/lkI7nmoTnqbrooYzlkI7mj5LlhaUKICAgICAgICBwYXNzCiMg55So5pW05p2h5Yy56YWN77ya5om+5Yiw6K+l5p2h5ZCO57Sn5o6l55qE56m66KGM5aSE5o+S5YWlCmlkeCA9IE5vbmUKZm9yIGksIGxuIGluIGVudW1lcmF0ZShvdXQpOgogICAgaWYgbG4uc3RhcnRzd2l0aChhbmNob3IpOgogICAgICAgIGlkeCA9IGkgKyAxICAjIOWQjumdoumAmuW4uOaYr+epuuihjAogICAgICAgIGJyZWFrCmlmIGlkeCBpcyBub3QgTm9uZToKICAgICMgaWR4IOWkhOWPr+iDveS4uuepuuihjO+8jOaPkuWIsOepuuihjOWQjgogICAgaWYgaWR4IDwgbGVuKG91dCkgYW5kIG91dFtpZHhdLnN0cmlwKCkgPT0gIiI6CiAgICAgICAgaWR4ICs9IDEKICAgIG91dC5pbnNlcnQoaWR4LCBpdGVtLnJzdHJpcCgiXG4iKSkKICAgIHMgPSAiXG4iLmpvaW4ob3V0KQogICAgIyDmm7TmlrDpk77mjqXmlbAgMjkgLT4gMzDvvIjmlofmnKvlo7DmmI7vvIkKICAgIHMgPSBzLnJlcGxhY2UoIjI55p2h5ZSv5LiA6ZO+5o6lIiwgIjMw5p2h5ZSv5LiA6ZO+5o6lIikKICAgIG9wZW4ocCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZShzKQogICAgcHJpbnQoImluc2VydGVkIGF0IGxpbmUiLCBpZHgpCmVsc2U6CiAgICBwcmludCgiQU5DSE9SIE5PVCBGT1VORCIpCg==
+# -*- coding: utf-8 -*-
+p = "05_归档/2026-12/新闻早报_2026-12-13.md"
+s = open(p, encoding="utf-8").read()
+item = "- **我国首个国家级陆相页岩油示范区累计产油突破700万吨**：据中国石油12月12日消息，新疆吉木萨尔国家级陆相页岩油示范区累计产油突破700万吨，标志我国陆相页岩油开发迈入稳定规模产出新阶段，为国家能源安全再添支撑。（来源：[东方财富](https://finance.eastmoney.com/a/202612133954271242.html)｜发布：12月13日07:12）\n"
+anchor = "- **南水北调、水利等重大工程持续发挥效益**"
+lines = s.split("\n")
+out = []
+inserted = False
+for ln in lines:
+    out.append(ln)
+    if ln.startswith(anchor):
+        # 在该条及随后的空行后插入
+        pass
+# 用整条匹配：找到该条后紧接的空行处插入
+idx = None
+for i, ln in enumerate(out):
+    if ln.startswith(anchor):
+        idx = i + 1  # 后面通常是空行
+        break
+if idx is not None:
+    # idx 处可能为空行，插到空行后
+    if idx < len(out) and out[idx].strip() == "":
+        idx += 1
+    out.insert(idx, item.rstrip("\n"))
+    s = "\n".join(out)
+    # 更新链接数 29 -> 30（文末声明）
+    s = s.replace("29条唯一链接", "30条唯一链接")
+    open(p, "w", encoding="utf-8").write(s)
+    print("inserted at line", idx)
+else:
+    print("ANCHOR NOT FOUND")

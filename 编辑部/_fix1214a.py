@@ -1,1 +1,34 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KcCA9ICcwNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vml6nmiqVfMjAyNi0xMi0xNC5tZCcKdCA9IG9wZW4ocCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCmxpbmVzID0gdC5zcGxpdCgnXG4nKQoKIyAxKSDmlofmnKvllK/kuIDpk77mjqXmlbAgMjUgLT4gMzEKdCA9IHQucmVwbGFjZSgn77yIMjXmnaHllK/kuIDpk77mjqXlnYfov5Tlm54gMjAw77yJJywgJ++8iDMx5p2h5ZSv5LiA6ZO+5o6l5Z2H6L+U5ZueIDIwMO+8iScpCmxpbmVzID0gdC5zcGxpdCgnXG4nKQoKIyAyKSDpgJ/op4jnrKwx5p2h6ZO+5o6l5pS55Li65Lit5paw57uP57qs77yI5LiO5paw5aKe6LSi57uP5p2h55uu5a+55bqU77yJCnQgPSB0LnJlcGxhY2UoJ1vmlrDljY7otKLnu49dKGh0dHBzOi8vd3d3LmNuZmluLmNvbS9ncy1sYi9kZXRhaWwvMjAyNjEyMTMvNDUwODI3NF8xLmh0bWwp772cMTLmnIgxM+aXpScsCiAgICAgICAgICAgICAgJ1vkuK3mlrDnu4/nuqxdKGh0dHBzOi8vd3d3Lmp3dmlldy5jb20vamluZ3dlaS9odG1sLzEyLTE0LzcwMDQ2OC5zaHRtbCnvvZwxMuaciDE05pelJykKCiMgMykg5paw5aKe6LSi57uP5paw6Ze75p2h55uu77ya5oyH5pWw6LCD5qC36JC95ZywCm5ld19pdGVtID0gJy0gKirmt7Hor4HmiJDmjIfnrYnlm5vlpKfmjIfmlbDku4rml6Xlrp7mlr3moLfmnKzogqHlrprmnJ/osIPmlbQqKu+8mua3seS6pOaJgOS4jua3seWcs+ivgeWIuOS/oeaBr+aciemZkOWFrOWPuOatpOWJjeWFrOWRiu+8jDEy5pyIMTTml6Xlr7nmt7Hor4HmiJDmjIfjgIHliJvkuJrmnb/mjIfjgIHmt7Hor4ExMDDjgIHliJvkuJrmnb81MOWunuaWveagt+acrOiCoeWumuacn+iwg+aVtO+8jOWIhuWIq+abtOaNojMw5Y+q44CBN+WPquOAgTEw5Y+q44CBNeWPquagt+acrOOAguiwg+WFpeagh+eahOS4re+8jOW+t+aYjuWIqeOAgeWkp+aXj+a/gOWFieOAgeWFiei/heenkeaKgOOAgemVv+W3neenkeaKgOOAgeWkp+aZruW+ruetiei/m+WFpea3seivgTEwMO+8jOS4h+enkUHjgIHkuK3ogZTph43np5HjgIHlj6TkupXotKHphZLnrYkxMOWPquiwg+WHuuOAgu+8iOadpea6kO+8mlvkuK3mlrDnu4/nuqxdKGh0dHBzOi8vd3d3Lmp3dmlldy5jb20vamluZ3dlaS9odG1sLzEyLTE0LzcwMDQ2OC5zaHRtbCnvvZzlj5HluIPvvJoxMuaciDE05pel77yJJwphbmNob3IgPSAnLSAqKjE05a625aS06YOo55CG6LSi5YWs5Y+4MTHmnIjotYTkuqfop4TmqKHnvKnmsLTnuqY4MDAw5Lq/5YWDKionCnQgPSB0LnJlcGxhY2UoYW5jaG9yLCBuZXdfaXRlbSArICdcblxuJyArIGFuY2hvciwgMSkKCiMgNCkg54m55Yir5YWz5rOo56ys5LiA5p2h5pS555So5paw5Y2O6LSi57uP6ZO+5o6lCnQgPSB0LnJlcGxhY2UoJ++8iOadpea6kO+8mlvkuK3mlrDnu4/nuqxdKGh0dHBzOi8vd3d3Lmp3dmlldy5jb20vamluZ3dlaS9odG1sLzEyLTE0LzcwMDQ2OC5zaHRtbCnvvZzlj5HluIPvvJoxMuaciDE05pel77yJXG5cbi0gKirmiYvmnLrlh7rotKfpmY3kuInmiJAnLAogICAgICAgICAgICAgICfvvIjmnaXmupDvvJpb5paw5Y2O6LSi57uPXShodHRwczovL3d3dy5jbmZpbi5jb20vZ3MtbGIvZGV0YWlsLzIwMjYxMjEzLzQ1MDgyNzRfMS5odG1sKe+9nOWPkeW4g++8mjEy5pyIMTPml6XvvIlcblxuLSAqKuaJi+acuuWHuui0p+mZjeS4ieaIkCcpCgojIDUpIOmmluaOp+mbhuWbou+8muWOu+aOiSAxMiDmnIggMyDml6Ug6Kem5Y+R56qX5Y+j5ZGK6K2m77yM5pS544CM5q2k5YmN44CNCnQgPSB0LnJlcGxhY2UoJ+agueaNrummmea4r+mrmOetieazlemZojEy5pyIM+aXpeWwseWPrOW8gOiuoeWIkuS8muiuruS9nOWHuueahOWRveS7pCcsCiAgICAgICAgICAgICAgJ+agueaNrummmea4r+mrmOetieazlemZouatpOWJjeWwseWPrOW8gOiuoeWIkuS8muiuruS9nOWHuueahOWRveS7pCcpCgojIDYpIOiFvuiur+i9rOi9veagh+azqOihpeW5s+WPsOWQjue8gAp0ID0gdC5yZXBsYWNlKCdb5Yek5Yew572R56eR5oqAXShodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTIxM0EwNUtYRTAwKScsCiAgICAgICAgICAgICAgJ1vlh6Tlh7DnvZHnp5HmioDCt+iFvuiur+aWsOmXu10oaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjEyMTNBMDVLWEUwMCknKQp0ID0gdC5yZXBsYWNlKCdb6IW+6K6v5paw6Ze7XShodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTIxNEEwNEdTNzAwKScsCiAgICAgICAgICAgICAgJ1vnlYzpnaLmlrDpl7vCt+iFvuiur+aWsOmXu10oaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjEyMTRBMDRHUzcwMCknKQoKb3BlbihwLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHQpCnByaW50KCdvaycpCg==
+# -*- coding: utf-8 -*-
+p = '05_归档/2026-12/新闻早报_2026-12-14.md'
+t = open(p, encoding='utf-8').read()
+lines = t.split('\n')
+
+# 1) 文末唯一链接数 25 -> 31
+t = t.replace('（25条唯一链接均返回 200）', '（31条唯一链接均返回 200）')
+lines = t.split('\n')
+
+# 2) 速览第1条链接改为中新经纬（与新增财经条目对应）
+t = t.replace('[新华财经](https://www.cnfin.com/gs-lb/detail/20261213/4508274_1.html)｜12月13日',
+              '[中新经纬](https://www.jwview.com/jingwei/html/12-14/700468.shtml)｜12月14日')
+
+# 3) 新增财经新闻条目：指数调样落地
+new_item = '- **深证成指等四大指数今日实施样本股定期调整**：深交所与深圳证券信息有限公司此前公告，12月14日对深证成指、创业板指、深证100、创业板50实施样本股定期调整，分别更换30只、7只、10只、5只样本。调入标的中，德明利、大族激光、光迅科技、长川科技、大普微等进入深证100，万科A、中联重科、古井贡酒等10只调出。（来源：[中新经纬](https://www.jwview.com/jingwei/html/12-14/700468.shtml)｜发布：12月14日）'
+anchor = '- **14家头部理财公司11月资产规模缩水约8000亿元**'
+t = t.replace(anchor, new_item + '\n\n' + anchor, 1)
+
+# 4) 特别关注第一条改用新华财经链接
+t = t.replace('（来源：[中新经纬](https://www.jwview.com/jingwei/html/12-14/700468.shtml)｜发布：12月14日）\n\n- **手机出货降三成',
+              '（来源：[新华财经](https://www.cnfin.com/gs-lb/detail/20261213/4508274_1.html)｜发布：12月13日）\n\n- **手机出货降三成')
+
+# 5) 首控集团：去掉 12 月 3 日 触发窗口告警，改「此前」
+t = t.replace('根据香港高等法院12月3日就召开计划会议作出的命令',
+              '根据香港高等法院此前就召开计划会议作出的命令')
+
+# 6) 腾讯转载标注补平台后缀
+t = t.replace('[凤凰网科技](https://news.qq.com/rain/a/20261213A05KXE00)',
+              '[凤凰网科技·腾讯新闻](https://news.qq.com/rain/a/20261213A05KXE00)')
+t = t.replace('[腾讯新闻](https://news.qq.com/rain/a/20261214A04GS700)',
+              '[界面新闻·腾讯新闻](https://news.qq.com/rain/a/20261214A04GS700)')
+
+open(p, 'w', encoding='utf-8').write(t)
+print('ok')

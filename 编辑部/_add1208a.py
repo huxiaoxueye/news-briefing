@@ -1,1 +1,10 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnAgPSAnMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDgubWQnCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQphbmNob3IgPSAnLSAqKuS4reWbveWkp+aooeWei+WRqOiwg+eUqOmHj+i/nue7rTMy5ZGo6aKG6LeR5YWo55CDKionCmFzc2VydCBzLmNvdW50KGFuY2hvcikgPT0gMQpuZXcgPSAnLSAqKklURVLpppbkuKror4rmlq3lsY/olL3mqKHlnZflrozmiJDliLbpgKDlubbkuqTku5jvvIzmoLjlv4PlsIHloLXnm5bmnb/nhIrmjqXnlLHkuK3msrnkuIDlu7rmib/mi4UqKu+8muivpeaooeWdl+S4uklURVLoo4Xnva7nqpflj6Pmj5Lku7bnmoTmoLjlv4Pnu4Tku7bvvIzpm4bpq5jnsr7luqblrprkvY3jgIHkuK3lrZDlsY/olL3jgIHlhrfljbTkuI7ng5jng6Tlip/og73kuo7kuIDkvZPjgILmtojmga/luKbliqjlj6/mjqfmoLjogZrlj5jmnb/lnZfnm5jkuK3lvILliqjvvIzlhbDnn7Pph43oo4XjgIHlkIjplLvmmbrog73jgIHnjovlrZDmlrDmnZDnm7Tnur/mtqjlgZzvvIzkuK3mtLLnibnmnZDjgIHopb/pg6jotoXlr7zjgIHkuK3lm73moLjlu7rlpKfmtqjjgILvvIjmnaXmupDvvJpb5Lic5pa56LSi5a+MwrfliLjllYbkuK3lm71dKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMDgzOTQ5ODk4MzU5Lmh0bWwp772cMTLmnIg45pelMTE6NDfvvIlcblxuJwpzID0gcy5yZXBsYWNlKGFuY2hvciwgbmV3ICsgYW5jaG9yKQppby5vcGVuKHAsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKcHJpbnQoJ2FkZGVkJykK
+# -*- coding: utf-8 -*-
+import io
+p = '05_归档/2026-12/新闻午报_2026-12-08.md'
+s = io.open(p, encoding='utf-8').read()
+anchor = '- **中国大模型周调用量连续32周领跑全球**'
+assert s.count(anchor) == 1
+new = '- **ITER首个诊断屏蔽模块完成制造并交付，核心封堵盖板焊接由中油一建承担**：该模块为ITER装置窗口插件的核心组件，集高精度定位、中子屏蔽、冷却与烘烤功能于一体。消息带动可控核聚变板块盘中异动，兰石重装、合锻智能、王子新材直线涨停，中洲特材、西部超导、中国核建大涨。（来源：[东方财富·券商中国](https://finance.eastmoney.com/a/202612083949898359.html)｜12月8日11:47）\n\n'
+s = s.replace(anchor, new + anchor)
+io.open(p, 'w', encoding='utf-8').write(s)
+print('added')

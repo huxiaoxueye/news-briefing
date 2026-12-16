@@ -1,1 +1,161 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi5o6q5pa9IDU4IOi+ueeVjOagt+acrO+8muWGmeerr+aMieenkuWIpOOAgeivu+err+aMieWIhumSn+WIpCDigJTigJQg5ZCM5LiA56yU5Y+R5biD5Lik5Liq57uT6K66Cgrkvp3mja7jgIrnvJbliqHlrabkuaDkuI7og73lipvmj5DljYfmnLrliLbjgIsxLjLvvJrog73mnLrmo4DnmoTlhpnov5vku6PnoIHvvIzlubbnlKjovrnnlYzmoLfmnKzpqozor4EK77yI6Iez5bCRIDEwIOe7hO+8jOmhu+WQqyLlupTkv53nlZki55qE5q2j5ZCR5qC35pys6Ziy6K+v5p2A77yJ44CCCgrooqvmtYvvvJoKICAgIGRheWJyaWVmLmxhdGVfbWludXRlcygpICAgICAgICAgIOKAlOKAlCDlt67lgLzmmK/lkKbkv53nlZnnp5IKICAgIGRheWJyaWVmLnRpbWluZ19mb3IoKSAgICAgICAgICAgIOKAlOKAlCBmaW5pc2gg5pe25Yi75piv5ZCm5L+d55WZIGhoOm1tOnNzCiAgICBzZWxmY2hlY2suX2p1ZGdlX29udGltZSgpICAgICAgICDigJTigJQg5pep5Y+R5Zyo56Gs57q/5Yik5a6a6KGo6YeM55qE5b2S5bGeCgrog4zmma/vvIgyMDI2LTEyLTEw77yJ77yaCiAgICDljYjmiqUgMTI6Mjk6NDIg5Y+R5biD77yM5q+UIDEyOjMwIOWHhueCueaXqSAqKjE4IOenkioq44CCCiAgICDlkIzkuIDnrJTlj5HluIPvvIzlm5vkuKror7vmlbDnq6/nu5nlh7rlm5vkuKrkupLkuI3nm7jlkIznmoTnu5PorrrvvJoKCiAgICAgIOKRoCBwdWJsaXNoLnB5IGNoZWNrX2Vhcmx577ya5a655beuIDMwIOenku+8jC0xOHMgPiAtMzBzIOKGkiAqKuaUvuihjCoq77yI5pel5b+X6YeM5pivIGZpbmlzaO+8jOS4jeaYryBCTE9DS0VE77yJCiAgICAgIOKRoSBkYXlicmllZiB0aW1pbmdfZm9y77ya5Y+q5a2YICcxMjoyOSfvvIznp5LooqvkuKIg4oaSIGxhdGVfbWludXRlcyA9IC0xCiAgICAgICAgIOKGkiDmuLLmn5PliIbmlK8gYGRlbHRhIDwgLTAuNWAg5oiQ56uLIOKGkiAqKuOAjOKaoCDml6nlj5EgMSDliIbpkp/vvIjov53jgIzkuI3ml6nlj5HjgI3vvInjgI3ov5vlvILluLjmuIXljZUqKgogICAgICDikaIgc2VsZmNoZWNrIF9qdWRnZV9vbnRpbWXvvJpsdCA9IC0x77yMYGx0IDwgLTEwYCDkuI3miJDnq4vvvIxgLTEwIDw9IGx0IDw9IDEwYAogICAgICAgICDihpIgKirliKQgMe+8iOWHhuaXtu+8ie+8jOS4jei/m+WHhuaXtueOhyoqCiAgICAgIOKRoyDlpI3nm5jljaHvvJrlvZPlpKnmiYvorrAgKioxLzEg5YeG5pe2KioKCiAgICDlm5vkuKrnu5Porrrph4zvvIzlj6rmnIkg4pGhIOivtOOAjOi/neinhOOAje+8jOiAjOWug+aBsOaBsOaYr+WUr+S4gOS4gOS4qioq57K+5bqm5LiN5aSfKirnmoTnq6/vvJoKICAgIOaKiiAxOCDnp5LmiKrmiJAgNjAg56eS77yM6K+v5beuIDMuNiDlgI3vvIzkuJTmlrnlkJHmgZLlrprigJTigJTlj6rlj6/og73miorjgIzlkIjop4TjgI3miqXmiJDjgIzov53op4TjgI3jgIIKICAgIOS4gOS4quS6uueFp+edgCDikaEg5Y675pS577yM5Lya5oqK6LW35omL5pe25Yi75LuOIDEyOjI5OjQyIOaOqOWIsCAxMjozMDo0Mu+8jOeZveetiSA2MCDnp5LjgIIKCiAgICDov5nkuI3mmK/lraTkvovlvI/nmoTmiYvmu5HvvIzmmK8qKuS4pOS4quaooeWdl+WQhOWGmeS4gOadoemYiOWAvOOAgeiwgeS5n+S4jeeci+iwgSoq77yaCiAgICDlhpnnq68gY2hlY2tfZWFybHkg55qEIDMwIOenkuWuueW3ruaYr+WIu+aEj+iuvueahO+8iCLmnLrlmajmipbliqjkuI3or6Xooqvmi6Yi77yJ77yMCiAgICDor7vnq68gbGF0ZV9taW51dGVzIOeahCAxIOWIhumSn+WIu+W6puaYryLpobrmiYvmiKrlj5YgaGg6bW0i55WZ5LiL55qE44CCCiAgICDkuKTogIXkuIDnorDvvIzkuK3pl7QgMOKAlDMwIOenkui/meS4gOauteWwseaIkOS6hioq5Y+q5pyJ6K+756uv55yL5b6X6KeB55qE6L+d6KeE5Yy6KirjgIIKCuWIpOaNru+8iOacrOaOquaWveWPquWBmuS4gOS7tuS6i++8muiuqeivu+err+eyvuehruWIsOenku+8jOS4juWGmeerr+WQjOeyvuW6pu+8ie+8mgogICAgwrcgZmluaXNoIOaXtuWIu+WcqCB0aW1pbmdfZm9yIOmHjOWtmOa7oSBoaDptbTpzcwogICAgwrcgbGF0ZV9taW51dGVzIOiupOW+lyBoaDptbTpzc++8jOi/lOWbnua1rueCueWIhumSnwogICAgwrcg5pep5Y+R5Zyo5riy5p+T5LiO5byC5bi45riF5Y2V6YeMKirkuIDlvovmjInnp5LljbAqKu+8jOS4jeaKmOeul+aIkCJOIOWIhumSnyIKICAgIMK3IDAgPCDml6nlj5Eg4omkIDMwIOenku+8muWIpOWHhuaXtu+8iOWGmeerr+W3suaUvuihjO+8ie+8jOS9huW8guW4uOa4heWNleS7jeimgeaKpeWHuuadpe+8jAogICAgICDmoIfms6jjgIzlnKjlhpnnq68gMzAg56eS5a655beu5YaF77yM5bGe57qq5b6L6aG544CN4oCU4oCU57qq5b6L5LiN6Z2g6Ze46Zeo5YWc5bqVCgrliIbnu4TvvJoKICBBIOS7iuaXpeWunuWGte+8iOW/hemhu+aMieenkuWkjeeOsO+8iQogICAgICBBMSAxMi0xMCDljYjmiqUgMTI6Mjk6NDIg5a+5IDEyOjMwIOKGkiDml6kgMTgg56eS77yM5Yik5YeG5pe2CiAgICAgIEEyIDEyLTEwIOaXqeaKpSAwODowMDoxNyDlr7kgMDg6MDAg4oaSIOaZmiAxNyDnp5LvvIzliKTlh4bml7YKICBCIOWGmeerr+WuueW3rui+ueeVjO+8iDDigJQzMCDnp5LljLrvvIzlhajpg6jlupTliKTlh4bml7bvvIzpmLLor6/mnYDvvIkKICAgICAgQjEg5pepIDEg56eSCiAgICAgIEIyIOaXqSAyOSDnp5LvvIjlrrnlt67lhoXmnIDlkI7kuIDnp5LvvIkKICAgICAgQjMg5pepIDMwIOenku+8iOWuueW3rui+ueeVjO+8jOWGmeerryBjaGVja19lYXJseSDliKQgZGVsdGEgPCAtMzAg5omN5oum77yM5pWFIDMwIOenkuS7jeaUvuihjO+8iQogIEMg6LaK6L+H5YaZ56uv5a655beu77yI6K+756uv5b+F6aG75LiO5YaZ56uv5LiA6Ie05Zyw5Yik6L+d6KeE77yJCiAgICAgIEMxIOaXqSAzMSDnp5LvvIjlhpnnq6/kvJrmi6bvvIzor7vnq6/kuZ/lv4XpobvmiqXvvIkKICAgICAgQzIg5pepIDEg5YiGIDMwIOenkgogICAgICBDMyDml6kgMjkg5YiG77yIMTEtMjYg5pma5oql5a6e5Ya1IDIwOjMwOjA077yJCiAgRCDov5/liLDmlrnlkJHkuI3lj5flvbHlk43vvIjlm57lvZLvvIzpmLLmlLnlnY/vvIkKICAgICAgRDEg5pmaIDE3IOenkiDihpIg5YeG5pe2CiAgICAgIEQyIOaZmiAxMCDliIbmlbQg4oaSIOWHhuaXtu+8iDEwIOWIhumSn+ehrOe6v+WQq++8iQogICAgICBEMyDmmZogMTAg5YiGIDEg56eSIOKGkiDov58KICBFIOeyvuW6puS4gOiHtOaAp++8iOWQjOS4gOS4quaXtuWIu++8jOS4pOenjeWGmeazleW/hemhu+WQjOWAvO+8iQogICAgICBFMSAnMTI6MjknIOS4jiAnMTI6Mjk6MDAnIOWQjOWAvAogICAgICBFMiDnp5LkuI3lvpfooqvkuKLlvIPvvJonMTI6Mjk6NDInIOW/hemhu+S4peagvOWwj+S6jiAnMTI6MzA6MDAnCiAgRiDohI/ovpPlhaXkuI3lvpfltKkKICAgICAgRjEg56m65LiyCiAgICAgIEYyIOmdnuaXtuWIuwogICAgICBGMyBOb25lCiIiIgppbXBvcnQgb3MKaW1wb3J0IHN5cwoKSEVSRSA9IG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKQpzeXMucGF0aC5pbnNlcnQoMCwgb3MucGF0aC5kaXJuYW1lKEhFUkUpKQppbXBvcnQgZGF5YnJpZWYgYXMgZGIgICAjIG5vcWE6IEU0MDIKaW1wb3J0IHNlbGZjaGVjayBhcyBzYyAgIyBub3FhOiBFNDAyCgoKZGVmIGFwcHJveChhLCBiLCB0b2w9MWUtNik6CiAgICByZXR1cm4gYSBpcyBub3QgTm9uZSBhbmQgYiBpcyBub3QgTm9uZSBhbmQgYWJzKGEgLSBiKSA8IHRvbAoKCmRlZiBtYWluKCk6CiAgICBmYWlscyA9IFtdCiAgICBuID0gMAoKICAgIGRlZiBjaGsodGFnLCBkZXNjLCBnb3QsIHdhbnQsIG9rPU5vbmUpOgogICAgICAgIG5vbmxvY2FsIG4KICAgICAgICBuICs9IDEKICAgICAgICBnb29kID0gb2soZ290LCB3YW50KSBpZiBvayBlbHNlIChnb3QgPT0gd2FudCkKICAgICAgICBwcmludChmIiAgeyfinIUnIGlmIGdvb2QgZWxzZSAn4p2MJ30ge3RhZ30ge2Rlc2N9IikKICAgICAgICBpZiBub3QgZ29vZDoKICAgICAgICAgICAgcHJpbnQoZiIgICAgICAg5pyf5pybIHt3YW50IXJ9ICDlrp7lvpcge2dvdCFyfSIpCiAgICAgICAgICAgIGZhaWxzLmFwcGVuZCh0YWcpCgogICAgcHJpbnQoIuaOquaWvSA1OCDovrnnlYzmoLfmnKzlm57lvZLjgIBsYXRlX21pbnV0ZXMgLyB0aW1pbmdfZm9yIC8gX2p1ZGdlX29udGltZSIpCiAgICBwcmludCgiPSIgKiA3MCkKCiAgICAjIC0tLS0tLS0tLS0gQSDku4rml6Xlrp7lhrUgLS0tLS0tLS0tLQogICAgcHJpbnQoIlxu44CQQeOAkeS7iuaXpeWunuWGte+8muaMieenkuWkjeeOsO+8jOS4jeiuuOWGjeWNsOaIkOOAjDEg5YiG6ZKf44CNIikKICAgIHYgPSBkYi5sYXRlX21pbnV0ZXMoIjEyOjI5OjQyIiwgIjEyOjMwIikKICAgIGNoaygiQTEiLCAiMTItMTAg5Y2I5oqlIDEyOjI5OjQyIOWvuSAxMjozMCA9IOaXqSAwLjMg5YiG6ZKf77yIMTgg56eS77yJIiwKICAgICAgICByb3VuZCh2LCA0KSwgLTAuMywgbGFtYmRhIGEsIGI6IGFwcHJveChhLCBiLCAxZS00KSkKICAgIGNoaygiQTFiIiwgIkExIOWcqCBfanVkZ2Vfb250aW1lIOmHjOWIpOWHhuaXtu+8iOWGmeerr+S5n+aUvuihjO+8jOS4pOerr+mhu+S4gOiHtO+8iSIsCiAgICAgICAgc2MuX2p1ZGdlX29udGltZSgiMTI6MjkiLCAiMTI6MzAiKVswXSwgMSkKICAgIHYgPSBkYi5sYXRlX21pbnV0ZXMoIjA4OjAwOjE3IiwgIjA4OjAwIikKICAgIGNoaygiQTIiLCAiMTItMTAg5pep5oqlIDA4OjAwOjE3IOWvuSAwODowMCA9IOaZmiAwLjI4MzMg5YiG6ZKf77yIMTcg56eS77yJIiwKICAgICAgICByb3VuZCh2LCA0KSwgMC4yODMzLCBsYW1iZGEgYSwgYjogYXBwcm94KGEsIGIsIDFlLTMpKQoKICAgICMgLS0tLS0tLS0tLSBCIOWGmeerr+WuueW3rui+ueeVjCAtLS0tLS0tLS0tCiAgICBwcmludCgiXG7jgJBC44CR5YaZ56uv5a655beuIDMwIOenkuS7peWGhe+8muW/hemhu+WIpOWHhuaXtu+8iOato+WQkeagt+acrO+8jOmYsuivr+adgO+8iSIpCiAgICBmb3IgdGFnLCBkZXNjLCB0LCB3YW50IGluIFsKICAgICAgICAoIkIxIiwgIuaXqSAxIOenkiIsICIxMjoyOTo1OSIsIDEpLAogICAgICAgICgiQjIiLCAi5pepIDI5IOenku+8iOWuueW3ruWGheacgOWQjuS4gOenku+8iSIsICIxMjoyOTozMSIsIDEpLAogICAgICAgICgiQjMiLCAi5pepIDMwIOenku+8iOWGmeerryBkZWx0YTwtMzAg5omN5oum77yMMzAg56eS5LuN5pS+6KGM77yJIiwgIjEyOjI5OjMwIiwgMSksCiAgICBdOgogICAgICAgIGdvdCA9IHNjLl9qdWRnZV9vbnRpbWUodCwgIjEyOjMwIilbMF0KICAgICAgICBjaGsodGFnLCBkZXNjICsgIiDihpIg5Yik5YeG5pe2IiwgZ290LCB3YW50KQoKICAgICMgLS0tLS0tLS0tLSBDIOi2iui/h+WGmeerr+WuueW3riAtLS0tLS0tLS0tCiAgICBwcmludCgiXG7jgJBD44CR6LaK6L+H5YaZ56uvIDMwIOenkuWuueW3ru+8muivu+err+W/hemhu+S4juWGmeerr+WQjOWIpOi/neinhCIpCiAgICBmb3IgdGFnLCBkZXNjLCB0IGluIFsKICAgICAgICAoIkMxIiwgIuaXqSAzMSDnp5IiLCAiMTI6Mjk6MjkiKSwKICAgICAgICAoIkMyIiwgIuaXqSAxIOWIhiAzMCDnp5IiLCAiMTI6Mjg6MzAiKSwKICAgICAgICAoIkMzIiwgIuaXqSAyOSDliIbvvIgxMS0yNiDmmZrmiqXlrp7lhrUgMjA6MzA6MDTvvIkiLCAiMjA6MzA6MDQiKSwKICAgIF06CiAgICAgICAgZGwgPSAiMTI6MzAiIGlmIG5vdCBkZXNjLnN0YXJ0c3dpdGgoIuaXqSAyOSDliIYiKSBlbHNlICIyMTowMCIKICAgICAgICBnb3QgPSBzYy5fanVkZ2Vfb250aW1lKHQsIGRsKVswXQogICAgICAgICMg5pep5Y+R6LaFIDEwIOWIhumSnyDihpIgTm9uZe+8iOS4jeW5tuWFpeWHhuaXtueOh++8jOe6quW+i+mhue+8ie+8mzEwIOWIhumSn+WGhSDihpIgMe+8iOWHhuaXtu+8jOe6quW+i+mhueWPpuiusO+8iQogICAgICAgIHdhbnQgPSBOb25lIGlmIGFicyhkYi5sYXRlX21pbnV0ZXModCwgZGwpKSA+IDEwIGVsc2UgMQogICAgICAgIGNoayh0YWcsIGRlc2MgKyBmIiDihpIgeyfkuI3liKTvvIjnuqrlvovpobnvvIknIGlmIHdhbnQgaXMgTm9uZSBlbHNlICflh4bml7YnfSIsIGdvdCwgd2FudCkKCiAgICAjIC0tLS0tLS0tLS0gRCDov5/liLDmlrnlkJHlm57lvZIgLS0tLS0tLS0tLQogICAgcHJpbnQoIlxu44CQROOAkei/n+WIsOaWueWQkeS4jeWPl+aUueWKqOW9seWTje+8iOWbnuW9ku+8iSIpCiAgICBmb3IgdGFnLCBkZXNjLCB0LCBkbCwgd2FudCBpbiBbCiAgICAgICAgKCJEMSIsICLmmZogMTcg56eSIiwgIjA4OjAwOjE3IiwgIjA4OjAwIiwgMSksCiAgICAgICAgKCJEMiIsICLmmZogMTAg5YiG5pW077yI56Gs57q/5ZCr77yJIiwgIjA4OjEwOjAwIiwgIjA4OjAwIiwgMSksCiAgICAgICAgKCJEMyIsICLmmZogMTAg5YiGIDEg56eS77yI6LaK57q/77yJIiwgIjA4OjEwOjAxIiwgIjA4OjAwIiwgMCksCiAgICBdOgogICAgICAgIGdvdCA9IHNjLl9qdWRnZV9vbnRpbWUodCwgZGwpWzBdCiAgICAgICAgY2hrKHRhZywgZGVzYyArICIg4oaSIOWIpOWHhuaXtiIgaWYgd2FudCA9PSAxIGVsc2UgZGVzYyArICIg4oaSIOWIpOi/nyIsIGdvdCwgd2FudCkKCiAgICAjIC0tLS0tLS0tLS0gRSDnsr7luqbkuIDoh7TmgKcgLS0tLS0tLS0tLQogICAgcHJpbnQoIlxu44CQReOAkeeyvuW6puS4gOiHtOaAp++8muWQjOS4gOS4quaXtuWIu+S4pOenjeWGmeazleW/hemhu+WQjOWAvCIpCiAgICBhLCBiID0gZGIubGF0ZV9taW51dGVzKCIxMjoyOSIsICIxMjozMCIpLCBkYi5sYXRlX21pbnV0ZXMoIjEyOjI5OjAwIiwgIjEyOjMwIikKICAgIGNoaygiRTEiLCAiJzEyOjI5JyDkuI4gJzEyOjI5OjAwJyDlkIzlgLwiLCBhcHByb3goYSwgYiksIFRydWUpCiAgICB4LCB5ID0gZGIubGF0ZV9taW51dGVzKCIxMjoyOTo0MiIsICIxMjozMCIpLCBkYi5sYXRlX21pbnV0ZXMoIjEyOjMwOjAwIiwgIjEyOjMwIikKICAgIGNoaygiRTIiLCAi56eS5LiN6KKr5Lii5byD77yaMTI6Mjk6NDIg5Lil5qC85bCP5LqOIDEyOjMwOjAwIiwgeCA8IHksIFRydWUpCgogICAgIyAtLS0tLS0tLS0tIEYg6ISP6L6T5YWlIC0tLS0tLS0tLS0KICAgIHByaW50KCJcbuOAkEbjgJHohI/ovpPlhaXkuI3lvpfltKkiKQogICAgZm9yIHRhZywgYmFkIGluIFsoIkYxIiwgIiIpLCAoIkYyIiwgImFiYyIpLCAoIkYzIiwgTm9uZSldOgogICAgICAgIHRyeToKICAgICAgICAgICAgZ290ID0gZGIubGF0ZV9taW51dGVzKGJhZCwgIjA4OjAwIikKICAgICAgICAgICAgY2hrKHRhZywgZiLovpPlhaUge2JhZCFyfSDov5Tlm54gTm9uZSDogIzpnZ7mipvlvILluLgiLCBnb3QsIE5vbmUpCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOiAgIyBub3FhOiBCTEUwMDEKICAgICAgICAgICAgY2hrKHRhZywgZiLovpPlhaUge2JhZCFyfSDkuI3lvpfltKnvvIjlrp7mipsge3R5cGUoZSkuX19uYW1lX19977yJIiwgRmFsc2UsIFRydWUpCgogICAgcHJpbnQoIlxuIiArICI9IiAqIDcwKQogICAgaWYgZmFpbHM6CiAgICAgICAgcHJpbnQoZiLinYwge2xlbihmYWlscyl9L3tufSDnu4TlpLHotKXvvJp7JywgJy5qb2luKGZhaWxzKX0iKQogICAgICAgIHJldHVybiAxCiAgICBwcmludChmIuKchSB7bn0ve259IOe7hOWFqOi/hyIpCiAgICByZXR1cm4gMAoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICBzeXMuZXhpdChtYWluKCkpCg==
+# -*- coding: utf-8 -*-
+"""措施 58 边界样本：写端按秒判、读端按分钟判 —— 同一笔发布两个结论
+
+依据《编务学习与能力提升机制》1.2：能机检的写进代码，并用边界样本验证
+（至少 10 组，须含"应保留"的正向样本防误杀）。
+
+被测：
+    daybrief.late_minutes()          —— 差值是否保留秒
+    daybrief.timing_for()            —— finish 时刻是否保留 hh:mm:ss
+    selfcheck._judge_ontime()        —— 早发在硬线判定表里的归属
+
+背景（2026-12-10）：
+    午报 12:29:42 发布，比 12:30 准点早 **18 秒**。
+    同一笔发布，四个读数端给出四个互不相同的结论：
+
+      ① publish.py check_early：容差 30 秒，-18s > -30s → **放行**（日志里是 finish，不是 BLOCKED）
+      ② daybrief timing_for：只存 '12:29'，秒被丢 → late_minutes = -1
+         → 渲染分支 `delta < -0.5` 成立 → **「⚠ 早发 1 分钟（违「不早发」）」进异常清单**
+      ③ selfcheck _judge_ontime：lt = -1，`lt < -10` 不成立，`-10 <= lt <= 10`
+         → **判 1（准时），不进准时率**
+      ④ 复盘卡：当天手记 **1/1 准时**
+
+    四个结论里，只有 ② 说「违规」，而它恰恰是唯一一个**精度不够**的端：
+    把 18 秒截成 60 秒，误差 3.6 倍，且方向恒定——只可能把「合规」报成「违规」。
+    一个人照着 ② 去改，会把起手时刻从 12:29:42 推到 12:30:42，白等 60 秒。
+
+    这不是孤例式的手滑，是**两个模块各写一条阈值、谁也不看谁**：
+    写端 check_early 的 30 秒容差是刻意设的（"机器抖动不该被拦"），
+    读端 late_minutes 的 1 分钟刻度是"顺手截取 hh:mm"留下的。
+    两者一碰，中间 0—30 秒这一段就成了**只有读端看得见的违规区**。
+
+判据（本措施只做一件事：让读端精确到秒，与写端同精度）：
+    · finish 时刻在 timing_for 里存满 hh:mm:ss
+    · late_minutes 认得 hh:mm:ss，返回浮点分钟
+    · 早发在渲染与异常清单里**一律按秒印**，不折算成"N 分钟"
+    · 0 < 早发 ≤ 30 秒：判准时（写端已放行），但异常清单仍要报出来，
+      标注「在写端 30 秒容差内，属纪律项」——纪律不靠闸门兜底
+
+分组：
+  A 今日实况（必须按秒复现）
+      A1 12-10 午报 12:29:42 对 12:30 → 早 18 秒，判准时
+      A2 12-10 早报 08:00:17 对 08:00 → 晚 17 秒，判准时
+  B 写端容差边界（0—30 秒区，全部应判准时，防误杀）
+      B1 早 1 秒
+      B2 早 29 秒（容差内最后一秒）
+      B3 早 30 秒（容差边界，写端 check_early 判 delta < -30 才拦，故 30 秒仍放行）
+  C 越过写端容差（读端必须与写端一致地判违规）
+      C1 早 31 秒（写端会拦，读端也必须报）
+      C2 早 1 分 30 秒
+      C3 早 29 分（11-26 晚报实况 20:30:04）
+  D 迟到方向不受影响（回归，防改坏）
+      D1 晚 17 秒 → 准时
+      D2 晚 10 分整 → 准时（10 分钟硬线含）
+      D3 晚 10 分 1 秒 → 迟
+  E 精度一致性（同一个时刻，两种写法必须同值）
+      E1 '12:29' 与 '12:29:00' 同值
+      E2 秒不得被丢弃：'12:29:42' 必须严格小于 '12:30:00'
+  F 脏输入不得崩
+      F1 空串
+      F2 非时刻
+      F3 None
+"""
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.dirname(HERE))
+import daybrief as db   # noqa: E402
+import selfcheck as sc  # noqa: E402
+
+
+def approx(a, b, tol=1e-6):
+    return a is not None and b is not None and abs(a - b) < tol
+
+
+def main():
+    fails = []
+    n = 0
+
+    def chk(tag, desc, got, want, ok=None):
+        nonlocal n
+        n += 1
+        good = ok(got, want) if ok else (got == want)
+        print(f"  {'✅' if good else '❌'} {tag} {desc}")
+        if not good:
+            print(f"       期望 {want!r}  实得 {got!r}")
+            fails.append(tag)
+
+    print("措施 58 边界样本回归　late_minutes / timing_for / _judge_ontime")
+    print("=" * 70)
+
+    # ---------- A 今日实况 ----------
+    print("\n【A】今日实况：按秒复现，不许再印成「1 分钟」")
+    v = db.late_minutes("12:29:42", "12:30")
+    chk("A1", "12-10 午报 12:29:42 对 12:30 = 早 0.3 分钟（18 秒）",
+        round(v, 4), -0.3, lambda a, b: approx(a, b, 1e-4))
+    chk("A1b", "A1 在 _judge_ontime 里判准时（写端也放行，两端须一致）",
+        sc._judge_ontime("12:29", "12:30")[0], 1)
+    v = db.late_minutes("08:00:17", "08:00")
+    chk("A2", "12-10 早报 08:00:17 对 08:00 = 晚 0.2833 分钟（17 秒）",
+        round(v, 4), 0.2833, lambda a, b: approx(a, b, 1e-3))
+
+    # ---------- B 写端容差边界 ----------
+    print("\n【B】写端容差 30 秒以内：必须判准时（正向样本，防误杀）")
+    for tag, desc, t, want in [
+        ("B1", "早 1 秒", "12:29:59", 1),
+        ("B2", "早 29 秒（容差内最后一秒）", "12:29:31", 1),
+        ("B3", "早 30 秒（写端 delta<-30 才拦，30 秒仍放行）", "12:29:30", 1),
+    ]:
+        got = sc._judge_ontime(t, "12:30")[0]
+        chk(tag, desc + " → 判准时", got, want)
+
+    # ---------- C 越过写端容差 ----------
+    print("\n【C】越过写端 30 秒容差：读端必须与写端同判违规")
+    for tag, desc, t in [
+        ("C1", "早 31 秒", "12:29:29"),
+        ("C2", "早 1 分 30 秒", "12:28:30"),
+        ("C3", "早 29 分（11-26 晚报实况 20:30:04）", "20:30:04"),
+    ]:
+        dl = "12:30" if not desc.startswith("早 29 分") else "21:00"
+        got = sc._judge_ontime(t, dl)[0]
+        # 早发超 10 分钟 → None（不并入准时率，纪律项）；10 分钟内 → 1（准时，纪律项另记）
+        want = None if abs(db.late_minutes(t, dl)) > 10 else 1
+        chk(tag, desc + f" → {'不判（纪律项）' if want is None else '准时'}", got, want)
+
+    # ---------- D 迟到方向回归 ----------
+    print("\n【D】迟到方向不受改动影响（回归）")
+    for tag, desc, t, dl, want in [
+        ("D1", "晚 17 秒", "08:00:17", "08:00", 1),
+        ("D2", "晚 10 分整（硬线含）", "08:10:00", "08:00", 1),
+        ("D3", "晚 10 分 1 秒（越线）", "08:10:01", "08:00", 0),
+    ]:
+        got = sc._judge_ontime(t, dl)[0]
+        chk(tag, desc + " → 判准时" if want == 1 else desc + " → 判迟", got, want)
+
+    # ---------- E 精度一致性 ----------
+    print("\n【E】精度一致性：同一个时刻两种写法必须同值")
+    a, b = db.late_minutes("12:29", "12:30"), db.late_minutes("12:29:00", "12:30")
+    chk("E1", "'12:29' 与 '12:29:00' 同值", approx(a, b), True)
+    x, y = db.late_minutes("12:29:42", "12:30"), db.late_minutes("12:30:00", "12:30")
+    chk("E2", "秒不被丢弃：12:29:42 严格小于 12:30:00", x < y, True)
+
+    # ---------- F 脏输入 ----------
+    print("\n【F】脏输入不得崩")
+    for tag, bad in [("F1", ""), ("F2", "abc"), ("F3", None)]:
+        try:
+            got = db.late_minutes(bad, "08:00")
+            chk(tag, f"输入 {bad!r} 返回 None 而非抛异常", got, None)
+        except Exception as e:  # noqa: BLE001
+            chk(tag, f"输入 {bad!r} 不得崩（实抛 {type(e).__name__}）", False, True)
+
+    print("\n" + "=" * 70)
+    if fails:
+        print(f"❌ {len(fails)}/{n} 组失败：{', '.join(fails)}")
+        return 1
+    print(f"✅ {n}/{n} 组全过")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

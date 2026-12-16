@@ -1,1 +1,38 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gIjA3X+S4tOaXti/ml6XlpI3nm5jljaFfMjAyNi0xMi5tZCIKcyA9IGlvLm9wZW4ocCwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpCgpyb3cgPSAoCiAgICAifCAyMDI2LTEyLTEwIHwg5pma5oqlIHwgIgogICAgIuacgOi0ueaXtu+8mioq5py65qOA5ZCO55qE44CM5p2l5rqQ5b2i5oCB77yL5YWs5ZGK5Y6f5paH44CN5L+u5aSNKirvvIjnuqYgOCDliIbpkp/vvInvvIsqKuWwvumDqOS4pOi9ruihpeadoeWQjueahOaMiemFjemineWOi+W5hSoq44CCIgogICAgIummlui9ruacuuajgOaKpSBBMe+8j0Iz77ya5paH5pyr5aOw5piO5YaZIDUzIOadoeWunumZhSA0Oe+8m+iFvuiur+i9rOi9vemhteagh+OAjOaWsOWNjuekvsK36IW+6K6v5paw6Ze744CN6ICM55yf5a6e5L2c6ICF5piv5bmz5Y+w6Ieq6YeH44CM5paw6Ze75aa544CN77ybIgogICAgIipTVOWPkeWxleadoeS7peOAjOS4nOaWuei0ouWvjOOAjei9rOi/sOS9nOWFrOWRiuWHuuWkhO+8m+eJueWIq+WFs+azqOOAjDEy5pyIN+aXpeaUv+ayu+WxgOS8muiuruOAjeiiq+WIpOaXqSAzIOWkqeOAgiIKICAgICIyMDozNOKAlDIwOjM3IOmAkOadoeS/ruWujCBBMC9CMO+8jDIwOjM0IOS4jiAyMDozNyDkuKTova4gc3RhZ2XvvIvkuKTmrKHpg6jnvbLvvIwyMDozNzozNCDnur/kuIrlm57lvZLlhajov4fjgIIgfCAiCiAgICAi4pGgKirjgIzmlrDljY7npL7Ct+iFvuiur+aWsOmXu+OAjei/meadoee9suWQjemUmeW+l+acgOmakOiUvSoq77ya6aG16Z2i5qCH6aKY5piv44CM5oiR5Zu95rG96L2mMeiHszEx5pyI5Ye65Y+j6YeP6aaW5qyh56qB56C05Y2D5LiH6L6G44CN77yM55yL552A5bCx5piv5paw5Y2O56S+56i/77yMIgogICAgImByZXBvc3QucHlgIOWPluWIsOS9nOiAheagj+aJjeaYvuekuuOAjOaWsOmXu+Wmue+8iOW5s+WPsOiHqumHh++8ieOAjeKAlOKAlOiLpeeFp+etvuWNsyA2au+8jOiAjOWug+WQjOaXtuWHuueOsOWcqOmAn+iniOOAgeato+aWh+S4jueJueWIq+WFs+azqOS4ieWkhOOAgiIKICAgICLikaEqKipTVOWPkeWxleadoeaVtOadoeaMguWcqCBmaW5hbmNlLmVhc3Rtb25leS5jb20g6L2s6L+w6aG15LiKKirvvJo2ayDlj6rorqTms5XlrprmiqvpnLLljp/mlofvvIzmlLnmjILlt6jmva4gMTIyNTcxOTExNy5QREYg5ZCOIgogICAgIumAkOWtl+avlOWvueato+aWh++8iDAuOTkg5YWD44CB5YeA6LWE5LqnIC0yLjAwIOS6v+WFg+OAgTkuMi4zIOadoe+8ieaJjeaVoueVmeOAgiIKICAgICLikaIqKuWjsOaYjueahOmTvuaOpeaVsOi/nuedgOaUueS6huS4pOasoSoq77yINTPihpI0OeKGkjUx77yJ77ya56ys5LiA5qyh5piv5Yig5p2h5ZCO44CB56ys5LqM5qyh5piv6KGl5Lik5p2h5ZCO77yM5q+P6KGl5LiA5p2h5bCx5b6X6YeN566X4oCU4oCUIgogICAgIuivtOaYjui/meS4quaVsOWtl+S4jeivpeaJi+WGmeOAgiIKICAgICLikaMqKueJueWIq+WFs+azqOOAjOS4jjEy5pyIN+aXpeaUv+ayu+WxgOS8muiuruebuOavlOOAjeiiq+acuuajgOWIpOOAjOaXqSAzIOWkqeOAjSoq77ya5LqL5a6e5rKh6ZSZ77yM5piv5py65qOA5oyJ5pel5pyf5a2X56ym5Liy5omr56qX5Y+j77ybIgogICAgIuaUueaIkOOAjOacrOWRqOS4gOWPrOW8gOeahOS4reWkruaUv+ayu+WxgOS8muiuruOAjeWNs+a2iO+8jOS9hui/meaYryoq55So5qih57OK6KGo6L+w57uV5byA5py65ZmoKirvvIzkuI3mmK/nnJ/kv67lpb3jgIIgfCAiCiAgICAi4pGgKirlt6jmva4gZnVsbHRleHRTZWFyY2gg55qEIHNlYXJjaGtleSDkvKDku6PnoIHmiY3lkb3kuK0gQSDogqHlhazlkYrvvIzkvKDlhazlj7jnroDnp7Dlj6rov5QgSCDogqEqKu+8miIKICAgICLmnKzmnJ8gc2VhcmNoa2V5PeS4rei/nOa1t+aOpyDov5Tlm57nmoTlhajmmK8gMDE5MTkg55qE44CM57+M5pel5oqr6Zyy5oql6KGo44CN77yM5pS5IHNlYXJjaGtleT02MDE5MTkg5LiA5qyh5ZG95LitIDEyMjU3MTkzMzAuUERG77ybIgogICAgInN0b2NrPTYwMTkxOSDliJnnm7TmjqXov5QgMCDmnaHigJTigJTkuInmnaHot6/lvoTlj6rmnInkuIDmnaHpgJrjgIIiCiAgICAi4pGhKirlubPlj7Doh6rph4fkuI3mmK/jgIzkuI3mraPop4TjgI0qKu+8muiFvuiur+aWsOmXu+eahOOAjOaWsOmXu+WmueOAjeOAjOi0oue7j+WKqeaJi+OAjeaYr+W5s+WPsOiHquaciee8lui+ke+8jOaMieaOquaWvSA0NCDmoIfjgIzohb7orq/mlrDpl7vjgI3ljbPlj6/vvIwiCiAgICAi5LiN5b+F5by66KGM5Zue5rqv5Y6f5Y+R5aqS5L2T77yb5Y+N6L+H5p2l77yM6L2s6L296aG15qCH5Y6f5Y+R5aqS5L2T44CB5bmz5Y+w6Ieq6YeH5qCH5bmz5Y+w77yM6L+Z5Lik5p2h6KeE5YiZ5pa55ZCR55u45Y+N77yM5re355So5b+F6ZSZ44CCIgogICAgIuKRoioq6KGl5p2h5ZCO5aOw5piO6ZO+5o6l5pWw5Lya6L+e5bim5aSx5pWIKirvvJrlroPkuI4gQSDnuqfliKTlrprnm7TmjqXmjILpkqnvvIzlsZ7kuo7jgIzmr4/mlLnkuIDmrKHnqL/lsLHlvpfph43nrpfkuIDmrKHjgI3nmoTmtL7nlJ/lrZfmrrXvvIzmiYvlhpnlv4XnhLbmu57lkI7jgIIgfCAiCiAgICAi4pGg5YWs5ZGK57G75p2h55uu6LW36I2J5Y2z5oyC5beo5r2uIFBERiDnm7Tpk77vvIzkuI3lhYjmjILkuJzotKLovazov7DpobXvvIjmnKzmnJ8gKlNU5Y+R5bGV44CB6YeR56eR5Lik5p2h6YO95piv5LqL5ZCO6L+U5bel77yJ77ybIgogICAgIuKRoeWHoSBuZXdzLnFxLmNvbSDokL3nrJTljbPot5EgcmVwb3N0LnB5IC0tdXJs77yM5LiN562J5py65qOA5YCS6YC84oCU4oCU5pys5pyI56ys5LqU5qyh6aqM6K+B77ybIgogICAgIuKRouaWh+acq+WjsOaYjumTvuaOpeaVsOWcqOacq+i9riBzdGFnZSDliY3nlKggc2VsZmNoZWNrIOeahCBzdGF0cyDnu5/kuIDlm57loavvvIzkuI3miYvlhpnvvJsiCiAgICAi4pGj44CM5LiO5p+Q5pyI5p+Q5pel55u45q+U44CN6L+Z57G76Leo5pel5a+55q+U77yM6LW36I2J5pe255u05o6l5YaZ44CM5pys5ZGo5LiA44CN44CM5LiK5ZGo44CN562J55u45a+55pe254K577yM55yB5LiA5qyh56qX5Y+j6K+v5Yik6L+U5belIHxcbiIKKQoKaGRyID0gInwg5pel5pyfIHwg5YiK5qyhIHwg5pyA6LS55pe2546v6IqCIHwg5L6l5bm46Lqy6L+H55qE5beu6ZSZIHwg5paw5a2m5Yiw55qE5Lic6KW/IHwg5piO5pel5pS56L+b5Yqo5L2cIHxcbnwtLS18LS0tfC0tLXwtLS18LS0tfC0tLXxcbiIKYXNzZXJ0IGhkciBpbiBzLCAi6KGo5aS05pyq5Yy56YWNIgphc3NlcnQgcm93IG5vdCBpbiBzCnMgPSBzLnJlcGxhY2UoaGRyLCBoZHIgKyByb3csIDEpCmlvLm9wZW4ocCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZShzKQpwcmludCgi5LiJ6Zeu6KGM5bey5o+S5Yiw6KGo6aaWIik=
+# -*- coding: utf-8 -*-
+import io
+
+p = "07_临时/日复盘卡_2026-12.md"
+s = io.open(p, encoding="utf-8").read()
+
+row = (
+    "| 2026-12-10 | 晚报 | "
+    "最费时：**机检后的「来源形态＋公告原文」修复**（约 8 分钟）＋**尾部两轮补条后的按配额压幅**。"
+    "首轮机检报 A1／B3：文末声明写 53 条实际 49；腾讯转载页标「新华社·腾讯新闻」而真实作者是平台自采「新闻妹」；"
+    "*ST发展条以「东方财富」转述作公告出处；特别关注「12月7日政治局会议」被判早 3 天。"
+    "20:34—20:37 逐条修完 A0/B0，20:34 与 20:37 两轮 stage＋两次部署，20:37:34 线上回归全过。 | "
+    "①**「新华社·腾讯新闻」这条署名错得最隐蔽**：页面标题是「我国汽车1至11月出口量首次突破千万辆」，看着就是新华社稿，"
+    "`repost.py` 取到作者栏才显示「新闻妹（平台自采）」——若照签即 6j，而它同时出现在速览、正文与特别关注三处。"
+    "②***ST发展条整条挂在 finance.eastmoney.com 转述页上**：6k 只认法定披露原文，改挂巨潮 1225719117.PDF 后"
+    "逐字比对正文（0.99 元、净资产 -2.00 亿元、9.2.3 条）才敢留。"
+    "③**声明的链接数连着改了两次**（53→49→51）：第一次是删条后、第二次是补两条后，每补一条就得重算——"
+    "说明这个数字不该手写。"
+    "④**特别关注「与12月7日政治局会议相比」被机检判「早 3 天」**：事实没错，是机检按日期字符串扫窗口；"
+    "改成「本周一召开的中央政治局会议」即消，但这是**用模糊表述绕开机器**，不是真修好。 | "
+    "①**巨潮 fulltextSearch 的 searchkey 传代码才命中 A 股公告，传公司简称只返 H 股**："
+    "本期 searchkey=中远海控 返回的全是 01919 的「翌日披露报表」，改 searchkey=601919 一次命中 1225719330.PDF；"
+    "stock=601919 则直接返 0 条——三条路径只有一条通。"
+    "②**平台自采不是「不正规」**：腾讯新闻的「新闻妹」「财经助手」是平台自有编辑，按措施 44 标「腾讯新闻」即可，"
+    "不必强行回溯原发媒体；反过来，转载页标原发媒体、平台自采标平台，这两条规则方向相反，混用必错。"
+    "③**补条后声明链接数会连带失效**：它与 A 级判定直接挂钩，属于「每改一次稿就得重算一次」的派生字段，手写必然滞后。 | "
+    "①公告类条目起草即挂巨潮 PDF 直链，不先挂东财转述页（本期 *ST发展、金科两条都是事后返工）；"
+    "②凡 news.qq.com 落笔即跑 repost.py --url，不等机检倒逼——本月第五次验证；"
+    "③文末声明链接数在末轮 stage 前用 selfcheck 的 stats 统一回填，不手写；"
+    "④「与某月某日相比」这类跨日对比，起草时直接写「本周一」「上周」等相对时点，省一次窗口误判返工 |\n"
+)
+
+hdr = "| 日期 | 刊次 | 最费时环节 | 侥幸躲过的差错 | 新学到的东西 | 明日改进动作 |\n|---|---|---|---|---|---|\n"
+assert hdr in s, "表头未匹配"
+assert row not in s
+s = s.replace(hdr, hdr + row, 1)
+io.open(p, "w", encoding="utf-8").write(s)
+print("三问行已插到表首")

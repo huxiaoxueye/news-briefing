@@ -1,1 +1,17 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnAgPSAnMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMTAubWQnCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQpkZWYgcmVwKGEsIGIpOgogICAgZ2xvYmFsIHMKICAgIGFzc2VydCBhIGluIHMsIGFbOjQwXQogICAgcyA9IHMucmVwbGFjZShhLCBiKQoKcmVwKCItICoq5bGx5Lic6Lev5qGl5oqV5qCH6aG555uu5Lit5qCH77yM5rSl5a+M5aOr6L6+6KeE5YiS5pyq5p2l5LiJ5bm05rS+546w546H5LiN5L2O5LqONzAlKirvvJrlsbHkuJzot6/moaXvvIgwMDA0OTjvvIkxMuaciDEw5pel5YWs5ZGK5oqV5qCH6aG555uu5Lit5qCH55qE5YWs5ZGK44CC5rSl5a+M5aOr6L6+77yINjAzNDY477yJ5oqr6Zyy5pyq5p2l5LiJ5bm077yIMjAyNuKAlDIwMjjlubTluqbvvInogqHkuJzliIbnuqLlm57miqXop4TliJLvvIzmr4/lubTnjrDph5HliIbnuqLkuI3kvY7kuo7lvZPlubTlh4DliKnmtqbnmoQ3MCXvvIzlubbmlK/mjIHlpJrmrKHliIbnuqLjgILvvIjmnaXmupDvvJpb5beo5r2u6LWE6K6vXShodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMTAvMTIyNTcxNjM1Mi5QREYp772cMTLmnIgxMOaXpe+8iSIsCiAgICAiLSAqKuWxseS4nOi3r+ahpeWtkOWFrOWPuOS4reagh0c5OTEx5rWO5Y2X6YO95biC5ZyI546v57q/5pa95bel5LiA5qCH5q6177yM6YeR6aKdMzIuNTTkur/lhYMqKu+8muWxseS4nOmrmOmAn+i3r+ahpembhuWbojEy5pyIMTDml6XlhazlkYrvvIzlrZDlhazlj7jlsbHkuJznnIHot6/moaXpm4blm6Looqvnoa7lrprkuLpHOTkxMea1juWNl+mDveW4guWciOeOr+e6v+mrmOmAn+WNl+eOr+auteaOp+WItuaAp+W3peeoi+aWveW3peS4gOagh+aute+8iE5IU0ctMe+8ieS4reagh+WNleS9je+8jOS4reagh+aAu+S7tzMyLjUzNTfkur/lhYPvvIznuqbljaDlhazlj7gyMDI15bm05bqm57uP5a6h6K6h6JCl5Lia5pS25YWl55qENC43NSXvvIzmlr3lt6XmnJ8xMjc55aSp44CC6aG555uu5bCa6ZyA562+572y5q2j5byP5ZCI5ZCM44CC77yI5p2l5rqQ77yaW+W3qOa9rui1hOiur10oaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTEwLzEyMjU3MTYzNTIuUERGKe+9nDEy5pyIMTDml6XvvIkiKQoKcmVwKCItICoq5Lit5peg5Lq65py65ouf5LiO5Lit6Iiq5oqA562+Mzfkur/lhYPnv7zpvpktWOaXoOS6uuacuuezu+e7n+mUgOWUruWQiOWQjO+8jOe6puWNoOS4iuW5tOiQpeaUtjEwOC41NyUqKu+8miIsCiAgICAiLSAqKuS4reaXoOS6uuacuuaLn+S4juS4reiIquaKgOetvjM35Lq/5YWD57+86b6ZLVjml6DkurrmnLrns7vnu5/plIDllK7lkIjlkIzvvIznuqbljaDkuIrlubTokKXmlLYxMDguNTclKirvvJoiKQoKaW8ub3BlbihwLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMpCnByaW50KCdvaycp
+# -*- coding: utf-8 -*-
+import io
+p = '05_归档/2026-12/新闻午报_2026-12-10.md'
+s = io.open(p, encoding='utf-8').read()
+def rep(a, b):
+    global s
+    assert a in s, a[:40]
+    s = s.replace(a, b)
+
+rep("- **山东路桥投标项目中标，津富士达规划未来三年派现率不低于70%**：山东路桥（000498）12月10日公告投标项目中标的公告。津富士达（603468）披露未来三年（2026—2028年度）股东分红回报规划，每年现金分红不低于当年净利润的70%，并支持多次分红。（来源：[巨潮资讯](http://static.cninfo.com.cn/finalpage/2026-12-10/1225716352.PDF)｜12月10日）",
+    "- **山东路桥子公司中标G9911济南都市圈环线施工一标段，金额32.54亿元**：山东高速路桥集团12月10日公告，子公司山东省路桥集团被确定为G9911济南都市圈环线高速南环段控制性工程施工一标段（NHSG-1）中标单位，中标总价32.5357亿元，约占公司2025年度经审计营业收入的4.75%，施工期1279天。项目尚需签署正式合同。（来源：[巨潮资讯](http://static.cninfo.com.cn/finalpage/2026-12-10/1225716352.PDF)｜12月10日）")
+
+rep("- **中无人机拟与中航技签37亿元翼龙-X无人机系统销售合同，约占上年营收108.57%**：",
+    "- **中无人机拟与中航技签37亿元翼龙-X无人机系统销售合同，约占上年营收108.57%**：")
+
+io.open(p, 'w', encoding='utf-8').write(s)
+print('ok')

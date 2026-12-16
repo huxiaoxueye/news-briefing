@@ -1,1 +1,18 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZSwgc3lzCnN5cy5zdGRvdXQgPSBpby5UZXh0SU9XcmFwcGVyKHN5cy5zdGRvdXQuYnVmZmVyLCBlbmNvZGluZz0ndXRmLTgnKQoKUCA9IHIiMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75pep5oqlXzIwMjYtMTItMDQubWQiCmxpbmVzID0gb3BlbihQLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkuc3BsaXQoJ1xuJykKCmxpbmVzWzY4XSA9ICcnJy0gKirnvo7ogqHkuInlpKfmjIfmlbDmtqjot4zkuI3kuIDvvIzotLnln47ljYrlr7zkvZPmjIfmlbDmtqgzLjkl77yM6YGT5oyH57uI57uT5LiD6L+e5raoKirvvJrnvo7kuJwxMuaciDPml6XvvIzpgZPmjIfot4wxMDAuNDXngrnmiqU1MTE1Ni44N+eCueOAgei3jOW5hTAuMjAl77yM5qCH5pmuNTAw5raoMC4wNiXmiqU3NDA1Ljk454K577yM57qz5oyH5raoMC4zNCXmiqUyNDc3My4wMueCueOAguWtmOWCqOS4juWFiemAmuS/oeadv+Wdl+Wkp+a2qO+8jOmXqui/qua2qDEyLjI3JeOAgUFNROa2qDcuMTQl77yb6YeP5a2Q6K6h566X5LiO572R5a6J6IKh6LWw5by677yMUGFsbyBBbHRv5raoMTQuMTcl44CC5Yqg5a+G5qaC5b+16IKh5LiL5oyr77yMU3RyYXRlZ3not4wxNS40OSXjgILvvIjmnaXmupDvvJpb5Lic5pa56LSi5a+MXShodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjA0Mzk0Njk3MzkyOC5odG1sKe+9nOe+juS4nDEy5pyIM+aXpeaUtuebmO+8iScnJwoKZGVmIGNudChpdCk6CiAgICBwbGFpbiA9IHJlLnN1YihyIlvvvIgoXVxzKlxbW15cXV0qXF1cKFteKV0qXClbXu+8iSldKlvvvIkpXSIsICIiLCBpdCkKICAgIHBsYWluID0gcmUuc3ViKHIiW++8iChdXHMqXFtbXlxdXSpcXVwoW14pXSpcKVxzKlvvvIkpXSIsICIiLCBwbGFpbikKICAgIHBsYWluID0gcmUuc3ViKHIiXFsoW15cXV0qKVxdXChbXildKlwpIiwgciJcMSIsIHBsYWluKQogICAgcGxhaW4gPSByZS5zdWIociJcKlwqfF9ffFsqYD5dIiwgIiIsIHBsYWluKQogICAgcmV0dXJuIGxlbihyZS5zdWIociJccyIsICIiLCBwbGFpbikpCgpwcmludCg2OSwgY250KGxpbmVzWzY4XSkpCm9wZW4oUCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZSgnXG4nLmpvaW4obGluZXMpKQ==
+# -*- coding: utf-8 -*-
+import io, re, sys
+sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
+
+P = r"05_归档/2026-12/新闻早报_2026-12-04.md"
+lines = open(P, encoding='utf-8').read().split('\n')
+
+lines[68] = '''- **美股三大指数涨跌不一，费城半导体指数涨3.9%，道指终结七连涨**：美东12月3日，道指跌100.45点报51156.87点、跌幅0.20%，标普500涨0.06%报7405.98点，纳指涨0.34%报24773.02点。存储与光通信板块大涨，闪迪涨12.27%、AMD涨7.14%；量子计算与网安股走强，Palo Alto涨14.17%。加密概念股下挫，Strategy跌15.49%。（来源：[东方财富](https://finance.eastmoney.com/a/202612043946973928.html)｜美东12月3日收盘）'''
+
+def cnt(it):
+    plain = re.sub(r"[（(]\s*\[[^\]]*\]\([^)]*\)[^）)]*[）)]", "", it)
+    plain = re.sub(r"[（(]\s*\[[^\]]*\]\([^)]*\)\s*[）)]", "", plain)
+    plain = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", plain)
+    plain = re.sub(r"\*\*|__|[*`>]", "", plain)
+    return len(re.sub(r"\s", "", plain))
+
+print(69, cnt(lines[68]))
+open(P, 'w', encoding='utf-8').write('\n'.join(lines))

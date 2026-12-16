@@ -1,1 +1,39 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi5oqK5o6q5pa9IDYyIOeZu+iusOi/m+WPsOi0pu+8iOaPkuWcqCA2MSDkuYvlkI7vvIzpobvkv53mjIEgNSDliJfvvIkiIiIKaW1wb3J0IGlvCmltcG9ydCBvcwoKQkFTRSA9IG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSkpClAgPSBvcy5wYXRoLmpvaW4oQkFTRSwgIjA0X+aooeadvyIsICIwNF/plJnmg4Xlj7DotKYubWQiKQp0ID0gaW8ub3BlbihQLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKbGluZXMgPSB0LnNwbGl0KCJcbiIpCgppZiBhbnkobG4uc3RhcnRzd2l0aCgifCA2MiB8IikgZm9yIGxuIGluIGxpbmVzKToKICAgIHByaW50KCLmjqrmlr0gNjIg5bey5a2Y5Zyo77yM6Lez6L+HIikKZWxzZToKICAgIGlkeCA9IG5leHQoaSBmb3IgaSwgbG4gaW4gZW51bWVyYXRlKGxpbmVzKSBpZiBsbi5zdGFydHN3aXRoKCJ8IDYxIHwiKSkKICAgIHJvdyA9ICgKICAgICAgICAifCA2MiB8ICoq5LiJ6Zeu5YaF5a655YaZ5a+55LqG44CB5L2N572u5YaZ6ZSZ5LqG77ya5Lik6KGM5LiJ6Zeu6L+95Yqg5Yiw44CM5Zub44CB5pyI5bqm5bCP57uT44CN77yMIgogICAgICAgICLkuKTlpZfnjrDmiJDliKTmja7pg73nnIvkuI3op4EqKuKAlOKAlDEyLTE0IOaXqe+8j+WNiOS4pOihjOS4iemXriA2IOWIl+OAgeaXpeacn+WIiuasoem9kOWFqO+8jCIKICAgICAgICAi6JC95Zyo5paH5pyr5Zub6IqC77ybYGRheWJyaWVmYCDmjInkuozoioLmiavmiqXjgIzkuInpl64gMCDmnJ/nvLogMiDmnJ/jgI3vvIwiCiAgICAgICAgImAtLW9udGltZWAg5o6q5pa9IDU2IOWPquaJq+S4gO+8j+S6jOS4pOiKguaKpeOAjDAg6KGM6ZSZ5L2N44CN77yMIgogICAgICAgICLlkIToh6rpg73lr7nvvIzlkIjotbfmnaXnmoTor7vms5XljbTmmK/jgIzku4rlpKnkuInpl67msqHlhpnjgI3igJTigJTkurroi6XljrvooaXlhpnvvIwiCiAgICAgICAgIuihpeWHuuadpeeahOmHjeWkjeihjOWPiOS8muiuqee0r+iuoeWGjemUmeS4gOasoSB8IDIwMjYtMTItMTQgfCDlvZPnj63kuLvku7sgfCAiCiAgICAgICAgIioq5bey6JC95Zyw77yIYHNlbGZjaGVjay5jYXJkX21pc3BsYWNlZF9yb3dzKClgIOWFqOaWh+mUmeS9jeWuiOWNq+aOpeWFpSBgLS1vbnRpbWVg77ybIgogICAgICAgICJgdGVzdHMvdGVzdF9taXNwbGFjZWQ2Mi5weWAgMTYg57uE77yMNyDnu4TmraPlkJHpmLLor6/mnYDvvIkqKiB8ICIKICAgICAgICAi5LiO5o6q5pa9IDU2IOWQjOaXj+S9humrmOS4gOWxgu+8mjU2IOafpeOAjOS4gO+8j+S6jOiKguWGheWIl+aVsOWvueS4jeWvueOAje+8jDYyIOafpeOAjOi/meihjOWcqOS4jeWcqOWug+ivpeWcqOeahOWwj+iKguOAjeOAgiIKICAgICAgICAiNTYg55qE5omr5o+P6IyD5Zu077yIYF9TRUMxYO+8j2BfU0VDMmDvvInmnKzouqvlsLHmmK/plJnnmoTovrnnlYzigJTigJTokL3lnKjojIPlm7TlpJbnmoTooYznrYnkuo7kuI3lrZjlnKjvvIwiCiAgICAgICAgIuS4juaOquaWvSA0OeOAjOivpeacieeahOihjOS4jei/m+ajgOafpeiMg+WbtOOAjeWQjOeXhe+8jOi/measoei+ueeVjOaYr+Wwj+iKguOAguWIpOaNrue6r+e7k+aehOOAgembtuWklumDqOS6i+Wunu+8miIKICAgICAgICAi5YWo5paH6YCQ6KGM6Lef6LiqIGAjIyDkuIDjgIFgIOeahOWwj+iKguW6j+WPt++8jDYg5YiX77yL6aaW5YiX57qv5pel5pyf77yL5qyh5YiX5ZCr5YiK5qyh5Yik5LiJ6Zeu6KGM77yI6aG75Zyo5LqM6IqC77yJ44CBIgogICAgICAgICI0IOWIl++8i+mmluWIl+OAjOaXpeacn++8i+WIiuasoeOAjeWIpOaMh+agh+ihjO+8iOmhu+WcqOS4gOiKgu+8ie+8m+iQvemUmeWNs+aKpe+8jOWIl+aVsOS4jeespueahOS6pCA1Nu+8jOS4pOiAheS4jemHjeWPoOOAgiIKICAgICAgICAi6aqM6K+B77yaMTYvMTbvvIhBIOaVhemanCA1IOWQqyAxMi0xNCDljp/lvaLmgIHjgIFCIOato+WQkSA3IOWQq+aciOW6puWwj+e7kyAyIOWIl+ihqO+8j+e0r+iuoe+8j+ihpee8luihjO+8j+ato+aWh+WQq+aXpeacn++8jyIKICAgICAgICAiYmxvY2txdW90ZSDlnYfkuI3or6/mnYDjgIFDIOi+ueeVjCAy44CBRCDohI/ovpPlhaUgMu+8ie+8m+Wunui3keaKk+WHuuW9k+aXpSAyIOihjOiQveWcqOWbm+iKgu+8jCIKICAgICAgICAiYHRlc3RfY2FyZDU2LnB5YCAxNCDnu4Tpm7bnv7vmoYjjgILlkIzml6XmjInlrojljavmj5DnpLrmlbTooYzmkKzlm57kuozoioLjgIHmnKrlj6booaXooYzvvIwiCiAgICAgICAgIuihpeWNiOaKpeaMh+agh+ihjOW5tuWQjOatpemHjeeul+e0r+iuoSAyNS8zN+KGkjI2LzM477yMZGF5YnJpZWYg5Zub6IqC55Sx57y6IDIg5pyf6L2sIDIvMiDpvZDjgIEiCiAgICAgICAgIuS4iemXriAyIOacn+S4gOiHtO+8jGAtLW9udGltZWAg54mI6Z2i77yP6ZSZ5L2N77yP57y66KGM77yP57Sv6K6h5Zub6aG55YWo5riF77yI5LuF5YmpIDMg5aSEIDExIOaciOWOhuWPsuWPo+W+hOmhue+8ieOAgiIKICAgICAgICAiKirov5nmmK/nrKwgNTAg5ZGo5ZGo5a2m5Lmg54K55ZCN55qE44CM5LiL5ZGo56ys5LiA6aG544CN4oCU4oCUMTItMDcg5LiJ6Zeu6JC96ZSZ5bCP6IqC5b2T5Zy65L+u5LqG5Y205rKh56uL6aG577yMIgogICAgICAgICLkuIPlpKnlkI7lkIzlvaLmgIHlpI3lj5HvvIzooaXkuIrlrojljavjgIIqKiB8IgogICAgKQogICAgbGluZXMuaW5zZXJ0KGlkeCArIDEsIHJvdykKICAgIGlvLm9wZW4oUCwgInciLCBlbmNvZGluZz0idXRmLTgiLCBuZXdsaW5lPSJcbiIpLndyaXRlKCJcbiIuam9pbihsaW5lcykpCiAgICBwcmludCgi5o6q5pa9IDYyIOW3sueZu+iusCIpCg==
+# -*- coding: utf-8 -*-
+"""把措施 62 登记进台账（插在 61 之后，须保持 5 列）"""
+import io
+import os
+
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+P = os.path.join(BASE, "04_模板", "04_错情台账.md")
+t = io.open(P, encoding="utf-8").read()
+lines = t.split("\n")
+
+if any(ln.startswith("| 62 |") for ln in lines):
+    print("措施 62 已存在，跳过")
+else:
+    idx = next(i for i, ln in enumerate(lines) if ln.startswith("| 61 |"))
+    row = (
+        "| 62 | **三问内容写对了、位置写错了：两行三问追加到「四、月度小结」，"
+        "两套现成判据都看不见**——12-14 早／午两行三问 6 列、日期刊次齐全，"
+        "落在文末四节；`daybrief` 按二节扫报「三问 0 期缺 2 期」，"
+        "`--ontime` 措施 56 只扫一／二两节报「0 行错位」，"
+        "各自都对，合起来的读法却是「今天三问没写」——人若去补写，"
+        "补出来的重复行又会让累计再错一次 | 2026-12-14 | 当班主任 | "
+        "**已落地（`selfcheck.card_misplaced_rows()` 全文错位守卫接入 `--ontime`；"
+        "`tests/test_misplaced62.py` 16 组，7 组正向防误杀）** | "
+        "与措施 56 同族但高一层：56 查「一／二节内列数对不对」，62 查「这行在不在它该在的小节」。"
+        "56 的扫描范围（`_SEC1`／`_SEC2`）本身就是错的边界——落在范围外的行等于不存在，"
+        "与措施 49「该有的行不进检查范围」同病，这次边界是小节。判据纯结构、零外部事实："
+        "全文逐行跟踪 `## 一、` 的小节序号，6 列＋首列纯日期＋次列含刊次判三问行（须在二节）、"
+        "4 列＋首列「日期＋刊次」判指标行（须在一节）；落错即报，列数不符的交 56，两者不重叠。"
+        "验证：16/16（A 故障 5 含 12-14 原形态、B 正向 7 含月度小结 2 列表／累计／补编行／正文含日期／"
+        "blockquote 均不误杀、C 边界 2、D 脏输入 2）；实跑抓出当日 2 行落在四节，"
+        "`test_card56.py` 14 组零翻案。同日按守卫提示整行搬回二节、未另补行，"
+        "补午报指标行并同步重算累计 25/37→26/38，daybrief 四节由缺 2 期转 2/2 齐、"
+        "三问 2 期一致，`--ontime` 版面／错位／缺行／累计四项全清（仅剩 3 处 11 月历史口径项）。"
+        "**这是第 50 周周学习点名的「下周第一项」——12-07 三问落错小节当场修了却没立项，"
+        "七天后同形态复发，补上守卫。** |"
+    )
+    lines.insert(idx + 1, row)
+    io.open(P, "w", encoding="utf-8", newline="\n").write("\n".join(lines))
+    print("措施 62 已登记")

@@ -1,1 +1,28 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZQpwID0gJzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+WNiOaKpV8yMDI2LTEyLTA4Lm1kJwpzID0gaW8ub3BlbihwLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKCiMgMSkg5rW35YWz5p2h55uu5p2l5rqQ5pS55qCH44CM5paw5Y2O56S+44CN77yI5rW35YWz5a6Y572RIDQxMiDlj43niKzvvIzml6Dms5XpqozmtLvvvIkKcyA9IHMucmVwbGFjZSgn77yIW+a1t+WFs+aAu+e9sl0oaHR0cHM6Ly93d3cueGluaHVhbmV0LmNvbS9mb3J0dW5lLzIwMjYxMjA4LzI2MTM2NzUxOGU3MDQ4YmQ4ODAwMmE0ZWY1OWZmY2RiL2MuaHRtbCnvvZwxMuaciDjml6XvvIknLAogICAgICAgICAgICAgICfvvIhb5paw5Y2O56S+XShodHRwczovL3d3dy54aW5odWFuZXQuY29tL2ZvcnR1bmUvMjAyNjEyMDgvMjYxMzY3NTE4ZTcwNDhiZDg4MDAyYTRlZjU5ZmZjZGIvYy5odG1sKe+9nDEy5pyIOOaXpe+8iScpCnMgPSBzLnJlcGxhY2UoJ++8iFvmtbflhbPmgLvnvbJdKGh0dHA6Ly93d3cuY3VzdG9tcy5nb3YuY24vY3VzdG9tcy8yMDI2LTEyLzA4L2FydGljbGVfMjAyNjEyMDgwODUxMzkyNzUzMi5odG1sKe+9nDEy5pyIOOaXpe+8iScsCiAgICAgICAgICAgICAgJ++8iFvmlrDljY7npL5dKGh0dHBzOi8vd3d3Lnhpbmh1YW5ldC5jb20vZm9ydHVuZS8yMDI2MTIwOC8yNjEzNjc1MThlNzA0OGJkODgwMDJhNGVmNTlmZmNkYi9jLmh0bWwp772cMTLmnIg45pel77yJJykKcyA9IHMucmVwbGFjZSgn77yIW+a1t+WFs+aAu+e9sl0oaHR0cHM6Ly93d3cuY3VzdG9tcy5nb3YuY24vY3VzdG9tcy8yMDI2LTEyLzA4L2FydGljbGVfMjAyNjEyMDgwODUxMzkyNzUzMi5odG1sKe+9nDEy5pyIOOaXpe+8iScsCiAgICAgICAgICAgICAgJ++8iFvmlrDljY7npL5dKGh0dHBzOi8vd3d3Lnhpbmh1YW5ldC5jb20vZm9ydHVuZS8yMDI2MTIwOC8yNjEzNjc1MThlNzA0OGJkODgwMDJhNGVmNTlmZmNkYi9jLmh0bWwp772cMTLmnIg45pel77yJJykKCiMgMikg6YCf6KeIIDHjgIEyIOWOi+WIsCA3MCDlrZflhoUKcyA9IHMucmVwbGFjZSgKICcxLiAqKkHogqHkuInlpKfmjIfmlbDpm4bkvZPmlLbmtqjvvIzmsqrmjIfmtqgwLjkwJeaKpTM2MzIuOTnngrnvvIzliJvkuJrmnb/mjIfmtqgxLjk2JeOAgioqIOenkeWImzUw5raoMy4wNyXvvIzlhajluILlnLrotoU1MTAw5Y+q5Liq6IKh5LiK5rao77yM5Y2K5pel5oiQ5LqkOTY4MuS6v+WFg+OAgicsCiAnMS4gKipB6IKh5LiJ5aSn5oyH5pWw6ZuG5L2T5pS25rao77yM5rKq5oyH5raoMC45MCXmiqUzNjMyLjk554K577yM5Yib5Lia5p2/5oyH5raoMS45NiXjgIIqKiDnp5HliJs1MOa2qDMuMDcl77yM6LaFNTEwMOWPquS4quiCoeS4iua2qO+8jOWNiuaXpeaIkOS6pDk2ODLkur/lhYPjgIInKQpzID0gcy5yZXBsYWNlKAogJzIuICoq5rW35YWz5oC7572y77ya5YmNMTHkuKrmnIjov5vlh7rlj6M0OS445LiH5Lq/5YWD77yM5ZCM5q+U5aKeMjAuOCXvvJsxMeaciOWNleaciOWinjI3Ljgl44CCKiog5Ye65Y+jMjguODfkuIfkur/lhYPlop4xOC4xJe+8jOi/m+WPozIwLjkz5LiH5Lq/5YWD5aKeMjQuNiXjgIInLAogJzIuICoq5YmNMTHkuKrmnIjov5vlh7rlj6M0OS445LiH5Lq/5YWD77yM5ZCM5q+U5aKeMjAuOCXvvJsxMeaciOWNleaciOWinjI3Ljgl44CCKiog5Ye65Y+jMjguODfkuIfkur/lhYPlop4xOC4xJe+8jOi/m+WPozIwLjkz5LiH5Lq/5YWD5aKeMjQuNiXjgIInKQoKIyAzKSDnibnliKvlhbPms6jnrKwy5p2h5Y6L5YiwIDI0NSDku6XlhoUKcyA9IHMucmVwbGFjZSgKICfkvpvnu5nnq6/nmoTntKflvKDmmK/nnJ/lrp7nmoTvvIzkvYbmiYDmnInmtqjluYXmlbDlrZflnYfmnaXoh6rkuqfkuJrlqpLkvZPkuI7kvpvlupTpk77lj6PlvoTvvIzkuKTlrrbljp/ljoLoh7Pku4rmnKrlj5HluIPmraPlvI/osIPku7flhazlkYrjgILlr7lB6IKh6ICM6KiA77yM5Z+65p2/44CB6KaG6ZOc5p2/44CB5bCB5rWL546v6IqC55qE5Lia57up5by55oCn5Y+v5Lul5YWI5LqO5Y6f5Y6C5YWs5ZGK5YWR546w77yb5Y+N5LmL77yM6Iul5ZCO57ut5Y6f5Y6C5YWs5ZGK5bmF5bqm5L2O5LqO5biC5Zy66aKE5pyf77yM5YmN5pyf5rao5bmF5pyA54yb55qE546v6IqC5Zue5pKk5Lmf5pyA5b+r44CC6L+Z5p2h57q/5LiKIuW3suWPkeW4gyLkuI4i5pyq6K+B5a6eIuW/hemhu+WIhuW8gOWkhOeQhuOAgicsCiAn5L6b57uZ56uv57Sn5byg5piv55yf5a6e55qE77yM5L2G5omA5pyJ5rao5bmF5pWw5a2X5Z2H5p2l6Ieq5Lqn5Lia5aqS5L2T5LiO5L6b5bqU6ZO+5Y+j5b6E77yM5Lik5a625Y6f5Y6C6Iez5LuK5pyq5Y+R5q2j5byP6LCD5Lu35YWs5ZGK44CC5a+5QeiCoeiAjOiogO+8jOWfuuadv+OAgeimhumTnOadv+OAgeWwgea1i+eOr+iKgueahOS4mue7qeW8ueaAp+WPr+WFiOS6juWOn+WOguWFrOWRiuWFkeeOsO+8m+WPjeS5i+iLpeWQjue7reWOn+WOguWFrOWRiuW5heW6puS9juS6jumihOacn++8jOWJjeacn+a2qOW5heacgOeMm+eahOeOr+iKguWbnuaSpOacgOW/q+OAgui/meadoee6v+S4iiLlt7Llj5HluIMi5LiOIuacquivgeWuniLpobvliIblvIDlpITnkIbjgIInKQoKaW8ub3BlbihwLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMpCnByaW50KCdkb25lJyk=
+# -*- coding: utf-8 -*-
+import io, re
+p = '05_归档/2026-12/新闻午报_2026-12-08.md'
+s = io.open(p, encoding='utf-8').read()
+
+# 1) 海关条目来源改标「新华社」（海关官网 412 反爬，无法验活）
+s = s.replace('（[海关总署](https://www.xinhuanet.com/fortune/20261208/261367518e7048bd88002a4ef59ffcdb/c.html)｜12月8日）',
+              '（[新华社](https://www.xinhuanet.com/fortune/20261208/261367518e7048bd88002a4ef59ffcdb/c.html)｜12月8日）')
+s = s.replace('（[海关总署](http://www.customs.gov.cn/customs/2026-12/08/article_2026120808513927532.html)｜12月8日）',
+              '（[新华社](https://www.xinhuanet.com/fortune/20261208/261367518e7048bd88002a4ef59ffcdb/c.html)｜12月8日）')
+s = s.replace('（[海关总署](https://www.customs.gov.cn/customs/2026-12/08/article_2026120808513927532.html)｜12月8日）',
+              '（[新华社](https://www.xinhuanet.com/fortune/20261208/261367518e7048bd88002a4ef59ffcdb/c.html)｜12月8日）')
+
+# 2) 速览 1、2 压到 70 字内
+s = s.replace(
+ '1. **A股三大指数集体收涨，沪指涨0.90%报3632.99点，创业板指涨1.96%。** 科创50涨3.07%，全市场超5100只个股上涨，半日成交9682亿元。',
+ '1. **A股三大指数集体收涨，沪指涨0.90%报3632.99点，创业板指涨1.96%。** 科创50涨3.07%，超5100只个股上涨，半日成交9682亿元。')
+s = s.replace(
+ '2. **海关总署：前11个月进出口49.8万亿元，同比增20.8%；11月单月增27.8%。** 出口28.87万亿元增18.1%，进口20.93万亿元增24.6%。',
+ '2. **前11个月进出口49.8万亿元，同比增20.8%；11月单月增27.8%。** 出口28.87万亿元增18.1%，进口20.93万亿元增24.6%。')
+
+# 3) 特别关注第2条压到 245 以内
+s = s.replace(
+ '供给端的紧张是真实的，但所有涨幅数字均来自产业媒体与供应链口径，两家原厂至今未发布正式调价公告。对A股而言，基板、覆铜板、封测环节的业绩弹性可以先于原厂公告兑现；反之，若后续原厂公告幅度低于市场预期，前期涨幅最猛的环节回撤也最快。这条线上"已发布"与"未证实"必须分开处理。',
+ '供给端紧张是真实的，但所有涨幅数字均来自产业媒体与供应链口径，两家原厂至今未发正式调价公告。对A股而言，基板、覆铜板、封测环节的业绩弹性可先于原厂公告兑现；反之若后续原厂公告幅度低于预期，前期涨幅最猛的环节回撤最快。这条线上"已发布"与"未证实"须分开处理。')
+
+io.open(p, 'w', encoding='utf-8').write(s)
+print('done')

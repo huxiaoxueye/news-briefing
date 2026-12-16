@@ -1,1 +1,10 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnAgPSAnMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDgubWQnCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQphbmNob3IgPSAnLSAqKuayqumUoeS4u+WKm+a2qOi2hTQl5oqlMzI3MDUw5YWDL+WQqCcKYXNzZXJ0IHMuY291bnQoYW5jaG9yKSA9PSAxCm5ldyA9ICctICoqQUnph5HlsZ7mnb/lnZfnm5jkuK3mi4nljYfvvIzkuK3mtLLnibnmnZDmtqjotoUxNSXjgIHmnInnoJTnsonmnZDkuI7lm77ljZfogqHku73mtqjotoUxMCUqKu+8muiHqueEtui1hOa6kOmDqOaVsOaNruaYvuekuu+8jDHoh7M45pyI5YWo5Zu95o6i55+/5p2D5Ye66K6p5oiQ5Lqk6YeR6aKd5ZCM5q+U5aKe6ZW/MTMzLjUl44CC5py65p6E6KeC54K56K6k5Li6QUnkuqfkuJrpk77lr7nkuIrmuLjmnZDmlpnnmoTpnIDmsYLmraPlkJFQQ0LjgIHpq5jmgKfog73nlLXlrZDpk5znrpTjgIHnibnnp43msJTkvZPjgIHmtrLlhrfmlaPng63vvIjmsK7ljJbpk53jgIHkurrpgKDph5HliJrnn7PvvInnrYnnu4bliIbnjq/oioLmianmlaPvvIzlhbbkuK1QQ0Llop7plb/noa7lrprmgKfovoPlvLrjgIHpgILphY1BSemrmOerr+iuvuWkh+eahOeUteWtkOmTnOeulOS7jeWkhOe0p+e8uuOAgu+8iOadpea6kO+8mlvkuJzmlrnotKLlr4xdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMDgzOTQ5OTA0NzQzLmh0bWwp772cMTLmnIg45pelMTI6MTXvvIlcblxuJwpzID0gcy5yZXBsYWNlKGFuY2hvciwgbmV3ICsgYW5jaG9yKQppby5vcGVuKHAsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKcHJpbnQoJ2FkZGVkJykK
+# -*- coding: utf-8 -*-
+import io
+p = '05_归档/2026-12/新闻午报_2026-12-08.md'
+s = io.open(p, encoding='utf-8').read()
+anchor = '- **沪锡主力涨超4%报327050元/吨'
+assert s.count(anchor) == 1
+new = '- **AI金属板块盘中拉升，中洲特材涨超15%、有研粉材与图南股份涨超10%**：自然资源部数据显示，1至8月全国探矿权出让成交金额同比增长133.5%。机构观点认为AI产业链对上游材料的需求正向PCB、高性能电子铜箔、特种气体、液冷散热（氮化铝、人造金刚石）等细分环节扩散，其中PCB增长确定性较强、适配AI高端设备的电子铜箔仍处紧缺。（来源：[东方财富](https://finance.eastmoney.com/a/202612083949904743.html)｜12月8日12:15）\n\n'
+s = s.replace(anchor, new + anchor)
+io.open(p, 'w', encoding='utf-8').write(s)
+print('added')

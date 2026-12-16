@@ -1,1 +1,46 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi5oqTIDYg5p2h5YCZ6YCJ5q2j5paH5pGY6KaB77yM5qC45a+55pWw5a2X5LiO55yf5a6e5L2c6ICFIiIiCmltcG9ydCBpbywgcmUsIHVybGxpYi5yZXF1ZXN0LCBzeXMKCnVybHMgPSBbCiAgICAoIkM5MTkiLCAiaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIxMjM5NTM5NTcyNDEuaHRtbCIpLAogICAgKCLljYHkupTkupToh6rliqjpqb7pqbYiLCAiaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIxMjM5NTM5NTE0MTcuaHRtbCIpLAogICAgKCLlupTnlKjmnZDmlpkiLCAiaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIxMjM5NTM5NTg3MTkuaHRtbCIpLAogICAgKCLlm73ooaXlsYXmsJHlop7mlLYiLCAiaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIxMjM5NTM5NjI4MzguaHRtbCIpLAogICAgKCLmuK/ogqFJUE8iLCAiaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIxMjM5NTM5NDkxNTkuaHRtbCIpLAogICAgKCLph5Hnp5/lop7otYQiLCAiaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIxMjM5NTM5NjU4NjUuaHRtbCIpLApdCgpkZWYgZmV0Y2godSk6CiAgICByZXEgPSB1cmxsaWIucmVxdWVzdC5SZXF1ZXN0KHUsIGhlYWRlcnM9ewogICAgICAgICJVc2VyLUFnZW50IjogIk1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiBDaHJvbWUvMTIwIFNhZmFyaS81MzcuMzYiLAogICAgICAgICJSZWZlcmVyIjogImh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tLyIsCiAgICB9KQogICAgcmF3ID0gdXJsbGliLnJlcXVlc3QudXJsb3BlbihyZXEsIHRpbWVvdXQ9MzApLnJlYWQoKQogICAgZm9yIGVuYyBpbiAoInV0Zi04IiwgImdiayIsICJnYjE4MDMwIik6CiAgICAgICAgdHJ5OgogICAgICAgICAgICByZXR1cm4gcmF3LmRlY29kZShlbmMpCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICAgICAgY29udGludWUKICAgIHJldHVybiByYXcuZGVjb2RlKCJ1dGYtOCIsICJpZ25vcmUiKQoKZm9yIG5hbWUsIHUgaW4gdXJsczoKICAgIHRyeToKICAgICAgICBoID0gZmV0Y2godSkKICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICBwcmludCgiPT09ICVzIEZBSUwgJXMiICUgKG5hbWUsIGUpKTsgY29udGludWUKICAgIHRpdGxlID0gcmUuc2VhcmNoKHIiPHRpdGxlPiguKj8pPC90aXRsZT4iLCBoLCByZS5TKQogICAgYm9keSA9IHJlLnNlYXJjaChyJ2lkPSJDb250ZW50Qm9keSJbXj5dKj4oLio/KTwvZGl2PicsIGgsIHJlLlMpCiAgICBpZiBub3QgYm9keToKICAgICAgICBib2R5ID0gcmUuc2VhcmNoKHInY2xhc3M9InR4dGluZm9zIltePl0qPiguKj8pPC9kaXY+JywgaCwgcmUuUykKICAgIHR4dCA9ICIiCiAgICBpZiBib2R5OgogICAgICAgIHR4dCA9IHJlLnN1YihyIjxbXj5dKz4iLCAiIiwgYm9keS5ncm91cCgxKSkKICAgICAgICB0eHQgPSByZS5zdWIociJccysiLCAiICIsIHR4dCkuc3RyaXAoKQogICAgIyDkvZzogIUv5p2l5rqQCiAgICBzcmMgPSByZS5maW5kYWxsKHInKD865p2l5rqQfOS9nOiAhSlb77yaOl1ccyooW148XHNdezIsMjB9KScsIGgpCiAgICBwcmludCgiPT09ICVzIiAlIG5hbWUpCiAgICBwcmludCgiVElUTEU6IiwgKHRpdGxlLmdyb3VwKDEpLnN0cmlwKCkgaWYgdGl0bGUgZWxzZSAiPyIpWzo4MF0pCiAgICBwcmludCgiU1JDOiIsIHNyY1s6NF0pCiAgICBwcmludCgiQk9EWToiLCB0eHRbOjYwMF0pCiAgICBwcmludCgpCg==
+# -*- coding: utf-8 -*-
+"""抓 6 条候选正文摘要，核对数字与真实作者"""
+import io, re, urllib.request, sys
+
+urls = [
+    ("C919", "https://finance.eastmoney.com/a/202612123953957241.html"),
+    ("十五五自动驾驶", "https://finance.eastmoney.com/a/202612123953951417.html"),
+    ("应用材料", "https://finance.eastmoney.com/a/202612123953958719.html"),
+    ("国补居民增收", "https://finance.eastmoney.com/a/202612123953962838.html"),
+    ("港股IPO", "https://finance.eastmoney.com/a/202612123953949159.html"),
+    ("金租增资", "https://finance.eastmoney.com/a/202612123953965865.html"),
+]
+
+def fetch(u):
+    req = urllib.request.Request(u, headers={
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36",
+        "Referer": "https://finance.eastmoney.com/",
+    })
+    raw = urllib.request.urlopen(req, timeout=30).read()
+    for enc in ("utf-8", "gbk", "gb18030"):
+        try:
+            return raw.decode(enc)
+        except Exception:
+            continue
+    return raw.decode("utf-8", "ignore")
+
+for name, u in urls:
+    try:
+        h = fetch(u)
+    except Exception as e:
+        print("=== %s FAIL %s" % (name, e)); continue
+    title = re.search(r"<title>(.*?)</title>", h, re.S)
+    body = re.search(r'id="ContentBody"[^>]*>(.*?)</div>', h, re.S)
+    if not body:
+        body = re.search(r'class="txtinfos"[^>]*>(.*?)</div>', h, re.S)
+    txt = ""
+    if body:
+        txt = re.sub(r"<[^>]+>", "", body.group(1))
+        txt = re.sub(r"\s+", " ", txt).strip()
+    # 作者/来源
+    src = re.findall(r'(?:来源|作者)[：:]\s*([^<\s]{2,20})', h)
+    print("=== %s" % name)
+    print("TITLE:", (title.group(1).strip() if title else "?")[:80])
+    print("SRC:", src[:4])
+    print("BODY:", txt[:600])
+    print()

@@ -1,1 +1,15 @@
-aW1wb3J0IHN5cywgdXJsbGliLnJlcXVlc3QsIHRlbXBmaWxlLCBvcwppbXBvcnQgcGRmcGx1bWJlcgpkZWYgZ2V0KHVybCwgbWF4cGFnZXM9Myk6CiAgICByZXE9dXJsbGliLnJlcXVlc3QuUmVxdWVzdCh1cmwsIGhlYWRlcnM9eyJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAifSkKICAgIGRhdGE9dXJsbGliLnJlcXVlc3QudXJsb3BlbihyZXEsIHRpbWVvdXQ9NDApLnJlYWQoKQogICAgcD1vcy5wYXRoLmpvaW4odGVtcGZpbGUuZ2V0dGVtcGRpcigpLCJ0LnBkZiIpCiAgICBvcGVuKHAsIndiIikud3JpdGUoZGF0YSkKICAgIG91dD1bXQogICAgd2l0aCBwZGZwbHVtYmVyLm9wZW4ocCkgYXMgcGRmOgogICAgICAgIGZvciBpLHBnIGluIGVudW1lcmF0ZShwZGYucGFnZXNbOm1heHBhZ2VzXSk6CiAgICAgICAgICAgIG91dC5hcHBlbmQoIi0tLSBwJWQgLS0tIiUoaSsxKSkKICAgICAgICAgICAgb3V0LmFwcGVuZChwZy5leHRyYWN0X3RleHQoKSBvciAiIikKICAgIHJldHVybiAiXG4iLmpvaW4ob3V0KQppZiBfX25hbWVfXz09Il9fbWFpbl9fIjoKICAgIHByaW50KGdldChzeXMuYXJndlsxXSwgaW50KHN5cy5hcmd2WzJdKSBpZiBsZW4oc3lzLmFyZ3YpPjIgZWxzZSAzKSkK
+import sys, urllib.request, tempfile, os
+import pdfplumber
+def get(url, maxpages=3):
+    req=urllib.request.Request(url, headers={"User-Agent":"Mozilla/5.0"})
+    data=urllib.request.urlopen(req, timeout=40).read()
+    p=os.path.join(tempfile.gettempdir(),"t.pdf")
+    open(p,"wb").write(data)
+    out=[]
+    with pdfplumber.open(p) as pdf:
+        for i,pg in enumerate(pdf.pages[:maxpages]):
+            out.append("--- p%d ---"%(i+1))
+            out.append(pg.extract_text() or "")
+    return "\n".join(out)
+if __name__=="__main__":
+    print(get(sys.argv[1], int(sys.argv[2]) if len(sys.argv)>2 else 3))

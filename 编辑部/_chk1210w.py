@@ -1,1 +1,28 @@
-aW1wb3J0IHVybGxpYi5yZXF1ZXN0LCByZSwgdXJsbGliLnBhcnNlLCBqc29uLCBkYXRldGltZQoKZGVmIHRpdGxlKHUpOgogICAgcmVxID0gdXJsbGliLnJlcXVlc3QuUmVxdWVzdCh1LCBoZWFkZXJzPXsnVXNlci1BZ2VudCc6ICdNb3ppbGxhLzUuMCd9KQogICAgaCA9IHVybGxpYi5yZXF1ZXN0LnVybG9wZW4ocmVxLCB0aW1lb3V0PTI1KS5yZWFkKCkuZGVjb2RlKCd1dGYtOCcsICdpZ25vcmUnKQogICAgbSA9IHJlLnNlYXJjaChyJzx0aXRsZT4oLio/KTwvdGl0bGU+JywgaCwgcmUuUykKICAgIHJldHVybiBtLmdyb3VwKDEpLnN0cmlwKCkgaWYgbSBlbHNlICdOTyBUSVRMRScKCmZvciB1IGluIFsnaHR0cHM6Ly9mb3JleC5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMTAzOTUyNDgwNDI2Lmh0bWwnLAogICAgICAgICAgJ2h0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMTAzOTUyNTE5NDM0Lmh0bWwnLAogICAgICAgICAgJ2h0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMTAzOTUyNTE2MDY2Lmh0bWwnLAogICAgICAgICAgJ2h0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMTAzOTUyNTUwMjMwLmh0bWwnLAogICAgICAgICAgJ2h0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMTAzOTUyNTMxMzYzLmh0bWwnLAogICAgICAgICAgJ2h0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMTAzOTUyNTMyMDE2Lmh0bWwnXToKICAgIHRyeToKICAgICAgICBwcmludCh0aXRsZSh1KSwgJ3wnLCB1KQogICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOgogICAgICAgIHByaW50KCdFUlInLCBlLCB1KQoKcHJpbnQoJz09PSBjbmluZm8g5Lit6L+c5rW35o6nJykKYmFzZSA9ICdodHRwOi8vd3d3LmNuaW5mby5jb20uY24vbmV3L2Z1bGx0ZXh0U2VhcmNoL2Z1bGw/c2VhcmNoa2V5PScgKyB1cmxsaWIucGFyc2UucXVvdGUoJ+S4rei/nOa1t+aOpycpICsgJyZzZGF0ZT0mZWRhdGU9JmlzZnVsbHRleHQ9ZmFsc2Umc29ydE5hbWU9bm90aGluZyZzb3J0VHlwZT1kZXNjJnBhZ2VOdW09MSZwYWdlU2l6ZT0zMCcKcmVxID0gdXJsbGliLnJlcXVlc3QuUmVxdWVzdChiYXNlLCBoZWFkZXJzPXsnVXNlci1BZ2VudCc6ICdNb3ppbGxhLzUuMCcsICdBY2NlcHQnOiAnYXBwbGljYXRpb24vanNvbicsICdSZWZlcmVyJzogJ2h0dHA6Ly93d3cuY25pbmZvLmNvbS5jbi8nfSkKZCA9IGpzb24ubG9hZHModXJsbGliLnJlcXVlc3QudXJsb3BlbihyZXEsIHRpbWVvdXQ9MjUpLnJlYWQoKS5kZWNvZGUoJ3V0Zi04JywgJ2lnbm9yZScpKQpmb3IgYSBpbiBkWydhbm5vdW5jZW1lbnRzJ106CiAgICB0dCA9IGFbJ2Fubm91bmNlbWVudFRpdGxlJ10ucmVwbGFjZSgnPGVtPicsICcnKS5yZXBsYWNlKCc8L2VtPicsICcnKQogICAgdCA9IGRhdGV0aW1lLmRhdGV0aW1lLmZyb210aW1lc3RhbXAoYVsnYW5ub3VuY2VtZW50VGltZSddIC8gMTAwMCkKICAgIGlmIHQuc3RyZnRpbWUoJyVtLSVkJykgPT0gJzEyLTEwJzoKICAgICAgICBwcmludCh0LnN0cmZ0aW1lKCclbS0lZCAlSDolTScpLCBhWydzZWNDb2RlJ10sIHR0LCAnfCcsICdodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLyVzLyVzLlBERicgJSAodC5zdHJmdGltZSgnJVktJW0tJWQnKSwgYVsnYWRqdW5jdFVybCddLnNwbGl0KCcvJylbLTFdLnJlcGxhY2UoJy5QREYnLCAnJykpKQ==
+import urllib.request, re, urllib.parse, json, datetime
+
+def title(u):
+    req = urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'})
+    h = urllib.request.urlopen(req, timeout=25).read().decode('utf-8', 'ignore')
+    m = re.search(r'<title>(.*?)</title>', h, re.S)
+    return m.group(1).strip() if m else 'NO TITLE'
+
+for u in ['https://forex.eastmoney.com/a/202612103952480426.html',
+          'https://finance.eastmoney.com/a/202612103952519434.html',
+          'https://finance.eastmoney.com/a/202612103952516066.html',
+          'https://finance.eastmoney.com/a/202612103952550230.html',
+          'https://finance.eastmoney.com/a/202612103952531363.html',
+          'https://finance.eastmoney.com/a/202612103952532016.html']:
+    try:
+        print(title(u), '|', u)
+    except Exception as e:
+        print('ERR', e, u)
+
+print('=== cninfo 中远海控')
+base = 'http://www.cninfo.com.cn/new/fulltextSearch/full?searchkey=' + urllib.parse.quote('中远海控') + '&sdate=&edate=&isfulltext=false&sortName=nothing&sortType=desc&pageNum=1&pageSize=30'
+req = urllib.request.Request(base, headers={'User-Agent': 'Mozilla/5.0', 'Accept': 'application/json', 'Referer': 'http://www.cninfo.com.cn/'})
+d = json.loads(urllib.request.urlopen(req, timeout=25).read().decode('utf-8', 'ignore'))
+for a in d['announcements']:
+    tt = a['announcementTitle'].replace('<em>', '').replace('</em>', '')
+    t = datetime.datetime.fromtimestamp(a['announcementTime'] / 1000)
+    if t.strftime('%m-%d') == '12-10':
+        print(t.strftime('%m-%d %H:%M'), a['secCode'], tt, '|', 'http://static.cninfo.com.cn/finalpage/%s/%s.PDF' % (t.strftime('%Y-%m-%d'), a['adjunctUrl'].split('/')[-1].replace('.PDF', '')))

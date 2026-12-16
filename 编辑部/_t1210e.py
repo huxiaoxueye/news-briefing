@@ -1,1 +1,10 @@
-aW1wb3J0IGlvLHJlCnA9JzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+WNiOaKpV8yMDI2LTEyLTEwLm1kJwpzPWlvLm9wZW4ocCxlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKIyDkuJzotKLovazovb3vvJrooaXlubPlj7DlkI7nvIAKcz1zLnJlcGxhY2UoJ1vmlrDljY7otKLnu49dKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tJywnW+aWsOWNjui0oue7j8K35Lic5pa56LSi5a+MXShodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbScpCnM9cy5yZXBsYWNlKCdb5Lit6K+B572RXShodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbScsJ1vkuK3lm73or4HliLjmiqXCt+S4nOaWuei0ouWvjF0oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20nKQpzPXMucmVwbGFjZSgnW+i0ouiBlOekvl0oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20nLCdb6LSi6IGU56S+wrfkuJzmlrnotKLlr4xdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tJykKcz1zLnJlcGxhY2UoJ1syMeS4lue6que7j+a1juaKpemBk10oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20nLCdbMjHkuJbnuqrnu4/mtY7miqXpgZPCt+S4nOaWuei0ouWvjF0oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20nKQppby5vcGVuKHAsJ3cnLGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMpCnByaW50KHMuY291bnQoJ8K35Lic5pa56LSi5a+MXScpKQo=
+import io,re
+p='05_归档/2026-12/新闻午报_2026-12-10.md'
+s=io.open(p,encoding='utf-8').read()
+# 东财转载：补平台后缀
+s=s.replace('[新华财经](https://finance.eastmoney.com','[新华财经·东方财富](https://finance.eastmoney.com')
+s=s.replace('[中证网](https://finance.eastmoney.com','[中国证券报·东方财富](https://finance.eastmoney.com')
+s=s.replace('[财联社](https://finance.eastmoney.com','[财联社·东方财富](https://finance.eastmoney.com')
+s=s.replace('[21世纪经济报道](https://finance.eastmoney.com','[21世纪经济报道·东方财富](https://finance.eastmoney.com')
+io.open(p,'w',encoding='utf-8').write(s)
+print(s.count('·东方财富]'))

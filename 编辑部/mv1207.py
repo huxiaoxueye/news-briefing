@@ -1,1 +1,22 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZQoKcCA9ICIwNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vmmZrmiqVfMjAyNi0xMi0wNy5tZCIKcyA9IGlvLm9wZW4ocCwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpCgpzdGFydF9tYXJrID0gIlxuXG4tICoq5b635Yqb6IKh5Lu944CB54Sm5L2c5LiH5pa56IKh5Lic6ZSm5rGf6ZuG5Zui6KKr6K+B55uR5Lya56uL5qGIIgppID0gcy5maW5kKHN0YXJ0X21hcmspCmFzc2VydCBpID4gMAojIOivpeadoee7k+adn+S6juS4i+S4gOS4qiAiXG5cbi0iIOaIliAiXG5cbi0tLSIKaiA9IHMuZmluZCgiXG5cbiIsIGkgKyA1KQppdGVtID0gc1tpOmpdCnMgPSBzWzppXSArIHNbajpdCgojIOaPkuWFpeWIsCAqU1TmraPlubMg5p2h5LmL5ZCOCmsgPSBzLmZpbmQoIi0gKioqU1TmraPlubPlrp7mjqfkurrkuYvkuIDph5HnlJ/lhYnooqvnlZnnva4iKQphc3NlcnQgayA+IDAKa19lbmQgPSBzLmZpbmQoIlxuXG4iLCBrKQpzID0gc1s6a19lbmRdICsgaXRlbSArIHNba19lbmQ6XQoKaW8ub3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMpCnByaW50KCJtb3ZlZCBvaywgbGVuPSIsIGxlbihzKSk=
+# -*- coding: utf-8 -*-
+import io, re
+
+p = "05_归档/2026-12/新闻晚报_2026-12-07.md"
+s = io.open(p, encoding="utf-8").read()
+
+start_mark = "\n\n- **德力股份、焦作万方股东锦江集团被证监会立案"
+i = s.find(start_mark)
+assert i > 0
+# 该条结束于下一个 "\n\n-" 或 "\n\n---"
+j = s.find("\n\n", i + 5)
+item = s[i:j]
+s = s[:i] + s[j:]
+
+# 插入到 *ST正平 条之后
+k = s.find("- ***ST正平实控人之一金生光被留置")
+assert k > 0
+k_end = s.find("\n\n", k)
+s = s[:k_end] + item + s[k_end:]
+
+io.open(p, "w", encoding="utf-8").write(s)
+print("moved ok, len=", len(s))

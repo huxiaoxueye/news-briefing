@@ -1,1 +1,10 @@
-5Y+R5biD54q25oCB5qC45p+l44CA5paw6Ze75pep5oql44CAMjAyNi0xMi0wNeOAgOWHhueCuSAwODowMA0KPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQ0KICAxMDoxMjo0MiAgc3RhZ2UgICAgICAgICAgICAgICAgICAyLjNzDQogIDEwOjEzOjI4ICBmaW5pc2gtQkxPQ0tFRC1UUkFDRSAgIDBzDQogIDEwOjEzOjM5ICBmaW5pc2gtRkFJTEVEICAgICAgICAgIDBzDQogIDEwOjE5OjQ4ICBmaW5pc2ggICAgICAgICAgICAgICAgIDMuOHMNCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCiAg4pyFIOW3suWPkeW4g++8mmZpbmlzaCAxMDoxOTo0OO+8iOWFsSAxIOasoe+8iQ0KICDik5gg5q2k5YmN5aSx6LSlIDEg5qyh77yIMTA6MTM6MznvvInvvIzmnKzmrKHkuLrph43mjqjmiJDlip8NCiAg4pqgIOi/nyAxMzkg5YiGIDQ4IOenku+8iOWHhueCuSAwODowMO+8iQ0K
+发布状态核查　新闻早报　2026-12-05　准点 08:00
+================================================================
+  10:12:42  stage                  2.3s
+  10:13:28  finish-BLOCKED-TRACE   0s
+  10:13:39  finish-FAILED          0s
+  10:19:48  finish                 3.8s
+----------------------------------------------------------------
+  ✅ 已发布：finish 10:19:48（共 1 次）
+  ⓘ 此前失败 1 次（10:13:39），本次为重推成功
+  ⚠ 迟 139 分 48 秒（准点 08:00）

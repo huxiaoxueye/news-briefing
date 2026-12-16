@@ -1,1 +1,251 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uCiMgLSotIGNvZGluZzogdXRmLTggLSotCiIiInN0YWdlY2xvY2sucHkgIHYxLjAgIOKAlOKAlCDkuInliIrliIbmrrXorqHml7bvvIjph4fpm4bvvI/lhpnkvZzvvI/ljovnvKnvvI/moLjmn6XvvI/lj5HluIPvvIkKCuS4uuS7gOS5iOimgeaciei/meS4quiEmuacrO+8iDIwMjYtMTEtMjgg56ys5LiA5Lu95YWo5aSp5oC757uT5pq06Zyy55qE57y65Y+j77yJ77yaCiAgICDlhajlpKnmgLvnu5PnmoTnrKzkuozoioLjgIzkuInkuKrnjq/oioLogJfml7blr7nmr5TjgI3lvZPml7bmlbToioLmmK/nqbrnmoTigJTigJTkuInliIrlhajmmK8KICAgICLmnKrorrDlvZUi44CCZGF5YnJpZWYucHkg6IO9566X44CM6JC955uY5Yiw5Y+R5biD44CN55qE56eS5pWw77yI5Zug5Li65pel5b+X6YeM5pyJ77yJ77yMCiAgICDkvYbnrpfkuI3lh7rjgIzph4fpm4bliLDokL3nm5jjgI3nmoTliIbpkp/mlbDvvIzlm6DkuLoqKuayoeS6uuiusO+8jOS5n+ayoeacieWcsOaWueiusCoq44CCCiAgICDmsqHmnInliIbmrrXorqHml7bvvIwi5pyA5oWi55qE5LiA546vIuWPquiDvemdoOWbnuW/hu+8jOWbnuW/huS4gOWumuWBj+KAlOKAlOS6uuiusOW+l+acgOa4healmueahAogICAg5piv5pyA5ZCO6YKj5q615ouJ6ZSv55qE5Y6L57yp77yM5b+Y5o6J5YmN6Z2i5Lik5bCP5pe255qE57+75om+44CCCgrorr7orqHljp/liJnvvIjkuI4gZGF5YnJpZWYucHkg5LiA6Ie077yJ77yaCiAgICDlj6rorrDkuovlrp7vvIzkuI3lgZrmjqjmlq3jgILmr4/kuKrml7bpl7TngrnnlLHkurrmiYvliqjmjInkuIDmrKHvvIzohJrmnKzkuI3njJwi5byA5aeLIuWcqOWTquOAggoK55So5rOV77yaCiAgICBweXRob24gc3RhZ2VjbG9jay5weSBzdGFydCAg5pep5oqlICAgICAgICAjIOW8gOW3pe+8jOiusOmHh+mbhui1t+eCuQogICAgcHl0aG9uIHN0YWdlY2xvY2sucHkgbWFyayAgIOaXqeaKpSDlhpnkvZwgICAjIOmHh+mbhuWujOOAgeW8gOWni+WGmeS9nAogICAgcHl0aG9uIHN0YWdlY2xvY2sucHkgbWFyayAgIOaXqeaKpSDljovnvKkKICAgIHB5dGhvbiBzdGFnZWNsb2NrLnB5IG1hcmsgICDml6nmiqUg5qC45p+lCiAgICBweXRob24gc3RhZ2VjbG9jay5weSBtYXJrICAg5pep5oqlIOWPkeW4gyAgICMg5oiW55SxIHB1Ymxpc2gucHkgLS1maW5pc2gg6Ieq5Yqo6KGlCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAjIO+8iG5vdGVfcHVibGlzaCgp77yMMjAyNi0xMi0xMSDotbfnnJ/mjqXkuIrvvIkKICAgIHB5dGhvbiBzdGFnZWNsb2NrLnB5IHNob3cgICDml6nmiqUgICAgICAgICMg55yL5YiG5q61CiAgICBweXRob24gc3RhZ2VjbG9jay5weSBzaG93ICAgICAgICAgICAgICAgIyDnnIvku4rlpKnlhajpg6gKCuaVsOaNruWtmCAwN1/kuLTml7Yvc3RhZ2VjbG9ja19ZWVlZLU1NLURELmpzb27vvIzmjInliIrliIbmnaHjgIIKCuWIu+aEj+S4jeWBmueahOS6i++8mgogICAgwrcg5LiN5YGaIuWwkeS6jiBOIOWIhumSn+S4jeiuuOi/m+WFpeS4i+S4gOatpSLov5nnsbvmoKHpqozigJTigJTpgqPmmK/mm7/kurrorr7ljaHvvIzkvJrorqnkuroKICAgICAg5Li65LqG6L+H5Y2h6ICM556O5oyJ77yM5Y+N6ICM5rGh5p+T5pWw5o2u44CCCiAgICDCtyDkuI3lnKjnvLrmrrXml7bkvLDnrpfigJTigJTnvLrlsLHmmK/nvLrvvIzlhpki5pyq6K6w5b2VIu+8jOavlOe8luS4gOS4quaVsOW8uuOAggoiIiIKaW1wb3J0IGpzb24KaW1wb3J0IG9zCmltcG9ydCBzeXMKZnJvbSBkYXRldGltZSBpbXBvcnQgZGF0ZXRpbWUKCkhFUkUgPSBvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSkKVE1QID0gb3MucGF0aC5qb2luKEhFUkUsICIwN1/kuLTml7YiKQoKU1RBR0VTID0gWyLph4fpm4YiLCAi5YaZ5L2cIiwgIuWOi+e8qSIsICLmoLjmn6UiLCAi5Y+R5biDIl0KUEFQRVJTID0gWyLml6nmiqUiLCAi5Y2I5oqlIiwgIuaZmuaKpSJdCgoKZGVmIHBhdGhfZm9yKGRheSk6CiAgICByZXR1cm4gb3MucGF0aC5qb2luKFRNUCwgZiJzdGFnZWNsb2NrX3tkYXl9Lmpzb24iKQoKCmRlZiBsb2FkKGRheSk6CiAgICBwID0gcGF0aF9mb3IoZGF5KQogICAgaWYgbm90IG9zLnBhdGguaXNmaWxlKHApOgogICAgICAgIHJldHVybiB7fQogICAgdHJ5OgogICAgICAgIHJldHVybiBqc29uLmxvYWQob3BlbihwLCBlbmNvZGluZz0idXRmLTgiKSkKICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgcmV0dXJuIHt9CgoKZGVmIHNhdmUoZGF5LCBkYXRhKToKICAgIG9zLm1ha2VkaXJzKFRNUCwgZXhpc3Rfb2s9VHJ1ZSkKICAgIHdpdGggb3BlbihwYXRoX2ZvcihkYXkpLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGY6CiAgICAgICAganNvbi5kdW1wKGRhdGEsIGYsIGVuc3VyZV9hc2NpaT1GYWxzZSwgaW5kZW50PTEpCgoKZGVmIG5vdygpOgogICAgcmV0dXJuIGRhdGV0aW1lLm5vdygpLnN0cmZ0aW1lKCIlSDolTTolUyIpCgoKZGVmIGp1ZGdlX3BhcGVyKG5hbWUpOgogICAgZm9yIHAgaW4gUEFQRVJTOgogICAgICAgIGlmIHAgaW4gbmFtZToKICAgICAgICAgICAgcmV0dXJuIHAKICAgIHJldHVybiBOb25lCgoKZGVmIGRvX3N0YXJ0KGRheSwgcGFwZXIpOgogICAgZGF0YSA9IGxvYWQoZGF5KQogICAgcGFwZXIgPSBqdWRnZV9wYXBlcihwYXBlcikgb3IgcGFwZXIKICAgIHJlYyA9IGRhdGEuc2V0ZGVmYXVsdChwYXBlciwge30pCiAgICBpZiAi6YeH6ZuGIiBpbiByZWM6CiAgICAgICAgcHJpbnQoZiIgIOKaoCB7cGFwZXJ9IOmHh+mbhui1t+eCueW3suWtmOWcqO+8iHtyZWNbJ+mHh+mbhiddfe+8ie+8jOS4jeimhuebluOAgiIpCiAgICAgICAgcHJpbnQoIiAgICDopoHph43mnaXor7flhYjnlKggY2xlYXIg5riF5o6J6K+l5YiK44CCIikKICAgICAgICByZXR1cm4gMAogICAgcmVjWyLph4fpm4YiXSA9IG5vdygpCiAgICBzYXZlKGRheSwgZGF0YSkKICAgIHByaW50KGYiICDinIUge3BhcGVyfSDph4fpm4botbfngrkge3JlY1sn6YeH6ZuGJ119IikKICAgIHJldHVybiAwCgoKZGVmIGRvX21hcmsoZGF5LCBwYXBlciwgc3RhZ2UpOgogICAgaWYgc3RhZ2Ugbm90IGluIFNUQUdFUzoKICAgICAgICBwcmludChmIiAg4pyXIOacquefpeeOr+iKguOAjHtzdGFnZX3jgI3vvIzlj6/pgInvvJp7J+OAgScuam9pbihTVEFHRVMpfSIpCiAgICAgICAgcmV0dXJuIDEKICAgIGRhdGEgPSBsb2FkKGRheSkKICAgIHBhcGVyID0ganVkZ2VfcGFwZXIocGFwZXIpIG9yIHBhcGVyCiAgICByZWMgPSBkYXRhLnNldGRlZmF1bHQocGFwZXIsIHt9KQogICAgaWYgc3RhZ2UgaW4gcmVjOgogICAgICAgICMg5ZCM5LiA546v6IqC6YeN5aSN5oyJ77ya5L+d55WZ56ys5LiA5qyh77yM5Zug5Li656ys5LiA5qyh5omN5pivIui/m+WFpeivpeeOr+iKgiLnmoTnnJ/lrp7ml7bliLvvvIwKICAgICAgICAjIOWQjumdoueahOWkmuWNiuaYr+WbnuWktOaUueeov+KAlOKAlOmCo+WxnuS6juivpeeOr+iKguWGhemDqOeahOWPjeWkje+8jOS4jeivpemHjee9rui1t+eCueOAggogICAgICAgIHByaW50KGYiICDimqAge3BhcGVyfSDnmoTjgIx7c3RhZ2V944CN5bey6K6w77yIe3JlY1tzdGFnZV1977yJ77yM5L+d55WZ6aaW5qyh44CCIgogICAgICAgICAgICAgIGYi5pys5qyhIHtub3coKX0g6K6w5Li66L+U5bel77yM5LiN6K6h5YWl5YiG5q6144CCIikKICAgICAgICByZWMuc2V0ZGVmYXVsdCgi6L+U5belIiwgW10pLmFwcGVuZChmIntzdGFnZX1Ae25vdygpfSIpCiAgICAgICAgc2F2ZShkYXksIGRhdGEpCiAgICAgICAgcmV0dXJuIDAKICAgIHJlY1tzdGFnZV0gPSBub3coKQogICAgc2F2ZShkYXksIGRhdGEpCiAgICBwcmludChmIiAg4pyFIHtwYXBlcn0ge3N0YWdlfSB7cmVjW3N0YWdlXX0iKQogICAgcmV0dXJuIDAKCgpkZWYgbm90ZV9wdWJsaXNoKGRheSwgcGFwZXIsIGF0PU5vbmUpOgogICAgIiIi55SxIHB1Ymxpc2gucHkgLS1maW5pc2gg5oiQ5Yqf5ZCO6Ieq5Yqo6JC944CM5Y+R5biD44CN54K544CCCgogICAg44CQMjAyNi0xMi0xMSDmlrDlop7jgJHkuLrku4DkuYjooaXov5nkuKrlh73mlbDvvJoKICAgICAgICDmnKzmlofku7bnrKwgMjAg6KGM5rOo6YeK5LuOIHYxLjAg6LW35bCx5YaZ552A44CM5oiW6ICF55SxIHB1Ymxpc2gucHkgLS1maW5pc2gg6Ieq5Yqo6KGl44CN77yMCiAgICAgICAg5L2GIHB1Ymxpc2gucHkg6YeMIGBzdGFnZWNsb2NrYCDlh7rnjrAgKiowIOasoSoq4oCU4oCU5om/6K+65YaZ5Zyo5rOo6YeK6YeM77yM5LuO5pyq5Y+Y5oiQ6LCD55So44CCCiAgICAgICAg57uT5p6c5piv6L+e57utIDE1IOWkqeWIhuauteiuoeaXtiAwLzE177ya5Lq66K6w5LiN5L2P5oyJ77yM5bel5YW35Y+I5rKh5o6l5LiK77yMCiAgICAgICAg5ZSv5LiA5b+F54S25Y+R55Sf55qE5LqL5Lu277yI5Y+R5biD5oiQ5Yqf77yJ5pys5Y+v5Lul6Ieq5Yqo55WZ54K577yM5Y205LiA5Liq54K56YO95rKh55WZ5LiL44CCCgogICAg5Y+q6KGl44CM5Y+R5biD44CN5LiA5Liq54K577yMKirkuI3mjqjnrpcqKumHh+mbhu+8j+WGmeS9nO+8j+WOi+e8qe+8j+aguOafpeeahOi1t+eCue+8mgogICAgICAgIOmCo+Wbm+S4queCueW/hemhu+W9k+aXtuaMie+8jOS6i+WQjuaOqOeul+WwseaYr+mAoOaVsOaNruOAgue8uuS7jeaYr+e8uuOAggoKICAgIOW5guetie+8muW3suacieOAjOWPkeW4g+OAjeWImeS/neeVmemmluasoe+8jOS4jeimhueblu+8iOS4jiBkb19tYXJrIOWQjOinhOWIme+8ieOAggogICAg5Z2P5paH5Lu277ya5paH5Lu25a2Y5Zyo5L2G6Kej5p6Q5LiN5LqG5pe2KirkuI3opobnm5YqKuKAlOKAlOaNn+Wdj+eahOiuoeaXtuihqOS7jeWPr+iDveiiq+S6uuaJi+W3peS/ruWbnu+8jAogICAgICAgICAgICDoh6rliqjlhpnkuIDpgY3nrYnkuo7miorlj6/mlZHnmoTlhoXlrrnlhrLmjonjgILov5Tlm54gRmFsc2XvvIznlLEgZGF5YnJpZWYg55qEIG4vNSDmmrTpnLLjgIIKICAgIOi/lOWbniBUcnVlIOihqOekuuaWsOWGmeWFpe+8jEZhbHNlIOihqOekuuW3suacieaIluWksei0peOAggogICAgIiIiCiAgICBpZiBub3QgcGFwZXI6CiAgICAgICAgcmV0dXJuIEZhbHNlCiAgICB0cnk6CiAgICAgICAgcCA9IHBhdGhfZm9yKGRheSkKICAgICAgICBpZiBvcy5wYXRoLmlzZmlsZShwKToKICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAganNvbi5sb2FkKG9wZW4ocCwgZW5jb2Rpbmc9InV0Zi04IikpCiAgICAgICAgICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgICAgICAgICByZXR1cm4gRmFsc2UgICMg5Z2P5paH5Lu25LiN6KaG55uW77yM55WZ57uZ5Lq65bel5L+uCiAgICAgICAgZGF0YSA9IGxvYWQoZGF5KQogICAgICAgIHAgPSBqdWRnZV9wYXBlcihwYXBlcikgb3IgcGFwZXIKICAgICAgICByZWMgPSBkYXRhLnNldGRlZmF1bHQocCwge30pCiAgICAgICAgaWYgIuWPkeW4gyIgaW4gcmVjOgogICAgICAgICAgICByZXR1cm4gRmFsc2UKICAgICAgICByZWNbIuWPkeW4gyJdID0gYXQgb3Igbm93KCkKICAgICAgICBzYXZlKGRheSwgZGF0YSkKICAgICAgICByZXR1cm4gVHJ1ZQogICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICAjIOiuoeaXtuaYr+aXgei3r++8jOWksei0peS4jeiDvemYu+aWreWPkeW4g+OAguS9huS5n+S4jemdmem7mOKAlOKAlOeUsSBkYXlicmllZiDnmoQgbi81IOWFnOW6leaatOmcsuOAggogICAgICAgIHJldHVybiBGYWxzZQoKCmRlZiB0b19taW4oYSwgYik6CiAgICAiIiLkuKTkuKogSEg6TU06U1Mg5LmL6Ze055qE5YiG6ZKf5pWw77yb5peg5rOV6K6h566X6L+U5ZueIE5vbmXjgIIiIiIKICAgIHRyeToKICAgICAgICBmbXQgPSAiJUg6JU06JVMiCiAgICAgICAgZDEgPSBkYXRldGltZS5zdHJwdGltZShhLCBmbXQpCiAgICAgICAgZDIgPSBkYXRldGltZS5zdHJwdGltZShiLCBmbXQpCiAgICAgICAgcmV0dXJuIHJvdW5kKChkMiAtIGQxKS50b3RhbF9zZWNvbmRzKCkgLyA2MCkKICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgcmV0dXJuIE5vbmUKCgpkZWYgc2hvd19wYXBlcihwYXBlciwgcmVjKToKICAgIHByaW50KGYiXG4gIHtwYXBlcn0iKQogICAgaWYgbm90IHJlYzoKICAgICAgICBwcmludCgiICAgIOacquiusOW9lSIpCiAgICAgICAgcmV0dXJuCiAgICBzZWdzID0gW10KICAgIGZvciBpLCBzIGluIGVudW1lcmF0ZShTVEFHRVMpOgogICAgICAgIGlmIHMgbm90IGluIHJlYzoKICAgICAgICAgICAgY29udGludWUKICAgICAgICBueHQgPSBOb25lCiAgICAgICAgZm9yIHMyIGluIFNUQUdFU1tpICsgMTpdOgogICAgICAgICAgICBpZiBzMiBpbiByZWM6CiAgICAgICAgICAgICAgICBueHQgPSByZWNbczJdCiAgICAgICAgICAgICAgICBicmVhawogICAgICAgIG0gPSB0b19taW4ocmVjW3NdLCBueHQpIGlmIG54dCBlbHNlIE5vbmUKICAgICAgICBzZWdzLmFwcGVuZCgocywgcmVjW3NdLCBueHQsIG0pKQogICAgbGFzdCA9IE5vbmUKICAgIGZvciBzLCB0LCBueHQsIG0gaW4gc2VnczoKICAgICAgICBsYXN0ID0gdAogICAgICAgIHRhaWwgPSBmIntueHR944CAe206PjN9IOWIhumSnyIgaWYgbSBpcyBub3QgTm9uZSBlbHNlICLvvIjlsJrmnKrov5vlhaXkuIvkuIDnjq/oioLvvIkiCiAgICAgICAgcHJpbnQoZiIgICAge3M6NHN9IHt0fSDihpIge3RhaWx9IikKICAgICMg57y65q615o+Q56S677ya5Y+q5o+Q56S677yM5LiN6KGl6b2QCiAgICBoYXZlID0gW3MgZm9yIHMgaW4gU1RBR0VTIGlmIHMgaW4gcmVjXQogICAgbGFjayA9IFtzIGZvciBzIGluIFNUQUdFUyBpZiBzIG5vdCBpbiByZWNdCiAgICBpZiBsYWNrIGFuZCBoYXZlOgogICAgICAgIHByaW50KGYiICAgIOKaoCDmnKrorrDlvZXnjq/oioLvvJp7J+OAgScuam9pbihsYWNrKX0iKQogICAgdG90YWwgPSB0b19taW4ocmVjLmdldCgi6YeH6ZuGIiksIHJlYy5nZXQoIuWPkeW4gyIpKQogICAgaWYgdG90YWwgaXMgbm90IE5vbmU6CiAgICAgICAgcHJpbnQoZiIgICAg5ZCI6K6hIHt0b3RhbH0g5YiG6ZKf77yI6YeH6ZuG6LW3IOKGkiDlj5HluIPmraLvvIkiKQogICAgaWYgcmVjLmdldCgi6L+U5belIik6CiAgICAgICAgcHJpbnQoZiIgICAg6L+U5belIHtsZW4ocmVjWyfov5Tlt6UnXSl9IOasoe+8mnsn44CBJy5qb2luKHJlY1sn6L+U5belJ10pfSIpCgoKZGVmIGRvX3Nob3coZGF5LCBwYXBlcj1Ob25lKToKICAgIGRhdGEgPSBsb2FkKGRheSkKICAgIHByaW50KGYic3RhZ2VjbG9ja+OAgHtkYXl9IikKICAgIHByaW50KCI9IiAqIDYwKQogICAgaWYgcGFwZXI6CiAgICAgICAgcCA9IGp1ZGdlX3BhcGVyKHBhcGVyKSBvciBwYXBlcgogICAgICAgIHNob3dfcGFwZXIocCwgZGF0YS5nZXQocCwge30pKQogICAgZWxzZToKICAgICAgICBmb3IgcCBpbiBQQVBFUlM6CiAgICAgICAgICAgIHNob3dfcGFwZXIocCwgZGF0YS5nZXQocCwge30pKQogICAgcHJpbnQoIlxuIiArICI9IiAqIDYwKQogICAgcHJpbnQoIiAg5o+Q56S677ya57y65q615bCx5piv57y65q6177yM5LiN5Lyw566X44CC6KaB6KGl6aG75b2T5pe25oyJ77yM5LqL5ZCO5LiN6KGl6K6w44CCIikKICAgIHJldHVybiAwCgoKZGVmIGRvX2NsZWFyKGRheSwgcGFwZXI9Tm9uZSk6CiAgICBkYXRhID0gbG9hZChkYXkpCiAgICBpZiBwYXBlcjoKICAgICAgICBwID0ganVkZ2VfcGFwZXIocGFwZXIpIG9yIHBhcGVyCiAgICAgICAgZGF0YS5wb3AocCwgTm9uZSkKICAgICAgICBwcmludChmIiAg4pyFIOW3sua4hSB7cH0iKQogICAgZWxzZToKICAgICAgICBkYXRhID0ge30KICAgICAgICBwcmludCgiICDinIUg5bey5riF5YWo6YOoIikKICAgIHNhdmUoZGF5LCBkYXRhKQogICAgcmV0dXJuIDAKCgpkZWYgbWFpbigpOgogICAgYXJncyA9IFthIGZvciBhIGluIHN5cy5hcmd2WzE6XSBpZiBub3QgYS5zdGFydHN3aXRoKCItIildCiAgICBkYXkgPSBkYXRldGltZS5ub3coKS5zdHJmdGltZSgiJVktJW0tJWQiKQogICAgIyDlhYHorrjnrKzkuIDkuKrlj4LmlbDmmK/ml6XmnJ8KICAgIGlmIGFyZ3MgYW5kIGxlbihhcmdzWzBdKSA9PSAxMCBhbmQgYXJnc1swXVs0XSA9PSAiLSI6CiAgICAgICAgZGF5ID0gYXJnc1swXQogICAgICAgIGFyZ3MgPSBhcmdzWzE6XQogICAgaWYgbm90IGFyZ3M6CiAgICAgICAgcmV0dXJuIGRvX3Nob3coZGF5KQogICAgY21kID0gYXJnc1swXQogICAgcmVzdCA9IGFyZ3NbMTpdCiAgICBpZiBjbWQgPT0gInN0YXJ0IjoKICAgICAgICBpZiBub3QgcmVzdDoKICAgICAgICAgICAgcHJpbnQoIiAg55So5rOV77yac3RhZ2VjbG9jay5weSBzdGFydCDml6nmiqUiKQogICAgICAgICAgICByZXR1cm4gMQogICAgICAgIHJldHVybiBkb19zdGFydChkYXksIHJlc3RbMF0pCiAgICBpZiBjbWQgPT0gIm1hcmsiOgogICAgICAgIGlmIGxlbihyZXN0KSA8IDI6CiAgICAgICAgICAgIHByaW50KCIgIOeUqOazle+8mnN0YWdlY2xvY2sucHkgbWFyayDml6nmiqUg5YaZ5L2cIikKICAgICAgICAgICAgcmV0dXJuIDEKICAgICAgICByZXR1cm4gZG9fbWFyayhkYXksIHJlc3RbMF0sIHJlc3RbMV0pCiAgICBpZiBjbWQgPT0gInNob3ciOgogICAgICAgIHJldHVybiBkb19zaG93KGRheSwgcmVzdFswXSBpZiByZXN0IGVsc2UgTm9uZSkKICAgIGlmIGNtZCA9PSAiY2xlYXIiOgogICAgICAgIHJldHVybiBkb19jbGVhcihkYXksIHJlc3RbMF0gaWYgcmVzdCBlbHNlIE5vbmUpCiAgICBwcmludChmIiAg5pyq55+l5ZG95Luk44CMe2NtZH3jgI3jgILlj6/nlKjvvJpzdGFydCAvIG1hcmsgLyBzaG93IC8gY2xlYXIiKQogICAgcmV0dXJuIDEKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgc3lzLmV4aXQobWFpbigpKQ==
+#!/usr/bin/env python
+# -*- coding: utf-8 -*-
+"""stageclock.py  v1.0  —— 三刊分段计时（采集／写作／压缩／核查／发布）
+
+为什么要有这个脚本（2026-11-28 第一份全天总结暴露的缺口）：
+    全天总结的第二节「三个环节耗时对比」当时整节是空的——三刊全是
+    "未记录"。daybrief.py 能算「落盘到发布」的秒数（因为日志里有），
+    但算不出「采集到落盘」的分钟数，因为**没人记，也没有地方记**。
+    没有分段计时，"最慢的一环"只能靠回忆，回忆一定偏——人记得最清楚的
+    是最后那段拉锯的压缩，忘掉前面两小时的翻找。
+
+设计原则（与 daybrief.py 一致）：
+    只记事实，不做推断。每个时间点由人手动按一次，脚本不猜"开始"在哪。
+
+用法：
+    python stageclock.py start  早报        # 开工，记采集起点
+    python stageclock.py mark   早报 写作   # 采集完、开始写作
+    python stageclock.py mark   早报 压缩
+    python stageclock.py mark   早报 核查
+    python stageclock.py mark   早报 发布   # 或由 publish.py --finish 自动补
+                                           # （note_publish()，2026-12-11 起真接上）
+    python stageclock.py show   早报        # 看分段
+    python stageclock.py show               # 看今天全部
+
+数据存 07_临时/stageclock_YYYY-MM-DD.json，按刊分条。
+
+刻意不做的事：
+    · 不做"少于 N 分钟不许进入下一步"这类校验——那是替人设卡，会让人
+      为了过卡而瞎按，反而污染数据。
+    · 不在缺段时估算——缺就是缺，写"未记录"，比编一个数强。
+"""
+import json
+import os
+import sys
+from datetime import datetime
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+TMP = os.path.join(HERE, "07_临时")
+
+STAGES = ["采集", "写作", "压缩", "核查", "发布"]
+PAPERS = ["早报", "午报", "晚报"]
+
+
+def path_for(day):
+    return os.path.join(TMP, f"stageclock_{day}.json")
+
+
+def load(day):
+    p = path_for(day)
+    if not os.path.isfile(p):
+        return {}
+    try:
+        return json.load(open(p, encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def save(day, data):
+    os.makedirs(TMP, exist_ok=True)
+    with open(path_for(day), "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
+
+
+def now():
+    return datetime.now().strftime("%H:%M:%S")
+
+
+def judge_paper(name):
+    for p in PAPERS:
+        if p in name:
+            return p
+    return None
+
+
+def do_start(day, paper):
+    data = load(day)
+    paper = judge_paper(paper) or paper
+    rec = data.setdefault(paper, {})
+    if "采集" in rec:
+        print(f"  ⚠ {paper} 采集起点已存在（{rec['采集']}），不覆盖。")
+        print("    要重来请先用 clear 清掉该刊。")
+        return 0
+    rec["采集"] = now()
+    save(day, data)
+    print(f"  ✅ {paper} 采集起点 {rec['采集']}")
+    return 0
+
+
+def do_mark(day, paper, stage):
+    if stage not in STAGES:
+        print(f"  ✗ 未知环节「{stage}」，可选：{'、'.join(STAGES)}")
+        return 1
+    data = load(day)
+    paper = judge_paper(paper) or paper
+    rec = data.setdefault(paper, {})
+    if stage in rec:
+        # 同一环节重复按：保留第一次，因为第一次才是"进入该环节"的真实时刻，
+        # 后面的多半是回头改稿——那属于该环节内部的反复，不该重置起点。
+        print(f"  ⚠ {paper} 的「{stage}」已记（{rec[stage]}），保留首次。"
+              f"本次 {now()} 记为返工，不计入分段。")
+        rec.setdefault("返工", []).append(f"{stage}@{now()}")
+        save(day, data)
+        return 0
+    rec[stage] = now()
+    save(day, data)
+    print(f"  ✅ {paper} {stage} {rec[stage]}")
+    return 0
+
+
+def note_publish(day, paper, at=None):
+    """由 publish.py --finish 成功后自动落「发布」点。
+
+    【2026-12-11 新增】为什么补这个函数：
+        本文件第 20 行注释从 v1.0 起就写着「或者由 publish.py --finish 自动补」，
+        但 publish.py 里 `stageclock` 出现 **0 次**——承诺写在注释里，从未变成调用。
+        结果是连续 15 天分段计时 0/15：人记不住按，工具又没接上，
+        唯一必然发生的事件（发布成功）本可以自动留点，却一个点都没留下。
+
+    只补「发布」一个点，**不推算**采集／写作／压缩／核查的起点：
+        那四个点必须当时按，事后推算就是造数据。缺仍是缺。
+
+    幂等：已有「发布」则保留首次，不覆盖（与 do_mark 同规则）。
+    坏文件：文件存在但解析不了时**不覆盖**——损坏的计时表仍可能被人手工修回，
+            自动写一遍等于把可救的内容冲掉。返回 False，由 daybrief 的 n/5 暴露。
+    返回 True 表示新写入，False 表示已有或失败。
+    """
+    if not paper:
+        return False
+    try:
+        p = path_for(day)
+        if os.path.isfile(p):
+            try:
+                json.load(open(p, encoding="utf-8"))
+            except Exception:
+                return False  # 坏文件不覆盖，留给人工修
+        data = load(day)
+        p = judge_paper(paper) or paper
+        rec = data.setdefault(p, {})
+        if "发布" in rec:
+            return False
+        rec["发布"] = at or now()
+        save(day, data)
+        return True
+    except Exception:
+        # 计时是旁路，失败不能阻断发布。但也不静默——由 daybrief 的 n/5 兜底暴露。
+        return False
+
+
+def to_min(a, b):
+    """两个 HH:MM:SS 之间的分钟数；无法计算返回 None。"""
+    try:
+        fmt = "%H:%M:%S"
+        d1 = datetime.strptime(a, fmt)
+        d2 = datetime.strptime(b, fmt)
+        return round((d2 - d1).total_seconds() / 60)
+    except Exception:
+        return None
+
+
+def show_paper(paper, rec):
+    print(f"\n  {paper}")
+    if not rec:
+        print("    未记录")
+        return
+    segs = []
+    for i, s in enumerate(STAGES):
+        if s not in rec:
+            continue
+        nxt = None
+        for s2 in STAGES[i + 1:]:
+            if s2 in rec:
+                nxt = rec[s2]
+                break
+        m = to_min(rec[s], nxt) if nxt else None
+        segs.append((s, rec[s], nxt, m))
+    last = None
+    for s, t, nxt, m in segs:
+        last = t
+        tail = f"{nxt}　{m:>3} 分钟" if m is not None else "（尚未进入下一环节）"
+        print(f"    {s:4s} {t} → {tail}")
+    # 缺段提示：只提示，不补齐
+    have = [s for s in STAGES if s in rec]
+    lack = [s for s in STAGES if s not in rec]
+    if lack and have:
+        print(f"    ⚠ 未记录环节：{'、'.join(lack)}")
+    total = to_min(rec.get("采集"), rec.get("发布"))
+    if total is not None:
+        print(f"    合计 {total} 分钟（采集起 → 发布止）")
+    if rec.get("返工"):
+        print(f"    返工 {len(rec['返工'])} 次：{'、'.join(rec['返工'])}")
+
+
+def do_show(day, paper=None):
+    data = load(day)
+    print(f"stageclock　{day}")
+    print("=" * 60)
+    if paper:
+        p = judge_paper(paper) or paper
+        show_paper(p, data.get(p, {}))
+    else:
+        for p in PAPERS:
+            show_paper(p, data.get(p, {}))
+    print("\n" + "=" * 60)
+    print("  提示：缺段就是缺段，不估算。要补须当时按，事后不补记。")
+    return 0
+
+
+def do_clear(day, paper=None):
+    data = load(day)
+    if paper:
+        p = judge_paper(paper) or paper
+        data.pop(p, None)
+        print(f"  ✅ 已清 {p}")
+    else:
+        data = {}
+        print("  ✅ 已清全部")
+    save(day, data)
+    return 0
+
+
+def main():
+    args = [a for a in sys.argv[1:] if not a.startswith("-")]
+    day = datetime.now().strftime("%Y-%m-%d")
+    # 允许第一个参数是日期
+    if args and len(args[0]) == 10 and args[0][4] == "-":
+        day = args[0]
+        args = args[1:]
+    if not args:
+        return do_show(day)
+    cmd = args[0]
+    rest = args[1:]
+    if cmd == "start":
+        if not rest:
+            print("  用法：stageclock.py start 早报")
+            return 1
+        return do_start(day, rest[0])
+    if cmd == "mark":
+        if len(rest) < 2:
+            print("  用法：stageclock.py mark 早报 写作")
+            return 1
+        return do_mark(day, rest[0], rest[1])
+    if cmd == "show":
+        return do_show(day, rest[0] if rest else None)
+    if cmd == "clear":
+        return do_clear(day, rest[0] if rest else None)
+    print(f"  未知命令「{cmd}」。可用：start / mark / show / clear")
+    return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,1 +1,19 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZSwgc3lzCnN5cy5zdGRvdXQgPSBpby5UZXh0SU9XcmFwcGVyKHN5cy5zdGRvdXQuYnVmZmVyLCBlbmNvZGluZz0ndXRmLTgnKQoKUCA9IHIiMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75pep5oqlXzIwMjYtMTItMDQubWQiCnMgPSBvcGVuKFAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQoKb2xkID0gIjQuICoq576O6IKh6YGT5oyH6LeMMC4yMCXmiqU1MTE1Ni44N+eCue+8jOe7iOe7k+S4g+i/nua2qO+8m+e6s+aMh+a2qDAuMzQl77yM6LS55Y2K5raoMy45JeOAgioqIOWtmOWCqOOAgemHj+WtkOiuoeeul+OAgee9keWuieiCoeWFqOe6v+i1sOW8uuOAgu+8iFvkuK3lm73ph5Hono3kv6Hmga/nvZFdKGh0dHBzOi8vd3d3LmNuZmluLmNvbS95dy1sYi9kZXRhaWwvMjAyNjEyMDQvNDUwNDM5NV8xLmh0bWwp772c576O5LicMTLmnIgz5pel5pS255uY77yJIgpuZXcgPSAiNC4gKirnvo7ogqHpgZPmjIfot4wwLjIwJeaKpTUxMTU2Ljg354K577yM57uI57uT5LiD6L+e5rao77yb57qz5oyH5raoMC4zNCXvvIzotLnljYrmtqgzLjkl44CCKiog5a2Y5YKo44CB6YeP5a2Q6K6h566X44CB572R5a6J6IKh5YWo57q/6LWw5by644CC77yIW+S4nOaWuei0ouWvjF0oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIwNDM5NDY5NzM5MjguaHRtbCnvvZznvo7kuJwxMuaciDPml6XmlLbnm5jvvIkiCgppZiBvbGQgbm90IGluIHM6CiAgICBwcmludCgiTUlTUyIpCmVsc2U6CiAgICBzID0gcy5yZXBsYWNlKG9sZCwgbmV3KQogICAgb3BlbihQLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMpCiAgICBwcmludCgib2siKQogICAgIyDlpI3moLjllK/kuIDpk77mjqXmlbAKICAgIGxpbmtzID0gcmUuZmluZGFsbChyIlxdXCgoaHR0cHM/Oi8vW14pXSspXCkiLCBzKQogICAgcHJpbnQoIumTvuaOpSIsIGxlbihsaW5rcyksICLllK/kuIAiLCBsZW4oc2V0KGxpbmtzKSkp
+# -*- coding: utf-8 -*-
+import io, re, sys
+sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
+
+P = r"05_归档/2026-12/新闻早报_2026-12-04.md"
+s = open(P, encoding='utf-8').read()
+
+old = "4. **美股道指跌0.20%报51156.87点，终结七连涨；纳指涨0.34%，费半涨3.9%。** 存储、量子计算、网安股全线走强。（[中国金融信息网](https://www.cnfin.com/yw-lb/detail/20261204/4504395_1.html)｜美东12月3日收盘）"
+new = "4. **美股道指跌0.20%报51156.87点，终结七连涨；纳指涨0.34%，费半涨3.9%。** 存储、量子计算、网安股全线走强。（[东方财富](https://finance.eastmoney.com/a/202612043946973928.html)｜美东12月3日收盘）"
+
+if old not in s:
+    print("MISS")
+else:
+    s = s.replace(old, new)
+    open(P, 'w', encoding='utf-8').write(s)
+    print("ok")
+    # 复核唯一链接数
+    links = re.findall(r"\]\((https?://[^)]+)\)", s)
+    print("链接", len(links), "唯一", len(set(links)))

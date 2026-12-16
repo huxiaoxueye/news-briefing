@@ -1,1 +1,82 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi5Zue5rqvIDZsIOWRveS4reeahOWumOaWueacuuaehOagh+azqOOAggoK57qg5q2j5Lik57G76Zeu6aKY77yaCiAg4pGgIOWumOaWueWGheWuueWNtOW8leWqkuS9ky/ovazovb3nq5kg4oaSIOaUueW8leWumOe9keWOn+aWhwogIOKRoSDmoIfms6jlkI3miorjgIzlhoXlrrnkuLvkvZPjgI3lvZPmiJDjgIzlh7rlpITjgI3vvIjlpoLjgIzllYbliqHpg6jCt+aWsOa1qui0oue7j+OAje+8iQogICAgIOKGkiDlj6rmoIflrp7pmYXlh7rlpITvvIzkuI3moIflhoXlrrnkuLvkvZMKCuavj+adoeWumOaWueWOn+aWh+Wdh+e7jyBXZWJTZWFyY2gg5om+5Yiw5bm26YCQ5a2X5qC45a+55pWw5a2X44CCCiIiIgppbXBvcnQgcmUKaW1wb3J0IHN5cwoKRURJVFMgPSBbCiAgICAjICjmlofku7YsIOaXp+mTvuaOpeeJh+autSwg5paw6ZO+5o6l54mH5q61KQogICAgKCIwNV/lvZLmoaMvMjAyNi0xMS/mlrDpl7vmmZrmiqVfMjAyNi0xMS0xOS5tZCIsCiAgICAgIlvkuK3lm73kurrmsJHpk7booYzlhazlkYrCt+S4reaWsOe7j+e6rF0oaHR0cHM6Ly93d3cuand2aWV3LmNvbS9qaW5nd2VpL2tiL3BjLzExLTE5LzI0MDg5MC5zaHRtbCkiLAogICAgICJb5Lit5Zu95Lq65rCR6ZO26KGMXShodHRwczovL3d3dy5wYmMuZ292LmNuL3poZW5nY2VodW9iaXNpLzEyNTIwNy8xMjUyMTMvMTI1NDMxLyIKICAgICAiMTI1NDc1LzIwMjYxMTE5MDg1NTUyMjM4OTkvaW5kZXguaHRtbCkiKSwKCiAgICAoIjA1X+W9kuahoy8yMDI2LTExL+aWsOmXu+aZmuaKpV8yMDI2LTExLTI2Lm1kIiwKICAgICAiW+S4reWbveaUv+W6nOe9kcK36IW+6K6v5paw6Ze7XShodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTEyNkEwOFQxMDAwKSIsCiAgICAgIlvkuK3lm73mlL/lupznvZFdKGh0dHBzOi8vd3d3Lmdvdi5jbi9saWFuYm8vMjAyNjExL2NvbnRlbnRfNzA4NzM3Mi5odG0pIiksCgogICAgKCIwNV/lvZLmoaMvMjAyNi0xMS/mlrDpl7vmmZrmiqVfMjAyNi0xMS0yNi5tZCIsCiAgICAgIlvlt6Xkv6Hpg6jCt+S4reWbvee7j+a1jue9kV0oaHR0cHM6Ly93d3cuY2UuY24veHd6eC9nbnN6L2dkeHcvMjAyNjExLyIKICAgICAidDIwMjYxMTI2XzMzMDc5Njguc2h0bWwpIiwKICAgICAiW+W3peS4muWSjOS/oeaBr+WMlumDqF0oaHR0cHM6Ly93d3cubWlpdC5nb3YuY24vendnay96Y3dqL3dqZmIvdHovYXJ0LzIwMjYvIgogICAgICJhcnRfODA4ZGIxODE0YmI3NGEwZTg3OTY1ZDY2ZTc0ZjViNGIuaHRtbCkiKSwKCiAgICAoIjA1X+W9kuahoy8yMDI2LTExL+aWsOmXu+aZmuaKpV8yMDI2LTExLTI2Lm1kIiwKICAgICAiW+WVhuWKoemDqMK36IW+6K6v5paw6Ze7XShodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTEyNkEwQ01CUTAwKSIsCiAgICAgIlvllYbliqHpg6hdKGh0dHBzOi8vZmRpLm1vZmNvbS5nb3YuY24vY29tZS1kYXRhdG9uZ2ppLWNvbi5odG1sP2lkPTE3MDU5KSIpLAoKICAgICMg5qCH5rOo5ZCN5oqK5YaF5a655Li75L2T5b2T5Ye65aSE77ya5Y+q5qCH5a6e6ZmF5Ye65aSECiAgICAoIjA1X+W9kuahoy8yMDI2LTExL+aWsOmXu+aZmuaKpV8yMDI2LTExLTI2Lm1kIiwKICAgICAiW+WVhuWKoemDqMK35paw5rWq6LSi57uPXShodHRwczovL2ZpbmFuY2Uuc2luYS5jb20uY24vd20vMjAyNi0xMS0yNi8iCiAgICAgImRvYy1pbmthYWllejEzNDc3NzYuc2h0bWwpIiwKICAgICAiW+WkruW5v+e9kV0oaHR0cHM6Ly9maW5hbmNlLmNuci5jbi9qamdkLzIwMjYxMTI2L3QyMDI2MTEyNl81Mjc4ODQwNjkuc2h0bWwpIiksCgogICAgIyAxMi0wMSDljYjmiqXkuKTlpITvvJrlkIzkuIDku73llYbliqHpg6jlhazlkYogMjAyNiDlubTnrKwgNjIg5Y+3CiAgICAjIDExLTMwIOaZmuaKpeW3suW8lei/h+WumOaWuemTvuaOpSB0cmIubW9mY29tLmdvdi5jbu+8jOatpOWkhOayv+eUqOWQjOS4gOWOn+aWhwogICAgKCIwNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vljYjmiqVfMjAyNi0xMi0wMS5tZCIsCiAgICAgIlvllYbliqHpg6jlhazlkYpdKGh0dHBzOi8vd3d3LnNoYW5naGFpaW52ZXN0LmNvbS9jbi92aWV3ZmlsZS5waHA/aWQ9MjIwODcpIiwKICAgICAiW+WVhuWKoemDqOi0uOaYk+aVkea1juiwg+afpeWxgF0oaHR0cHM6Ly90cmIubW9mY29tLmdvdi5jbi9teWpqZGMvYXJ0LzIwMjYvIgogICAgICJhcnRfODMwYzM5MTc0OTlhNGMzMzhhZTMzNWNjODc3ODRmMmYuaHRtbCkiKSwKXQoKb2sgPSAwCmZvciBwYXRoLCBvbGQsIG5ldyBpbiBFRElUUzoKICAgIHR4dCA9IG9wZW4ocGF0aCwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpCiAgICBuID0gdHh0LmNvdW50KG9sZCkKICAgIGlmIG4gPT0gMDoKICAgICAgICBwcmludCgi4pyXIOacquaJvuWIsO+8miVzXG4gICAgJXMiICUgKHBhdGgsIG9sZFs6NzBdKSkKICAgICAgICBzeXMuZXhpdCgxKQogICAgdHh0ID0gdHh0LnJlcGxhY2Uob2xkLCBuZXcpCiAgICBvcGVuKHBhdGgsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUodHh0KQogICAgb2sgKz0gbgogICAgcHJpbnQoIuKckyAlcyAg5pu/5o2iICVkIOWkhCIgJSAocGF0aC5zcGxpdCgiLyIpWy0xXSwgbikpCiAgICBwcmludCgiICAgICVzIiAlIG9sZFs6NjBdKQogICAgcHJpbnQoIiAgICDihpIgJXMiICUgbmV3Wzo2MF0pCgpwcmludCgpCnByaW50KCLlhbHmm7/mjaIgJWQg5aSEIiAlIG9rKQoKIyDlpI3mn6XvvJo2bCDlupTmuIXpm7YKc3lzLnBhdGguaW5zZXJ0KDAsICIuIikKaW1wb3J0IHNlbGZjaGVjayBhcyBzYwppbXBvcnQgZ2xvYgppbXBvcnQgb3MKCnByaW50KCkKcHJpbnQoIj09PSA2bCDlpI3mn6UgPT09IikKbGVmdCA9IDAKZm9yIGYgaW4gc29ydGVkKGdsb2IuZ2xvYigiMDVf5b2S5qGjLzIwMjYtMTEvKi5tZCIpCiAgICAgICAgICAgICAgICArIGdsb2IuZ2xvYigiMDVf5b2S5qGjLzIwMjYtMTIvKi5tZCIpKToKICAgIHIgPSBzYy5jaGVjayhmKQogICAgZm9yIGx2LCBjYXQsIG1zZyBpbiByWyJpc3N1ZXMiXToKICAgICAgICBpZiAiNmwgIiBpbiBtc2c6CiAgICAgICAgICAgIGxlZnQgKz0gMQogICAgICAgICAgICBwcmludCgiICDjgJAlc+OAkSVzIiAlIChvcy5wYXRoLmJhc2VuYW1lKGYpLCBtc2dbOjEyMF0pKQpwcmludCgi5Ymp5L2ZIDZsIOWRveS4re+8miVkIiAlIGxlZnQpCg==
+# -*- coding: utf-8 -*-
+"""回溯 6l 命中的官方机构标注。
+
+纠正两类问题：
+  ① 官方内容却引媒体/转载站 → 改引官网原文
+  ② 标注名把「内容主体」当成「出处」（如「商务部·新浪财经」）
+     → 只标实际出处，不标内容主体
+
+每条官方原文均经 WebSearch 找到并逐字核对数字。
+"""
+import re
+import sys
+
+EDITS = [
+    # (文件, 旧链接片段, 新链接片段)
+    ("05_归档/2026-11/新闻晚报_2026-11-19.md",
+     "[中国人民银行公告·中新经纬](https://www.jwview.com/jingwei/kb/pc/11-19/240890.shtml)",
+     "[中国人民银行](https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/"
+     "125475/2026111908555223899/index.html)"),
+
+    ("05_归档/2026-11/新闻晚报_2026-11-26.md",
+     "[中国政府网·腾讯新闻](https://news.qq.com/rain/a/20261126A08T1000)",
+     "[中国政府网](https://www.gov.cn/lianbo/202611/content_7087372.htm)"),
+
+    ("05_归档/2026-11/新闻晚报_2026-11-26.md",
+     "[工信部·中国经济网](https://www.ce.cn/xwzx/gnsz/gdxw/202611/"
+     "t20261126_3307968.shtml)",
+     "[工业和信息化部](https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/"
+     "art_808db1814bb74a0e87965d66e74f5b4b.html)"),
+
+    ("05_归档/2026-11/新闻晚报_2026-11-26.md",
+     "[商务部·腾讯新闻](https://news.qq.com/rain/a/20261126A0CMBQ00)",
+     "[商务部](https://fdi.mofcom.gov.cn/come-datatongji-con.html?id=17059)"),
+
+    # 标注名把内容主体当出处：只标实际出处
+    ("05_归档/2026-11/新闻晚报_2026-11-26.md",
+     "[商务部·新浪财经](https://finance.sina.com.cn/wm/2026-11-26/"
+     "doc-inkaaiez1347776.shtml)",
+     "[央广网](https://finance.cnr.cn/jjgd/20261126/t20261126_527884069.shtml)"),
+
+    # 12-01 午报两处：同一份商务部公告 2026 年第 62 号
+    # 11-30 晚报已引过官方链接 trb.mofcom.gov.cn，此处沿用同一原文
+    ("05_归档/2026-12/新闻午报_2026-12-01.md",
+     "[商务部公告](https://www.shanghaiinvest.com/cn/viewfile.php?id=22087)",
+     "[商务部贸易救济调查局](https://trb.mofcom.gov.cn/myjjdc/art/2026/"
+     "art_830c3917499a4c338ae335cc87784f2f.html)"),
+]
+
+ok = 0
+for path, old, new in EDITS:
+    txt = open(path, encoding="utf-8").read()
+    n = txt.count(old)
+    if n == 0:
+        print("✗ 未找到：%s\n    %s" % (path, old[:70]))
+        sys.exit(1)
+    txt = txt.replace(old, new)
+    open(path, "w", encoding="utf-8").write(txt)
+    ok += n
+    print("✓ %s  替换 %d 处" % (path.split("/")[-1], n))
+    print("    %s" % old[:60])
+    print("    → %s" % new[:60])
+
+print()
+print("共替换 %d 处" % ok)
+
+# 复查：6l 应清零
+sys.path.insert(0, ".")
+import selfcheck as sc
+import glob
+import os
+
+print()
+print("=== 6l 复查 ===")
+left = 0
+for f in sorted(glob.glob("05_归档/2026-11/*.md")
+                + glob.glob("05_归档/2026-12/*.md")):
+    r = sc.check(f)
+    for lv, cat, msg in r["issues"]:
+        if "6l " in msg:
+            left += 1
+            print("  【%s】%s" % (os.path.basename(f), msg[:120]))
+print("剩余 6l 命中：%d" % left)

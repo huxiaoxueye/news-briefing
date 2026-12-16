@@ -1,1 +1,9 @@
-5Y+R5biD54q25oCB5qC45p+l44CA5paw6Ze75pep5oql44CAMjAyNi0xMi0xNuOAgOWHhueCuSAwODowMA0KPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQ0KICAwNzoyOToyNSAgc3RhZ2UgICAgICAgICAgICAgICAgICAyLjBzDQogIDA3OjMxOjA1ICBzdGFnZSAgICAgICAgICAgICAgICAgIDEuOXMNCiAgMDg6MDA6MDUgIGZpbmlzaC1GQUlMRUQgICAgICAgICAgMHMNCiAgMDg6MDA6MTEgIGZpbmlzaC1GQUlMRUQgICAgICAgICAgMHMNCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCiAg4pyXIOaOqOmAgeWksei0pSAyIOasoe+8jOacgOi/keS4gOasoSAwODowMDoxMe+8muivu+iAheacquaUtuWIsOOAgg0KICDihpIg5aSE572u77ya56Gu6K6k5b6u5L+h6YCa6YGT77yI5omL5py657uZIGJvdCDlj5HkuIDmnaHmtojmga/mv4DmtLvkvJror53vvInvvIzlho3ot5EgLS1maW5pc2gg6YeN5o6o44CCDQo=
+发布状态核查　新闻早报　2026-12-16　准点 08:00
+================================================================
+  07:29:25  stage                  2.0s
+  07:31:05  stage                  1.9s
+  08:00:05  finish-FAILED          0s
+  08:00:11  finish-FAILED          0s
+----------------------------------------------------------------
+  ✗ 推送失败 2 次，最近一次 08:00:11：读者未收到。
+  → 处置：确认微信通道（手机给 bot 发一条消息激活会话），再跑 --finish 重推。

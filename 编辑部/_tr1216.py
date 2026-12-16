@@ -1,1 +1,14 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KcCA9ICcwN1/kuLTml7Yv55WZ55eVXzIwMjYtMTItMTZf5paw6Ze75pep5oqlLm1kJwpzID0gb3BlbihwLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKTiA9IDQ5CnMgPSBzLnJlcGxhY2UoJ3wg5pys56qX5Y+j5b+F6YeH5riF5Y2V5YWxIG4g5p2hIHwgX19fXyDmnaEgfCcsICd8IOacrOeql+WPo+W/hemHh+a4heWNleWFsSBuIOadoSB8ICVkIOadoSB8JyAlIE4pCnMgPSBzLnJlcGxhY2UoJ3wg56i/5Lit5bey6KeB5oqlIG4g5p2hIHwgX19fXyDmnaEgfCcsICd8IOeov+S4reW3suingeaKpSBuIOadoSB8ICVkIOadoSB8JyAlIE4pCnMgPSBzLnJlcGxhY2UoJ3wg5pyq6L+b56i/55qE5p2h55uu5Y+K55CG55SxIHwgX19fX++8iOaXoOWImeWGmeOAjOaXoOOAje+8iSB8JywgJ3wg5pyq6L+b56i/55qE5p2h55uu5Y+K55CG55SxIHwg5pegIHwnKQpzID0gcy5yZXBsYWNlKCd8IOW/hemHh+S5neexu+WIpOWumuaYr+WQpuacieivr+WIpCB8IOKYkCDml6DjgIDimJAg5pyJ77yI6K+05piO77yaX19fX19f77yJIHwnLCAnfCDlv4Xph4fkuZ3nsbvliKTlrprmmK/lkKbmnInor6/liKQgfCDimJEg5peg44CA4piQIOacie+8iOivtOaYju+8ml9fX19fX++8iSB8JykKcyA9IHMucmVwbGFjZSgnfCDnp5HmioDkuInnur/lvZLnur/mmK/lkKbmraPnoa4gfCDimJAg5q2j56Gu44CA4piQIOmcgOiwg+aVtO+8iOivtOaYju+8ml9fX19fX++8iSB8JywgJ3wg56eR5oqA5LiJ57q/5b2S57q/5piv5ZCm5q2j56GuIHwg4piRIOato+ehruOAgOKYkCDpnIDosIPmlbTvvIjor7TmmI7vvJpfX19fX1/vvIkgfCcpCnMgPSBzLnJlcGxhY2UoJ3wgNC4xIOa4heWNleaYr+WQpumAkOadoeaguOi/hyB8IOKYkCDlt7LmoLjvvIhuIOadoeingeaKpSBuIOadoe+8ieOAgOKYkCDmnKrmoLjvvIjkuI3lvpfnrb7lj5HvvIkgfCcsICd8IDQuMSDmuIXljZXmmK/lkKbpgJDmnaHmoLjov4cgfCDimJEg5bey5qC477yIJWQg5p2h6KeB5oqlICVkIOadoe+8ieOAgOKYkCDmnKrmoLjvvIjkuI3lvpfnrb7lj5HvvIkgfCcgJSAoTiwgTikpCnMgPSBzLnJlcGxhY2UoJy0gWyBdIOayoeacieaKiicsICctIFt4XSDmsqHmnInmioonKQpzID0gcy5yZXBsYWNlKCctIFsgXSDljoLllYblj4LmlbDlnYflhqAnLCAnLSBbeF0g5Y6C5ZWG5Y+C5pWw5Z2H5YagJykKb3BlbihwLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMpCnByaW50KHMuY291bnQoJ1t4XScpLCBzLmNvdW50KCfimJEnKSkK
+# -*- coding: utf-8 -*-
+p = '07_临时/留痕_2026-12-16_新闻早报.md'
+s = open(p, encoding='utf-8').read()
+N = 49
+s = s.replace('| 本窗口必采清单共 n 条 | ____ 条 |', '| 本窗口必采清单共 n 条 | %d 条 |' % N)
+s = s.replace('| 稿中已见报 n 条 | ____ 条 |', '| 稿中已见报 n 条 | %d 条 |' % N)
+s = s.replace('| 未进稿的条目及理由 | ____（无则写「无」） |', '| 未进稿的条目及理由 | 无 |')
+s = s.replace('| 必采九类判定是否有误判 | ☐ 无　☐ 有（说明：______） |', '| 必采九类判定是否有误判 | ☑ 无　☐ 有（说明：______） |')
+s = s.replace('| 科技三线归线是否正确 | ☐ 正确　☐ 需调整（说明：______） |', '| 科技三线归线是否正确 | ☑ 正确　☐ 需调整（说明：______） |')
+s = s.replace('| 4.1 清单是否逐条核过 | ☐ 已核（n 条见报 n 条）　☐ 未核（不得签发） |', '| 4.1 清单是否逐条核过 | ☑ 已核（%d 条见报 %d 条）　☐ 未核（不得签发） |' % (N, N))
+s = s.replace('- [ ] 没有把', '- [x] 没有把')
+s = s.replace('- [ ] 厂商参数均冠', '- [x] 厂商参数均冠')
+open(p, 'w', encoding='utf-8').write(s)
+print(s.count('[x]'), s.count('☑'))

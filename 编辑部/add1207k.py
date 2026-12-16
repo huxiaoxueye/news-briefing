@@ -1,1 +1,21 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gIjA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+aZmuaKpV8yMDI2LTEyLTA3Lm1kIgpzID0gaW8ub3BlbihwLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKCmFuY2hvciA9ICIjIyDkupTjgIHnp5HmioDliJvmlrBcbiIKaSA9IHMuZmluZChhbmNob3IpCmFzc2VydCBpID4gMAoKaXRlbSA9ICgKICAgICItICoqMTXlrrbmlK/ku5jmnLrmnoTooqvmmoLlgZzmlrDlop7pk7booYzljaHmlLbljZXllYbmiLflhaXnvZHvvIzlgZzmlrDmnJ8xNeKAlDMw5aSpKirvvJoiCiAgICAi5Lit5Zu96ZO26IGUMTLmnIg35pel5Zue5bqU56ew77yM5pys5qyh57O76ZO26IGU5o6S5p+l5Y+R546w55u45YWz5py65p6E6L+d6KeE6Zeu6aKY5ZCO5L6d6KeE6YeH5Y+W5o6q5pa944CB552j5L+D5YWo6Z2i5pW05pS577yMIgogICAgIuWQjeWNleWQq+aLieWNoeaLieOAgeaYn+mpv+S7mOOAgeWYieiBlOaUr+S7mOetieWktOmDqOacuuaehOOAgueuoeaOp+S7hemZkOaWsOWinuWVhuaIt+WFpee9keeOr+iKgu+8jCIKICAgICLlrZjph4/llYbmiLfkuqTmmJPnu5PnrpfkuI7mnaHnoIHmlK/ku5jkuI3lj5flvbHlk43vvIzmnLrmnoTpobvmj5DkuqTmlbTmlLnmiqXlkYrjgIHnu4/moLjmn6XpqozmlLblkI7mgaLlpI3mnYPpmZDjgIIiCiAgICAi77yI5p2l5rqQ77yaW+esrOS4gOi0oue7j8K35paw5rWq6LSi57uPXShodHRwczovL3dhcC5jai5zaW5hLmNuL3BjLzd4MjQvNTI2Mzg5MCnvvZwxMuaciDfml6XvvIlcblxuIgopCgpzID0gc1s6aV0gKyBpdGVtICsgc1tpOl0KaW8ub3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMpCnByaW50KCJvayIsIGxlbihzKSk=
+# -*- coding: utf-8 -*-
+import io
+
+p = "05_归档/2026-12/新闻晚报_2026-12-07.md"
+s = io.open(p, encoding="utf-8").read()
+
+anchor = "## 五、科技创新\n"
+i = s.find(anchor)
+assert i > 0
+
+item = (
+    "- **15家支付机构被暂停新增银行卡收单商户入网，停新期15—30天**："
+    "中国银联12月7日回应称，本次系银联排查发现相关机构违规问题后依规采取措施、督促全面整改，"
+    "名单含拉卡拉、星驿付、嘉联支付等头部机构。管控仅限新增商户入网环节，"
+    "存量商户交易结算与条码支付不受影响，机构须提交整改报告、经核查验收后恢复权限。"
+    "（来源：[第一财经·新浪财经](https://wap.cj.sina.cn/pc/7x24/5263890)｜12月7日）\n\n"
+)
+
+s = s[:i] + item + s[i:]
+io.open(p, "w", encoding="utf-8").write(s)
+print("ok", len(s))

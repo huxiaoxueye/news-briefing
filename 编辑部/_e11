@@ -1,1 +1,3 @@
-dXNhZ2U6IGVtZmVlZC5weSBbLWhdIFstLWtpbmQge+aXqeaKpSzljYjmiqUs5pma5oqlfV0gWy0tc291cmNlIHvml6nppJAs5Y2I55uYLOaUv+etlizmmZrpl7Qs5YWs5ZGKLOW/q+iuryzogZTmkq0s5Yip5aW9fV0NCiAgICAgICAgICAgICAgICAgWy0tYWxsXSBbLS1saW1pdCBMSU1JVF0gWy0tanNvbl0gWy0tcHJvYmVdIFstLWxpc3RdDQplbWZlZWQucHk6IGVycm9yOiB1bnJlY29nbml6ZWQgYXJndW1lbnRzOiBub29uLmpzb24NCg==
+usage: emfeed.py [-h] [--kind {早报,午报,晚报}] [--source {早餐,午盘,政策,晚间,公告,快讯,联播,利好}]
+                 [--all] [--limit LIMIT] [--json] [--probe] [--list]
+emfeed.py: error: unrecognized arguments: noon.json

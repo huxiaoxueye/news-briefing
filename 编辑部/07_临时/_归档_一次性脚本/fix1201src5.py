@@ -1,1 +1,19 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KcCA9IHIiMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75pep5oqlXzIwMjYtMTItMDEubWQiCmxpbmVzID0gb3BlbihwLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkuc3BsaXQoIlxuIikKCiMg6KGMODkg5Lqa5rSy6IKh5biCIOKGkiDmlLnnlKjmlrDljY7otKLnu4/llYblk4Hml6XmiqXvvIjlkKvkuprmtLLogqHluII/IOS4jeWQq++8ieOAguaUueeUqOi0ouiBlOekviAyNTQ4OTA3IOS8mumHjeaWsOWFrOeUqOOAggojIOaWueahiO+8muS6mua0suiCoeW4guW5tuWFpea1t+WkluW4guWcuuadoe+8iOWQjOS4gOa6kCDlh6Tlh7DnvZHkuI3lkKvkuprogqHvvInihpIg5pS55Li65Lit5paw57uP57qs5pep54+t6L2mIDY5ODk4OSDlj6ox5aSE44CCCmxpbmVzWzg4XSA9ICctICoq5Lqa5rSy6IKh5biCKirvvJoxMeaciDMw5pel5pel57uPMjI15oyH5pWw5pS25raoMi4zMiXmiqU2MDA3MC43NeeCue+8jOmfqeWbvUtPU1BJ5oyH5pWw5pS25raoNi4yMSXmiqU1MjIxLjE354K577yb5pel5pys5Lqk5piT5omA6ZuG5Zui5q2j56CU56m25bu26ZW/5Lqk5piT5pe26Ze044CC77yI5p2l5rqQ77yaW+S4reaWsOe7j+e6rF0oaHR0cHM6Ly93d3cuand2aWV3LmNvbS9qaW5nd2VpL2h0bWwvMTItMDEvNjk4OTg5LnNodG1sKe+9nOingeaKpe+8mjEy5pyIMeaXpe+8iScKCiMg6KGMMTAyIOenkeiTnei9r+S7tiDihpIg5pS555So6IW+6K6v5paw6Ze7IDA0RVhFMDDvvIjor6Xpk77mjqXlt7LooqvliKDvvIznjrDlj6/nlKjvvIkKbGluZXNbMTAxXSA9ICctICoq56eR6JOd6L2v5Lu2MTLmnIgy5pel5aSN54mM5bm25Y+Y5pu05Li6U1Tnp5Hok50qKu+8muWFrOWPuOWPiuebuOWFs+W9k+S6i+S6uuaUtuWIsOWMl+S6rOivgeebkeWxgOihjOaUv+WkhOe9muS6i+WFiOWRiuefpeS5pu+8jOiupOWumjIwMjDlubTjgIEyMDIy5bm05bm05oql5a2Y5Zyo6Jma5YGH6K6w6L2977yMMTLmnIgx5pel5YGc54mM5LiA5aSp44CC77yI5p2l5rqQ77yaW+iFvuiur+aWsOmXu10oaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjEyMDFBMDRFWEUwMCnvvZzlj5HluIPvvJoxMuaciDHml6XvvIknCgojIOihjDEwOCDmlrDkuprlvLrnrYkg4oaSIOS/neeVmeaWsOa1qu+8iOWJqTLlpITvvInvvIzmlLkgMTE2IOeJueaWr+aLiVNwYWNlWCDihpIg5Yek5Yew572RPyDkuI3lkKvjgILmlLnnlKjkuK3or4HnvZE/IOS4jeWQq+OAggojIDExNiDnibnmlq/mi4lTcGFjZVjvvJrku4XkuK3mlrDnu4/nuqwv6LSi6IGU56S+5o+Q5Y+KIOKGkiDnlKjohb7orq/mlrDpl7sgMDRFWEUwMCDkuI3lj6/vvIjmsYfnvJbvvInjgILmlLnkuLrliKDpmaTor6XkvKDpl7vmnaHvvIjml6Dni6znq4vmnaXmupDlj6/or4HvvIkKUyA9ICJcbiIuam9pbihsaW5lcykKIyDliKDpmaTnibnmlq/mi4lTcGFjZVjkvKDpl7vmnaHvvIjnvLrni6znq4vkuIDmiYvmnaXmupDvvIkKaW1wb3J0IHJlClMyID0gcmUuc3ViKHIiLSBcKlwq44CQ5pyq6K+B5a6e44CRXCpcKiDnibnmlq/mi4nkuI5TcGFjZVjlhajogqHnpajlkIjlubbno4vllYZbXlxuXSpcblxuIiwgIiIsIFMpCnByaW50KCJkZWwgc3BhY2V4OiIsIFMyICE9IFMpCm9wZW4ocCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZShTMik=
+# -*- coding: utf-8 -*-
+p = r"05_归档/2026-12/新闻早报_2026-12-01.md"
+lines = open(p, encoding="utf-8").read().split("\n")
+
+# 行89 亚洲股市 → 改用新华财经商品日报（含亚洲股市? 不含）。改用财联社 2548907 会重新公用。
+# 方案：亚洲股市并入海外市场条（同一源 凤凰网不含亚股）→ 改为中新经纬早班车 698989 只1处。
+lines[88] = '- **亚洲股市**：11月30日日经225指数收涨2.32%报60070.75点，韩国KOSPI指数收涨6.21%报5221.17点；日本交易所集团正研究延长交易时间。（来源：[中新经纬](https://www.jwview.com/jingwei/html/12-01/698989.shtml)｜见报：12月1日）'
+
+# 行102 科蓝软件 → 改用腾讯新闻 04EXE00（该链接已被删，现可用）
+lines[101] = '- **科蓝软件12月2日复牌并变更为ST科蓝**：公司及相关当事人收到北京证监局行政处罚事先告知书，认定2020年、2022年年报存在虚假记载，12月1日停牌一天。（来源：[腾讯新闻](https://news.qq.com/rain/a/20261201A04EXE00)｜发布：12月1日）'
+
+# 行108 新亚强等 → 保留新浪（剩2处），改 116 特斯拉SpaceX → 凤凰网? 不含。改用中证网? 不含。
+# 116 特斯拉SpaceX：仅中新经纬/财联社提及 → 用腾讯新闻 04EXE00 不可（汇编）。改为删除该传闻条（无独立来源可证）
+S = "\n".join(lines)
+# 删除特斯拉SpaceX传闻条（缺独立一手来源）
+import re
+S2 = re.sub(r"- \*\*【未证实】\*\* 特斯拉与SpaceX全股票合并磋商[^\n]*\n\n", "", S)
+print("del spacex:", S2 != S)
+open(p, "w", encoding="utf-8").write(S2)

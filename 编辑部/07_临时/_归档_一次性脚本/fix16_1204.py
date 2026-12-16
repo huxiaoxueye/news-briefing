@@ -1,1 +1,18 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZSwgc3lzCnN5cy5zdGRvdXQgPSBpby5UZXh0SU9XcmFwcGVyKHN5cy5zdGRvdXQuYnVmZmVyLCBlbmNvZGluZz0ndXRmLTgnKQoKUCA9IHIiMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75pep5oqlXzIwMjYtMTItMDQubWQiCmxpbmVzID0gb3BlbihQLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkuc3BsaXQoJ1xuJykKCmxpbmVzWzUyXSA9ICcnJy0gKirkuK3nianogZTmtYvnrpcyMDI25bm05Yy76I2v5rWB6YCa5biC5Zy66KeE5qih57qmMi45OOS4h+S6v+WFg++8jOWQjOavlOWinumVvzAuNzQlKirvvJrkuK3lm73nianmtYHkuI7ph4fotK3ogZTlkIjkvJoxMuaciDPml6XlnKjnrKzljYHkuInlsYrkuK3lm73ljLvoja/nianmtYHkuI7kvpvlupTpk77lubTkvJrkuIrku4vnu43vvIwyMDI25bm05Yy76I2v5Lqn5Lia5bmz56iz5Y+R5bGV77yM5Yy76I2v5rWB6YCa6KeE5qih57qmMi45OOS4h+S6v+WFg+OAgeWinjAuNzQl77yM5Yy76I2v54mp5rWB5oC76LS555So57qmMTAyMeS6v+WFg+OAgeWinjAuMTEl44CC5LuK5bm0MeKAlDEx5pyI5YWx5om55YeG5LiK5biCMeexu+WIm+aWsOiNrzc05Liq44CB5Yib5paw5Yy755aX5Zmo5qKwNjLkuKrjgILltJTlv6Dku5jmj5Dlh7rvvIzopoHogZrnhKbogJfmnZDnrYnigJzljaHohJblrZDigJ3njq/oioLliqDlv6vlm73kuqfmm7/ku6PjgILvvIjmnaXmupDvvJpb6K+B5Yi45pe25oql572RXShodHRwczovL3d3dy5zdGNuLmNvbS9hcnRpY2xlL2RldGFpbC80MzY0NzcxLmh0bWwp772cMTLmnIgz5pel77yJJycnCgpkZWYgY250KGl0KToKICAgIHBsYWluID0gcmUuc3ViKHIiW++8iChdXHMqXFtbXlxdXSpcXVwoW14pXSpcKVte77yJKV0qW++8iSldIiwgIiIsIGl0KQogICAgcGxhaW4gPSByZS5zdWIociJb77yIKF1ccypcW1teXF1dKlxdXChbXildKlwpXHMqW++8iSldIiwgIiIsIHBsYWluKQogICAgcGxhaW4gPSByZS5zdWIociJcWyhbXlxdXSopXF1cKFteKV0qXCkiLCByIlwxIiwgcGxhaW4pCiAgICBwbGFpbiA9IHJlLnN1YihyIlwqXCp8X198WypgPl0iLCAiIiwgcGxhaW4pCiAgICByZXR1cm4gbGVuKHJlLnN1YihyIlxzIiwgIiIsIHBsYWluKSkKCnByaW50KDUzLCBjbnQobGluZXNbNTJdKSkKb3BlbihQLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKCdcbicuam9pbihsaW5lcykp
+# -*- coding: utf-8 -*-
+import io, re, sys
+sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
+
+P = r"05_归档/2026-12/新闻早报_2026-12-04.md"
+lines = open(P, encoding='utf-8').read().split('\n')
+
+lines[52] = '''- **中物联测算2026年医药流通市场规模约2.98万亿元，同比增长0.74%**：中国物流与采购联合会12月3日在第十三届中国医药物流与供应链年会上介绍，2026年医药产业平稳发展，医药流通规模约2.98万亿元、增0.74%，医药物流总费用约1021亿元、增0.11%。今年1—11月共批准上市1类创新药74个、创新医疗器械62个。崔忠付提出，要聚焦耗材等“卡脖子”环节加快国产替代。（来源：[证券时报网](https://www.stcn.com/article/detail/4364771.html)｜12月3日）'''
+
+def cnt(it):
+    plain = re.sub(r"[（(]\s*\[[^\]]*\]\([^)]*\)[^）)]*[）)]", "", it)
+    plain = re.sub(r"[（(]\s*\[[^\]]*\]\([^)]*\)\s*[）)]", "", plain)
+    plain = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", plain)
+    plain = re.sub(r"\*\*|__|[*`>]", "", plain)
+    return len(re.sub(r"\s", "", plain))
+
+print(53, cnt(lines[52]))
+open(P, 'w', encoding='utf-8').write('\n'.join(lines))

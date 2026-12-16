@@ -1,1 +1,60 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIiMTItMDUg5pep5oql6KGl5b2VIDUg5p2h77yI5beu6ZuG56Gu6K6k55qE56Gs5ryP6YeH77yJIiIiCmltcG9ydCBpbywgc3lzCnN5cy5wYXRoLmluc2VydCgwLCByIkM6L1VzZXJzL0FkbWluaXN0cmF0b3IvV29ya0J1ZGR5L3NwYWNlcy8yMDI2XzExXzE5XzIxLTA5LTIxL+e8lui+kemDqCIpCmZyb20gdGV4dG1ldHJpYyBpbXBvcnQgcGxhaW5fbGVuCgpQID0gciJDOi9Vc2Vycy9BZG1pbmlzdHJhdG9yL1dvcmtCdWRkeS9zcGFjZXMvMjAyNl8xMV8xOV8yMS0wOS0yMS/nvJbovpHpg6gvMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75pep5oqlXzIwMjYtMTItMDUubWQiCmxpbmVzID0gaW8ub3BlbihQLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkuc3BsaXQoIlxuIikKCiMg5paw5p2h55uu77yI5bimICItICIg5YmN57yA77yM5oyJIDEyLTA0IOaVmeiure+8iQpORVc2ID0gWyAgIyDmj5LliLDjgIzlha3jgIHotKLnu4/mlrDpl7vjgI3oioLmnKsKICAgICctICoq5YmNMTDkuKrmnIjmnI3liqHov5vlh7rlj6PmgLvpop02Mzk5My455Lq/5YWD44CB5ZCM5q+U5aKeOC43Je+8jOi/kOi+k+acjeWKoei3g+WxheesrOS6jOWkp+mihuWfnyoq77ya5ZWG5Yqh6YOo5pWw5o2u77yMMeKAlDEw5pyI5pyN5Yqh5Ye65Y+jMjUyMTcuN+S6v+WFg+OAgeWinjE0Je+8jOi/m+WPozM4Nzc2LjLkur/lhYPjgIHlop41LjUl77yM6YCG5beuMTM1NTguNeS6v+WFg+OAgeWQjOavlOe8qeWwjzEwODYuNuS6v+WFg+OAgui/kOi+k+acjeWKoei/m+WHuuWPozE0NTMxLjHkur/lhYPjgIHlop4zNi45Je+8jOi2hei/h+WFtuS7luWVhuS4muacjeWKoeaIkOS4uuesrOS6jOWkp+mihuWfn++8m+efpeivhuWvhumbhuWei+acjeWKoeWHuuWPozEzNDg3Ljjkur/lhYPjgIHlop4xMC45Je+8jOWNoOacjeWKoeWHuuWPozUzLjUl77yM5YW25Lit5Liq5Lq65paH5YyW5aix5LmQ44CB5L+d6Zmp5ZKM5YW76ICB6YeR5pyN5Yqh5Ye65Y+j5YiG5Yir5aKeNjguNCXjgIE1NC4yJeOAgu+8iOadpea6kO+8mlvkurrmsJHml6XmiqVdKGh0dHBzOi8vcGFwZXIucGVvcGxlLmNvbS5jbi9ybXJiaHdiL3BjL2NvbnRlbnQvMjAyNjEyLzA0L2NvbnRlbnRfMzAxOTQ2MzQuaHRtbCnvvZzop4HmiqXvvJoxMuaciDTml6XvvIknLAogICAgJy0gKioxMuaciDTml6XlpJrlj6rlrr3ln7pFVEblsL7nm5jniIbph4/vvIzmsqrmt7EzMDBFVEbljY7ms7Dmn4/nkZ7ljZXml6XmiJDkuqQxNTguOeS6v+WFgyoq77ya6L6D5YmN5LiA5Lqk5piT5pel5aKe6LaFNS405YCN77yM5pS255uY5YmNMTDliIbpkp/miJDkuqTotoU3OOS6v+WFg++8m+ayqua3sTMwMEVURuaYk+aWuei+vuaIkOS6pDc1LjEz5Lq/5YWD44CB5aKe6LaFMTAuN+WAje+8jOenkeWImzUwRVRG5piT5pa56L6+MTEwLjU35Lq/5YWD44CB5aKe6L+RMy415YCN77yM5Yib5Lia5p2/RVRG5piT5pa56L6+MTkwLjI05Lq/5YWD44CC5b2T5pel5rKq5oyH6LeMMS4yNCXjgIHmt7Hor4HmiJDmjIfot4wzLjAzJeOAgeWIm+S4muadv+aMh+i3jDQuNDgl77yM5LiJ5biC5oiQ5Lqk6LaFMuS4h+S6v+WFg++8jOi/kTUxMDDlj6rkuKrogqHkuIvot4zjgII55pyIMjjml6Xoh7MxMuaciDPml6XogqHnpajlnotFVEblh4DmtYHlhaU4MjU5Ljc15Lq/5YWD44CC77yI5p2l5rqQ77yaWzIx57uP5rWO572RXShodHRwczovL3d3dy4yMWppbmdqaS5jb20vYXJ0aWNsZS8yMDI2MTIwNC9oZXJhbGQvMDc4M2M3MGZjM2RhNzM5ZjQyZTc5MzJhNDFmMTIwZWYuaHRtbCnvvZwxMuaciDTml6XvvIknLAogICAgJy0gKirlpJrlrrblnLDmlrnmgKfkuK3lsI/pk7booYzkuIvosIPlrZjmrL7liKnnjofvvIzmsZ/oi4/pk7booYzkuInlubTmnJ/nlLExLjc1JemZjeiHszEuNiUqKu+8mjEy5pyINOaXpei1t++8jOaxn+iLj+mTtuihjOWMl+S6rOWcsOWMuuS4ieW5tOacn+aVtOWtmOaVtOWPluacgOmrmOWIqeeOh+eUsTEuNzUl6LCD6IezMS42Je+8jOi1t+WtmOmHkemineS7jjXkuIflhYPpmY3oh7Mx5LiH5YWD77yM5LqU5bm05pyf55SxMS42JemZjeiHszEuNSXjgILovr3lroHmjK/lhbTpk7booYzlkIzml6XosIPmlbTvvIzkuInkuKrmnIjjgIHljYrlubTmnJ/pmY3oh7MxLjA1JeOAgTEuMjAl77yM5ZCE6ZmNMjDkuKrln7rngrnvvIzkuIDlubTmnJ/pmY3oh7MxLjQ1Je+8jOS6jOiHs+S6lOW5tOacn+e7n+S4gOS4ujEuNTUl44CC5piM5ZCJ5Zu95rCR5p2R6ZWH6ZO26KGM44CB5Y2X5Lqs5rWm5Y+j6Z2W5Y+R5p2R6ZWH6ZO26KGM44CB5LiK5rW35p2+5rGf5a+M5piO5p2R6ZWH6ZO26KGM5q2k5YmN5bey6ZmG57ut5LiL6LCD44CC77yI5p2l5rqQ77yaW+aWsOWNjui0oue7j10oaHR0cHM6Ly93d3cuY25maW4uY29tL3l3LWxiL2RldGFpbC8yMDI2MTIwNC80NTA0ODE1XzEuaHRtbCnvvZwxMuaciDTml6XvvIknLApdCk5FVzcgPSBbICAjIOaPkuWIsOOAjOS4g+OAgeWFrOWPuOaWsOmXu+OAjeiKguacqwogICAgJy0gKirotLXlt57ojIXlj7DkuK3mnJ/liIbnuqLmr4/ogqHmtL7njrAyNS42MOWFg+OAgeWQiOiuoTMyMC4wMuS6v+WFg++8jOWIm+S4reacn+WIhue6ouaWsOmrmCoq77ya5pa55qGI57uPMTHmnIgyNuaXpeiRo+S6i+S8muWuoeiurumAmui/h++8jOS7peaAu+iCoeacrDEyLjUw5Lq/6IKh6K6h566X77yM5ZCI6K6h5rS+546wMzIwLjAy5Lq/5YWD77yI5ZCr56iO77yJ77yM57qm5Y2g5LiK5Y2K5bm05b2S5q+N5YeA5Yip5ram55qENzIl44CCMjAyNOW5tOOAgTIwMjXlubTkuK3mnJ/liIbnuqLlnYfkuLozMDDkur/lhYPjgILmlrnmoYjml6DpnIDogqHkuJzkvJrlrqHorq7jgIIyMDAx5bm05LiK5biC5Lul5p2l57Sv6K6h546w6YeR5YiG57qi6L6+NDMzMS40OOS6v+WFg++8jOS4uuiCoeadg+WLn+i1hOeahDE5M+WAje+8jOW5s+Wdh+WIhue6oueOhzYzLjgyJeOAguW9k+aXpeiCoeS7t+ebmOS4remHjeWbnjE1MDDlhYPkuIrmlrnvvIzmgLvluILlgLznuqYxLjg45LiH5Lq/5YWD44CC77yI5p2l5rqQ77yaW+S4reWbveivgeWIuOe9kV0oaHR0cHM6Ly93d3cuY25zdG9jay5jb20vY29tbW9uRGV0YWlsLzgzODMxNSnvvZwxMuaciDTml6XvvIknLAogICAgJy0gKirlub/msb3pm4blm6Lmi58yMS45M+S6v+WFg+i9rOiuqeW5v+axveWVhui0uOeJqea1gTUxJeiCoeadg+e7meS4reWbveeJqea1gembhuWbou+8jOmihOiuoeWinuWIqTE4LjI25Lq/5YWDKirvvJoxMuaciDTml6XokaPkuovkvJrlrqHorq7pgJrov4fvvIzlhajotYTlrZDlhazlj7jlub/msb3llYbotLjmjInor4TkvLDku7fovazorqnmoIfnmoTlhazlj7g1MSXogqHmnYPvvIzku7fmoLwyMS45M+S6v+WFg++8jOacgOe7iOS7peWbvei1hOWnlOWkh+ahiOivhOS8sOe7k+aenOS4uuWHhuOAguS6pOaYk+WQjuagh+eahOS4jeWGjee6s+WFpeWQiOW5tuaKpeihqO+8jOWFrOWPuOS7jemXtOaOpeaMgeaciTQ5JeOAguagh+eahOavjeWFrOWPuOaJgOacieiAheadg+ebiui0pumdouWAvDI1LjEw5Lq/5YWD44CB6K+E5Lyw5YC8NDMuMDDkur/lhYPvvIzlop7lgLznjoc3MS4zMSXjgILlsJrpnIDlm73otYTnm5HnrqHlrqHmibnkuI7nu4/okKXogIXpm4bkuK3nlLPmiqXjgILvvIjmnaXmupDvvJpb5LiK5rW36K+B5Yi45oqlXShodHRwczovL3BhcGVyLmNuc3RvY2suY29tL2h0bWwvMjAyNi0xMi8wNS9jb250ZW50XzIyOTgwMTguaHRtKe+9nOingeaKpe+8mjEy5pyINeaXpe+8iScsCl0KCm91dCA9IFtdCmZvciBsbiBpbiBsaW5lczoKICAgIG91dC5hcHBlbmQobG4pCgpkZWYgaW5zZXJ0X2FmdGVyX3NlY3Rpb24obGluZXMsIHNlY19uYW1lLCBuZXdfaXRlbXMpOgogICAgIiIi5Zyo5oyH5a6a6IqC5pyA5ZCO5LiA5p2h5LmL5ZCO5o+S5YWlIiIiCiAgICBzdGFydCA9IE5vbmUKICAgIGZvciBpLCBsbiBpbiBlbnVtZXJhdGUobGluZXMpOgogICAgICAgIGlmIGxuLnN0YXJ0c3dpdGgoIiMjICIpIGFuZCBzZWNfbmFtZSBpbiBsbjoKICAgICAgICAgICAgc3RhcnQgPSBpCiAgICAgICAgICAgIGJyZWFrCiAgICBpZiBzdGFydCBpcyBOb25lOgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoIuaJvuS4jeWIsOiKgiAiICsgc2VjX25hbWUpCiAgICBlbmQgPSBsZW4obGluZXMpCiAgICBmb3IgaiBpbiByYW5nZShzdGFydCArIDEsIGxlbihsaW5lcykpOgogICAgICAgIGlmIGxpbmVzW2pdLnN0YXJ0c3dpdGgoIiMjICIpIG9yIGxpbmVzW2pdLnN0YXJ0c3dpdGgoIi0tLSIpOgogICAgICAgICAgICBlbmQgPSBqCiAgICAgICAgICAgIGJyZWFrCiAgICAjIOS7jiBlbmQg5b6A5YmN5om+5pyA5ZCO5LiA5Liq5p2h55uu6KGMCiAgICBsYXN0ID0gTm9uZQogICAgZm9yIGogaW4gcmFuZ2UoZW5kIC0gMSwgc3RhcnQsIC0xKToKICAgICAgICBpZiBsaW5lc1tqXS5zdGFydHN3aXRoKCItICoqIik6CiAgICAgICAgICAgIGxhc3QgPSBqCiAgICAgICAgICAgIGJyZWFrCiAgICBpZiBsYXN0IGlzIE5vbmU6CiAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgi6IqC5YaF5peg5p2h55uuICIgKyBzZWNfbmFtZSkKICAgIHJldHVybiBsaW5lc1s6bGFzdCArIDFdICsgbmV3X2l0ZW1zICsgbGluZXNbbGFzdCArIDE6XQoKbGluZXMgPSBpbnNlcnRfYWZ0ZXJfc2VjdGlvbihsaW5lcywgIui0oue7j+aWsOmXuyIsIE5FVzYpCmxpbmVzID0gaW5zZXJ0X2FmdGVyX3NlY3Rpb24obGluZXMsICLlhazlj7jmlrDpl7siLCBORVc3KQppby5vcGVuKFAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUoIlxuIi5qb2luKGxpbmVzKSkKCmZvciB0IGluIE5FVzYgKyBORVc3OgogICAgcHJpbnQocGxhaW5fbGVuKHRbMjpdKSwgdFszOjIwXSkKCiMg5qC45p2h55uu5pWwCnR4dCA9IGlvLm9wZW4oUCwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpCmltcG9ydCByZQpwcmludCgi5q2j5paH5p2h55uu5pWw77yaIiwgbGVuKHJlLmZpbmRhbGwociJeLSBcKlwqIiwgdHh0LCBmbGFncz1yZS5NKSkpCnByaW50KCLpgJ/op4jmnaHnm67mlbDvvJoiLCBsZW4ocmUuZmluZGFsbChyIl5cZCtcLiBcKlwqIiwgdHh0LCBmbGFncz1yZS5NKSkp
+# -*- coding: utf-8 -*-
+"""12-05 早报补录 5 条（差集确认的硬漏采）"""
+import io, sys
+sys.path.insert(0, r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部")
+from textmetric import plain_len
+
+P = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻早报_2026-12-05.md"
+lines = io.open(P, encoding="utf-8").read().split("\n")
+
+# 新条目（带 "- " 前缀，按 12-04 教训）
+NEW6 = [  # 插到「六、财经新闻」节末
+    '- **前10个月服务进出口总额63993.9亿元、同比增8.7%，运输服务跃居第二大领域**：商务部数据，1—10月服务出口25217.7亿元、增14%，进口38776.2亿元、增5.5%，逆差13558.5亿元、同比缩小1086.6亿元。运输服务进出口14531.1亿元、增36.9%，超过其他商业服务成为第二大领域；知识密集型服务出口13487.8亿元、增10.9%，占服务出口53.5%，其中个人文化娱乐、保险和养老金服务出口分别增68.4%、54.2%。（来源：[人民日报](https://paper.people.com.cn/rmrbhwb/pc/content/202612/04/content_30194634.html)｜见报：12月4日）',
+    '- **12月4日多只宽基ETF尾盘爆量，沪深300ETF华泰柏瑞单日成交158.9亿元**：较前一交易日增超5.4倍，收盘前10分钟成交超78亿元；沪深300ETF易方达成交75.13亿元、增超10.7倍，科创50ETF易方达110.57亿元、增近3.5倍，创业板ETF易方达190.24亿元。当日沪指跌1.24%、深证成指跌3.03%、创业板指跌4.48%，三市成交超2万亿元，近5100只个股下跌。9月28日至12月3日股票型ETF净流入8259.75亿元。（来源：[21经济网](https://www.21jingji.com/article/20261204/herald/0783c70fc3da739f42e7932a41f120ef.html)｜12月4日）',
+    '- **多家地方性中小银行下调存款利率，江苏银行三年期由1.75%降至1.6%**：12月4日起，江苏银行北京地区三年期整存整取最高利率由1.75%调至1.6%，起存金额从5万元降至1万元，五年期由1.6%降至1.5%。辽宁振兴银行同日调整，三个月、半年期降至1.05%、1.20%，各降20个基点，一年期降至1.45%，二至五年期统一为1.55%。昌吉国民村镇银行、南京浦口靖发村镇银行、上海松江富明村镇银行此前已陆续下调。（来源：[新华财经](https://www.cnfin.com/yw-lb/detail/20261204/4504815_1.html)｜12月4日）',
+]
+NEW7 = [  # 插到「七、公司新闻」节末
+    '- **贵州茅台中期分红每股派现25.60元、合计320.02亿元，创中期分红新高**：方案经11月26日董事会审议通过，以总股本12.50亿股计算，合计派现320.02亿元（含税），约占上半年归母净利润的72%。2024年、2025年中期分红均为300亿元。方案无需股东会审议。2001年上市以来累计现金分红达4331.48亿元，为股权募资的193倍，平均分红率63.82%。当日股价盘中重回1500元上方，总市值约1.88万亿元。（来源：[中国证券网](https://www.cnstock.com/commonDetail/838315)｜12月4日）',
+    '- **广汽集团拟21.93亿元转让广汽商贸物流51%股权给中国物流集团，预计增利18.26亿元**：12月4日董事会审议通过，全资子公司广汽商贸按评估价转让标的公司51%股权，价格21.93亿元，最终以国资委备案评估结果为准。交易后标的不再纳入合并报表，公司仍间接持有49%。标的母公司所有者权益账面值25.10亿元、评估值43.00亿元，增值率71.31%。尚需国资监管审批与经营者集中申报。（来源：[上海证券报](https://paper.cnstock.com/html/2026-12/05/content_2298018.htm)｜见报：12月5日）',
+]
+
+out = []
+for ln in lines:
+    out.append(ln)
+
+def insert_after_section(lines, sec_name, new_items):
+    """在指定节最后一条之后插入"""
+    start = None
+    for i, ln in enumerate(lines):
+        if ln.startswith("## ") and sec_name in ln:
+            start = i
+            break
+    if start is None:
+        raise SystemExit("找不到节 " + sec_name)
+    end = len(lines)
+    for j in range(start + 1, len(lines)):
+        if lines[j].startswith("## ") or lines[j].startswith("---"):
+            end = j
+            break
+    # 从 end 往前找最后一个条目行
+    last = None
+    for j in range(end - 1, start, -1):
+        if lines[j].startswith("- **"):
+            last = j
+            break
+    if last is None:
+        raise SystemExit("节内无条目 " + sec_name)
+    return lines[:last + 1] + new_items + lines[last + 1:]
+
+lines = insert_after_section(lines, "财经新闻", NEW6)
+lines = insert_after_section(lines, "公司新闻", NEW7)
+io.open(P, "w", encoding="utf-8").write("\n".join(lines))
+
+for t in NEW6 + NEW7:
+    print(plain_len(t[2:]), t[3:20])
+
+# 核条目数
+txt = io.open(P, encoding="utf-8").read()
+import re
+print("正文条目数：", len(re.findall(r"^- \*\*", txt, flags=re.M)))
+print("速览条目数：", len(re.findall(r"^\d+\. \*\*", txt, flags=re.M)))

@@ -1,1 +1,137 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIC0qLSBjb2Rpbmc6IHV0Zi04IC0qLQoiIiIK57yW6L6R6YOo5a2X5pWw5Y+j5b6E5Y2V5LiA5p2l5rqQICB0ZXh0bWV0cmljLnB5ICB2MS4wICDvvIgyMDI2LTEyLTA0IOaOquaWvSAzNu+8iQo9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09CuWPquWBmuS4gOS7tuS6i++8mioq5oqKIuS4gOadoeWkmuWwkeWtlyLov5nkuKrlj6PlvoTlrprmrbvlnKjkuIDlpITvvIzosIHpg73kuI3orrjlho3mioTjgIIqKgoK5Li65LuA5LmI6ZyA6KaB6L+Z5Liq5qih5Z2XCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KMTItMDQg5pep5oql6L+fIDQ4IOWIhumSn+OAguafpeWOn+WboOS4jeaYr+WGmeW+l+aFou+8jOaYr+WGmeS6hiA1IOS4quS4gOasoeaAp+ihpeS4geiEmuacrArvvIhgYWRkMTIwNC5weWDjgIFgYWRkMl8xMjA0LnB5YOKApmBhZGQ1XzEyMDQucHlg77yJ6YCQ5Liq6K+V77yM5q+P6L2u6LeR5LiA5qyhIHN0YWdl44CCCuiAjOi/mSA1IOS4quiEmuacrOW8gOWktOmDveaKhOS6huWQjOS4gOauteWbm+ihjOato+WIme+8mgoKICAgIHBsYWluID0gcmUuc3ViKHIiW++8iChdXFxzKlxcW1teXFxdXSpcXF1cXChbXildKlxcKVte77yJKV0qW++8iSldIiwgIiIsIGl0KQogICAgcGxhaW4gPSByZS5zdWIociJb77yIKF1cXHMqXFxbW15cXF1dKlxcXVxcKFteKV0qXFwpXFxzKlvvvIkpXSIsICIiLCBpdCkKICAgIHBsYWluID0gcmUuc3ViKHIiXFxbKFteXFxdXSopXFxdXFwoW14pXSpcXCkiLCByIlxcMSIsIHBsYWluKQogICAgcGxhaW4gPSByZS5zdWIociJcXCpcXCp8X198WypgPl0iLCAiIiwgcGxhaW4pCgrlroPku6zlv4XpobvlkowgYHNlbGZjaGVjay5weWAg55qEIDhr77yP6YCf6KeI5Y+j5b6EKirpgJDlrZfkuIDoh7QqKuKAlOKAlOaKhOmUmeS4gOS4quWtl+espu+8jArmnLrmo4DlsLHkvJrmiZPlm57vvIzkuo7mmK/ph43ot5HkuIDova4gc3RhZ2XjgIIwN1/kuLTml7Yg6YeMIDE5OCDkuKrkuIDmrKHmgKfohJrmnKzvvIwK5aSn6YeP5piv6L+Z5Liq5b2i5oCB77yaKirlkIzkuIDmrrXlj6PlvoTmioTkuoYgMTk4IOmBje+8jOavj+asoemDveWPr+iDveaKhOmUmeOAgioqCgrov5nlsLHmmK8i5pS55LiA54K55bCx6LeR5LiA5qyhIHN0YWdlIueahOaAu+aguea6kO+8muayoeacieWPr+WvvOWFpeeahOWHveaVsO+8jArlsLHlj6rog73lpI3liLbnspjotLTvvJvlpI3liLbnspjotLTlsLHkvJrmvILnp7vvvJvmvILnp7vlsLHkvJrooqvmnLrmo4DmiZPlm57vvJsK6KKr5omT5Zue5bCx5YaN5p2l5LiA6L2u44CC5Zub6L2u6L+U5bel5piv6L+Z5LmI5p2l55qE77yM5LiN5piv57yW6L6R5omL5oWi44CCCgrlj6PlvoTlrprkuYnvvIjkuI4gc2VsZmNoZWNrLnB5IDhr77yP6YCf6KeI5a6M5YWo5LiA6Ie077yJCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KICAxLiDliZTpmaTmlbTmrrXmnaXmupDmoIfms6jvvJpg77yIW+WqkuS9k10o6ZO+5o6lKe+9nOaXtumXtO+8iWAg6L+Z57G75ous5Y+35YyF6KO555qE5byV55SoCiAgMi4g5YmU6Zmk6ZO+5o6l6K+t5rOV5pys6Lqr77yM5L+d55WZ6ZO+5o6l5paH5a2X77yaYFvmloflrZddKHVybClgIOKGkiBg5paH5a2XYAogIDMuIOWJlOmZpCBNYXJrZG93biDlvLrosIPnrKblj7fvvJpgKipgIGBfX2AgYCpgIGBgIGAgYGAgYD5gCiAgNC4g5YmU6Zmk5omA5pyJ56m655m95ZCO5pWw6ZW/5bqmCgrms6jmhI/nrKwgMSDmraXlkoznrKwgMiDmraXnmoTpobrluo/kuI3og73poqDlgJLvvJrlhYjohLHmlbTmrrXmnaXmupDmoIfms6jvvIwK5YaN5oqK5Ymp5L2Z55qE6KO46ZO+5o6l6L+Y5Y6f5oiQ5paH5a2X44CC5Y+N6L+H5p2l5Lya5oqK5p2l5rqQ5qCH5rOo6YeM55qE6ZO+5o6l5paH5a2X55WZ5LiL44CCCgrpl6jpmZDvvIjkvpvlkITohJrmnKzlvJXnlKjvvIzkuI3opoHlkIToh6rnoaznvJbnoIHvvIkKLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQogIOmAn+iniOOAgOOAgO+8mjQw4oCUNzAg5a2X77yMPjgwIOS4uuehrOS4iumZkAogIOato+aWh+S6jOiHs+S5neiKgu+8muKJpDIwMCDlrZcKICDnrKzljYHoioLnibnliKvlhbPms6jvvJriiaQyNTAg5a2X77yI6K+l6IqC6aG75om/6L29IuS6i+Wunu+8i+WIpOaWrSLkuKTlsYLvvIkKCueUqOazlQotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiAg5L2c5Li65qih5Z2X5a+85YWl77yI5o6o6I2Q77yJ77yaCiAgICAgIGZyb20gdGV4dG1ldHJpYyBpbXBvcnQgcGxhaW5fbGVuLCBpdGVtX2NoYXJzCiAgICAgIG4gPSBpdGVtX2NoYXJzKCIqKuagh+mimCoq77ya5q2j5paH4oCm77yI5p2l5rqQ77yaW+WqkuS9k10odXJsKe+9nDEyOjAw77yJIikKCiAg5ZG95Luk6KGM6Ieq5rWL77yI5YaZ5L2c5pe26ZqP5omL6YeP5LiA5p2h77yJ77yaCiAgICAgIHB5dGhvbiB0ZXh0bWV0cmljLnB5ICIqKuagh+mimCoq77ya5q2j5paH4oCmIgogICAgICBweXRob24gdGV4dG1ldHJpYy5weSAtLWRlbW8KIiIiCmltcG9ydCByZQppbXBvcnQgc3lzCgpWRVJTSU9OID0gInYxLjAiCgojIC0tLS0g6Zeo6ZmQ77ya5ZCE6ISa5pys5LuO6L+Z6YeM5Y+W77yM5LiN6KaB5ZCE6Ieq56Gs57yW56CBIC0tLS0KU1BFRURfTUlOLCBTUEVFRF9NQVgsIFNQRUVEX0hBUkQgPSA0MCwgNzAsIDgwICAgICAjIOmAn+iniApCT0RZX01BWCA9IDIwMCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAjIOato+aWh+S6jOiHs+S5neiKggpGT0NVU19NQVggPSAyNTAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAjIOesrOWNgeiKgiDnibnliKvlhbPms6gKCiMgLS0tLSDlj6PlvoTlrp7njrDvvJpzZWxmY2hlY2sucHkgOGsg5LiO6YCf6KeI5YWx55So5ZCM5LiA5aWXIC0tLS0KX1JFX1NSQyA9IHJlLmNvbXBpbGUociJb77yIKF1ccypcW1teXF1dKlxdXChbXildKlwpW17vvIkpXSpb77yJKV0iKQpfUkVfU1JDMiA9IHJlLmNvbXBpbGUociJb77yIKF1ccypcW1teXF1dKlxdXChbXildKlwpXHMqW++8iSldIikKX1JFX0xJTksgPSByZS5jb21waWxlKHIiXFsoW15cXV0qKVxdXChbXildKlwpIikKX1JFX01EID0gcmUuY29tcGlsZShyIlwqXCp8X198WypgPl0iKQpfUkVfV1MgPSByZS5jb21waWxlKHIiXHMiKQoKCmRlZiBzdHJpcF9wbGFpbih0ZXh0KToKICAgICIiIuaMiee7n+S4gOWPo+W+hOaKiuS4gOadoeWGheWuuea0l+aIkOe6r+ato+aWh++8iOS4jeWQq+adpea6kOagh+azqOOAgemTvuaOpeivreazleOAgeW8uuiwg+espuWPt++8ieOAgiIiIgogICAgcyA9IF9SRV9TUkMuc3ViKCIiLCB0ZXh0KQogICAgcyA9IF9SRV9TUkMyLnN1YigiIiwgcykKICAgIHMgPSBfUkVfTElOSy5zdWIociJcMSIsIHMpCiAgICBzID0gX1JFX01ELnN1YigiIiwgcykKICAgIHJldHVybiBzCgoKZGVmIHBsYWluX2xlbih0ZXh0KToKICAgICIiIue7n+S4gOWPo+W+hOS4i+eahOWtl+aVsO+8iOWJlOmZpOepuueZve+8ieOAgiIiIgogICAgcmV0dXJuIGxlbihfUkVfV1Muc3ViKCIiLCBzdHJpcF9wbGFpbih0ZXh0KSkpCgoKIyDlhbzlrrkgMDdf5Li05pe2IOmHjCAxOTgg5Liq6ISa5pys5oqE55qE5Ye95pWw5ZCN77yM5pS55a6M5Y+v5bmz5ruR5pu/5o2iCmRlZiBjbnQodGV4dCk6CiAgICByZXR1cm4gcGxhaW5fbGVuKHRleHQpCgoKZGVmIGl0ZW1fY2hhcnMoaXRlbSk6CiAgICAiIiLph4/kuIDmnaHmnaHnm67vvIjpgJ/op4jmiJbmraPmlofvvInvvIzov5Tlm54gKOWtl+aVsCwg5piv5ZCm6LaF5LiK6ZmQLCDkuIrpmZDlgLwp44CCIiIiCiAgICBuID0gcGxhaW5fbGVuKGl0ZW0pCiAgICByZXR1cm4gbiwgbiA+IEJPRFlfTUFYLCBCT0RZX01BWAoKCmRlZiBzcGVlZF9jaGFycyhpdGVtKToKICAgICIiIumHj+S4gOadoemAn+iniO+8jOi/lOWbniAo5a2X5pWwLCDliKTlrpop44CC5Yik5a6a77yab2sgLyDotoXop4TojIMgLyDotoXnoazkuIrpmZAgLyDkuI3otrPjgIIiIiIKICAgIG4gPSBwbGFpbl9sZW4oaXRlbSkKICAgIGlmIG4gPiBTUEVFRF9IQVJEOgogICAgICAgIHJldHVybiBuLCAi6LaF56Gs5LiK6ZmQIgogICAgaWYgbiA+IFNQRUVEX01BWDoKICAgICAgICByZXR1cm4gbiwgIui2heinhOiMgyIKICAgIGlmIG4gPCBTUEVFRF9NSU46CiAgICAgICAgcmV0dXJuIG4sICLkuI3otrMiCiAgICByZXR1cm4gbiwgIm9rIgoKCmRlZiBtYWluKCk6CiAgICBhcmdzID0gc3lzLmFyZ3ZbMTpdCiAgICBpZiBub3QgYXJncyBvciAiLS1kZW1vIiBpbiBhcmdzOgogICAgICAgIHByaW50KGYidGV4dG1ldHJpYy5weSB7VkVSU0lPTn3jgIDlrZfmlbDlj6PlvoToh6rmtYsiKQogICAgICAgIHByaW50KCI9IiAqIDYwKQogICAgICAgIHNhbXBsZXMgPSBbCiAgICAgICAgICAgICgi6YCf6KeI77yI5ZCI6KeE77yJIiwKICAgICAgICAgICAgICIqKuWkruihjOW8gOWxlTE4MDDkur/lhYPpgIblm57otK3mk43kvZwqKu+8jOWFrOW8gOW4guWcuuWHgOaKleaUvjE1MDDkur/lhYPvvIwiCiAgICAgICAgICAgICAi55+t56uv6LWE6YeR5Yip546H5piO5pi+5Zue6JC944CC77yI5p2l5rqQ77yaW+WkruihjF0oaHR0cDovL3guY24vYSnvvZwwOToyMO+8iSIpLAogICAgICAgICAgICAoIumAn+iniO+8iOi2heinhOiMg++8iSIsCiAgICAgICAgICAgICAiKirlm73liqHpmaLljbDlj5HjgIrlhbPkuo7mt7HlhaXlrp7mlr3ku6XkurrkuLrmnKznmoTmlrDlnovln47plYfljJbmiJjnlaXkupTlubTooYzliqjorqHliJLnmoTpgJrnn6XjgIsqKu+8jCIKICAgICAgICAgICAgICLmj5Dlh7rluLjkvY/kurrlj6Pln47plYfljJbnjofliLAyMDI55bm05o6l6L+RNzAl77yM5piO56Gu5Zub6aG56YeN54K55Lu75Yqh5LiO6YWN5aWX5L+d6Zqc5o6q5pa944CCIgogICAgICAgICAgICAgIu+8iOadpea6kO+8mlvkuK3lm73mlL/lupznvZFdKGh0dHA6Ly94LmNuL2Ip772cMTA6MDXvvIkiKSwKICAgICAgICAgICAgKCLmraPmlofvvIjlkKvpk77mjqXmloflrZforqHlhaXvvIkiLAogICAgICAgICAgICAgIuW3peS/oemDqOaVsOaNruaYvuekuu+8jDHigJQxMOaciOi9r+S7tuS4muWKoeaUtuWFpTEzMjM1MuS6v+WFg++8jOWQjOavlOWinumVvzEzLjIl44CCIgogICAgICAgICAgICAgIuWFtuS4reS/oeaBr+aKgOacr+acjeWKoeaUtuWFpeWNoOavlOacgOmrmOOAglvor6bmg4Xop4Hlt6Xkv6Hpg6jlrpjnvZFdKGh0dHA6Ly94LmNuL2MpIiksCiAgICAgICAgXQogICAgICAgIGZvciBsYWJlbCwgcyBpbiBzYW1wbGVzOgogICAgICAgICAgICBuLCB2ZXJkaWN0ID0gc3BlZWRfY2hhcnMocykKICAgICAgICAgICAgcHJpbnQoZiIgIHtsYWJlbH3vvJp7bn0g5a2XIOKGkiB7dmVyZGljdH0iKQogICAgICAgIHByaW50KCJcbumXqOmZkO+8mumAn+iniCA0MOKAlDcw77yI56Gs5LiK6ZmQIDgw77yJ772c5q2j5paHIOKJpDIwMO+9nOeJueWIq+WFs+azqCDiiaQyNTAiKQogICAgICAgIHJldHVybiAwCiAgICBmb3IgYSBpbiBhcmdzOgogICAgICAgIG4gPSBwbGFpbl9sZW4oYSkKICAgICAgICBwcmludChmIntufSDlrZciKQogICAgcmV0dXJuIDAKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgc3lzLmV4aXQobWFpbigpKQo=
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+编辑部字数口径单一来源  textmetric.py  v1.0  （2026-12-04 措施 36）
+================================================================
+只做一件事：**把"一条多少字"这个口径定死在一处，谁都不许再抄。**
+
+为什么需要这个模块
+----------------------------------------------------------------
+12-04 早报迟 48 分钟。查原因不是写得慢，是写了 5 个一次性补丁脚本
+（`add1204.py`、`add2_1204.py`…`add5_1204.py`）逐个试，每轮跑一次 stage。
+而这 5 个脚本开头都抄了同一段四行正则：
+
+    plain = re.sub(r"[（(]\\s*\\[[^\\]]*\\]\\([^)]*\\)[^）)]*[）)]", "", it)
+    plain = re.sub(r"[（(]\\s*\\[[^\\]]*\\]\\([^)]*\\)\\s*[）)]", "", it)
+    plain = re.sub(r"\\[([^\\]]*)\\]\\([^)]*\\)", r"\\1", plain)
+    plain = re.sub(r"\\*\\*|__|[*`>]", "", plain)
+
+它们必须和 `selfcheck.py` 的 8k／速览口径**逐字一致**——抄错一个字符，
+机检就会打回，于是重跑一轮 stage。07_临时 里 198 个一次性脚本，
+大量是这个形态：**同一段口径抄了 198 遍，每次都可能抄错。**
+
+这就是"改一点就跑一次 stage"的总根源：没有可导入的函数，
+就只能复制粘贴；复制粘贴就会漂移；漂移就会被机检打回；
+被打回就再来一轮。四轮返工是这么来的，不是编辑手慢。
+
+口径定义（与 selfcheck.py 8k／速览完全一致）
+----------------------------------------------------------------
+  1. 剔除整段来源标注：`（[媒体](链接)｜时间）` 这类括号包裹的引用
+  2. 剔除链接语法本身，保留链接文字：`[文字](url)` → `文字`
+  3. 剔除 Markdown 强调符号：`**` `__` `*` `` ` `` `>`
+  4. 剔除所有空白后数长度
+
+注意第 1 步和第 2 步的顺序不能颠倒：先脱整段来源标注，
+再把剩余的裸链接还原成文字。反过来会把来源标注里的链接文字留下。
+
+门限（供各脚本引用，不要各自硬编码）
+----------------------------------------------------------------
+  速览　　：40—70 字，>80 为硬上限
+  正文二至九节：≤200 字
+  第十节特别关注：≤250 字（该节须承载"事实＋判断"两层）
+
+用法
+----------------------------------------------------------------
+  作为模块导入（推荐）：
+      from textmetric import plain_len, item_chars
+      n = item_chars("**标题**：正文…（来源：[媒体](url)｜12:00）")
+
+  命令行自测（写作时随手量一条）：
+      python textmetric.py "**标题**：正文…"
+      python textmetric.py --demo
+"""
+import re
+import sys
+
+VERSION = "v1.0"
+
+# ---- 门限：各脚本从这里取，不要各自硬编码 ----
+SPEED_MIN, SPEED_MAX, SPEED_HARD = 40, 70, 80     # 速览
+BODY_MAX = 200                                     # 正文二至九节
+FOCUS_MAX = 250                                    # 第十节 特别关注
+
+# ---- 口径实现：selfcheck.py 8k 与速览共用同一套 ----
+_RE_SRC = re.compile(r"[（(]\s*\[[^\]]*\]\([^)]*\)[^）)]*[）)]")
+_RE_SRC2 = re.compile(r"[（(]\s*\[[^\]]*\]\([^)]*\)\s*[）)]")
+_RE_LINK = re.compile(r"\[([^\]]*)\]\([^)]*\)")
+_RE_MD = re.compile(r"\*\*|__|[*`>]")
+_RE_WS = re.compile(r"\s")
+
+
+def strip_plain(text):
+    """按统一口径把一条内容洗成纯正文（不含来源标注、链接语法、强调符号）。"""
+    s = _RE_SRC.sub("", text)
+    s = _RE_SRC2.sub("", s)
+    s = _RE_LINK.sub(r"\1", s)
+    s = _RE_MD.sub("", s)
+    return s
+
+
+def plain_len(text):
+    """统一口径下的字数（剔除空白）。"""
+    return len(_RE_WS.sub("", strip_plain(text)))
+
+
+# 兼容 07_临时 里 198 个脚本抄的函数名，改完可平滑替换
+def cnt(text):
+    return plain_len(text)
+
+
+def item_chars(item):
+    """量一条条目（速览或正文），返回 (字数, 是否超上限, 上限值)。"""
+    n = plain_len(item)
+    return n, n > BODY_MAX, BODY_MAX
+
+
+def speed_chars(item):
+    """量一条速览，返回 (字数, 判定)。判定：ok / 超规范 / 超硬上限 / 不足。"""
+    n = plain_len(item)
+    if n > SPEED_HARD:
+        return n, "超硬上限"
+    if n > SPEED_MAX:
+        return n, "超规范"
+    if n < SPEED_MIN:
+        return n, "不足"
+    return n, "ok"
+
+
+def main():
+    args = sys.argv[1:]
+    if not args or "--demo" in args:
+        print(f"textmetric.py {VERSION}　字数口径自测")
+        print("=" * 60)
+        samples = [
+            ("速览（合规）",
+             "**央行开展1800亿元逆回购操作**，公开市场净投放1500亿元，"
+             "短端资金利率明显回落。（来源：[央行](http://x.cn/a)｜09:20）"),
+            ("速览（超规范）",
+             "**国务院印发《关于深入实施以人为本的新型城镇化战略五年行动计划的通知》**，"
+             "提出常住人口城镇化率到2029年接近70%，明确四项重点任务与配套保障措施。"
+             "（来源：[中国政府网](http://x.cn/b)｜10:05）"),
+            ("正文（含链接文字计入）",
+             "工信部数据显示，1—10月软件业务收入132352亿元，同比增长13.2%。"
+             "其中信息技术服务收入占比最高。[详情见工信部官网](http://x.cn/c)"),
+        ]
+        for label, s in samples:
+            n, verdict = speed_chars(s)
+            print(f"  {label}：{n} 字 → {verdict}")
+        print("\n门限：速览 40—70（硬上限 80）｜正文 ≤200｜特别关注 ≤250")
+        return 0
+    for a in args:
+        n = plain_len(a)
+        print(f"{n} 字")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

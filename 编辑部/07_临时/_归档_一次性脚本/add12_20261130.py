@@ -1,1 +1,16 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gciJDOi9Vc2Vycy9BZG1pbmlzdHJhdG9yL1dvcmtCdWRkeS9zcGFjZXMvMjAyNl8xMV8xOV8yMS0wOS0yMS/nvJbovpHpg6gvMDVf5b2S5qGjLzIwMjYtMTEv5paw6Ze75Y2I5oqlXzIwMjYtMTEtMzAubWQiCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQoKYW5jaG9yID0gIi0gKirotKLmlL/pg6jmi58xMuaciDTml6XnrKzkuozmrKHnu63lj5EiCmFkZCA9ICIiIi0gKirnu4/lm73liqHpmaLlkIzmhI/vvIzlm73lrrblj5HlsZXmlLnpnanlp5TjgIHmsJHmlL/pg6jjgIHlm73lrrbljavnlJ/lgaXlurflp5TjgIHmlZnogrLpg6jljbDlj5HjgIoi5LiA6ICB5LiA5bCPIuacjeWKoeS9k+ezu+W7uuiuvuWunuaWveaWueahiOOAi++8jOaPkOWHuuWIsDIwMzDlubTlhbvogIHmnLrmnoTmiqTnkIblnovluorkvY3ljaDmr5Tovr43MyXjgIHnpL7ljLrlhbvogIHmnI3liqHmnLrmnoTlkozorr7mlr3opobnm5bnjofovr43MCXvvIwz5bKB5Lul5LiL5am05bm85YS/5YWl5omY546H6L6DMjAyNeW5tOaPkOmrmDbkuKrnmb7liIbngrnjgIIqKiDmlrnmoYjmmI7noa7mlLnpgKDljYfnuqcyMDAw5Liq5bu65oiQ5pe26Ze06L6D6ZW/55qE5YWs5Yqe5YW76ICB5py65p6E77yM5pSv5oyB5YW76ICB5omY6IKy5py65p6E5bqU55So5pm66IO9566h55CG5LiO5pm65oWn5raI6Ziy5a6J6Ziy57O757uf77yb55u45YWz6Kej6K+7MTHmnIgzMOaXpeaKq+mcsuOAgu+8iOadpea6kO+8mlvmmIblsbHluILkurrmsJHmlL/lupxdKGh0dHBzOi8vd3d3LmtzLmdvdi5jbi9rc3MvemNqZC8yMDI2MTEvMTg2ZmRiYjk1MjNjNDg5OWI0OGI2MzM4MjZjZTNjYmEuc2h0bWwp772c5pe26Ze077yaMTHmnIgzMOaXpe+8iQoKIiIiCmFzc2VydCBhbmNob3IgaW4gcywgImFuY2hvciBtaXNzaW5nIgphc3NlcnQgIuS4gOiAgeS4gOWwjyIgbm90IGluIHMKcyA9IHMucmVwbGFjZShhbmNob3IsIGFkZCArIGFuY2hvciwgMSkKCmlvLm9wZW4ocCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZShzKQpwcmludCgiT0ssIGxlbjoiLCBsZW4ocykp
+# -*- coding: utf-8 -*-
+import io
+
+p = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-11/新闻午报_2026-11-30.md"
+s = io.open(p, encoding="utf-8").read()
+
+anchor = "- **财政部拟12月4日第二次续发"
+add = """- **经国务院同意，国家发展改革委、民政部、国家卫生健康委、教育部印发《"一老一小"服务体系建设实施方案》，提出到2030年养老机构护理型床位占比达73%、社区养老服务机构和设施覆盖率达70%，3岁以下婴幼儿入托率较2025年提高6个百分点。** 方案明确改造升级2000个建成时间较长的公办养老机构，支持养老托育机构应用智能管理与智慧消防安防系统；相关解读11月30日披露。（来源：[昆山市人民政府](https://www.ks.gov.cn/kss/zcjd/202611/186fdbb9523c4899b48b633826ce3cba.shtml)｜时间：11月30日）
+
+"""
+assert anchor in s, "anchor missing"
+assert "一老一小" not in s
+s = s.replace(anchor, add + anchor, 1)
+
+io.open(p, "w", encoding="utf-8").write(s)
+print("OK, len:", len(s))

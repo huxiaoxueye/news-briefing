@@ -1,1 +1,36 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBvcywgcmUKcCA9IG9zLnBhdGguam9pbihvcy5wYXRoLmRpcm5hbWUoX19maWxlX18pLCAnLi4nLCAnMDVf5b2S5qGjJywgJzIwMjYtMTInLCAn5paw6Ze75Y2I5oqlXzIwMjYtMTItMDMubWQnKQpwID0gb3MucGF0aC5hYnNwYXRoKHApCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQoKCmRlZiBjdXQoc3RhcnRfbWFya2VyLCBuZXdfdGV4dCk6CiAgICBnbG9iYWwgcwogICAgaSA9IHMuZmluZChzdGFydF9tYXJrZXIpCiAgICBpZiBpIDwgMDoKICAgICAgICBwcmludCgnTUlTUycsIHN0YXJ0X21hcmtlcls6MjRdKQogICAgICAgIHJldHVybgogICAgaiA9IHMuZmluZCgnXG5cbicsIGkpCiAgICBzID0gc1s6aV0gKyBuZXdfdGV4dCArIHNbajpdCgoKIyDkuK3lpK7npL7otoXml7Yg4oaSIOaWsOWNjuekvu+8iOS4reWbvee7j+a1jue9ke+8iQpjdXQoJy0gKirpsoHmr5TlpaXorablkYrkv4TkuYzlhrLnqoHlrZjlnKjlpJbmuqLpo47pmaknLAogICAgJy0gKirpsoHmr5TlpaXorablkYrkv4TkuYzlhrLnqoHlj6/og73ov5vkuIDmraXlpJbmuqLvvIzkuIDkupvmrKfmtLLlm73lrrblooPlhoXlt7Llj5HnlJ/noLTlnY/kuovku7YqKu+8micKICAgICfnvo7lm73lm73liqHljb/lnKjluIPpsoHloZ7lsJTljJfnuqblpJbplb/kvJrmnJ/pl7TooajnpLrvvIzkuYznlLXnvZHkuI7kv4Tngrzmsrnorr7mlr3kupLpga3miZPlh7vvvIzmiZPlh7vmraPlkJHlhbbku5blnLDljLrolJPlu7bvvIwnCiAgICAn5LiA5pem6YCg5oiQ5Lil6YeN5ZCO5p6c5Y+v6IO95L2/55u45YWz5Zu95a625Y235YWl5Yay56qB44CC576O5pa55LuN6K6k5Li65pyA57uI5bCG6YCa6L+H6LCI5Yik6Kej5Yaz77yMJwogICAgJ+WNj+iurumhu+S4uuS/hOS5jOWPjOaWueaOpeWPl+W5tuWQq+WuieWFqOS/nemanO+8jOa2ieWPiuasp+a0suWuieWFqOaetuaehOeahOiwiOWIpOasp+a0suW/hemhu+acieS7o+ihqOWPguWKoOOAgicKICAgICfvvIjmnaXmupDvvJpb5Lit5Zu957uP5rWO572RXShodHRwOi8vaW50bC5jZS5jbi9xcXNzLzIwMjYxMi90MjAyNjEyMDNfMzMxODM4Ny5zaHRtbCnvvZzlj5HluIPvvJoxMuaciDPml6XvvIknKQoKIyDlpKfmkanmnaHljovnvKnliLAgMjAwIOWtl+WGhQpjdXQoJy0gKirjgJDmnLrmnoTop4LngrnjgJHlpKfmkanvvJoxMOaciOS4reaXrOS7peadpScsCiAgICAnLSAqKuOAkOacuuaehOingueCueOAkeWkp+aRqe+8mjEw5pyI5Lit5pes5Lul5p2lIuWbveWutumYnyLlm57ooaXotoU2NjY15Lq/5YWDQeiCoeS7k+S9je+8jOWwmuaciTk5OTjkur/lhYPmnKrlhaXluIIqKu+8micKICAgICfmkanmoLnlo6vkuLnliKnnjovmu6Lnp7DvvIznuqYxNTAw5Lq/576O5YWD6LWE6YeR5bCa5pyq6YeN5paw5oqV5YWl44CC55Ge6ZO25rWL566X5LiL5Y2K5bm05YeA5Lmw5YWl5a695Z+6RVRG57qmNjAwMOS6v+iHszcwMDDkur/lhYPjgIInCiAgICAn5Zub5a2j5bqm6IKh56Wo5Z6LRVRG5YeA5rWB5YWlNzg4Ni43NuS6v+WFg+OAguS4uuacuuaehOa1i+eul++8jOivt+WLv+aNruatpOWGs+etluOAgicKICAgICfvvIjmnaXmupDvvJpb5Lit5paw57uP57qsXShodHRwczovL3d3dy5qd3ZpZXcuY29tL2ppbmd3ZWkvaHRtbC8xMi0wMy82OTkyODEuc2h0bWwp772c5Y+R5biD77yaMTLmnIgz5pel77yJJykKCnVuaXEgPSBsZW4oc2V0KHJlLmZpbmRhbGwocidcXVwoKGh0dHBzPzovL1teXCldKylcKScsIHMpKSkKcyA9IHJlLnN1YihyJ++8iFxkK+adoeWUr+S4gOmTvuaOpeWdh+i/lOWbniAyMDDvvIknLCAn77yIJWTmnaHllK/kuIDpk77mjqXlnYfov5Tlm54gMjAw77yJJyAlIHVuaXEsIHMpCmlvLm9wZW4ocCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzKQpwcmludCgndW5pcScsIHVuaXEsICdsZW4nLCBsZW4ocykp
+# -*- coding: utf-8 -*-
+import io, os, re
+p = os.path.join(os.path.dirname(__file__), '..', '05_归档', '2026-12', '新闻午报_2026-12-03.md')
+p = os.path.abspath(p)
+s = io.open(p, encoding='utf-8').read()
+
+
+def cut(start_marker, new_text):
+    global s
+    i = s.find(start_marker)
+    if i < 0:
+        print('MISS', start_marker[:24])
+        return
+    j = s.find('\n\n', i)
+    s = s[:i] + new_text + s[j:]
+
+
+# 中央社超时 → 新华社（中国经济网）
+cut('- **鲁比奥警告俄乌冲突存在外溢风险',
+    '- **鲁比奥警告俄乌冲突可能进一步外溢，一些欧洲国家境内已发生破坏事件**：'
+    '美国国务卿在布鲁塞尔北约外长会期间表示，乌电网与俄炼油设施互遭打击，打击正向其他地区蔓延，'
+    '一旦造成严重后果可能使相关国家卷入冲突。美方仍认为最终将通过谈判解决，'
+    '协议须为俄乌双方接受并含安全保障，涉及欧洲安全架构的谈判欧洲必须有代表参加。'
+    '（来源：[中国经济网](http://intl.ce.cn/qqss/202612/t20261203_3318387.shtml)｜发布：12月3日）')
+
+# 大摩条压缩到 200 字内
+cut('- **【机构观点】大摩：10月中旬以来',
+    '- **【机构观点】大摩：10月中旬以来"国家队"回补超6665亿元A股仓位，尚有9998亿元未入市**：'
+    '摩根士丹利王滢称，约1500亿美元资金尚未重新投入。瑞银测算下半年净买入宽基ETF约6000亿至7000亿元。'
+    '四季度股票型ETF净流入7886.76亿元。为机构测算，请勿据此决策。'
+    '（来源：[中新经纬](https://www.jwview.com/jingwei/html/12-03/699281.shtml)｜发布：12月3日）')
+
+uniq = len(set(re.findall(r'\]\((https?://[^\)]+)\)', s)))
+s = re.sub(r'（\d+条唯一链接均返回 200）', '（%d条唯一链接均返回 200）' % uniq, s)
+io.open(p, 'w', encoding='utf-8').write(s)
+print('uniq', uniq, 'len', len(s))

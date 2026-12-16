@@ -1,1 +1,51 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBvcwpwID0gb3MucGF0aC5qb2luKG9zLnBhdGguZGlybmFtZShfX2ZpbGVfXyksICcuLicsICcwNV/lvZLmoaMnLCAnMjAyNi0xMicsICfmlrDpl7vljYjmiqVfMjAyNi0xMi0wMy5tZCcpCnAgPSBvcy5wYXRoLmFic3BhdGgocCkKcyA9IGlvLm9wZW4ocCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCgoKZGVmIGN1dChzdGFydF9tYXJrZXIsIG5ld190ZXh0KToKICAgIGdsb2JhbCBzCiAgICBpID0gcy5maW5kKHN0YXJ0X21hcmtlcikKICAgIGlmIGkgPCAwOgogICAgICAgIHByaW50KCdNSVNTJywgc3RhcnRfbWFya2VyWzoyMF0pCiAgICAgICAgcmV0dXJuCiAgICBqID0gcy5maW5kKCdcblxuJywgaSkKICAgIHMgPSBzWzppXSArIG5ld190ZXh0ICsgc1tqOl0KCgpkZWYgcmVtb3ZlKHN0YXJ0X21hcmtlcik6CiAgICBnbG9iYWwgcwogICAgaSA9IHMuZmluZChzdGFydF9tYXJrZXIpCiAgICBpZiBpIDwgMDoKICAgICAgICBwcmludCgnTUlTUy1ERUwnLCBzdGFydF9tYXJrZXJbOjIwXSkKICAgICAgICByZXR1cm4KICAgIGogPSBzLmZpbmQoJ1xuXG4nLCBpKQogICAgcyA9IHNbOmldICsgc1tqICsgMjpdCgoKIyDliKDpmaTlhazkvJflj7fmnaXmupDnmoTpq5jnm5vmnaHvvIhEIOe6p+S4jeWPr+S9nOS6i+Wunuadpea6kO+8iQpyZW1vdmUoJy0gKirjgJDmnLrmnoTop4LngrnjgJHpq5jnm5vvvJrkuIrljYrlubTmmbrlhYPkurrlvaLmnLrlmajkurrlh7rotKfku73pop00NCUnKQoKIyDmnaXmupDlkI3lkI7nvIDkv67mraMKcyA9IHMucmVwbGFjZSgn77yI5p2l5rqQ77yaW+aWsOWNjui0oue7j10oaHR0cHM6Ly9maW5hbmNlLnNpbmEuY24vMjAyNi0xMi0wMy9kZXRhaWwtaW5rYXZjcXAyMjYzNDI4LmQuaHRtbCnvvZzlj5HluIPvvJoxMuaciDPml6XvvIknLAogICAgICAgICAgICAgICfvvIjmnaXmupDvvJpb5paw5Y2O6LSi57uPwrfmlrDmtarotKLnu49dKGh0dHBzOi8vZmluYW5jZS5zaW5hLmNuLzIwMjYtMTItMDMvZGV0YWlsLWlua2F2Y3FwMjI2MzQyOC5kLmh0bWwp772c5Y+R5biD77yaMTLmnIgz5pel77yJJykKCiMg6KGl5YWl5pyN5Yqh5LiaIFBNSSDmraPmlofmnaHnm67vvIjpgJ/op4jnrKwz5p2h5b+F6aG75pyJ5a+55bqU5q2j5paH77yJCmFuY2hvciA9ICctICoq5Lik5biC6J6N6LWE5L2Z6aKd5Y2H6IezMjE5NDcuOeS6v+WFgycKYWRkID0gKCctICoqMTHmnIhSYXRpbmdEb2fmnI3liqHkuJpQTUnljYfoh7M1MS4077yM6auY5LqO6aKE5pyfNTAuNioq77yaUmF0aW5nRG9n5LiO5qCH5pmu5YWo55CD6IGU5ZCI57yW5Yi277yMMTDmnIjkuLo1MC4444CCJwogICAgICAgJ+aWsOS4muWKoeS4juaWsOWHuuWPo+iuouWNlee7p+e7reWinumVv++8jOS9huWinumAn+WIhuWIq+aUvue8k+iHs+Wbm+S4quaciOWSjOS4ieW5tOacgOW8se+8m+WwseS4muiHqjTmnIjku6XmnaXpppbmrKHkuIvpmY3vvIzoo4HlkZjpgJ/luqbkuLrlhavkuKrmnIjmnaXmnIDlv6vjgIInCiAgICAgICAn5oqV5YWl5oiQ5pys6L+e5raoMjHkuKrmnIjkvYbmtqjluYXmlLbnqoToh7Plm5vkuKrmnIjmnIDkvY7vvIzkuqflh7rmlLbotLnov57nu63nrKzkuInmnIjkuIvosIPjgIIxMeaciOe7vOWQiOS6p+WHuuaMh+aVsDUyLjPjgILvvIjmnaXmupDvvJonCiAgICAgICAnW+iFvuiur+aWsOmXu10oaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjEyMDNBMDdFWjkwMCnvvZzlj5HluIPvvJoxMuaciDPml6XvvIlcblxuJykKaSA9IHMuZmluZChhbmNob3IpCnMgPSBzWzppXSArIGFkZCArIHNbaTpdCgojIOaWh+acq+mTvuaOpeaVsOWbnuWGmQppbXBvcnQgcmUKdW5pcSA9IGxlbihzZXQocmUuZmluZGFsbChyJ1xdXCgoaHR0cHM/Oi8vW15cKV0rKVwpJywgcykpKQpzID0gcmUuc3ViKHIn77yIXGQr5p2h5ZSv5LiA6ZO+5o6l5Z2H6L+U5ZueIDIwMO+8iScsICfvvIglZOadoeWUr+S4gOmTvuaOpeWdh+i/lOWbniAyMDDvvIknICUgdW5pcSwgcykKcHJpbnQoJ3VuaXEnLCB1bmlxKQoKaW8ub3BlbihwLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMpCnByaW50KCdkb25lJywgbGVuKHMpKQ==
+# -*- coding: utf-8 -*-
+import io, os
+p = os.path.join(os.path.dirname(__file__), '..', '05_归档', '2026-12', '新闻午报_2026-12-03.md')
+p = os.path.abspath(p)
+s = io.open(p, encoding='utf-8').read()
+
+
+def cut(start_marker, new_text):
+    global s
+    i = s.find(start_marker)
+    if i < 0:
+        print('MISS', start_marker[:20])
+        return
+    j = s.find('\n\n', i)
+    s = s[:i] + new_text + s[j:]
+
+
+def remove(start_marker):
+    global s
+    i = s.find(start_marker)
+    if i < 0:
+        print('MISS-DEL', start_marker[:20])
+        return
+    j = s.find('\n\n', i)
+    s = s[:i] + s[j + 2:]
+
+
+# 删除公众号来源的高盛条（D 级不可作事实来源）
+remove('- **【机构观点】高盛：上半年智元人形机器人出货份额44%')
+
+# 来源名后缀修正
+s = s.replace('（来源：[新华财经](https://finance.sina.cn/2026-12-03/detail-inkavcqp2263428.d.html)｜发布：12月3日）',
+              '（来源：[新华财经·新浪财经](https://finance.sina.cn/2026-12-03/detail-inkavcqp2263428.d.html)｜发布：12月3日）')
+
+# 补入服务业 PMI 正文条目（速览第3条必须有对应正文）
+anchor = '- **两市融资余额升至21947.9亿元'
+add = ('- **11月RatingDog服务业PMI升至51.4，高于预期50.6**：RatingDog与标普全球联合编制，10月为50.8。'
+       '新业务与新出口订单继续增长，但增速分别放缓至四个月和三年最弱；就业自4月以来首次下降，裁员速度为八个月来最快。'
+       '投入成本连涨21个月但涨幅收窄至四个月最低，产出收费连续第三月下调。11月综合产出指数52.3。（来源：'
+       '[腾讯新闻](https://news.qq.com/rain/a/20261203A07EZ900)｜发布：12月3日）\n\n')
+i = s.find(anchor)
+s = s[:i] + add + s[i:]
+
+# 文末链接数回写
+import re
+uniq = len(set(re.findall(r'\]\((https?://[^\)]+)\)', s)))
+s = re.sub(r'（\d+条唯一链接均返回 200）', '（%d条唯一链接均返回 200）' % uniq, s)
+print('uniq', uniq)
+
+io.open(p, 'w', encoding='utf-8').write(s)
+print('done', len(s))

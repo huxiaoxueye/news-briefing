@@ -1,1 +1,37 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gIjA3X+S4tOaXti/ml6XlpI3nm5jljaFfMjAyNi0xMi5tZCIKcyA9IGlvLm9wZW4ocCwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpCgpyb3cgPSAoCiAgICAifCAyMDI2LTEyLTA3IHwg5pma5oqlIHwg5pyA6LS55pe277yaKirnrYnlvoXmnJ/miavmjqDooaXmnaEqKu+8iDIwOjIw4oCUMjA6NDfvvIznuqYgMjcg5YiG6ZKf44CBNSDova4gc3RhZ2Ug5LiOIDUg5qyh56uZ54K56YOo572y77yJ44CCIgogICAgIummlueovyAyMDozMTo0MCDokL3nm5jvvIgxMC8xMCDoioLjgIHpgJ/op4ggOCDmnaHjgIHmraPmlocgNDgg5p2h44CBMTMsMDA2IOWtl++8ie+8jOatpOWQjuavj+aJq+S4gOi9riA3w5cyNCDlv6vorq/lsLHmjZ7lh7rkuIDmibnnqpflj6PlhoXnoazlop7ph4/vvJoiCiAgICAiMjA6MzYg6KGl5rGH6Ii4546v5L+d5riv6K+B55uR5YGc54mM44CB6ZSm5rGf6ZuG5Zui6KKr6K+B55uR5Lya56uL5qGI44CB5Lq65L+d5YGl5bq35o2i5biF44CB5Lic6Ziz5YWJIDbigJQxMiDkur/lhYPms6jplIDlvI/lm57otK3jgIHoi7HkvJ/ovr7nm5jliY3ot4wgNSXvvJsiCiAgICAiMjA6NDMg6KGl44CK55S1572R5YWs5bmz5byA5pS+55uR566h5Yqe5rOV44CL77yI6YOo5aeU6KeE56ug77yJ44CB6JOd6Imy6LW35rqQ6YC+IDEwMCDkur/nvo7lhYMgQSDova7vvJsiCiAgICAiMjA6NDYg6KGl5Lym6ZOc5pel5YaF6LeM6L+RIDIl44CB5Zu95pmf56eR5oqAIDEyLTA5IOi1tyBTVOOAgiIKICAgICLnu4jnqL/mraPmlocgNTcg5p2h44CB5p2l5rqQIDU3IOWkhOOAgemTvuaOpSA2Ne+8iOWUr+S4gCA1Mu+8ieOAgTE1LDI2MyDlrZfvvJvmr4/mnaHooaXlhaXpg73opoHov57luKbljovluYXjgIHmlLnpk77mjqXmlbDjgIHph43ot5HmnLrmo4DjgIHph40gc3RhZ2XjgIHph43pg6jnvbLjgIHph43li77nlZnnl5XjgIIiCiAgICAiIHwg4pGgKirlt67pm4bmiqUgMzQg5p2h55aR5Ly85ryP6YeH77yM5LiA5p2h5rKh6KGl77yM5Y+N6ICM5oqK6YeP57qn5pu05aSn55qE6KGl5LqG6L+b5p2lKirigJTigJQiCiAgICAiZGlmZmNoZWNrIOeahCBNSVNTIOWHoOS5juWFqOaYr+WFrOWRiumAn+mAkumHjOeahOWwj+mineWbnui0reWinuaMgeS4juS6kuWKqOW5s+WPsOWbnuWkje+8jCIKICAgICLnnJ/mraPor6Xph4fnmoTmsYfoiLjjgIHplKbmsZ/jgIHkurrkv53lgaXlurfjgIHnlLXnvZHlip7ms5XjgIHok53oibLotbfmupDlhajkuI3lnKjlroPmuIXljZXkuIrvvIzpnaDnmoTmmK/miYvlt6Xova7miasgN8OXMjQg5b+r6K6v77ybIgogICAgIuiLpeaKiiBkaWZmY2hlY2sg5b2T5ZSv5LiA6Ziy57q/77yM5pys5pyf5Lya5ryP5LiA5p2h6YOo5aeU6KeE56ug77yI5b+F6YeH4pGg57G777yJ5LiO5LiJ5p2hIOKRpyDnsbvjgIIiCiAgICAi4pGhKirnlZnnl5XljZUgNC4xIOaVsOWtl+maj+ihpeadoeS7jiA1MyDov73liLAgNTUg5YaN5YiwIDU377yM5Yu+5LqG5LiJ5qyhKirvvJvoi6XlhYjli77lkI7ooaXvvIxgLS1maW5pc2hgIOS8muS7pei/lOWbnueggSA0IOaLpuS4i+OAgiIKICAgICLikaIqKuOAjOi/keacn+WumOWuo+OAjeOAjOi/keaXpeWNsOWPkeOAjeaYr+eql+WPo+ivr+WIpOmrmOWPkeWPpeW8jyoq77ya5Lq65L+d5YGl5bq344CB6ZSm5rGf5Lik5p2h6aaW56i/6KKr5py65qOA5Yik5Li65pepIDE3IOWkqe+8j+aXqSA0IOWkqe+8jCIKICAgICLmlLnmiJDmmI7noa7ml6XmnJ/kuI7jgIzmraTliY3miqvpnLLjgIExMiDmnIggNyDml6Xnu4/lqpLkvZPpm4bkuK3miqXpgZPjgI3lkI7miY3mtojjgIIiCiAgICAiIHwg4pGgKirlsL7pg6ggMjcg5YiG6ZKf55qE5L+h5oGv5a+G5bqm6auY5LqO6LW36I2J5pyfKirvvJoxOTozMiDlhazlkYrpgJ/pgJLkuYvlkI7vvIwyMDowMOKAlDIxOjAwIOaYr+W/q+iur+S4juS4k+aWh+mbhuS4reWPkeW4g+aute+8jCIKICAgICLmnKzmnJ8gOSDmnaHlop7ph4/lhajpg6jokL3lnKjov5nkuIDml7bmrrXigJTigJTjgIwyMTowMCDliY3kuI3lhrvnu5PjgI3kuI3og73lj6rmmK/lj6Plj7fvvIzopoHmjIkgMTAg5YiG6ZKf5LiA5qGj5o6S5omr5o6g44CCIgogICAgIuKRoSoq5YWs5ZGK57G744CM5YWs5ZGK5pel44CN5LiO44CM5oql6YGT5pel44CN5b+F6aG75YiG5byA5aSE55CGKirvvJrplKbmsZ8gMTItMDMg5YWs5ZGK44CBMTItMDcg5oql6YGT77yM5Y+q5YaZ5YWs5ZGK5pel6KKr5Yik5pen6Ze744CB5Y+q5YaZ5oql6YGT5pel5a+55LiN5LiK5Y6f5paH77yMIgogICAgIuato+ehruWGmeazleaYr+S4pOiAhemDveWGmeOAgeS4u+WPpemUmuWumuaKpemBk+aXtueCueOAgiIKICAgICLikaIqKuW/hemHh+KRp+exu+S4u+aImOWcuuehruWunuWcqCAxNTowMOKAlDIxOjAwKirvvJrmnKzmnJ8gMTQg5p2h5YWs5Y+45paw6Ze76YeMIDkg5p2h5Ye66Ieq6K+l5pe25q6144CCIgogICAgIiB8IOKRoOasoeaXpeW8gOeov+WJjeaKiuOAjDE5OjMyIOWFrOWRiumAn+mAkuWQjuavjyAxMCDliIbpkp/miavkuIDmrKEgN8OXMjQg5b+r6K6v44CB5omr5YiwIDIwOjU144CN5YaZ5oiQ5Zu65a6a5Yqo5L2c77ybIgogICAgIuKRoeWHoeOAjOi/keaXpe+8j+i/keacn+OAjeW8gOWktOeahOaUv+etluS4juS6uuS6i+adoeebru+8jOWFiOafpeWOn+Wni+WFrOWRiuaIluWumOe9keWPkeW4g+mhteWPluWHhuehruaXpeacn+WGjeWKqOeslO+8myIKICAgICLikaLlpI3nm5jljaHlhoXmioogZGlmZmNoZWNrIOWumuS9jeaUueS4uuOAjOihpeWFhemYsue6v+OAje+8jOS4u+mYsue6v+aYr+W/q+iur+i9ruaJq+KAlOKAlOacrOacn+aVsOaNruW3suivgeOAgiB8XG5cbiIKKQoKYW5jaG9yID0gIiMjIOS4ieOAgeacrOWNoeiHqui6q+eahOS9v+eUqOe6puadnyIKaSA9IHMuZmluZChhbmNob3IpCmFzc2VydCBpID4gMApzID0gc1s6aV0gKyByb3cgKyBzW2k6XQoKaW8ub3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMpCnByaW50KCJvayIp
+# -*- coding: utf-8 -*-
+import io
+
+p = "07_临时/日复盘卡_2026-12.md"
+s = io.open(p, encoding="utf-8").read()
+
+row = (
+    "| 2026-12-07 | 晚报 | 最费时：**等待期扫掠补条**（20:20—20:47，约 27 分钟、5 轮 stage 与 5 次站点部署）。"
+    "首稿 20:31:40 落盘（10/10 节、速览 8 条、正文 48 条、13,006 字），此后每扫一轮 7×24 快讯就捞出一批窗口内硬增量："
+    "20:36 补汇舸环保港证监停牌、锦江集团被证监会立案、人保健康换帅、东阳光 6—12 亿元注销式回购、英伟达盘前跌 5%；"
+    "20:43 补《电网公平开放监管办法》（部委规章）、蓝色起源逾 100 亿美元 A 轮；"
+    "20:46 补伦铜日内跌近 2%、国晟科技 12-09 起 ST。"
+    "终稿正文 57 条、来源 57 处、链接 65（唯一 52）、15,263 字；每条补入都要连带压幅、改链接数、重跑机检、重 stage、重部署、重勾留痕。"
+    " | ①**差集报 34 条疑似漏采，一条没补，反而把量级更大的补了进来**——"
+    "diffcheck 的 MISS 几乎全是公告速递里的小额回购增持与互动平台回复，"
+    "真正该采的汇舸、锦江、人保健康、电网办法、蓝色起源全不在它清单上，靠的是手工轮扫 7×24 快讯；"
+    "若把 diffcheck 当唯一防线，本期会漏一条部委规章（必采①类）与三条 ⑧ 类。"
+    "②**留痕单 4.1 数字随补条从 53 追到 55 再到 57，勾了三次**；若先勾后补，`--finish` 会以返回码 4 拦下。"
+    "③**「近期官宣」「近日印发」是窗口误判高发句式**：人保健康、锦江两条首稿被机检判为早 17 天／早 4 天，"
+    "改成明确日期与「此前披露、12 月 7 日经媒体集中报道」后才消。"
+    " | ①**尾部 27 分钟的信息密度高于起草期**：19:32 公告速递之后，20:00—21:00 是快讯与专文集中发布段，"
+    "本期 9 条增量全部落在这一时段——「21:00 前不冻结」不能只是口号，要按 10 分钟一档排扫掠。"
+    "②**公告类「公告日」与「报道日」必须分开处理**：锦江 12-03 公告、12-07 报道，只写公告日被判旧闻、只写报道日对不上原文，"
+    "正确写法是两者都写、主句锚定报道时点。"
+    "③**必采⑧类主战场确实在 15:00—21:00**：本期 14 条公司新闻里 9 条出自该时段。"
+    " | ①次日开稿前把「19:32 公告速递后每 10 分钟扫一次 7×24 快讯、扫到 20:55」写成固定动作；"
+    "②凡「近日／近期」开头的政策与人事条目，先查原始公告或官网发布页取准确日期再动笔；"
+    "③复盘卡内把 diffcheck 定位改为「补充防线」，主防线是快讯轮扫——本期数据已证。 |\n\n"
+)
+
+anchor = "## 三、本卡自身的使用约束"
+i = s.find(anchor)
+assert i > 0
+s = s[:i] + row + s[i:]
+
+io.open(p, "w", encoding="utf-8").write(s)
+print("ok")

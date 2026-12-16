@@ -1,1 +1,39 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBzeXMKCnAgPSByIkM6L1VzZXJzL0FkbWluaXN0cmF0b3IvV29ya0J1ZGR5L3NwYWNlcy8yMDI2XzExXzE5XzIxLTA5LTIxL+e8lui+kemDqC8wNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vljYjmiqVfMjAyNi0xMi0wNS5tZCIKcyA9IGlvLm9wZW4ocCwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpCgpyZXBzID0gWwogKCIqKuixquWogembhuWbouaLnzg0LjI55Lq/5YWD546w6YeR5pS26LSt6ZWt6Iqv5YWJ55S1IiwKICAnLSAqKuixquWogembhuWbouaLnzg0LjI55Lq/5YWD546w6YeR5pS26LSt6ZWt6Iqv5YWJ55S1OTkuMTY3MSXogqHku73vvIzokaPkuovkvJrlt7LpgJrov4cqKu+8mjEy5pyINOaXpeWFrOWPuOS4jkJFTeetiTQ55ZCN6IKh5Lic562+57qm77yM5LulMTAuMTflhYMv6IKh5Y+X6K6pODI4LDgxMyw0NTDogqHvvIzlr7nku7c4NDIsOTAzLjI3ODfkuIflhYPvvIzlnKjokaPkuovkvJrmnYPpmZDlhoXml6DpnIDogqHkuJzkvJrlrqHorq7jgILmoIfnmoTkuLrmv4DlhYnlmajoiq/niYflj4rlhYnmupDmqKHnu4RJRE3ljoLllYbvvIzkuLvkuqdDVy1ERkLmv4DlhYnlmajvvIzlj6/mu6HotrM4MDBH44CBMS42VOWFieaooeWdl+WFiea6kOmcgOaxguOAguS4nOa0suivhOS8sOaUtuebiuazlee7meWHuuiCoeS4nOWFqOmDqOadg+ebijg5LjUy5Lq/5YWD77yM5aKe5YC8546HODcxLjI1JeOAgu+8iOadpea6kO+8mlvkuIrmtbfor4HliLjmiqVdKGh0dHBzOi8vcGFwZXIuY25zdG9jay5jb20vaHRtbC8yMDI2LTEyLzA1L2NvbnRlbnRfMjI5ODM5Mi5odG0p772cMTLmnIg15pel6KeB5oql77yJJyksCgogKCIqKue+juiCoeS4ieWkp+aMh+aVsOmbhuS9k+aUtui3jCIsCiAgJy0gKirnvo7ogqHkuInlpKfmjIfmlbDpm4bkvZPmlLbot4zvvIznurPmjIfot4wyLjM3JeOAgei0ueWfjuWNiuWvvOS9k+aMh+aVsOi3jDYuNCUqKu+8mue+juS4nDEy5pyINOaXpe+8jOmBk+aMh+i3jDAuNzcl5oqlNTA3NjAuNznngrnvvIzmoIfmma41MDDot4wxLjQ3JeaKpTcyOTcuMDfngrnvvIznurPmjIfot4wyLjM3JeaKpTI0MTg2Ljc454K544CC6Iux5Lyf6L6+6LeM6L+ROCXjgIFBUk3ot4zotoUxMCXjgIFBTUTot4zotoU4Je+8jOeUsumqqOaWh+i3jOegtDEwMOe+juWFg+OAgTXlubTmnJ9DRFPop6blj4rliJvnuqrlvZUzODXkuKrln7rngrnjgILkuK3mpoLogqHph5HpvpnmjIfmlbDot4wxLjA4Je+8jDEw5bm05pyf576O5YC65pS255uK546H5Zue6JC96IezNS4wMiXjgILvvIjmnaXmupDvvJpb5q+P5pel57uP5rWO5paw6Ze7wrfohb7orq/mlrDpl7tdKGh0dHBzOi8vbmV3cy5xcS5jb20vcmFpbi9hLzIwMjYxMjA1QTA1VVFBMDAp772cMTLmnIg15pel77yJJyksCgogKCIqKuS4reWbveawlOixoeWxgOWQr+WKqOmHjeWkp+awlOixoeeBvuWus+Wbm+e6p+W6lOaApeWTjeW6lCIsCiAgJy0gKirkuK3lm73msJTosaHlsYDlkK/liqjph43lpKfmsJTosaHngb7lrrPlm5vnuqflupTmgKXlk43lupTvvIzkuK3kuJzpg6g15pel6IezOOaXpeWkp+iMg+WbtOmbqOmbqioq77yaMTLmnIg15pelMTDml7YzMOWIhue7j+W6lOaApeS8muWVhu+8jOS4reWbveawlOixoeWxgOWNgeS9meS4quWNleS9jei/m+WFpeaatOmbquOAgeWvkua9ruOAgeW8uuWvuea1geWbm+e6p+W6lOaApeWTjeW6lOeKtuaAgeOAguS4reWkruawlOixoeWPsOWQjOaXpTEw5pe25Y+R5biD5a+S5r2u6JOd6Imy6aKE6K2m77yMNeaXpTE05pe26IezOeaXpTjml7bkuK3kuJzpg6jlpKfpg6jpmY3muKk24oCUMTDihIPvvIzlhoXokpnlj6TkuK3pg6jjgIHmsZ/msYnjgIHmsZ/mt67opb/pg6jlsYDlnLDotoUxOOKEg++8mznml6Xml6nmmagw4oSD57q/5Y2X5Y6L6Iez5rGf5rGJ6KW/6YOo6Iez6buE5reu5Y2X6YOo44CC77yI5p2l5rqQ77yaW+S4reWbveawlOixoeWxgF0oaHR0cHM6Ly93d3cuY21hLmdvdi5jbi8yMDExeHd6eC8yMDExeHF4eHcvMjAxMXhxeHl3LzIwMjYxMi90MjAyNjEyMDVfODE3ODM3MC5odG1sKe+9nDEy5pyINeaXpTEwOjMw77yJJyksCgogKCIqKua3sea4r+mAmuW8gOmAmuWNgeWRqOW5tCIsCiAgJy0gKirmt7HmuK/pgJrlvIDpgJrljYHlkajlubTvvIzlj4zovrnntK/orqHmiJDkuqQxNzguM+S4h+S6v+WFg+OAgeagh+eahOWinuiHszI1Njblj6oqKu+8mjEy5pyINOaXpeebuOWFs+a0u+WKqOWcqOa3seS6pOaJgOS4vuihjO+8jOS4pOWcsOivgeebkeS8muOAgea3seayqua4r+S6pOaYk+aJgOOAgeS4reWbvee7k+eul+i0n+i0o+S6uuWHuuW4reOAguWNgeW5tOadpea3seiCoemAmue0r+iuoeaIkOS6pDE0MS405LiH5Lq/5YWD44CB5bm05Z2H5aKeNzEuNCXvvIzmuK/ogqHpgJo0MS415LiH5Lq/5riv5YWD44CB5bm05Z2H5aKeODMuNiXjgILku4rlubTliY0xMeS4quaciOa3seiCoemAmuaXpeWdh+aIkOS6pDE3MTHkur/lhYPjgIHovoPlvIDpgJrml7blop4xMTHlgI3jgILmr4/ml6Xpop3luqbmianlpKc05YCN77yM5qCH55qE55SxMTI5OOWPquWinuiHszI1Njblj6rjgILvvIjmnaXmupDvvJpb5Lit5Zu96K+B5Yi45oqlXShodHRwczovL3d3dy5jcy5jb20uY24vc3Nncy8wMS8yMDI2LzEyLzA1L2RldGFpbF8yMDI2MTIwNTEwMDU2ODM1Lmh0bWwp772cMTLmnIg15pel6KeB5oql77yJJyksCgogKCIqKuWNjumUkOeyvuWvhuaLnzcuMuS6v+WFg+aUtui0reaYjuWSjOmAmui+vjEwMCXogqHmnYPliIflhaVQQ0LpkrvpkogiLAogICctICoq5Y2O6ZSQ57K+5a+G5oufNy4y5Lq/5YWD5pS26LSt5piO5ZKM6YCa6L6+MTAwJeiCoeadg+WIh+WFpVBDQumSu+mSiO+8jDEy5pyIN+aXpeWkjeeJjCoq77ya5YWs5Y+45ouf5Lul5Y+R6KGM6IKh5Lu95Y+K5pSv5LuY546w6YeR5pa55byP6LSt5Lmw5rGf6KW/5piO5ZKM6YCa6L6+57K+5belMTAwJeiCoeadg+W5tuWLn+mFjeWll+i1hOmHke+8jOWIneatpeS6pOaYk+S7t+e6pjcuMuS6v+WFg++8jOWPkeihjOS7tzYwLjI05YWDL+iCoeOAguagh+eahDIwMjblubTkuIrljYrlubTokKXmlLY1NTg2Ljgy5LiH5YWD44CB5YeA5YipODY5LjM45LiH5YWD77yb5Lqk5piT5pa55om/6K+6MjAyN+KAlDIwMjnlubTlh4DliKnkuI3kvY7kuo40NTAw5LiH5YWD44CBNjAwMOS4h+WFg+OAgTc1MDDkuIflhYPjgILogqHnpagxMuaciDfml6XlvIDluILlpI3niYzjgILvvIjmnaXmupDvvJpb6K+B5Yi45pel5oqlXShodHRwOi8vZXBhcGVyLnpxcmIuY24vaHRtbC8yMDI2LTEyLzA1L2NvbnRlbnRfMTI5MzA0OS5odG0p772cMTLmnIg15pel6KeB5oql77yJJyksCgogKCIqKjEx5pyI5Lit5Zu95aSn5a6X5ZWG5ZOB5Lu35qC85oyH5pWwMTMxLjnngrnjgIHnjq/mr5TpmY0zLjclIiwKICAnLSAqKjEx5pyI5Lit5Zu95aSn5a6X5ZWG5ZOB5Lu35qC85oyH5pWwMTMxLjnngrnjgIHnjq/mr5TpmY0zLjcl77yM56Kz6YW46ZSC546v5q+U6LeMMTMuOCUqKu+8muS4reeJqeiBlDEy5pyINeaXpeWFrOW4g++8jOaMh+aVsOWQjOavlOa2qDE1LjUl77yM5LuN5aSE5bm05YaF55u45a+56auY5L2N44CCNTDnp43ph43ngrnllYblk4HkuK0xNeenjeeOr+avlOS4iua2qO+8jOS5meS6jOmGh+OAgeiBmuawr+S5meeDr+OAgeawtOazpeWIhuWIq+a2qDYuMCXjgIE0Ljgl44CBMS45JeOAguWPl+S4reS4nOWOn+ayueWHuuWPo+aBouWkjeW9seWTje+8jOiDvea6kOOAgeWMluW3peaMh+aVsOeOr+avlOmZjTIuOCXjgIEzLjkl77yb5pyJ6Imy44CB6buR6Imy6ZmNNC4zJeOAgTEuMyXvvJvlu7rnrZHkuJrmlr3lt6XliqDlv6vluKbliqjnn7/kuqfmtqgxLjQl44CC77yI5p2l5rqQ77yaW+aWsOWNjui0oue7j10oaHR0cHM6Ly9tLmNuZmluLmNvbS9oZy1sYi96aXh1bi8yMDI2MTIwNS80NTA0OTE1XzEuaHRtbCnvvZwxMuaciDXml6XvvIknKSwKXQoKbGluZXMgPSBzLnNwbGl0KCJcbiIpCmZvciBhbmNob3IsIG5ld2xpbmUgaW4gcmVwczoKICAgIG9rID0gRmFsc2UKICAgIGZvciBpLCBsbiBpbiBlbnVtZXJhdGUobGluZXMpOgogICAgICAgIGlmIGxuLnN0YXJ0c3dpdGgoIi0gIikgYW5kIGFuY2hvciBpbiBsbjoKICAgICAgICAgICAgbGluZXNbaV0gPSBuZXdsaW5lCiAgICAgICAgICAgIG9rID0gVHJ1ZQogICAgICAgICAgICBicmVhawogICAgaWYgbm90IG9rOgogICAgICAgIHByaW50KCJNSVNTOiIsIGFuY2hvcik7IHN5cy5leGl0KDEpCgppby5vcGVuKHAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUoIlxuIi5qb2luKGxpbmVzKSkKcHJpbnQoImRvbmUiKQ==
+# -*- coding: utf-8 -*-
+import io, sys
+
+p = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻午报_2026-12-05.md"
+s = io.open(p, encoding="utf-8").read()
+
+reps = [
+ ("**豪威集团拟84.29亿元现金收购镭芯光电",
+  '- **豪威集团拟84.29亿元现金收购镭芯光电99.1671%股份，董事会已通过**：12月4日公司与BEM等49名股东签约，以10.17元/股受让828,813,450股，对价842,903.2787万元，在董事会权限内无需股东会审议。标的为激光器芯片及光源模组IDM厂商，主产CW-DFB激光器，可满足800G、1.6T光模块光源需求。东洲评估收益法给出股东全部权益89.52亿元，增值率871.25%。（来源：[上海证券报](https://paper.cnstock.com/html/2026-12/05/content_2298392.htm)｜12月5日见报）'),
+
+ ("**美股三大指数集体收跌",
+  '- **美股三大指数集体收跌，纳指跌2.37%、费城半导体指数跌6.4%**：美东12月4日，道指跌0.77%报50760.79点，标普500跌1.47%报7297.07点，纳指跌2.37%报24186.78点。英伟达跌近8%、ARM跌超10%、AMD跌超8%，甲骨文跌破100美元、5年期CDS触及创纪录385个基点。中概股金龙指数跌1.08%，10年期美债收益率回落至5.02%。（来源：[每日经济新闻·腾讯新闻](https://news.qq.com/rain/a/20261205A05UQA00)｜12月5日）'),
+
+ ("**中国气象局启动重大气象灾害四级应急响应",
+  '- **中国气象局启动重大气象灾害四级应急响应，中东部5日至8日大范围雨雪**：12月5日10时30分经应急会商，中国气象局十余个单位进入暴雪、寒潮、强对流四级应急响应状态。中央气象台同日10时发布寒潮蓝色预警，5日14时至9日8时中东部大部降温6—10℃，内蒙古中部、江汉、江淮西部局地超18℃；9日早晨0℃线南压至江汉西部至黄淮南部。（来源：[中国气象局](https://www.cma.gov.cn/2011xwzx/2011xqxxw/2011xqxyw/202612/t20261205_8178370.html)｜12月5日10:30）'),
+
+ ("**深港通开通十周年",
+  '- **深港通开通十周年，双边累计成交178.3万亿元、标的增至2566只**：12月4日相关活动在深交所举行，两地证监会、深沪港交易所、中国结算负责人出席。十年来深股通累计成交141.4万亿元、年均增71.4%，港股通41.5万亿港元、年均增83.6%。今年前11个月深股通日均成交1711亿元、较开通时增111倍。每日额度扩大4倍，标的由1298只增至2566只。（来源：[中国证券报](https://www.cs.com.cn/ssgs/01/2026/12/05/detail_2026120510056835.html)｜12月5日见报）'),
+
+ ("**华锐精密拟7.2亿元收购明和通达100%股权切入PCB钻针",
+  '- **华锐精密拟7.2亿元收购明和通达100%股权切入PCB钻针，12月7日复牌**：公司拟以发行股份及支付现金方式购买江西明和通达精工100%股权并募配套资金，初步交易价约7.2亿元，发行价60.24元/股。标的2026年上半年营收5586.82万元、净利869.38万元；交易方承诺2027—2029年净利不低于4500万元、6000万元、7500万元。股票12月7日开市复牌。（来源：[证券日报](http://epaper.zqrb.cn/html/2026-12/05/content_1293049.htm)｜12月5日见报）'),
+
+ ("**11月中国大宗商品价格指数131.9点、环比降3.7%",
+  '- **11月中国大宗商品价格指数131.9点、环比降3.7%，碳酸锂环比跌13.8%**：中物联12月5日公布，指数同比涨15.5%，仍处年内相对高位。50种重点商品中15种环比上涨，乙二醇、聚氯乙烯、水泥分别涨6.0%、4.8%、1.9%。受中东原油出口恢复影响，能源、化工指数环比降2.8%、3.9%；有色、黑色降4.3%、1.3%；建筑业施工加快带动矿产涨1.4%。（来源：[新华财经](https://m.cnfin.com/hg-lb/zixun/20261205/4504915_1.html)｜12月5日）'),
+]
+
+lines = s.split("\n")
+for anchor, newline in reps:
+    ok = False
+    for i, ln in enumerate(lines):
+        if ln.startswith("- ") and anchor in ln:
+            lines[i] = newline
+            ok = True
+            break
+    if not ok:
+        print("MISS:", anchor); sys.exit(1)
+
+io.open(p, "w", encoding="utf-8").write("\n".join(lines))
+print("done")

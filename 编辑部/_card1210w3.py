@@ -1,1 +1,24 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gIjA3X+S4tOaXti/ml6XlpI3nm5jljaFfMjAyNi0xMi5tZCIKcyA9IGlvLm9wZW4ocCwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpCgpvbGQgPSAiKirntK/orqHvvIgxMuaciO+8iSoqIHwgKioxOC8yOCoqIgphc3NlcnQgb2xkIGluIHMKcyA9IHMucmVwbGFjZShvbGQsICIqKue0r+iuoe+8iDEy5pyI77yJKiogfCAqKjE5LzI5KioiLCAxKQoKIyDov73liqDooaXorrDor7TmmI4KdGFpbF9rZXkgPSAi5pys5qyh5ZCM5qC36KGl6KGM5Y2z6YeN566X5Lik5aSE57Sv6K6h44CCKioiCmkgPSBzLmZpbmQodGFpbF9rZXkpCmFzc2VydCBpID4gMAppbnMgPSAoCiAgICAiMjAyNi0xMi0xMCAyMTowMSDooaXorrDvvJoxMi0xMCDmmZrmiqXvvIgwLzHvvIwyMTowMDoxM++8jzIxOjAwOjE5IOS4pOasoSBgcmV0IC0yIHByZXBhcmUgZmFpbGVkYOOAgSIKICAgICJgLS1zdGF0dXNgIOi/lOWbnueggSA477yJ5LiA6KGM77yM5oyJ5piO57uG5Li76KGMIDE4LzI44oaSKioxOS8yOSoq44CB5YWo6YOo6KGMIDE4LzM04oaSKioxOS8zNSoq77yM55WZ55eV546HIDMwLzMw4oaSKiozMS8zMSoq77ybIgogICAgIuacrOasoeWQjOagt+ihpeihjOWNs+mHjeeul+S4pOWkhOe0r+iuoeOAgiIKKQpzID0gc1s6IGkgKyBsZW4odGFpbF9rZXkpXSArIGlucyArIHNbaSArIGxlbih0YWlsX2tleSk6XQoKcyA9IHMucmVwbGFjZSgi5YWo6YOo6KGMIDE3LzMz4oaSKioxOC8zNCoqIiwgIuWFqOmDqOihjCAxNy8zM+KGkioqMTgvMzQqKiIpCmlvLm9wZW4ocCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZShzKQpwcmludCgi57Sv6K6h5bey5pS5IDE5LzI5Iik=
+# -*- coding: utf-8 -*-
+import io
+
+p = "07_临时/日复盘卡_2026-12.md"
+s = io.open(p, encoding="utf-8").read()
+
+old = "**累计（12月）** | **18/28**"
+assert old in s
+s = s.replace(old, "**累计（12月）** | **19/29**", 1)
+
+# 追加补记说明
+tail_key = "本次同样补行即重算两处累计。**"
+i = s.find(tail_key)
+assert i > 0
+ins = (
+    "2026-12-10 21:01 补记：12-10 晚报（0/1，21:00:13／21:00:19 两次 `ret -2 prepare failed`、"
+    "`--status` 返回码 8）一行，按明细主行 18/28→**19/29**、全部行 18/34→**19/35**，留痕率 30/30→**31/31**；"
+    "本次同样补行即重算两处累计。"
+)
+s = s[: i + len(tail_key)] + ins + s[i + len(tail_key):]
+
+s = s.replace("全部行 17/33→**18/34**", "全部行 17/33→**18/34**")
+io.open(p, "w", encoding="utf-8").write(s)
+print("累计已改 19/29")

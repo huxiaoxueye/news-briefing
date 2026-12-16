@@ -1,1 +1,24 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZQoKUCA9ICcwNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vljYjmiqVfMjAyNi0xMi0xMC5tZCcKcyA9IGlvLm9wZW4oUCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCgphbmNob3IgPSAnLSAqKua4r+iCoeWNiuaXpeaBkuaMh+W+rui3jDAuMDIlJwphc3NlcnQgYW5jaG9yIGluIHMsICdNSVNTIGhrIGFuY2hvcicKCmJqID0gKAogICAgJy0gKirljJfor4E1MOWNiOebmOa2qDIuNTAl5oqlODM2LjIw54K577yM5YyX5Lqk5omA5Y2K5pel5oiQ5LqkNzguOTLkur/lhYMqKu+8mjEy5pyIMTDml6Xml6nnm5jmlLbnm5jvvIzljJfkuqTmiYDkuKTlpKfmjIfmlbDpm4bkvZPkuIrmtqjvvIwnCiAgICAn5YyX6K+BNTDmtqgyLjUwJeaKpTgzNi4yMOeCue+8jOWMl+ivgeS4k+eyvueJueaWsOa2qDIuNDkl5oqlMTUwMy45OOeCue+8jOWNiuaXpeaIkOS6pOminTc4Ljky5Lq/5YWD44CCJwogICAgJ+ihjOS4muaWuemdou+8jOS4k+eUqOiuvuWkh+WItumAoOS4mu+8jOiuoeeul+acuuOAgemAmuS/oeWSjOWFtuS7lueUteWtkOiuvuWkh+WItumAoOS4mu+8jOmAmueUqOiuvuWkh+WItumAoOS4muS4iua2qOS4quiCoeWutuaVsOWxheWJjeOAgicKICAgICfvvIjmnaXmupDvvJpb5Lic5pa56LSi5a+MXShodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjEwMzk1MjE2NjMyOC5odG1sKe+9nDEy5pyIMTDml6UxMTo1M++8iVxuXG4nCikKcyA9IHMucmVwbGFjZShhbmNob3IsIGJqICsgYW5jaG9yLCAxKQppby5vcGVuKFAsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKCnQgPSBpby5vcGVuKFAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQpmb3IgcGFyYSBpbiB0LnNwbGl0KCdcbicpOgogICAgaWYgcGFyYS5zdGFydHN3aXRoKCctICoq5YyX6K+BNTDljYjnm5gnKToKICAgICAgICBwcmludChsZW4ocmUuc3ViKHInXHMnLCAnJywgcmUuc3ViKHIn77yI5p2l5rqQ77yaLionLCAnJywgcGFyYSkpKSwgJ+WtlycpCnUgPSByZS5maW5kYWxsKHInaHR0cHM/Oi8vW15cc1wp772cXSsnLCB0KQpwcmludCgn6ZO+5o6lJywgbGVuKHUpLCAn5ZSv5LiAJywgbGVuKHNldCh1KSkp
+# -*- coding: utf-8 -*-
+import io, re
+
+P = '05_归档/2026-12/新闻午报_2026-12-10.md'
+s = io.open(P, encoding='utf-8').read()
+
+anchor = '- **港股半日恒指微跌0.02%'
+assert anchor in s, 'MISS hk anchor'
+
+bj = (
+    '- **北证50午盘涨2.50%报836.20点，北交所半日成交78.92亿元**：12月10日早盘收盘，北交所两大指数集体上涨，'
+    '北证50涨2.50%报836.20点，北证专精特新涨2.49%报1503.98点，半日成交额78.92亿元。'
+    '行业方面，专用设备制造业，计算机、通信和其他电子设备制造业，通用设备制造业上涨个股家数居前。'
+    '（来源：[东方财富](https://finance.eastmoney.com/a/202612103952166328.html)｜12月10日11:53）\n\n'
+)
+s = s.replace(anchor, bj + anchor, 1)
+io.open(P, 'w', encoding='utf-8').write(s)
+
+t = io.open(P, encoding='utf-8').read()
+for para in t.split('\n'):
+    if para.startswith('- **北证50午盘'):
+        print(len(re.sub(r'\s', '', re.sub(r'（来源：.*', '', para))), '字')
+u = re.findall(r'https?://[^\s\)｜]+', t)
+print('链接', len(u), '唯一', len(set(u)))

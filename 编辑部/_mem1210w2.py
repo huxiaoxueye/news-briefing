@@ -1,1 +1,18 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gciJDOlxVc2Vyc1xBZG1pbmlzdHJhdG9yXFdvcmtCdWRkeVxzcGFjZXNcMjAyNl8xMV8xOV8yMS0wOS0yMVwud29ya2J1ZGR5XG1lbW9yeVxhdXRvbWF0aW9uc1w2Yjc5YzYwNC02YzgxLTRiODUtODNiMC0yMzUzMzEyYTllMTRcbWVtb3J5Lm1kIgoKYWRkID0gIiIiCiMjIyAyMDI2LTEyLTEwIOaZmuaKpSDCtyDph43mjqjmiJDlip/vvIgyMjoxNzozNu+8iQoKLSDnlKjmiLcgMjI6MTcg5Y+R5p2l44CM5b6u5L+h5o6o6YCB44CN5r+A5rS75LiL6KGM5Lya6K+d77yMYC0tZmluaXNoYCDkuIDmrKHph43mjqjmiJDlip/vvIhIVFRQIDIwMO+8jDMuM3PvvInvvJtgLS1zdGF0dXNgIOi/lOWbnueggSAqKjAqKu+8jOWPsOi0puOAjGZpbmlzaCAyMjoxNzozNu+8iOWFsSAxIOasoe+8ie+8jOatpOWJjeWksei0pSAzIOasoe+8jOi/nyA3NyDliIYgMzYg56eS44CN44CCCi0gKirlrojml7bliKTlrprnu7TmjIEgMC8xKirigJTigJTov58gNzcg5YiGIDM2IOenkuWwseaYr+i/n+WIsO+8iOS4jiAxMi0wNiDov58gNDYg5YiGIDQ3IOenkuOAgTEyLTA4IOi/nyAxMiDliIYgMjMg56eS5ZCM5LiA5a6a6K6677ya6YeN5o6o5oiQ5Yqf5LiN562J5LqO5YeG5pe277yJ44CCCi0g5pys5pyI56ysKirkuIMqKuasoSBgcmV0IC0yIHByZXBhcmUgZmFpbGVkYOOAguS4ieasoemHjeivleWNs+WBnOaJi+eahOWumuW8j+WGjeasoeacieaViO+8muS7jiAyMTowMTozMyDliLAgMjI6MTc6MzIg5LmL6Ze06Zu256m66ICX77yM5rKh5pyJ5Y+N5aSNIGAtLWFjcXVpcmVg44CCCi0gKirlj4jkuIDmrKHljbDor4HvvJpyZXQgLTIg55qE5ZSv5LiA6Kej5rOV5bCx5piv44CM6K+76ICF6Ieq5bex5Zyo5omL5py65LiK57uZIGJvdCDlj5HkuIDmnaHmtojmga/jgI0qKu+8jEFJIOerr+aXoOiuuuaAjuS5iOmHjeivlemDveaXoOaViOOAgjEyLTA244CBMTItMDjjgIExMi0xMCDkuInmrKHlhajpg6jlpoLmraTjgILov5nmmK/pgJrpgZPlsYLpmZDliLbvvIzkuI3mmK/miqXmlofmiJYgdG9rZW4g6Zeu6aKY44CCCi0gdG9rZW4g5bey57yT5a2Y57qmIDE2LjQg5aSp44CCKirmmI7ml6Xml6nmiqXliY3oi6XnlKjmiLfmsqHlhYjlj5Hmtojmga/vvIzml6nmiqXkvJrov57nu63nrKzlm5vlpKnmkp4gcmV0IC0yKirigJTigJTlu7rorq7lnKjml6nmiqXoh6rliqjljJbmj5DnpLrph4zliY3nva7kuIDlj6XjgIzor7flhYjlnKjmiYvmnLrnu5kgYm90IOWPkeS7u+aEj+a2iOaBr+OAjeOAggoiIiIKCndpdGggaW8ub3BlbihwLCAiYSIsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGY6CiAgICBmLndyaXRlKGFkZCkKcHJpbnQoIuW3suihpeiusOmHjeaOqOe7k+aenCIp
+# -*- coding: utf-8 -*-
+import io
+
+p = r"C:\Users\Administrator\WorkBuddy\spaces\2026_11_19_21-09-21\.workbuddy\memory\automations\6b79c604-6c81-4b85-83b0-2353312a9e14\memory.md"
+
+add = """
+### 2026-12-10 晚报 · 重推成功（22:17:36）
+
+- 用户 22:17 发来「微信推送」激活下行会话，`--finish` 一次重推成功（HTTP 200，3.3s）；`--status` 返回码 **0**，台账「finish 22:17:36（共 1 次），此前失败 3 次，迟 77 分 36 秒」。
+- **守时判定维持 0/1**——迟 77 分 36 秒就是迟到（与 12-06 迟 46 分 47 秒、12-08 迟 12 分 23 秒同一定论：重推成功不等于准时）。
+- 本月第**七**次 `ret -2 prepare failed`。三次重试即停手的定式再次有效：从 21:01:33 到 22:17:32 之间零空耗，没有反复 `--acquire`。
+- **又一次印证：ret -2 的唯一解法就是「读者自己在手机上给 bot 发一条消息」**，AI 端无论怎么重试都无效。12-06、12-08、12-10 三次全部如此。这是通道层限制，不是报文或 token 问题。
+- token 已缓存约 16.4 天。**明日早报前若用户没先发消息，早报会连续第四天撞 ret -2**——建议在早报自动化提示里前置一句「请先在手机给 bot 发任意消息」。
+"""
+
+with io.open(p, "a", encoding="utf-8") as f:
+    f.write(add)
+print("已补记重推结果")

@@ -1,1 +1,31 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvClAgPSByIkM6L1VzZXJzL0FkbWluaXN0cmF0b3IvV29ya0J1ZGR5L3NwYWNlcy8yMDI2XzExXzE5XzIxLTA5LTIxL+e8lui+kemDqC8wN1/kuLTml7Yv5pel5aSN55uY5Y2hXzIwMjYtMTIubWQiCnMgPSBpby5vcGVuKFAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQoKcm93ID0gKCJ8IDIwMjYtMTItMDQgfCDljYjmiqUgfCAxMTo1MCDlkK/liqjjgIExMjowOCDlrozmiJDmiJDnqL/kuI7pg6jnvbLvvIzlgZzlnKggMTI6MzAg562J5YeG54K544CCIgogICAgICAgIuacgOi0ueaXtueahOaYryoq5py65qOA5L+u5aSNKirvvIjnuqYgMTQg5YiG6ZKf77yMNSDova7ohJrmnKzmibnph4/mlLnvvInvvJoiCiAgICAgICAi6aaW6L2u5py65qOA5oqlIEEg57qnIDIg6aG577yI5paH5pyr6ZO+5o6l5pWw5YaZIDQ5IOWunumZhSAzOOOAgeS4reWkruekvumTvuaOpSBVUkxFcnJvciDotoXml7bvvInjgIEiCiAgICAgICAiQiDnuqcgOSDpobnvvIjkuKTmnaHmsYfnvJbpobXkuIDpk77lpJrnlKjjgIE0IOWkhOiFvuiur+aWsOmXu+i9rOi9veacquagh+WQjue8gOOAgTMg5aSE44CMMTLmnIgz5pel55Sf5pWI44CN57y65bm05Lu944CBMiDlpITnqpflj6Por6/liKTvvIkiCiAgICAgICAi77yL6YCf6KeI56ysIDEg5p2hIDcyIOWtl+i2hemZkCB8ICIKICAgICAgICLikaAqKuS4pOS4quaxh+e8lumhtemTvuaOpeWQhOaMgiAz4oCUNCDmnaEqKu+8mmBjbHMuY24vZGV0YWlsLzI1NTI1Nzdg77yI6LSi6IGU56S+5pep5oql77yJ5om/6L295ZWG5Yqh6YOo5oyH5Y2X44CB5Zu65oCB55S15rGg5Zu95qCH44CBTnNjYWxlIOS4ieadoe+8jCIKICAgICAgICJgMTYzLmNvbS9keS9MRDlTRVNFLi4uYO+8iEFJ5pep5oql77yJ5om/6L2954m55pav5ouJIEFJNC4144CBV2F5bW/jgIFNZXRh44CB6LC35q2M5Zub5p2h4oCU4oCU5py65qOAIEIg57qn54K55ZCN5ZCO6YCQ5p2h5o2i5LiT5paH5rqQ5omN5ouG5byA77ybIgogICAgICAgIuKRoSoq6IW+6K6v5paw6Ze7IDYg5p2h5YWo6YOo5pyq5qCH6L2s6L295ZCO57yAKirvvIzmipMgYG1lZGlhYCDlrZfmrrXpgJDkuKrlrp7mtYvvvJoyMeS4lue6que7j+a1juaKpemBkyAyIOadoeOAgeeVjOmdouaWsOmXuyAyIOadoeOAgeavj+aXpee7j+a1juaWsOmXuyAxIOadoeOAgei0ouiBlOekviAxIOadoe+8jOaXoOS4gOadoeaYr+iFvuiur+iHqumHh++8myIKICAgICAgICLikaIqKuW3qOa9riBQREYgMSDmnaHlvoXlpI3moLgqKu+8iOWPluS4jeWIsCB0aXRsZe+8ie+8jOaMieinhOefqeaNouS4iua1t+ivgeWIuOaKpeeUteWtkOeJiOWFrOWRiu+8jOacquWGmeOAjOW3suS6uuW3peehruiupOOAje+8myIKICAgICAgICLikaMqKuWwvumDqOW3rumbhuihpeWHuiA0IOadoea8j+mHhyoq77ya6buE5LuB5YuL5Y+C6Zmi5ZCs6K+B44CB5Lit5r6z6auY57qn5Yir5a+56K+d44CB6aG65Liw5Zue5bqU5Yab6YeH6LWE5qC844CB6ZWH5rSL5Y+R5bGV5LuK5pel5YGc54mM6YCA5biC4oCU4oCUIgogICAgICAgIuWQjuS4pOadoeWxnuW9k+aXpeagh+W/l+aAp+S6i+S7tu+8jOmmlueov+WFqOa8jyB8ICIKICAgICAgICLikaAqKuOAjOS4gOmTvuS4gOadoeOAjeW/hemhu+WcqOi1t+iNiemYtuauteWwseaJp+ihjCoq77yM5LiN6IO9562J5py65qOA54K55ZCN77ya5LiK5Y2IIDA4OjAw4oCUMTI6MzAg5aqS5L2T5Lqn5Ye65Lul44CM5pep6Ze057K+6YCJ77yPQUnml6nmiqXjgI3kuLrkuLvvvIwiCiAgICAgICAi5LiT5paH5rqQ5aSp54S256iA5bCR77yM5YWI5pCc5LiT5paH5YaN5Yqo56yU77yM5q+U5LqL5ZCO5ouG6ZO+55yB5LiA5Y2K5pe26Ze077ybIgogICAgICAgIuKRoSoq6IW+6K6v5paw6Ze76aG16Z2i55qEIGBtZWRpYWAg5a2X5q615Y+v55u05o6l5Yik5a6a6L2s6L29KirvvIhjdXJsIOWPliBIVE1MIGdyZXAgYFwibWVkaWFcIjpg77yJ77yMIgogICAgICAgIuaJuemHj+aguOWvuSA2IOadoeWPquiKsSAxIOWIhumSn++8jOW6lOWcqOi1t+iNieacn+WBmuiAjOmdnuacuuajgOWQjuaVke+8myIKICAgICAgICLikaIqKuS4nOi0oiA3w5cyNCDlv6vorq8gMTE6NDDigJQxMTo1NSDmmK/lsL7pg6jpq5jkuqfmrrUqKu+8jOacrOasoemdoCBgZW1mZWVkLnB5YCDkuIDmrKHot5Hlh7ogNCDmnaHnoazmvI/ph4fvvIwiCiAgICAgICAi6K+B5piO44CMMTI6MTAg5LiA5qyh44CBMTI6MjAg5LiA5qyh44CN5Lik5qyh5bC+6YOo5omr5o6g5b+F6aG75YaZ6L+b5Zu65a6a5Yqo5L2cIHwgIgogICAgICAgIuKRoOaYjuaXpei1t+i1t+iNieacn+WFiOW7uuOAjOS4gOa6kOS4gOadoeOAjeihqO+8jOWQjOS4gOmTvuaOpeacgOWkmuaMgiAxIOadoe+8jOaxh+e8lumhteWPquW9k+e6v+e0ou+8myIKICAgICAgICLikaFgbmV3cy5xcS5jb21gIOadpea6kOS4gOW+i+WFiOWcqOi1t+iNieacn+aKkyBgbWVkaWFgIOWtl+auteihpeWQjue8gO+8jOS4jeeVmee7meacuuajgO+8myIKICAgICAgICLikaLljYjmiqXlsL7pg6jmiavmjqDlrprlnKggMTI6MTAg5LiOIDEyOjIwIOS4pOasoe+8jOimhuebliAxMTo0MCDlkI7nmoTlv6vorq/kuI7lhazlkYogfFxuIikKCmFuY2hvciA9ICJcbiMjIOS4ieOAgeacrOWNoeiHqui6q+eahOS9v+eUqOe6puadnyIKYXNzZXJ0IHMuY291bnQoYW5jaG9yKSA9PSAxCnMgPSBzLnJlcGxhY2UoYW5jaG9yLCAiXG4iICsgcm93ICsgYW5jaG9yKQppby5vcGVuKFAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUocykKcHJpbnQoIuWkjeebmOWNoeW3suWGmeWFpSIp
+# -*- coding: utf-8 -*-
+import io
+P = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/07_临时/日复盘卡_2026-12.md"
+s = io.open(P, encoding="utf-8").read()
+
+row = ("| 2026-12-04 | 午报 | 11:50 启动、12:08 完成成稿与部署，停在 12:30 等准点。"
+       "最费时的是**机检修复**（约 14 分钟，5 轮脚本批量改）："
+       "首轮机检报 A 级 2 项（文末链接数写 49 实际 38、中央社链接 URLError 超时）、"
+       "B 级 9 项（两条汇编页一链多用、4 处腾讯新闻转载未标后缀、3 处「12月3日生效」缺年份、2 处窗口误判）"
+       "＋速览第 1 条 72 字超限 | "
+       "①**两个汇编页链接各挂 3—4 条**：`cls.cn/detail/2552577`（财联社早报）承载商务部指南、固态电池国标、Nscale 三条，"
+       "`163.com/dy/LD9SESE...`（AI早报）承载特斯拉 AI4.5、Waymo、Meta、谷歌四条——机检 B 级点名后逐条换专文源才拆开；"
+       "②**腾讯新闻 6 条全部未标转载后缀**，抓 `media` 字段逐个实测：21世纪经济报道 2 条、界面新闻 2 条、每日经济新闻 1 条、财联社 1 条，无一条是腾讯自采；"
+       "③**巨潮 PDF 1 条待复核**（取不到 title），按规矩换上海证券报电子版公告，未写「已人工确认」；"
+       "④**尾部差集补出 4 条漏采**：黄仁勋参院听证、中澳高级别对话、顺丰回应军采资格、镇洋发展今日停牌退市——"
+       "后两条属当日标志性事件，首稿全漏 | "
+       "①**「一链一条」必须在起草阶段就执行**，不能等机检点名：上午 08:00—12:30 媒体产出以「早间精选／AI早报」为主，"
+       "专文源天然稀少，先搜专文再动笔，比事后拆链省一半时间；"
+       "②**腾讯新闻页面的 `media` 字段可直接判定转载**（curl 取 HTML grep `\"media\":`），"
+       "批量核对 6 条只花 1 分钟，应在起草期做而非机检后救；"
+       "③**东财 7×24 快讯 11:40—11:55 是尾部高产段**，本次靠 `emfeed.py` 一次跑出 4 条硬漏采，"
+       "证明「12:10 一次、12:20 一次」两次尾部扫掠必须写进固定动作 | "
+       "①明日起起草期先建「一源一条」表，同一链接最多挂 1 条，汇编页只当线索；"
+       "②`news.qq.com` 来源一律先在起草期抓 `media` 字段补后缀，不留给机检；"
+       "③午报尾部扫掠定在 12:10 与 12:20 两次，覆盖 11:40 后的快讯与公告 |\n")
+
+anchor = "\n## 三、本卡自身的使用约束"
+assert s.count(anchor) == 1
+s = s.replace(anchor, "\n" + row + anchor)
+io.open(P, "w", encoding="utf-8").write(s)
+print("复盘卡已写入")

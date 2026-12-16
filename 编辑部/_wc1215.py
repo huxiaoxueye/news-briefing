@@ -1,1 +1,18 @@
-aW1wb3J0IHJlCnAgPSAnMDdf5Li05pe2L+WFqOWkqeaAu+e7k18yMDI2LTEyLTE1Lm1kJwp0ID0gb3BlbihwLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKbGluZXMgPSBbXQpmb3IgbG4gaW4gdC5zcGxpdGxpbmVzKCk6CiAgICBzID0gbG4uc3RyaXAoKQogICAgaWYgcy5zdGFydHN3aXRoKCd8Jykgb3Igcy5zdGFydHN3aXRoKCc+Jykgb3Igcy5zdGFydHN3aXRoKCcjJykgb3Igcy5zdGFydHN3aXRoKCctLS0nKToKICAgICAgICBjb250aW51ZQogICAgaWYgbm90IHMgb3Igcy5zdGFydHN3aXRoKCcq5pys6aG1Jyk6CiAgICAgICAgY29udGludWUKICAgIHMgPSBzLnJlcGxhY2UoJyoqJywgJycpLnJlcGxhY2UoJ2AnLCAnJykKICAgIGxpbmVzLmFwcGVuZChzKQpib2R5ID0gJ1xuJy5qb2luKGxpbmVzKQpoYW4gPSBsZW4ocmUuZmluZGFsbChyJ1tcdTRlMDAtXHU5ZmZmXScsIGJvZHkpKQp3b3JkcyA9IGxlbihyZS5maW5kYWxsKHInW0EtWmEtejAtOV9dKycsIGJvZHkpKQpwdW5jdCA9IGxlbihyZS5maW5kYWxsKHInW++8jOOAgu+8m++8muOAge+8ge+8n++8iO+8ieOAjOOAjeKAlOKApsK3XScsIGJvZHkpKQpwcmludCgn5rGJ5a2XJywgaGFuLCAn6Iux5pWw6K+NJywgd29yZHMsICfmoIfngrknLCBwdW5jdCkKcHJpbnQoJ+S4peagvOWPo+W+hCcsIGhhbiArIHdvcmRzICsgcHVuY3QsICfluLjnlKjlj6PlvoQnLCBoYW4gKyB3b3JkcykK
+import re
+p = '07_临时/全天总结_2026-12-15.md'
+t = open(p, encoding='utf-8').read()
+lines = []
+for ln in t.splitlines():
+    s = ln.strip()
+    if s.startswith('|') or s.startswith('>') or s.startswith('#') or s.startswith('---'):
+        continue
+    if not s or s.startswith('*本页'):
+        continue
+    s = s.replace('**', '').replace('`', '')
+    lines.append(s)
+body = '\n'.join(lines)
+han = len(re.findall(r'[\u4e00-\u9fff]', body))
+words = len(re.findall(r'[A-Za-z0-9_]+', body))
+punct = len(re.findall(r'[，。；：、！？（）「」—…·]', body))
+print('汉字', han, '英数词', words, '标点', punct)
+print('严格口径', han + words + punct, '常用口径', han + words)

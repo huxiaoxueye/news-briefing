@@ -1,1 +1,21 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnAgPSAnMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMTAubWQnCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQoKYW5jaG9yID0gIi0gKirmlofov5znn6XooYzlj5HluIPljYfnuqfniYhSb2JvYnVzIExRUiIKYXNzZXJ0IGFuY2hvciBpbiBzCgpRMSA9ICdcdTIwMWMnICAjIOW3puWPjOW8leWPtwpRMiA9ICdcdTIwMWQnICAjIOWPs+WPjOW8leWPtwoKbmV3ID0gKCItICoq5a6H5qCR56eR5oqA546L5YW05YW077ya5YW36Lqr5pm66IO9IiArIFExICsgIkdQVOaXtuWIuyIgKyBRMiArICLln7rmnKzmjqXov5HkuLTnlYzngrnvvIznnIvlpb3lpKrnqbrnrpflipsqKu+8miIKICAgICAgICIxMuaciDEw5pel5Zyo5p2t5bee5Li+5Yqe5Zu96ZmF5Lq65bel5pm66IO95byA5pS+5Yib5paw5Lya6K6u5LiK77yM5a6H5qCR56eR5oqA5Yib5aeL5Lq644CB6JGj5LqL6ZW/5YW8Q0VP546L5YW05YW06KGo56S677yMIgogICAgICAgIuWFt+i6q+aZuuiDveacuuWZqOS6uueahCIgKyBRMSArICJHUFTml7bliLsiICsgUTIgKyAi5bey5Z+65pys5o6l6L+R5Li055WM54K577yM5pyA55u05o6l55qE6K+B5o2u5piv5rW35aSW5aS06YOo5Yeg5a625aSn5qih5Z6L5YWs5Y+45Zyo5py65Zmo5Lq66aKG5Z+f5aSn6KeE5qih5oqV5YWl44CCIgogICAgICAgIuS7luWQjOaXtuihqOekuuS4quS6uumdnuW4uOeci+WlveWkquepuueul+WKm++8jOiupOS4uuWFtuaEj+S5ieWcqOS6juiuqeS6uuexu+aWh+aYjuecn+ato+WPmOaIkOaYn+mZheaWh+aYju+8jOiAjOS4jeS7heaYr+ino+WGs+eul+WKm+acrOi6q+OAgiIKICAgICAgICLmraTkuLrlhazlj7jpq5jnrqHlhazlvIDooajmgIHvvIzlhbfkvZPml7bngrnmnKrnu4/nrKzkuInmlrnpqozor4HjgIIiCiAgICAgICAi77yI5p2l5rqQ77yaW+S4nOaWuei0ouWvjF0oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIxMDM5NTIxNjM1NjEuaHRtbCnvvZwxMuaciDEw5pelMTE6NDbvvIlcblxuIikKCnMgPSBzLnJlcGxhY2UoYW5jaG9yLCBuZXcgKyBhbmNob3IpCmlvLm9wZW4ocCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzKQpwcmludCgnb2snKQ==
+# -*- coding: utf-8 -*-
+import io
+p = '05_归档/2026-12/新闻午报_2026-12-10.md'
+s = io.open(p, encoding='utf-8').read()
+
+anchor = "- **文远知行发布升级版Robobus LQR"
+assert anchor in s
+
+Q1 = '\u201c'  # 左双引号
+Q2 = '\u201d'  # 右双引号
+
+new = ("- **宇树科技王兴兴：具身智能" + Q1 + "GPT时刻" + Q2 + "基本接近临界点，看好太空算力**："
+       "12月10日在杭州举办国际人工智能开放创新会议上，宇树科技创始人、董事长兼CEO王兴兴表示，"
+       "具身智能机器人的" + Q1 + "GPT时刻" + Q2 + "已基本接近临界点，最直接的证据是海外头部几家大模型公司在机器人领域大规模投入。"
+       "他同时表示个人非常看好太空算力，认为其意义在于让人类文明真正变成星际文明，而不仅是解决算力本身。"
+       "此为公司高管公开表态，具体时点未经第三方验证。"
+       "（来源：[东方财富](https://finance.eastmoney.com/a/202612103952163561.html)｜12月10日11:46）\n\n")
+
+s = s.replace(anchor, new + anchor)
+io.open(p, 'w', encoding='utf-8').write(s)
+print('ok')

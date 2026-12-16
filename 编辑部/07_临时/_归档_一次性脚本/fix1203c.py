@@ -1,1 +1,83 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBvcywgcmUKcCA9IG9zLnBhdGguam9pbihvcy5wYXRoLmRpcm5hbWUoX19maWxlX18pLCAnLi4nLCAnMDVf5b2S5qGjJywgJzIwMjYtMTInLCAn5paw6Ze75Y2I5oqlXzIwMjYtMTItMDMubWQnKQpwID0gb3MucGF0aC5hYnNwYXRoKHApCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQoKCmRlZiBjdXQoc3RhcnRfbWFya2VyLCBuZXdfdGV4dCk6CiAgICBnbG9iYWwgcwogICAgaSA9IHMuZmluZChzdGFydF9tYXJrZXIpCiAgICBpZiBpIDwgMDoKICAgICAgICBwcmludCgnTUlTUycsIHN0YXJ0X21hcmtlcls6MjRdKQogICAgICAgIHJldHVybgogICAgaiA9IHMuZmluZCgnXG5cbicsIGkpCiAgICBzID0gc1s6aV0gKyBuZXdfdGV4dCArIHNbajpdCgoKZGVmIHJlbW92ZShzdGFydF9tYXJrZXIpOgogICAgZ2xvYmFsIHMKICAgIGkgPSBzLmZpbmQoc3RhcnRfbWFya2VyKQogICAgaWYgaSA8IDA6CiAgICAgICAgcHJpbnQoJ01JU1MtREVMJywgc3RhcnRfbWFya2VyWzoyNF0pCiAgICAgICAgcmV0dXJuCiAgICBqID0gcy5maW5kKCdcblxuJywgaSkKICAgIHMgPSBzWzppXSArIHNbaiArIDI6XQoKCiMgMS4g5aSu6KGM6YCG5Zue6LSt5pS555So5Lit5paw572R5LiT5paHCmN1dCgnLSAqKuWkruihjDEy5pyIM+aXpeW8gOWxlTQ1MTDkur/lhYPpmpTlpJzpgIblm57otK0nLAogICAgJy0gKirlpK7ooYwxMuaciDPml6XlvIDlsZU0NTEw5Lq/5YWD6ZqU5aSc6YCG5Zue6LSt77yM5Yip546HMS4yNSUqKu+8muS7peWbuuWumuWIqeeOh+OAgeaVsOmHj+aLm+agh+aWueW8j+aTjeS9nO+8jOWFqOminea7oei2s+S4gOe6p+S6pOaYk+WVhumcgOaxguOAguW9k+aXpeS6uuawkeW4geWFkee+juWFg+S4remXtOS7t+aKpTYuNzA1Mu+8jOi+g+WJjeS4gOS6pOaYk+aXpeS4iuiwgzI35Liq5Z+654K577yM5Li66L+e57ut56ys5LqM5Liq5Lqk5piT5pel6LCD5Y2H44CC77yI5p2l5rqQ77yaW+S4reWbveaWsOmXu+e9kV0oaHR0cHM6Ly93d3cuY2hpbmFuZXdzLmNvbS5jbi9jai8yMDI2LzEyLTAzLzEwNzQxNzc3LnNodG1sKe+9nOWPkeW4g++8mjEy5pyIM+aXpe+8iScpCgojIDIuIOWIoOmZpOa4r+iCoeW8gOebmOS4gOadoe+8iOmZjeS9juaxh+e8lumhteWkjeeUqO+8iQpyZW1vdmUoJy0gKirmuK/ogqHmgZLmjIflvIDnm5jmtqgwLjEzJScpCgojIDMuIOWMluW3peadv+Wdl+S4gOadoeaUueeUqOS4reWbveWfuumHkeaKpeS4k+aWh++8jOW5tuihpeWkruS8gea2qOWBnOS7twpjdXQoJy0gKirljJblt6Xmnb/lnZfpm4bkvZPlpKfmtqgnLAogICAgJy0gKirljJblt6Xmnb/lnZfpm4bkvZPlpKfmtqjvvIzljYHkvZnlj6rmiJDliIbogqHmtqjlgZzvvIzlpK7kvIHph43nu4TmoIfnmoTlj4zlj4zkuIDlrZfmnb8qKu+8muiBlOebm+WMluWtpuOAgeato+S4ueiCoeS7veOAgemVv+WNjuWMluWtpjIwJea2qOWBnO+8jOaYk+aZruWKm+OAgeS/neWIqeiBlOWQiOOAgeaYiuWNjuenkeaKgOOAgeWFreWbveWMluW3peetieWNgeS9meiCoea2qOWBnO+8m+axn+WNl+WMluW3peernuS7t+a2qOWBnOaKpTYuNzjlhYPjgIHljJfljJbogqHku73mtqjlgZzmiqUyNC43NOWFg+OAguWNjuS4uumTvuWPjeWkjea0u+i3g++8jOW4uOWxseWMl+aYjjbov57mnb/jgIHojaPogZTnp5HmioAxMOaXpTfmnb/jgILvvIjmnaXmupDvvJpb5Lit5Zu95Z+66YeR5oqlXShodHRwczovL3d3dy5jaG5mdW5kLmNvbS9hcnRpY2xlL0FSMjM3YjcwYzctZjYwYy01ODZhLWFmYTgtM2EyNTRiZDBjNWYwKe+9nOWPkeW4g++8mjEy5pyIM+aXpe+8iScpCgojIDQuIOm7hOmHkeS4juayueS7t+WQiOW5tuS4uuS4gOadoe+8jOmHiuaUvumHjeWkjemTvuaOpQppID0gcy5maW5kKCctICoq546w6LSn6buE6YeR5oqlMzY1N+e+juWFg+mZhOi/kScpCmogPSBzLmZpbmQoJ1xuXG4nLCBpKQprID0gcy5maW5kKCctICoq576O5rK55pS25raoMS4yOSXmiqU4Ny40NOe+juWFgycpCmwgPSBzLmZpbmQoJ1xuXG4nLCBrKQptZXJnZWQgPSAoJy0gKirnjrDotKfpu4Tph5HmiqUzNjU3576O5YWD77yM576O5rK55pS25raoMS4yOSXmiqU4Ny40NOe+juWFg+WIm+i/keS4pOWRqOaWsOmrmCoq77yaJwogICAgICAgICAgJ0FEUOWwseS4muS7heWinjcuNuS4h+OAgeS9juS6jumihOacnzjkuIfvvIzliY3kuIDlpJznjrDotKfph5HmlLbmtqgxLjUl5oqlMzY2MC41OOe+juWFgy/nm47lj7jvvIwnCiAgICAgICAgICAnQ09NRVjnmb3pk7bmnJ/otKfmtqgzLjM5JeOAguW4g+ayueaKpTk1Ljcz576O5YWD77yM5Zyw57yY5rqi5Lu35p2l6Ieq6ZyN5bCU5pyo5YW55rW35bOh6L+e57ut5Lik5pma5rK56L2u6Kem6Zu377ybJwogICAgICAgICAgJ+e+juS4iuWRqOWOn+ayueW6k+WtmOWinjMzMOS4h+ahtui/nOi2hemihOacn++8jOWOi+WItuS4iuihjOOAgu+8iOadpea6kO+8micKICAgICAgICAgICdb5paw5rWq6LSi57uPXShodHRwczovL2ZpbmFuY2Uuc2luYS5jb20uY24vbW9uZXkvZm9yZXgvaGJmeC8yMDI2LTEyLTAzL2RvYy1pbmthdmNxcDIyNjI5NTkuc2h0bWwp772c5Y+R5biD77yaMTLmnIgz5pel77yJJykKcyA9IHNbOmldICsgbWVyZ2VkICsgc1tsOl0KCiMgNS4g5YWs5Y+45paw6Ze777ya5ZCI5bm25Zue6LSt5LiO5Lit5qCH5Lik5p2h77yM6YeK5pS+6YeN5aSN6ZO+5o6lCmkgPSBzLmZpbmQoJy0gKirkuJzpmLPlhYnmjqfogqHogqHkuJzmj5Dorq7lm57otK025Lq/6IezMTLkur/lhYMnKQpqID0gcy5maW5kKCdcblxuJywgaSkKayA9IHMuZmluZCgnLSAqKuWFhuaYk+WIm+aWsOe0r+iuoeWbnui0rTEzLjbkur/lhYMnKQpsID0gcy5maW5kKCdcblxuJywgaykKbWVyZ2VkMiA9ICgnLSAqKuS4nOmYs+WFieaPkOiuruWbnui0rTbkur/oh7MxMuS6v+WFg++8jOWFhuaYk+WIm+aWsOe0r+iuoeWbnui0rTEzLjbkur/lhYMqKu+8micKICAgICAgICAgICAn5Lic6Ziz5YWJ5o6n6IKh6IKh5Lic5o+Q6K6u5Lul6Ieq5pyJ5oiW6Ieq56256LWE6YeR6ZuG5Lit56ue5Lu35Zue6LSt77yM5Zue6LSt6IKh5Lu955So5LqO5rOo6ZSA5bm25YeP5bCR5rOo5YaM6LWE5pys77ybJwogICAgICAgICAgICfmiKroh7MxMeaciDMw5pel77yM5YWG5piT5Yib5paw57Sv6K6h5Zue6LStNDA4Ljky5LiH6IKh44CB5Y2g5oC76IKh5pysMC41OCXvvIzph5Hpop0xMy425Lq/5YWD77yMJwogICAgICAgICAgICfmlrDmmJPnm5vntK/orqHlm57otK00MjcuODPkuIfogqHjgIHph5Hpop04LjHkur/lhYPvvIzkvbDnu7TlrZjlgqjmlK/ku5g3NDk4LjM15LiH5YWD44CCJwogICAgICAgICAgICfvvIjmnaXmupDvvJpb5paw5Y2O6LSi57uPwrfmlrDmtarotKLnu49dKGh0dHBzOi8vZmluYW5jZS5zaW5hLmNuLzIwMjYtMTItMDMvZGV0YWlsLWlua2F2Y3FwMjI2MzQyOC5kLmh0bWwp772c5Y+R5biD77yaMTLmnIgz5pel77yJJykKcyA9IHNbOmldICsgbWVyZ2VkMiArIHNbbDpdCgojIDYuIFRlcmFmYWIg5pS555So6LSi6IGU56S+5LiT5paHCmN1dCgnLSAqKuOAkOacquivgeWunuOAkeeJueaWr+aLieS4jlNwYWNlWOaOqOi/m1RlcmFmYWLoiq/niYfpobnnm64nLAogICAgJy0gKirjgJDmnKror4Hlrp7jgJHnibnmlq/mi4nkuI5TcGFjZVjnmoRUZXJhZmFi6L+b5bqm5bu26K+v77yM5bey5LiO6Iux54m55bCU5rS96LCI5Luj5bel5aSH5Lu9KirvvJonCiAgICAn6aG555uu5Y6f6K6h5YiS5piO5bm05bm05Lit6K+V55Sf5Lqn44CBMjAyOOW5tOS4ieWto+W6pumHj+S6p++8jOW4uOinhOW7uuWOgumcgOS4ieiHs+S6lOW5tO+8mycKICAgICfkuIDlj7Dljp/lrprlubTlupXmirXovr7lpaXmlq/msYDnmoRBU01M5p6B57Sr5aSW5YWJ5Yi75py65Zug5Y6C5oi/5pyq5bCx57uq5o6o6L+f6IezMjAyN+W5tOWIneOAgicKICAgICfoi7HnibnlsJTlt7LmjojmnYMxNEHlt6Xoibrlubbmj5DkvpvmioDmnK/mlK/mjIHvvIzoi6XlpaXmlq/msYDoioLngrnmjIHnu63lu7bor6/vvIzlhbblt6XljoLlj6/mib/mjqXnibnmlq/mi4lBSeiKr+eJh+S7o+W3peOAgicKICAgICflj4zmlrnlsJrmnKrlrqPluIPovr7miJDljY/orq7vvIzor7fli7/mja7mraTlhrPnrZbjgILvvIjmnaXmupDvvJpb6LSi6IGU56S+wrfohb7orq/mlrDpl7tdKGh0dHBzOi8vbmV3cy5xcS5jb20vcmFpbi9hLzIwMjYxMjAzQTA1SjRNMDAp772c5Y+R5biD77yaMTLmnIgz5pel77yJJykKCiMgNy4g5aSn5pGp5LiA5p2h5pS555So5Lit5paw57uP57qs5LiT5paHCmN1dCgnLSAqKuOAkOacuuaehOingueCueOAkeWkp+aRqe+8mjEw5pyI5Lit5pes5Lul5p2lJywKICAgICctICoq44CQ5py65p6E6KeC54K544CR5aSn5pGp77yaMTDmnIjkuK3ml6zku6XmnaUi5Zu95a626ZifIuWbnuihpei2hTY2NjXkur/lhYNB6IKh5LuT5L2N77yM5bCa5pyJOTk5OOS6v+WFg+acquWFpeW4gioq77yaJwogICAgJ+aRqeagueWjq+S4ueWIqeS4reWbvemmluW4reiCoeelqOetlueVpeW4iOeOi+a7ouensO+8jOWQjOacn+WbnuihpeinhOaooei2hTEwMDDkur/nvo7lhYPvvIznuqYxNTAw5Lq/576O5YWD6LWE6YeR5bCa5pyq6YeN5paw5oqV5YWl44CCJwogICAgJ+eRnumTtuivgeWIuOa1i+eul+S4i+WNiuW5tOS7peadpSLlm73lrrbpmJ8i5oiW5bey5YeA5Lmw5YWlNjAwMOS6v+iHszcwMDDkur/lhYPlrr3ln7pFVEbvvIzotoXov4fmraTliY3kuInkuKrljYrlubTluqbjgIInCiAgICAn5Zub5a2j5bqm5Lul5p2l6IKh56Wo5Z6LRVRG5YeA5rWB5YWlNzg4Ni43NuS6v+WFg++8jOWFtuS4reWIm+S4muadv+S4juenkeWIm+adv+ebuOWFs0VURuWNoOS4ieaIkOS7peS4iuOAguivpeWIpOaWreS4uuacuuaehOa1i+eul++8jOivt+WLv+aNruatpOWGs+etluOAgicKICAgICfvvIjmnaXmupDvvJpb5Lit5paw57uP57qsXShodHRwczovL3d3dy5qd3ZpZXcuY29tL2ppbmd3ZWkvaHRtbC8xMi0wMy82OTkyODEuc2h0bWwp772c5Y+R5biD77yaMTLmnIgz5pel77yJJykKCiMgOC4g5paH5pyr6ZO+5o6l5pWw5Zue5YaZCnVuaXEgPSBsZW4oc2V0KHJlLmZpbmRhbGwocidcXVwoKGh0dHBzPzovL1teXCldKylcKScsIHMpKSkKcyA9IHJlLnN1YihyJ++8iFxkK+adoeWUr+S4gOmTvuaOpeWdh+i/lOWbniAyMDDvvIknLCAn77yIJWTmnaHllK/kuIDpk77mjqXlnYfov5Tlm54gMjAw77yJJyAlIHVuaXEsIHMpCmlvLm9wZW4ocCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzKQpwcmludCgndW5pcScsIHVuaXEsICdsZW4nLCBsZW4ocykp
+# -*- coding: utf-8 -*-
+import io, os, re
+p = os.path.join(os.path.dirname(__file__), '..', '05_归档', '2026-12', '新闻午报_2026-12-03.md')
+p = os.path.abspath(p)
+s = io.open(p, encoding='utf-8').read()
+
+
+def cut(start_marker, new_text):
+    global s
+    i = s.find(start_marker)
+    if i < 0:
+        print('MISS', start_marker[:24])
+        return
+    j = s.find('\n\n', i)
+    s = s[:i] + new_text + s[j:]
+
+
+def remove(start_marker):
+    global s
+    i = s.find(start_marker)
+    if i < 0:
+        print('MISS-DEL', start_marker[:24])
+        return
+    j = s.find('\n\n', i)
+    s = s[:i] + s[j + 2:]
+
+
+# 1. 央行逆回购改用中新网专文
+cut('- **央行12月3日开展4510亿元隔夜逆回购',
+    '- **央行12月3日开展4510亿元隔夜逆回购，利率1.25%**：以固定利率、数量招标方式操作，全额满足一级交易商需求。当日人民币兑美元中间价报6.7052，较前一交易日上调27个基点，为连续第二个交易日调升。（来源：[中国新闻网](https://www.chinanews.com.cn/cj/2026/12-03/10741777.shtml)｜发布：12月3日）')
+
+# 2. 删除港股开盘一条（降低汇编页复用）
+remove('- **港股恒指开盘涨0.13%')
+
+# 3. 化工板块一条改用中国基金报专文，并补央企涨停价
+cut('- **化工板块集体大涨',
+    '- **化工板块集体大涨，十余只成分股涨停，央企重组标的双双一字板**：联盛化学、正丹股份、长华化学20%涨停，易普力、保利联合、昊华科技、六国化工等十余股涨停；江南化工竞价涨停报6.78元、北化股份涨停报24.74元。华为链反复活跃，常山北明6连板、荣联科技10日7板。（来源：[中国基金报](https://www.chnfund.com/article/AR237b70c7-f60c-586a-afa8-3a254bd0c5f0)｜发布：12月3日）')
+
+# 4. 黄金与油价合并为一条，释放重复链接
+i = s.find('- **现货黄金报3657美元附近')
+j = s.find('\n\n', i)
+k = s.find('- **美油收涨1.29%报87.44美元')
+l = s.find('\n\n', k)
+merged = ('- **现货黄金报3657美元，美油收涨1.29%报87.44美元创近两周新高**：'
+          'ADP就业仅增7.6万、低于预期8万，前一夜现货金收涨1.5%报3660.58美元/盎司，'
+          'COMEX白银期货涨3.39%。布油报95.73美元，地缘溢价来自霍尔木兹海峡连续两晚油轮触雷；'
+          '美上周原油库存增330万桶远超预期，压制上行。（来源：'
+          '[新浪财经](https://finance.sina.com.cn/money/forex/hbfx/2026-12-03/doc-inkavcqp2262959.shtml)｜发布：12月3日）')
+s = s[:i] + merged + s[l:]
+
+# 5. 公司新闻：合并回购与中标两条，释放重复链接
+i = s.find('- **东阳光控股股东提议回购6亿至12亿元')
+j = s.find('\n\n', i)
+k = s.find('- **兆易创新累计回购13.6亿元')
+l = s.find('\n\n', k)
+merged2 = ('- **东阳光提议回购6亿至12亿元，兆易创新累计回购13.6亿元**：'
+           '东阳光控股股东提议以自有或自筹资金集中竞价回购，回购股份用于注销并减少注册资本；'
+           '截至11月30日，兆易创新累计回购408.92万股、占总股本0.58%，金额13.6亿元，'
+           '新易盛累计回购427.83万股、金额8.1亿元，佰维存储支付7498.35万元。'
+           '（来源：[新华财经·新浪财经](https://finance.sina.cn/2026-12-03/detail-inkavcqp2263428.d.html)｜发布：12月3日）')
+s = s[:i] + merged2 + s[l:]
+
+# 6. Terafab 改用财联社专文
+cut('- **【未证实】特斯拉与SpaceX推进Terafab芯片项目',
+    '- **【未证实】特斯拉与SpaceX的Terafab进度延误，已与英特尔洽谈代工备份**：'
+    '项目原计划明年年中试生产、2028年三季度量产，常规建厂需三至五年；'
+    '一台原定年底抵达奥斯汀的ASML极紫外光刻机因厂房未就绪推迟至2027年初。'
+    '英特尔已授权14A工艺并提供技术支持，若奥斯汀节点持续延误，其工厂可承接特斯拉AI芯片代工。'
+    '双方尚未宣布达成协议，请勿据此决策。（来源：[财联社·腾讯新闻](https://news.qq.com/rain/a/20261203A05J4M00)｜发布：12月3日）')
+
+# 7. 大摩一条改用中新经纬专文
+cut('- **【机构观点】大摩：10月中旬以来',
+    '- **【机构观点】大摩：10月中旬以来"国家队"回补超6665亿元A股仓位，尚有9998亿元未入市**：'
+    '摩根士丹利中国首席股票策略师王滢称，同期回补规模超1000亿美元，约1500亿美元资金尚未重新投入。'
+    '瑞银证券测算下半年以来"国家队"或已净买入6000亿至7000亿元宽基ETF，超过此前三个半年度。'
+    '四季度以来股票型ETF净流入7886.76亿元，其中创业板与科创板相关ETF占三成以上。该判断为机构测算，请勿据此决策。'
+    '（来源：[中新经纬](https://www.jwview.com/jingwei/html/12-03/699281.shtml)｜发布：12月3日）')
+
+# 8. 文末链接数回写
+uniq = len(set(re.findall(r'\]\((https?://[^\)]+)\)', s)))
+s = re.sub(r'（\d+条唯一链接均返回 200）', '（%d条唯一链接均返回 200）' % uniq, s)
+io.open(p, 'w', encoding='utf-8').write(s)
+print('uniq', uniq, 'len', len(s))

@@ -1,1 +1,110 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uCiMgLSotIGNvZGluZzogdXRmLTggLSotCiIiIgrlm57lvZLmtYvor5XvvJpkcmFmdGNoZWNrIOS4jiBzZWxmY2hlY2sg5Y+j5b6E5LiA6Ie05oCnCj09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQrov5DooYzvvJpweXRob24gdGVzdHMvdGVzdF9kcmFmdGNoZWNrX3Bhcml0eS5weQoK44CQ6L+Z5Liq5rWL6K+V5Li65LuA5LmI5a2Y5Zyo44CRCmRyYWZ0Y2hlY2sucHkg5pivIDIwMjYtMTItMDQg5paw5bu655qE6LW36I2J5pyf5bel5YW344CC5YaZ5a6D55qE5b2T5aSp77yMCuaIkeWcqCLlj6PlvoTliIblrrYi6L+Z5Lu25LqL5LiK6L+e5qC95LiJ5qyh77yaCgogIOKRoCDpobnnm67nrKblj7fnrpfov5vlrZfmlbAg4oaSIHNlbGZjaGVjayDmiqUgMTk544CBZHJhZnRjaGVjayDmiqUgMjAwCiAg4pGhIOeroOiKguato+WImeeUqCBgXiMjYO+8jHNlbGZjaGVjayDnlKggYF4jezIsM31gCiAg4pGiIOi2hemZkOWIpOaNrueUqCBgPj1g77yMc2VsZmNoZWNrIOeUqCBgPmAKCuS4ieasoemDveaYryoq55yf5a6e56i/5LiK56Kw5ben5rKh5pq06Zyy44CB5YWo6Z2g5oiR5LqL5ZCO5omN5Y+R546wKirjgIIK6ICMIuaIkeS/neivgeWGmeWvueS6hiLmmK/lj6Xnqbror53igJTigJTmiYDku6UgZHJhZnRjaGVjayDlhoXnva7kuoYgLS1zZWxmdGVzdO+8jArmnKzmtYvor5XliJnotJ/otKPkv53or4HpgqPkuKroh6rmo4AqKuacrOi6q+ayoeiiq+aUueWdjyoq44CCCgrjgJDmnIDlhbPplK7nmoTkuIDmnaHmlZnorq3vvJroh6rmo4Dlv4Xpobvpqozor4Hlt6XlhbfnmoTnnJ/lrp7ovpPlh7rjgJEKLS1zZWxmdGVzdCDnrKzkuozlsYLliJ3niYjnlKggYHYgPiBjYXBgIOiHquW3semHjeeul+i2hemZkOmbhuWQiO+8jArogIzkuI3mmK/or7sgYW5hbHl6ZSgpIOWunumZheS6p+WHuueahCBwcm9ibGVtc+OAggrkuo7mmK/miorliKTmja7mlLnlnY/miJAgYD49YCDlkI7vvIzoh6rmo4DnhafmoLfmiqUi5LiA6Ie0IuKAlOKAlAoqKuWug+mqjOeahOaYryLmjIkgc2VsZmNoZWNrIOeahOWIpOaNrueul+S8muaAjuagtyLvvIzkuI3mmK8i5pys6ISa5pys5a6e6ZmF5oCO5LmI5YikIioq44CCCuiHquajgOmqjOeahOS4jeaYr+W3peWFt+eahOecn+Wunui+k+WHuu+8jOWwseetieS6juayoemqjOOAggrmnKzmtYvor5XnlKjotJ/lkJHmoLfmnKzkuJPpl6jnm6/ov5nkuIDmnaHvvJrmlLnlnY/liKTmja7lkI7vvIzoh6rmo4Dlv4XpobvmiqXplJnjgIIKCuWIpOWumuagh+WHhu+8mgogIOato+WQke+8mi0tc2VsZnRlc3Qg6L+U5ZueIDAKICDotJ/lkJHvvJrmlLnlnY/lrZfmlbAgLyDliKTmja4gLyDnq6DoioLmraPliJnlkI7vvIwtLXNlbGZ0ZXN0IOW/hemhu+i/lOWbniAxCiIiIgppbXBvcnQgb3MKaW1wb3J0IHJlCmltcG9ydCBzaHV0aWwKaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHN5cwppbXBvcnQgdGVtcGZpbGUKCkhFUkUgPSBvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSkKQkFTRSA9IG9zLnBhdGguZGlybmFtZShIRVJFKQpUQVJHRVQgPSBvcy5wYXRoLmpvaW4oQkFTRSwgImRyYWZ0Y2hlY2sucHkiKQoKRkFJTCA9IFtdCgoKZGVmIHJ1bl9zZWxmdGVzdChzY3JpcHRfcGF0aCk6CiAgICByID0gc3VicHJvY2Vzcy5ydW4oW3N5cy5leGVjdXRhYmxlLCBzY3JpcHRfcGF0aCwgIi0tc2VsZnRlc3QiXSwKICAgICAgICAgICAgICAgICAgICAgICBjYXB0dXJlX291dHB1dD1UcnVlLCB0ZXh0PVRydWUsIGN3ZD1CQVNFKQogICAgcmV0dXJuIHIucmV0dXJuY29kZSwgci5zdGRvdXQKCgpkZWYgYnJva2VuKHRtcGRpciwgcGF0Y2gpOgogICAgIiIi5aSN5Yi25LiA5Lu9IGRyYWZ0Y2hlY2sucHkg5bm25omT5LiK56C05Z2P6KGl5LiB77yM6L+U5Zue6Lev5b6E44CCIiIiCiAgICBkc3QgPSBvcy5wYXRoLmpvaW4odG1wZGlyLCAiZHJhZnRjaGVjay5weSIpCiAgICBzaHV0aWwuY29weShUQVJHRVQsIGRzdCkKICAgIHMgPSBvcGVuKGRzdCwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpCiAgICBmb3Igb2xkLCBuZXcgaW4gcGF0Y2g6CiAgICAgICAgaWYgb2xkIG5vdCBpbiBzOgogICAgICAgICAgICBGQUlMLmFwcGVuZChmIuihpeS4geacquWRveS4re+8iOiEmuacrOW3suaUueWKqO+8n++8ie+8mntvbGRbOjUwXX0iKQogICAgICAgICAgICByZXR1cm4gTm9uZQogICAgICAgIHMgPSBzLnJlcGxhY2Uob2xkLCBuZXcpCiAgICBvcGVuKGRzdCwgInciLCBlbmNvZGluZz0idXRmLTgiLCBuZXdsaW5lPSJcbiIpLndyaXRlKHMpCiAgICByZXR1cm4gZHN0CgoKZGVmIG1haW4oKToKICAgICMgLS0tLS0tLS0tLSDmraPlkJEgLS0tLS0tLS0tLQogICAgcmMsIG91dCA9IHJ1bl9zZWxmdGVzdChUQVJHRVQpCiAgICBpZiByYyAhPSAwOgogICAgICAgIEZBSUwuYXBwZW5kKGYi5q2j5ZCR5aSx6LSl77yaLS1zZWxmdGVzdCDlupTov5Tlm54gMO+8jOWunuW+lyB7cmN9XG57b3V0fSIpCiAgICBlbHNlOgogICAgICAgIHByaW50KCIgIOKckyDmraPlkJHvvJrlvZPliY3lj6PlvoTkuI4gc2VsZmNoZWNrIOS4gOiHtCIpCgogICAgdG1wID0gdGVtcGZpbGUubWtkdGVtcChwcmVmaXg9ImRjX3Bhcml0eV8iKQogICAgdHJ5OgogICAgICAgIGNhc2VzID0gWwogICAgICAgICAgICAoIuWtl+aVsOWPo+W+hOaUueWdj++8iCsx77yJIiwKICAgICAgICAgICAgIFsoIiAgICAgICAgICAgIG4gPSBwbGFpbl9sZW4ocykiLCAiICAgICAgICAgICAgbiA9IHBsYWluX2xlbihzKSArIDEiKV0pLAogICAgICAgICAgICAoIui2hemZkOWIpOaNruaUueaIkCA+PSIsCiAgICAgICAgICAgICBbKCIgICAgICAgICAgICBpZiBub3QgaXNfc2tpbSBhbmQgbiA+IGNhcDoiLAogICAgICAgICAgICAgICAiICAgICAgICAgICAgaWYgbm90IGlzX3NraW0gYW5kIG4gPj0gY2FwOiIpXSksCiAgICAgICAgICAgICgi56ug6IqC5q2j5YiZ5pS55Z2PIiwKICAgICAgICAgICAgIFsoJ1NFQ19SRSA9IHJlLmNvbXBpbGUociJeI3syLDN9XFxzKicsCiAgICAgICAgICAgICAgICdTRUNfUkUgPSByZS5jb21waWxlKHIiXiN7NH1cXHMqJyldKSwKICAgICAgICBdCiAgICAgICAgZm9yIG5hbWUsIHBhdGNoIGluIGNhc2VzOgogICAgICAgICAgICBwID0gYnJva2VuKHRtcCwgcGF0Y2gpCiAgICAgICAgICAgIGlmIG5vdCBwOgogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgcmMsIG91dCA9IHJ1bl9zZWxmdGVzdChwKQogICAgICAgICAgICBpZiByYyA9PSAxOgogICAgICAgICAgICAgICAgcHJpbnQoZiIgIOKckyDotJ/lkJHjgIx7bmFtZX3jgI3vvJroh6rmo4DmraPnoa7miqXplJkiKQogICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgRkFJTC5hcHBlbmQoZiLotJ/lkJHjgIx7bmFtZX3jgI3vvJroh6rmo4DlupTov5Tlm54gMe+8jOWunuW+lyB7cmN94oCU4oCUIgogICAgICAgICAgICAgICAgICAgICAgICAgICAgZiLor7TmmI7oh6rmo4DmsqHmnInnu5Hlrprlt6XlhbfnmoTnnJ/lrp7ovpPlh7pcbntvdXRbOjQwMF19IikKICAgIGZpbmFsbHk6CiAgICAgICAgc2h1dGlsLnJtdHJlZSh0bXAsIGlnbm9yZV9lcnJvcnM9VHJ1ZSkKCiAgICBwcmludCgiLSIgKiA2MCkKICAgIGlmIEZBSUw6CiAgICAgICAgcHJpbnQoZiLinJcge2xlbihGQUlMKX0g6aG55aSx6LSl77yaIikKICAgICAgICBmb3IgZiBpbiBGQUlMOgogICAgICAgICAgICBwcmludCgiICAgIiwgZikKICAgICAgICByZXR1cm4gMQogICAgcHJpbnQoIuKckyDlhajpg6jpgJrov4fvvJrlj6PlvoTkuIDoh7TmgKfoh6rmo4DmnInmlYjvvIzkuJTog73mipPkvY/kuInnsbvliIblrrYiKQogICAgcmV0dXJuIDAKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgc3lzLmV4aXQobWFpbigpKQo=
+#!/usr/bin/env python
+# -*- coding: utf-8 -*-
+"""
+回归测试：draftcheck 与 selfcheck 口径一致性
+=============================================
+运行：python tests/test_draftcheck_parity.py
+
+【这个测试为什么存在】
+draftcheck.py 是 2026-12-04 新建的起草期工具。写它的当天，
+我在"口径分家"这件事上连栽三次：
+
+  ① 项目符号算进字数 → selfcheck 报 199、draftcheck 报 200
+  ② 章节正则用 `^##`，selfcheck 用 `^#{2,3}`
+  ③ 超限判据用 `>=`，selfcheck 用 `>`
+
+三次都是**真实稿上碰巧没暴露、全靠我事后才发现**。
+而"我保证写对了"是句空话——所以 draftcheck 内置了 --selftest，
+本测试则负责保证那个自检**本身没被改坏**。
+
+【最关键的一条教训：自检必须验证工具的真实输出】
+--selftest 第二层初版用 `v > cap` 自己重算超限集合，
+而不是读 analyze() 实际产出的 problems。
+于是把判据改坏成 `>=` 后，自检照样报"一致"——
+**它验的是"按 selfcheck 的判据算会怎样"，不是"本脚本实际怎么判"**。
+自检验的不是工具的真实输出，就等于没验。
+本测试用负向样本专门盯这一条：改坏判据后，自检必须报错。
+
+判定标准：
+  正向：--selftest 返回 0
+  负向：改坏字数 / 判据 / 章节正则后，--selftest 必须返回 1
+"""
+import os
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+BASE = os.path.dirname(HERE)
+TARGET = os.path.join(BASE, "draftcheck.py")
+
+FAIL = []
+
+
+def run_selftest(script_path):
+    r = subprocess.run([sys.executable, script_path, "--selftest"],
+                       capture_output=True, text=True, cwd=BASE)
+    return r.returncode, r.stdout
+
+
+def broken(tmpdir, patch):
+    """复制一份 draftcheck.py 并打上破坏补丁，返回路径。"""
+    dst = os.path.join(tmpdir, "draftcheck.py")
+    shutil.copy(TARGET, dst)
+    s = open(dst, encoding="utf-8").read()
+    for old, new in patch:
+        if old not in s:
+            FAIL.append(f"补丁未命中（脚本已改动？）：{old[:50]}")
+            return None
+        s = s.replace(old, new)
+    open(dst, "w", encoding="utf-8", newline="\n").write(s)
+    return dst
+
+
+def main():
+    # ---------- 正向 ----------
+    rc, out = run_selftest(TARGET)
+    if rc != 0:
+        FAIL.append(f"正向失败：--selftest 应返回 0，实得 {rc}\n{out}")
+    else:
+        print("  ✓ 正向：当前口径与 selfcheck 一致")
+
+    tmp = tempfile.mkdtemp(prefix="dc_parity_")
+    try:
+        cases = [
+            ("字数口径改坏（+1）",
+             [("            n = plain_len(s)", "            n = plain_len(s) + 1")]),
+            ("超限判据改成 >=",
+             [("            if not is_skim and n > cap:",
+               "            if not is_skim and n >= cap:")]),
+            ("章节正则改坏",
+             [('SEC_RE = re.compile(r"^#{2,3}\\s*',
+               'SEC_RE = re.compile(r"^#{4}\\s*')]),
+        ]
+        for name, patch in cases:
+            p = broken(tmp, patch)
+            if not p:
+                continue
+            rc, out = run_selftest(p)
+            if rc == 1:
+                print(f"  ✓ 负向「{name}」：自检正确报错")
+            else:
+                FAIL.append(f"负向「{name}」：自检应返回 1，实得 {rc}——"
+                            f"说明自检没有绑定工具的真实输出\n{out[:400]}")
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+    print("-" * 60)
+    if FAIL:
+        print(f"✗ {len(FAIL)} 项失败：")
+        for f in FAIL:
+            print("   ", f)
+        return 1
+    print("✓ 全部通过：口径一致性自检有效，且能抓住三类分家")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

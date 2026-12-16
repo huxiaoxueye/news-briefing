@@ -1,1 +1,21 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IHJlLCBpbwpwID0gciJDOi9Vc2Vycy9BZG1pbmlzdHJhdG9yL1dvcmtCdWRkeS9zcGFjZXMvMjAyNl8xMV8xOV8yMS0wOS0yMS/nvJbovpHpg6gvMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDMubWQiCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQpiZWZvcmUgPSBsZW4ocykKCmFuY2hvciA9ICItICoq576O6IKh55uY5ZCO5LiJ5aSn6IKh5oyH5pyf6LSn6b2Q6LeMIgppID0gcy5maW5kKGFuY2hvcikKYXNzZXJ0IGkgPiAwCm5ldyA9ICgiLSAqKkHogqExMOWPquS4u+a1geaMh+aVsOmbhuS4reiwg+aVtOaIkOS7veiCoe+8jDEuNzLkuIfkur/lhYPooqvliqjln7rph5HlsIblho3phY3nva4qKu+8miIKICAgICAgICLmsqrmt7EzMDDmm7TmjaIzMOWPquagt+acrO+8iOeUteWtkOihjOS4muiwg+WFpTE15Y+q44CB5Y2g5LiA5Y2K77yM5L+h5oGv5oqA5pyv5p2D6YeN5Y2HMi4xM+S4queZvuWIhueCue+8ie+8jCIKICAgICAgICLkuK3or4E1MDDmjaI1MOWPquOAgeS4reivgTEwMDDmjaIxMDDlj6rvvIzkuK3or4FBNTAw5o2iNDDlj6rvvIzkuIror4E1MOOAgeS4iuivgTE4MOOAgeenkeWImzUw5ZCM5q2l6LCD5pW077yMIgogICAgICAgIuWdh+iHqjEy5pyIMTHml6XmlLbluILlkI7nlJ/mlYjjgIIiCiAgICAgICAi77yI5p2l5rqQ77yaW+ivgeWIuOaXtuaKpV0oaHR0cHM6Ly9lcGFwZXIuc3Rjbi5jb20vY29uLzIwMjYxMi8wMy9jb250ZW50XzMwMDI4MzcuaHRtbCnvvZzop4HmiqXvvJoxMuaciDPml6XvvIlcblxuIikKcyA9IHNbOmldICsgbmV3ICsgc1tpOl0KCnVuaXEgPSBsZW4oc2V0KHJlLmZpbmRhbGwociJcXVwoKGh0dHBzPzovL1teXCldKylcKSIsIHMpKSkKcyA9IHJlLnN1YihyIu+8iFxkK+adoeWUr+S4gOmTvuaOpeWdh+i/lOWbniAyMDDvvIkiLCAi77yIJWTmnaHllK/kuIDpk77mjqXlnYfov5Tlm54gMjAw77yJIiAlIHVuaXEsIHMpCmlvLm9wZW4ocCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZShzKQpwcmludCgibGVuIiwgYmVmb3JlLCAiLT4iLCBsZW4ocyksICJ8IHVuaXEiLCB1bmlxKQpwcmludCgiY250Iiwgcy5jb3VudCgiQeiCoTEw5Y+q5Li75rWB5oyH5pWw6ZuG5Lit6LCD5pW05oiQ5Lu96IKhIikp
+# -*- coding: utf-8 -*-
+import re, io
+p = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻午报_2026-12-03.md"
+s = io.open(p, encoding="utf-8").read()
+before = len(s)
+
+anchor = "- **美股盘后三大股指期货齐跌"
+i = s.find(anchor)
+assert i > 0
+new = ("- **A股10只主流指数集中调整成份股，1.72万亿元被动基金将再配置**："
+       "沪深300更换30只样本（电子行业调入15只、占一半，信息技术权重升2.13个百分点），"
+       "中证500换50只、中证1000换100只，中证A500换40只，上证50、上证180、科创50同步调整，"
+       "均自12月11日收市后生效。"
+       "（来源：[证券时报](https://epaper.stcn.com/con/202612/03/content_3002837.html)｜见报：12月3日）\n\n")
+s = s[:i] + new + s[i:]
+
+uniq = len(set(re.findall(r"\]\((https?://[^\)]+)\)", s)))
+s = re.sub(r"（\d+条唯一链接均返回 200）", "（%d条唯一链接均返回 200）" % uniq, s)
+io.open(p, "w", encoding="utf-8").write(s)
+print("len", before, "->", len(s), "| uniq", uniq)
+print("cnt", s.count("A股10只主流指数集中调整成份股"))

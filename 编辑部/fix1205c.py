@@ -1,1 +1,25 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBzeXMKcCA9IHIiQzovVXNlcnMvQWRtaW5pc3RyYXRvci9Xb3JrQnVkZHkvc3BhY2VzLzIwMjZfMTFfMTlfMjEtMDktMjEv57yW6L6R6YOoLzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+WNiOaKpV8yMDI2LTEyLTA1Lm1kIgpzID0gaW8ub3BlbihwLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKCnJlcHMgPSBbCiAoIioq6LGq5aiB6ZuG5Zui5oufODQuMjnkur/lhYPnjrDph5HmlLbotK3pla3oiq/lhYnnlLUiLAogICctICoq6LGq5aiB6ZuG5Zui5oufODQuMjnkur/lhYPnjrDph5HmlLbotK3pla3oiq/lhYnnlLU5OS4xNjcxJeiCoeS7ve+8jOiRo+S6i+S8muW3sumAmui/hyoq77yaMTLmnIg05pel5YWs5Y+45LiOQkVN562JNDnlkI3ogqHkuJznrb7nuqbvvIzku6UxMC4xN+WFgy/ogqHlj5forqk4MjgsODEzLDQ1MOiCoe+8jOWvueS7tzg0Miw5MDMuMjc4N+S4h+WFg++8jOWcqOiRo+S6i+S8muadg+mZkOWGheaXoOmcgOiCoeS4nOS8muWuoeiuruOAguagh+eahOS4uua/gOWFieWZqOiKr+eJh+WPiuWFiea6kOaooee7hElETeWOguWVhu+8jOS4u+S6p0NXLURGQua/gOWFieWZqO+8jOWPr+a7oei2szgwMEfjgIExLjZU5YWJ5qih5Z2X5YWJ5rqQ6ZyA5rGC44CC5Lic5rSy6K+E5Lyw5pS255uK5rOV57uZ5Ye66IKh5Lic5p2D55uKODkuNTLkur/lhYPvvIzlop7lgLznjoc4NzEuMjUl44CC77yI5p2l5rqQ77yaW+S4iua1t+ivgeWIuOaKpV0oaHR0cHM6Ly9wYXBlci5jbnN0b2NrLmNvbS9odG1sLzIwMjYtMTIvMDUvY29udGVudF8yMjk4MzkyLmh0bSnvvZwxMuaciDXml6Xop4HmiqXvvIknKSwKCiAoIioq576O6IKh5LiJ5aSn5oyH5pWw6ZuG5L2T5pS26LeMIiwKICAnLSAqKue+juiCoeS4ieWkp+aMh+aVsOmbhuS9k+aUtui3jO+8jOe6s+aMh+i3jDIuMzcl44CB6LS55Z+O5Y2K5a+85L2T5oyH5pWw6LeMNi40JSoq77ya576O5LicMTLmnIg05pel77yM6YGT5oyH6LeMMC43NyXmiqU1MDc2MC43OeeCue+8jOagh+aZrjUwMOi3jDEuNDcl5oqlNzI5Ny4wN+eCue+8jOe6s+aMh+i3jDIuMzcl5oqlMjQxODYuNzjngrnjgILoi7HkvJ/ovr7ot4zov5E4JeOAgUFSTei3jOi2hTEwJeOAgUFNROi3jOi2hTgl77yM55Sy6aqo5paHNeW5tOacn0NEU+inpuWPiuWIm+e6quW9lTM4NeS4quWfuueCueOAguS4reamguiCoemHkem+meaMh+aVsOi3jDEuMDgl77yMMTDlubTmnJ/nvo7lgLrmlLbnm4rnjoflm57okL3oh7M1LjAyJeOAgu+8iOadpea6kO+8mlvmr4/ml6Xnu4/mtY7mlrDpl7vCt+iFvuiur+aWsOmXu10oaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjEyMDVBMDVVUUEwMCnvvZwxMuaciDXml6XvvIknKSwKCiAoIioq5Y2O6ZSQ57K+5a+G5oufNy4y5Lq/5YWD5pS26LSt5piO5ZKM6YCa6L6+MTAwJeiCoeadg+WIh+WFpVBDQumSu+mSiCIsCiAgJy0gKirljY7plJDnsr7lr4bmi583LjLkur/lhYPmlLbotK3mmI7lkozpgJrovr4xMDAl6IKh5p2D5YiH5YWlUENC6ZK76ZKI77yMMTLmnIg35pel5aSN54mMKirvvJrlhazlj7jmi5/ku6Xlj5HooYzogqHku73lj4rmlK/ku5jnjrDph5HmlrnlvI/otK3kubDmsZ/opb/mmI7lkozpgJrovr7nsr7lt6UxMDAl6IKh5p2D5bm25Yuf6YWN5aWX6LWE6YeR77yM5Yid5q2l5Lqk5piT5Lu357qmNy4y5Lq/5YWD77yM5Y+R6KGM5Lu3NjAuMjTlhYMv6IKh44CC5qCH55qEMjAyNuW5tOS4iuWNiuW5tOWHgOWIqTg2OS4zOOS4h+WFg++8m+S6pOaYk+aWueaJv+ivujIwMjfigJQyMDI55bm05YeA5Yip5LiN5L2O5LqONDUwMOS4h+WFg+OAgTYwMDDkuIflhYPjgIE3NTAw5LiH5YWD44CC6IKh56WoMTLmnIg35pel5byA5biC5aSN54mM44CC77yI5p2l5rqQ77yaW+ivgeWIuOaXpeaKpV0oaHR0cDovL2VwYXBlci56cXJiLmNuL2h0bWwvMjAyNi0xMi8wNS9jb250ZW50XzEyOTMwNDkuaHRtKe+9nDEy5pyINeaXpeingeaKpe+8iScpLApdCmxpbmVzID0gcy5zcGxpdCgiXG4iKQpmb3IgYW5jaG9yLCBuZXdsaW5lIGluIHJlcHM6CiAgICBvayA9IEZhbHNlCiAgICBmb3IgaSwgbG4gaW4gZW51bWVyYXRlKGxpbmVzKToKICAgICAgICBpZiBsbi5zdGFydHN3aXRoKCItICIpIGFuZCBhbmNob3IgaW4gbG46CiAgICAgICAgICAgIGxpbmVzW2ldID0gbmV3bGluZTsgb2sgPSBUcnVlOyBicmVhawogICAgaWYgbm90IG9rOgogICAgICAgIHByaW50KCJNSVNTOiIsIGFuY2hvcik7IHN5cy5leGl0KDEpCmlvLm9wZW4ocCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZSgiXG4iLmpvaW4obGluZXMpKQpwcmludCgiZG9uZSIp
+# -*- coding: utf-8 -*-
+import io, sys
+p = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻午报_2026-12-05.md"
+s = io.open(p, encoding="utf-8").read()
+
+reps = [
+ ("**豪威集团拟84.29亿元现金收购镭芯光电",
+  '- **豪威集团拟84.29亿元现金收购镭芯光电99.1671%股份，董事会已通过**：12月4日公司与BEM等49名股东签约，以10.17元/股受让828,813,450股，对价842,903.2787万元，在董事会权限内无需股东会审议。标的为激光器芯片及光源模组IDM厂商，主产CW-DFB激光器，可满足800G、1.6T光模块光源需求。东洲评估收益法给出股东权益89.52亿元，增值率871.25%。（来源：[上海证券报](https://paper.cnstock.com/html/2026-12/05/content_2298392.htm)｜12月5日见报）'),
+
+ ("**美股三大指数集体收跌",
+  '- **美股三大指数集体收跌，纳指跌2.37%、费城半导体指数跌6.4%**：美东12月4日，道指跌0.77%报50760.79点，标普500跌1.47%报7297.07点，纳指跌2.37%报24186.78点。英伟达跌近8%、ARM跌超10%、AMD跌超8%，甲骨文5年期CDS触及创纪录385个基点。中概股金龙指数跌1.08%，10年期美债收益率回落至5.02%。（来源：[每日经济新闻·腾讯新闻](https://news.qq.com/rain/a/20261205A05UQA00)｜12月5日）'),
+
+ ("**华锐精密拟7.2亿元收购明和通达100%股权切入PCB钻针",
+  '- **华锐精密拟7.2亿元收购明和通达100%股权切入PCB钻针，12月7日复牌**：公司拟以发行股份及支付现金方式购买江西明和通达精工100%股权并募配套资金，初步交易价约7.2亿元，发行价60.24元/股。标的2026年上半年净利869.38万元；交易方承诺2027—2029年净利不低于4500万元、6000万元、7500万元。股票12月7日开市复牌。（来源：[证券日报](http://epaper.zqrb.cn/html/2026-12/05/content_1293049.htm)｜12月5日见报）'),
+]
+lines = s.split("\n")
+for anchor, newline in reps:
+    ok = False
+    for i, ln in enumerate(lines):
+        if ln.startswith("- ") and anchor in ln:
+            lines[i] = newline; ok = True; break
+    if not ok:
+        print("MISS:", anchor); sys.exit(1)
+io.open(p, "w", encoding="utf-8").write("\n".join(lines))
+print("done")

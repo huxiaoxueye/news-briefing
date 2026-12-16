@@ -1,1 +1,10 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnAgPSAnMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDgubWQnCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQphbmNob3IgPSAnLSAqKklURVLpppbkuKror4rmlq3lsY/olL3mqKHlnZflrozmiJDliLbpgKDlubbkuqTku5gnCmFzc2VydCBzLmNvdW50KGFuY2hvcikgPT0gMQpuZXcgPSAnLSAqKuW+rui9r+iHqueglOaooeWei+etlueVpei9rOWQkSLlv6vpgJ/ot5/ov5si77yM6IuP6I6x5pu856ew5pyJ5oSP5q+UT3BlbkFJ44CBQW50aHJvcGlj6JC95ZCO5Lik5Yiw5LiJ5Liq5pyIKirvvJrlhbbliKTmlq3mmK/ov73msYLnu53lr7nliY3msr/nmoTku6Pku7fov4fpq5jvvIzmlLnku6XmiJDmnKzlj6/mjqfnmoTot5/ov5vkv53mjIHog73lipvmjIHnu63mj5DljYfjgILlkIzml7bpgI/pnLLorqHliJLku6Xmr5TnjrDmnInop4TmqKHlpKcxMDAw5YCN55qE566X5Yqb6K6t57uD5qih5Z6L44CC57qz5b635ouJ5q2k5YmN5Lqm56ew77yM5b6u6L2v55uu5qCH5LiN5piv5q+P6aG55Lu75Yqh6YO96LCD55So5pyA5by65qih5Z6L77yM6ICM5piv5oyJ5Lu75Yqh5Yy56YWN566X5Yqb5LiO5oiQ5pys44CC77yI5p2l5rqQ77yaW+S4nOaWuei0ouWvjMK356ys5LiA6LSi57uPXShodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjA4Mzk0OTkwMTkzNS5odG1sKe+9nDEy5pyIOOaXpTExOjU377yJXG5cbicKcyA9IHMucmVwbGFjZShhbmNob3IsIG5ldyArIGFuY2hvcikKaW8ub3BlbihwLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMpCnByaW50KCdhZGRlZCcpCg==
+# -*- coding: utf-8 -*-
+import io
+p = '05_归档/2026-12/新闻午报_2026-12-08.md'
+s = io.open(p, encoding='utf-8').read()
+anchor = '- **ITER首个诊断屏蔽模块完成制造并交付'
+assert s.count(anchor) == 1
+new = '- **微软自研模型策略转向"快速跟进"，苏莱曼称有意比OpenAI、Anthropic落后两到三个月**：其判断是追求绝对前沿的代价过高，改以成本可控的跟进保持能力持续提升。同时透露计划以比现有规模大1000倍的算力训练模型。纳德拉此前亦称，微软目标不是每项任务都调用最强模型，而是按任务匹配算力与成本。（来源：[东方财富·第一财经](https://finance.eastmoney.com/a/202612083949901935.html)｜12月8日11:57）\n\n'
+s = s.replace(anchor, new + anchor)
+io.open(p, 'w', encoding='utf-8').write(s)
+print('added')

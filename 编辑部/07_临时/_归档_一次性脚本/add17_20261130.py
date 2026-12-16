@@ -1,1 +1,25 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gciJDOi9Vc2Vycy9BZG1pbmlzdHJhdG9yL1dvcmtCdWRkeS9zcGFjZXMvMjAyNl8xMV8xOV8yMS0wOS0yMS/nvJbovpHpg6gvMDVf5b2S5qGjLzIwMjYtMTEv5paw6Ze75Y2I5oqlXzIwMjYtMTEtMzAubWQiCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQoKIyAxKSDlro/op4LmlL/nrZbvvJrnrKzkuZ3lsYrkuK3lm73kvIHkuJrorrrlnZsKYW5jaG9yMSA9ICItICoq6K+B55uR5Lya5pys5ZGo5bCG57uE57uH6aaW5om55Z+66YeR5YWs5Y+45LiK5oql5Zy65aSW6IKh5YC65oGS5a6a5q+U5L6L5oyH5pWw5Z+66YeRIgphZGQxID0gIiIiLSAqKuesrOS5neWxiuS4reWbveS8geS4muiuuuWdmzEx5pyIMzDml6XlnKjljJfkuqzkuL7ooYzvvIzkuLvpopjkuLoi5Lit5Zu95LyB5Lia77ya5oiY55Wl5byV6aKGIOWQkeaWsOWQkeS8mCLvvIzkvJrkuIrlsIblj5HluIPjgIrkuK3lpK7kvIHkuJrpq5jotKjph4/lj5HlsZXmiqXlkYrvvIgyMDI277yJ44CL5LiO44CK5Lit5aSu5LyB5Lia5rW35aSW5Y+R5bGV5oql5ZGK77yIMjAyNu+8ieOAi+OAgioqIOWbvei1hOWnlOatpOWJjeaKq+mcsu+8jOWOu+W5tOS7peadpeWQhOWkruS8geW8gOWxleaVtOWQiOmhueebrjExMDDkvZnkuKrjgIHmtonlj4rotYTkuqfnuqY2LjjkuIfkur/lhYPvvIzlhbbkuK3miJjnlaXmgKfmlrDlhbTkuqfkuJrpoobln58zODDkvZnkuKrjgIHljaAzNSXvvJvliLAyMDMw5bm05aSu5LyB5oiY5paw5Lqn5Lia5aKe5Yqg5YC85Y2g5q+U5YaN5o+Q5Y2HNeS4queZvuWIhueCueOAgu+8iOadpea6kO+8mlvnu4/mtY7lj4LogIPmiqVdKGh0dHA6Ly9qamNrYi54aW5odWFuZXQuY29tLzIwMjYxMTMwL2ViYWIxYmFhNGVlNjRlNTU5MWM0YzMwYzdhNDYxMjcwL2MuaHRtbCnvvZzml7bpl7TvvJoxMeaciDMw5pel77yJCgoiIiIKYXNzZXJ0IGFuY2hvcjEgaW4gcwpzID0gcy5yZXBsYWNlKGFuY2hvcjEsIGFkZDEgKyBhbmNob3IxLCAxKQoKIyAyKSDotKLnu4/mlrDpl7vvvJoyM+WPqkVURuiOt+aJuQphbmNob3IyID0gIi0gKirmja5DaG9pY2XmtYvnrpfvvIw55pyIMjjml6Xoh7MxMeaciDI35pel6IKh56Wo5Z6LRVRG5YeA5rWB5YWlIgphZGQyID0gIiIiLSAqKjEx5pyIMjfml6UyM+WPqkVURumbhuS4reiOt+aJue+8jOWQqzEw5Y+q56eR5Yib5Yib5Lia5Y2K5a+85L2TRVRG44CBN+WPquayqua3sea4r+eul+WKm0VURuOAgTblj6rkuK3or4HoiKrov5BFVEbvvIzkuIDlkajlhoXlrozmiJDlj5fnkIbkuI7mibnlpI3vvIzljZXmibnmrKHmlbDph4/kuLrov5HmnJ/kuYvmnIDjgIIqKiDkuInmnaHmjIfmlbDlnYfkuLrpppbmrKHlj5HooYzlnLrlhoXkuqflk4HnmoTmlrDmjIfmlbDvvIzmsqrmt7HmuK/nrpfliptFVEbmiormuK/ogqHkuI5B6IKh566X5Yqb6LWE5Lqn6KOF6L+b5ZCM5LiA56+u5a2Q44CC77yI5p2l5rqQ77yaW+ivgeWIuOaXtuaKpV0oaHR0cHM6Ly9kZW5neGlvbmd5aW5nQHN0Y24uY29tL2FydGljbGUvZGV0YWlsLzQzNTg1ODQuaHRtbCnvvZzml7bpl7TvvJoxMeaciDMw5pel77yJCgoiIiIKYXNzZXJ0IGFuY2hvcjIgaW4gcwphc3NlcnQgIjIz5Y+qRVRGIiBub3QgaW4gcwpzID0gcy5yZXBsYWNlKGFuY2hvcjIsIGFkZDIgKyBhbmNob3IyLCAxKQoKaW8ub3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMpCnByaW50KCJPSywgbGVuOiIsIGxlbihzKSk=
+# -*- coding: utf-8 -*-
+import io
+
+p = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-11/新闻午报_2026-11-30.md"
+s = io.open(p, encoding="utf-8").read()
+
+# 1) 宏观政策：第九届中国企业论坛
+anchor1 = "- **证监会本周将组织首批基金公司上报场外股债恒定比例指数基金"
+add1 = """- **第九届中国企业论坛11月30日在北京举行，主题为"中国企业：战略引领 向新向优"，会上将发布《中央企业高质量发展报告（2026）》与《中央企业海外发展报告（2026）》。** 国资委此前披露，去年以来各央企开展整合项目1100余个、涉及资产约6.8万亿元，其中战略性新兴产业领域380余个、占35%；到2030年央企战新产业增加值占比再提升5个百分点。（来源：[经济参考报](http://jjckb.xinhuanet.com/20261130/ebab1baa4ee64e5591c4c30c7a461270/c.html)｜时间：11月30日）
+
+"""
+assert anchor1 in s
+s = s.replace(anchor1, add1 + anchor1, 1)
+
+# 2) 财经新闻：23只ETF获批
+anchor2 = "- **据Choice测算，9月28日至11月27日股票型ETF净流入"
+add2 = """- **11月27日23只ETF集中获批，含10只科创创业半导体ETF、7只沪深港算力ETF、6只中证航运ETF，一周内完成受理与批复，单批次数量为近期之最。** 三条指数均为首次发行场内产品的新指数，沪深港算力ETF把港股与A股算力资产装进同一篮子。（来源：[证券时报](https://dengxiongying@stcn.com/article/detail/4358584.html)｜时间：11月30日）
+
+"""
+assert anchor2 in s
+assert "23只ETF" not in s
+s = s.replace(anchor2, add2 + anchor2, 1)
+
+io.open(p, "w", encoding="utf-8").write(s)
+print("OK, len:", len(s))

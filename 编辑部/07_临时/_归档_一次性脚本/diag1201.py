@@ -1,1 +1,24 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IHJlLCBzeXMKcCA9IHIiQzovVXNlcnMvQWRtaW5pc3RyYXRvci9Xb3JrQnVkZHkvc3BhY2VzLzIwMjZfMTFfMTlfMjEtMDktMjEv57yW6L6R6YOoLzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+WNiOaKpV8yMDI2LTEyLTAxLm1kIgpzID0gb3BlbihwLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKbGluZXMgPSBzLnNwbGl0KCJcbiIpCmN1ciA9ICIiCmNhcCA9IDIwMApmb3IgbG4gaW4gbGluZXM6CiAgICBtID0gcmUubWF0Y2gociJeIyNccypb5LiA5LqM5LiJ5Zub5LqU5YWt5LiD5YWr5Lmd5Y2BXSvjgIEoLispJCIsIGxuLnN0cmlwKCkpCiAgICBpZiBtOgogICAgICAgIGN1ciA9IG0uZ3JvdXAoMSkuc3RyaXAoKQogICAgICAgIGNhcCA9IDI1MCBpZiBjdXIgPT0gIueJueWIq+WFs+azqCIgZWxzZSAyMDAKICAgICAgICBjb250aW51ZQogICAgbSA9IHJlLm1hdGNoKHIiXlxzKlstKl1ccysoLispJCIsIGxuKQogICAgaWYgbm90IG0gb3IgY3VyIGluICgi5Y2I5oql6YCf6KeIIiwgIiIpOgogICAgICAgIGNvbnRpbnVlCiAgICBpdCA9IG0uZ3JvdXAoMSkKICAgIHBsYWluID0gcmUuc3ViKHIiW++8iChdXHMqXFtbXlxdXSpcXVwoW14pXSpcKVte77yJKV0qW++8iSldIiwgIiIsIGl0KQogICAgcGxhaW4gPSByZS5zdWIociJb77yIKF1ccypcW1teXF1dKlxdXChbXildKlwpXHMqW++8iSldIiwgIiIsIHBsYWluKQogICAgcGxhaW4gPSByZS5zdWIociJcWyhbXlxdXSopXF1cKFteKV0qXCkiLCByIlwxIiwgcGxhaW4pCiAgICBwbGFpbiA9IHJlLnN1YihyIlwqXCp8X198WypgPl0iLCAiIiwgcGxhaW4pCiAgICBjaGFycyA9IGxlbihyZS5zdWIociJccyIsICIiLCBwbGFpbikpCiAgICBmbGFnID0gIiEhQiEhIiBpZiBjaGFycyA+IGNhcCBlbHNlICgiICB+Q34iIGlmIGNoYXJzID4gY2FwKjAuOSBlbHNlICIgICBvayIpCiAgICBwcmludChmIntmbGFnfSB7Y2hhcnM6PjR9L3tjYXB9ICBbe2N1cn1dIHtyZS5zdWIocidbKl0nLCcnLGl0KVs6MjZdfSIp
+# -*- coding: utf-8 -*-
+import re, sys
+p = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻午报_2026-12-01.md"
+s = open(p, encoding="utf-8").read()
+lines = s.split("\n")
+cur = ""
+cap = 200
+for ln in lines:
+    m = re.match(r"^##\s*[一二三四五六七八九十]+、(.+)$", ln.strip())
+    if m:
+        cur = m.group(1).strip()
+        cap = 250 if cur == "特别关注" else 200
+        continue
+    m = re.match(r"^\s*[-*]\s+(.+)$", ln)
+    if not m or cur in ("午报速览", ""):
+        continue
+    it = m.group(1)
+    plain = re.sub(r"[（(]\s*\[[^\]]*\]\([^)]*\)[^）)]*[）)]", "", it)
+    plain = re.sub(r"[（(]\s*\[[^\]]*\]\([^)]*\)\s*[）)]", "", plain)
+    plain = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", plain)
+    plain = re.sub(r"\*\*|__|[*`>]", "", plain)
+    chars = len(re.sub(r"\s", "", plain))
+    flag = "!!B!!" if chars > cap else ("  ~C~" if chars > cap*0.9 else "   ok")
+    print(f"{flag} {chars:>4}/{cap}  [{cur}] {re.sub(r'[*]','',it)[:26]}")

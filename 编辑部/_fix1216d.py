@@ -1,1 +1,19 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KcCA9ICcwNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vml6nmiqVfMjAyNi0xMi0xNi5tZCcKcyA9IG9wZW4ocCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCgojIDEpIOWVhuWKoemDqOWPkeW4g+S8mumihOWRiiAtPiDlro/op4LmlL/nrZbmnKvlsL7vvIjmlL7lnKjmnIDlkI7kuIDkuKrlro/op4LmnaHnm67kuYvlkI7vvIzljbMg5Zub44CB6KGM5Lia5Yqo5oCBIOS5i+WJje+8iQphbmNob3IxID0gIi0tLVxuXG4jIyDlm5vjgIHooYzkuJrliqjmgIEiCmFkZDEgPSAiLSAqKuWVhuWKoemDqOWumuS6jjEy5pyIMTfml6XkuIvljYgz5pe25Li+6KGM5paw6Ze75Y+R5biD5LyaKirvvJrllYbliqHpg6jlsIbkuo4yMDI25bm0MTLmnIgxN+aXpe+8iOaYn+acn+Wbm++8ieS4i+WNiDPml7bkuL7ooYzmlrDpl7vlj5HluIPkvJrvvIzmlrDpl7vlj5HoqIDkurrku4vnu43ov5HmnJ/llYbliqHpoobln5/ph43ngrnlt6XkvZzmnInlhbPmg4XlhrXvvIzlubbnrZTorrDogIXpl67jgILvvIjmnaXmupDvvJpb5Lic5pa56LSi5a+MXShodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjE1Mzk1NTk5NzQ0MC5odG1sKe+9nOWPkeW4g++8mjEy5pyIMTXml6UxOTo1N++8iVxuXG4iCmFzc2VydCBhbmNob3IxIGluIHMKcyA9IHMucmVwbGFjZShhbmNob3IxLCBhZGQxICsgYW5jaG9yMSwgMSkKCiMgMikg5Y2O5aSn5Lmd5aSpIC0+IOWFrOWPuOaWsOmXu+acq+Wwvu+8iOWNgeOAgeeJueWIq+WFs+azqCDkuYvliY3vvIkKYW5jaG9yMiA9ICItLS1cblxuIyMg5YWr44CB5biC5Zy65Lyg6Ze7IgphZGQyID0gIi0gKirlpKfln7rph5Hlh4/mjIHljY7lpKfkuZ3lpKk1NDcuODfkuIfogqHvvIzmjIHogqHmr5TkvovpmY3oh7M1Ljk3JSoq77ya5Y2O5aSn5Lmd5aSp5YWs5ZGK77yM5oyB6IKhNSXku6XkuIrogqHkuJzlm73lrrbpm4bmiJDnlLXot6/kuqfkuJrmipXotYTln7rph5HvvIjlpKfln7rph5HvvInkuo4yMDI25bm0MTHmnIgy5pel6IezMTLmnIgxNeaXpemAmui/h+mbhuS4reernuS7t+e0r+iuoeWHj+aMgTU0Ny44NzI35LiH6IKh77yM5oyB6IKh5q+U5L6L55SxNi45NyXpmY3oh7M1Ljk3Je+8jOinpuWPijEl5pW05pWw5YCN5LiU5YeP5oyB6K6h5YiS5bey5a6e5pa95a6M5q+V77yb5aSn5Z+66YeR6Z2e5YWs5Y+45o6n6IKh6IKh5Lic44CB5a6e5o6n5Lq677yM5LiN5Lya5a+86Ie05o6n5Yi25p2D5Y+Y5pu044CC77yI5p2l5rqQ77yaW+W3qOa9rui1hOiur10oaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTE1LzEyMjU3Mjg2NTguUERGKe+9nOWPkeW4g++8mjEy5pyIMTXml6UxOToyOO+8iVxuXG4iCmFzc2VydCBhbmNob3IyIGluIHMKcyA9IHMucmVwbGFjZShhbmNob3IyLCBhZGQyICsgYW5jaG9yMiwgMSkKCnMgPSBzLnJlcGxhY2UoJ++8iDQ25p2h5ZSv5LiA6ZO+5o6l5Z2H6L+U5ZueIDIwMO+8iScsICfvvIg0OOadoeWUr+S4gOmTvuaOpeWdh+i/lOWbniAyMDDvvIknKQpvcGVuKHAsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKcHJpbnQoJ29rJykK
+# -*- coding: utf-8 -*-
+p = '05_归档/2026-12/新闻早报_2026-12-16.md'
+s = open(p, encoding='utf-8').read()
+
+# 1) 商务部发布会预告 -> 宏观政策末尾（放在最后一个宏观条目之后，即 四、行业动态 之前）
+anchor1 = "---\n\n## 四、行业动态"
+add1 = "- **商务部定于12月17日下午3时举行新闻发布会**：商务部将于2026年12月17日（星期四）下午3时举行新闻发布会，新闻发言人介绍近期商务领域重点工作有关情况，并答记者问。（来源：[东方财富](https://finance.eastmoney.com/a/202612153955997440.html)｜发布：12月15日19:57）\n\n"
+assert anchor1 in s
+s = s.replace(anchor1, add1 + anchor1, 1)
+
+# 2) 华大九天 -> 公司新闻末尾（十、特别关注 之前）
+anchor2 = "---\n\n## 八、市场传闻"
+add2 = "- **大基金减持华大九天547.87万股，持股比例降至5.97%**：华大九天公告，持股5%以上股东国家集成电路产业投资基金（大基金）于2026年11月2日至12月15日通过集中竞价累计减持547.8727万股，持股比例由6.97%降至5.97%，触及1%整数倍且减持计划已实施完毕；大基金非公司控股股东、实控人，不会导致控制权变更。（来源：[巨潮资讯](http://static.cninfo.com.cn/finalpage/2026-12-15/1225728658.PDF)｜发布：12月15日19:28）\n\n"
+assert anchor2 in s
+s = s.replace(anchor2, add2 + anchor2, 1)
+
+s = s.replace('（46条唯一链接均返回 200）', '（48条唯一链接均返回 200）')
+open(p, 'w', encoding='utf-8').write(s)
+print('ok')

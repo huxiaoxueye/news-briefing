@@ -1,1 +1,24 @@
-aW1wb3J0IHVybGxpYi5yZXF1ZXN0LCBzeXMsIHN1YnByb2Nlc3MsIG9zCmlkcyA9IHsKICfmgZLlsJroioLog70nOiAnaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTE1LzEyMjU3MjY2NTMuUERGJywKICflpKnmib/np5HmioAnOiAnaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTE1LzEyMjU3MjY1MjIuUERGJywKICfmsZ/lsbHogqHku70nOiAnaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTE1LzEyMjU3MjUzMzUuUERGJywKICfmtbflpKnnsr7lt6UnOiAnaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTE1LzEyMjU3MjM0MzEuUERGJywKICfkuJzojp7mjqfogqEnOiAnaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTE1LzEyMjU3MjUxNDIuUERGJywKICfmtbfljZfnn7/kuJonOiAnaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTE1LzEyMjU3MjY1NzIuUERGJywKfQpmb3IgaywgdSBpbiBpZHMuaXRlbXMoKToKICAgIHAgPSBmJ19wMTIxNV97a30ucGRmJwogICAgaWYgbm90IG9zLnBhdGguZXhpc3RzKHApOgogICAgICAgIHRyeToKICAgICAgICAgICAgcmVxID0gdXJsbGliLnJlcXVlc3QuUmVxdWVzdCh1LCBoZWFkZXJzPXsnVXNlci1BZ2VudCc6J01vemlsbGEvNS4wJ30pCiAgICAgICAgICAgIG9wZW4ocCwnd2InKS53cml0ZSh1cmxsaWIucmVxdWVzdC51cmxvcGVuKHJlcSwgdGltZW91dD0yMCkucmVhZCgpKQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICAgICAgcHJpbnQoaywgJ0RPV05MT0FEIEZBSUwnLCBlKTsgY29udGludWUKICAgIHRyeToKICAgICAgICBvdXQgPSBzdWJwcm9jZXNzLmNoZWNrX291dHB1dChbc3lzLmV4ZWN1dGFibGUsICdfcGRmdGV4dC5weScsIHBdLCB0aW1lb3V0PTYwKS5kZWNvZGUoJ3V0Zi04JywgJ2lnbm9yZScpCiAgICAgICAgb3V0ID0gJyAnLmpvaW4ob3V0LnNwbGl0KCkpCiAgICAgICAgcHJpbnQoJz09PT09JywgaywgbGVuKG91dCkpCiAgICAgICAgcHJpbnQob3V0Wzo5MDBdKQogICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOgogICAgICAgIHByaW50KGssICdQQVJTRSBGQUlMJywgZSkK
+import urllib.request, sys, subprocess, os
+ids = {
+ '恒尚节能': 'http://static.cninfo.com.cn/finalpage/2026-12-15/1225726653.PDF',
+ '天承科技': 'http://static.cninfo.com.cn/finalpage/2026-12-15/1225726522.PDF',
+ '江山股份': 'http://static.cninfo.com.cn/finalpage/2026-12-15/1225725335.PDF',
+ '海天精工': 'http://static.cninfo.com.cn/finalpage/2026-12-15/1225723431.PDF',
+ '东莞控股': 'http://static.cninfo.com.cn/finalpage/2026-12-15/1225725142.PDF',
+ '海南矿业': 'http://static.cninfo.com.cn/finalpage/2026-12-15/1225726572.PDF',
+}
+for k, u in ids.items():
+    p = f'_p1215_{k}.pdf'
+    if not os.path.exists(p):
+        try:
+            req = urllib.request.Request(u, headers={'User-Agent':'Mozilla/5.0'})
+            open(p,'wb').write(urllib.request.urlopen(req, timeout=20).read())
+        except Exception as e:
+            print(k, 'DOWNLOAD FAIL', e); continue
+    try:
+        out = subprocess.check_output([sys.executable, '_pdftext.py', p], timeout=60).decode('utf-8', 'ignore')
+        out = ' '.join(out.split())
+        print('=====', k, len(out))
+        print(out[:900])
+    except Exception as e:
+        print(k, 'PARSE FAIL', e)

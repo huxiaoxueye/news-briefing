@@ -1,1 +1,32 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gIjA3X+S4tOaXti/ml6XlpI3nm5jljaFfMjAyNi0xMi5tZCIKcyA9IGlvLm9wZW4ocCwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpCgpyb3cgPSAoInwgMjAyNi0xMi0wNyB8IOWNiOaKpSB8ICIKICAgICAgICIqKjExOjUwIOi1t+iNieOAgTEyOjEwOjA1IHN0YWdl44CBMTI6MTAg56uZ54K56YOo572y5a6M5oiQ77ybMTI6MzAg5ZCOIGZpbmlzaOOAgioqICIKICAgICAgICLnu4jnqL8gMTAvMTAg6IqC44CB6YCf6KeIIDgg5p2h44CB5q2j5paHIDU1IOadoeOAgTEzLDI1OSDlrZfjgIHmnaXmupDmoIfms6ggNTUg5aSE44CB6ZO+5o6lIDY077yI5ZSv5LiAIDUz77yJ44CBQTAvQjDjgIEiCiAgICAgICAiNTMvNTMg5YWoIDIwMOOAgeWGheWuueehruiupCA1MC81M++8iDMg5p2h5beo5r2uIFBERiDlt7LnlKggX3BkZnRleHQucHkg6YCQ5Lu95qC45a+56YeR6aKd6IKh5pWw77yJ44CCICIKICAgICAgICJ8IOacgOi0ueaXtueOr+iKgu+8muWwvumDqOaJq+aOoOihpeadoe+8iDEyOjA14oCUMTI6MDnvvIznuqYgNSDliIbpkp/vvInigJTigJQxMTo0NeKAlDExOjU4IOS4gOasoeaKk+WIsCA4IOadoeWAmemAie+8jCIKICAgICAgICLmnIDlkI7ooaXlhaUgNiDmnaHvvIjotL7ot4Pkuq3lm57lupTjgIHmtbfovr7ph4/kuqfov5vlsZXjgIHlsbHkuJzot6/moaUgMzIuNTQg5Lq/5Lit5qCH44CB5a6555m+6KWE6Ziz6ZKg55S15byA5bel44CB5Yac5Y+R6KGM5ZCR6Ziz6KKr5byA6Zmk5YWa57GN44CB5Lit6KGMIDM5MCDkur/kuoznuqfotYTmnKzlgLrjgIFBSSDlpKfmqKHlnovlkajosIPnlKjph4/jgIHlsI/nsbMgMTgg5a6a5qGj77yJ77yMIgogICAgICAgIuihpeadoei/nuW4puaUuemTvuaOpeaVsOS4jumHjeWLvueVmeeXlei3keS6hiAyIOi9ruOAguS+peW5uOi6sui/h++8mmBkaWZmY2hlY2sucHlgIOaKpeOAjOS6lOS4quaxh+e8luagj+ebruWdh+aXoOaWsOmhteOAje+8jCIKICAgICAgICLlt67pm4blrp7pmYXmsqHmiafooYzvvIzoi6XnhafjgIzml6DovpPlh7rvvJ3ml6DmvI/ph4fjgI3nkIbop6PvvIzmnKzmnJ/kvJrmlbTmrrXmvI/mjokgMTE6NDXigJQxMjowMCDnmoQgNiDmnaHpq5jls7Dlop7ph4/vvJsiCiAgICAgICAi6Z2g5omL5bel5omrIDfDlzI0IOW/q+iur+WwvumDqOihpeWbnuOAgiAiCiAgICAgICAifCDikaBgZGlmZmNoZWNrYCDmiqXjgIznqpflj6PlhoXml6DmsYfnvJbpobXjgI3ml7blv4Xpobvoh6rliqjpmY3nuqfkuLrjgIzmiasgN8OXMjQg5b+r6K6v5bC+6YOo44CN77yM5LiN6IO95Y+q5omT5Y2w5o+Q56S65bCx57uT5p2f77ybIgogICAgICAgIuKRoTExOjQ14oCUMTI6MDAg5piv5Y2I5oql56ys5LqM6auY5Lqn5q6177yI5pys5pyfIDYg5p2h56Gs5aKe6YeP6ZuG5Lit5LqO5q2k77yJ77yMMTI6MTAg5Ya757uT5LuN5aSq5pep77yM5pS5IDEyOjIw77ybIgogICAgICAgIuKRomAtLXN0YWdlYCDmr4/mrKHph43nva7nlZnnl5XljZXvvIzmnKzmnJ/ooaXnqL8gMiDova7ljbPph43li74gMiDmrKHvvIzpobvohJrmnKzljJbjgIIgfFxuIikKCiMg6L+95Yqg5Yiw6KGo5qC85pyr5bC+77yI5Zyo5pyA5ZCO5LiA6KGM5LmL5ZCO77yJCmxpbmVzID0gcy5zcGxpdCgiXG4iKQojIOaJvuWIsOacgOWQjuS4gOS4quS7pSB8IDIwMjYtIOW8gOWktOeahOihjAppZHggPSBOb25lCmZvciBpLCBsbiBpbiBlbnVtZXJhdGUobGluZXMpOgogICAgaWYgbG4uc3RhcnRzd2l0aCgifCAyMDI2LSIpOgogICAgICAgIGlkeCA9IGkKaWYgaWR4IGlzIE5vbmU6CiAgICBwcmludCgiTUlTUyBhbmNob3IiKQplbHNlOgogICAgbGluZXMuaW5zZXJ0KGlkeCArIDEsIHJvdy5yc3RyaXAoIlxuIikpCiAgICBpby5vcGVuKHAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUoIlxuIi5qb2luKGxpbmVzKSkKICAgIHByaW50KCJvayIp
+# -*- coding: utf-8 -*-
+import io
+
+p = "07_临时/日复盘卡_2026-12.md"
+s = io.open(p, encoding="utf-8").read()
+
+row = ("| 2026-12-07 | 午报 | "
+       "**11:50 起草、12:10:05 stage、12:10 站点部署完成；12:30 后 finish。** "
+       "终稿 10/10 节、速览 8 条、正文 55 条、13,259 字、来源标注 55 处、链接 64（唯一 53）、A0/B0、"
+       "53/53 全 200、内容确认 50/53（3 条巨潮 PDF 已用 _pdftext.py 逐份核对金额股数）。 "
+       "| 最费时环节：尾部扫掠补条（12:05—12:09，约 5 分钟）——11:45—11:58 一次抓到 8 条候选，"
+       "最后补入 6 条（贾跃亭回应、海达量产进展、山东路桥 32.54 亿中标、容百襄阳钠电开工、农发行向阳被开除党籍、中行 390 亿二级资本债、AI 大模型周调用量、小米 18 定档），"
+       "补条连带改链接数与重勾留痕跑了 2 轮。侥幸躲过：`diffcheck.py` 报「五个汇编栏目均无新页」，"
+       "差集实际没执行，若照「无输出＝无漏采」理解，本期会整段漏掉 11:45—12:00 的 6 条高峰增量；"
+       "靠手工扫 7×24 快讯尾部补回。 "
+       "| ①`diffcheck` 报「窗口内无汇编页」时必须自动降级为「扫 7×24 快讯尾部」，不能只打印提示就结束；"
+       "②11:45—12:00 是午报第二高产段（本期 6 条硬增量集中于此），12:10 冻结仍太早，改 12:20；"
+       "③`--stage` 每次重置留痕单，本期补稿 2 轮即重勾 2 次，须脚本化。 |\n")
+
+# 追加到表格末尾（在最后一行之后）
+lines = s.split("\n")
+# 找到最后一个以 | 2026- 开头的行
+idx = None
+for i, ln in enumerate(lines):
+    if ln.startswith("| 2026-"):
+        idx = i
+if idx is None:
+    print("MISS anchor")
+else:
+    lines.insert(idx + 1, row.rstrip("\n"))
+    io.open(p, "w", encoding="utf-8").write("\n".join(lines))
+    print("ok")

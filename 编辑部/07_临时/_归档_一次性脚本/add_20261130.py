@@ -1,1 +1,15 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnAgPSByJ0M6L1VzZXJzL0FkbWluaXN0cmF0b3IvV29ya0J1ZGR5L3NwYWNlcy8yMDI2XzExXzE5XzIxLTA5LTIxL+e8lui+kemDqC8wNV/lvZLmoaMvMjAyNi0xMS/mlrDpl7vljYjmiqVfMjAyNi0xMS0zMC5tZCcKcyA9IGlvLm9wZW4ocCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCgphbmNob3IgPSAiLSAqKuWPsOenr+eUteWFiOi/m+WItueoi+iuouWNleaOkuacn+i2i+e0pyIKYWRkID0gIiIiLSAqKuW3peS/oemDqOijheWkh+W3peS4muWPkeWxleS4reW/g+aVsOaNruaYvuekuu+8jDEw5pyI5oiR5Zu9M0TmiZPljbDorr7lpIfkuqfph4/lkIzmr5Tlop7plb84NS45Je+8jDHigJQxMOaciOe0r+iuoeWHuuWPozY4MeS4h+WPsOOAgeWQjOavlOWinjk1LjMl77yM5Ye65Y+j6aKd57+75YCN5Lul5LiK44CCKiog6K+l5pWw5o2uMTHmnIgzMOaXpeebmOS4reW4puWKqDNE5omT5Y2w5qaC5b+16LWw5by677yM5rW35q2j55Sf5p2QMjBjbea2qOWBnO+8jOacieeglOeyieadkOOAgemHkeapmeWtkOOAgeWNjuabmemrmOenkei3n+a2qOOAguW3peS4mue6pzNE5omT5Y2w5q2j55Sx56CU5Y+R5omT5qC35ZCR5om56YeP55Sf5Lqn5bu25Ly477yM5bqU55So5rex5YWl6Iiq56m66Iiq5aSp44CB6IO95rqQ44CB5Yy755aX5LiO5rG96L2m77yb5raI6LS557qn6K6+5aSH5LiO6ICX5p2Q5ZCM5q2l5omp5byg44CC77yI5p2l5rqQ77yaW+iFvuiur+aWsOmXu8K36LSi6IGU56S+XShodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTEzMEEwN1FOMTAwKe+9nOaXtumXtO+8mjEx5pyIMzDml6UxMeaXtjMz5YiG77yJCgotICoq5o2u6Z+p5Zu95aqS5L2T5oql6YGT77yM55So5LqO55Sf5Lqn5YCS6KOF6Iqv54mH55CD5qCF5qC86Zi15YiX77yIRkMtQkdB77yJ5Z+65p2/55qE6YOo5YiG5Yqg5bel6K6+5aSH77yM5Lqk5LuY5ZGo5pyf55Sx5q2j5bi457qmNuS4quaciOW7tumVv+iHs+e6pjMw5Liq5pyI77yM5o6l6L+R5Zub5YCN44CCKiog6K+l5raI5oGvMTHmnIgzMOaXpeaXqeebmOW4puWKqEHogqHljYrlr7zkvZPorr7lpIfmnb/lnZflu7bnu63lvLrlir/vvIzlhajnrZHogqHku70xMOWkqTjmnb/jgIHkuInkvbPnp5HmioAz6L+e5p2/77yM6YeR5rW36YCa44CB5rW356uL6IKh5Lu96Kem5Y+K5rao5YGc77yM5Lqs5Luq6KOF5aSH44CB5a+M5Yib57K+5a+G44CB6Iqv56KB5b6u6KOF5rao5bmF6Z2g5YmN44CC77yI5p2l5rqQ77yaW+i0ouiBlOekvl0oaHR0cHM6Ly93d3cuY2xzLmNuL2RldGFpbC8yNTQ3Njk3Ke+9nOaXtumXtO+8mjEx5pyIMzDml6UxMOaXtu+8iQoKIiIiCmFzc2VydCBhbmNob3IgaW4gcwpzID0gcy5yZXBsYWNlKGFuY2hvciwgYWRkICsgYW5jaG9yLCAxKQppby5vcGVuKHAsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKcHJpbnQoJ29rJyk=
+# -*- coding: utf-8 -*-
+import io
+p = r'C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-11/新闻午报_2026-11-30.md'
+s = io.open(p, encoding='utf-8').read()
+
+anchor = "- **台积电先进制程订单排期趋紧"
+add = """- **工信部装备工业发展中心数据显示，10月我国3D打印设备产量同比增长85.9%，1—10月累计出口681万台、同比增95.3%，出口额翻倍以上。** 该数据11月30日盘中带动3D打印概念走强，海正生材20cm涨停，有研粉材、金橙子、华曙高科跟涨。工业级3D打印正由研发打样向批量生产延伸，应用深入航空航天、能源、医疗与汽车；消费级设备与耗材同步扩张。（来源：[腾讯新闻·财联社](https://news.qq.com/rain/a/20261130A07QN100)｜时间：11月30日11时33分）
+
+- **据韩国媒体报道，用于生产倒装芯片球栅格阵列（FC-BGA）基板的部分加工设备，交付周期由正常约6个月延长至约30个月，接近四倍。** 该消息11月30日早盘带动A股半导体设备板块延续强势，全筑股份10天8板、三佳科技3连板，金海通、海立股份触及涨停，京仪装备、富创精密、芯碁微装涨幅靠前。（来源：[财联社](https://www.cls.cn/detail/2547697)｜时间：11月30日10时）
+
+"""
+assert anchor in s
+s = s.replace(anchor, add + anchor, 1)
+io.open(p, 'w', encoding='utf-8').write(s)
+print('ok')

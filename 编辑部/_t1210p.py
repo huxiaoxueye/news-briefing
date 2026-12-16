@@ -1,1 +1,17 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZQoKUCA9ICcwNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vljYjmiqVfMjAyNi0xMi0xMC5tZCcKcyA9IGlvLm9wZW4oUCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCgptID0gcmUuc2VhcmNoKHInLSBcKlwq5Y2a6YCa56ys5Zub6LSi5a2jLio/XG4nLCBzKQphc3NlcnQgbSwgJ01JU1MgYmNvbScKbmV3X2Jjb20gPSAoCiAgICAnLSAqKuWNmumAmuesrOWbm+i0ouWto+iQpeaUtjM1NOS6v+e+juWFg+WQjOavlOWinjk3Je+8jEFJ5Y2K5a+85L2T5pS25YWl5aKeMjQ1JSoq77ya5Y2a6YCaMTLmnIg55pel5YWs5biD5oiq6IezMTHmnIgx5pel55qE56ys5Zub6LSi5a2j5Lia57up77yMJwogICAgJ+aUtuWFpTM1NOS6v+e+juWFg+Winjk3JeOAgUFJ5Y2K5a+85L2T5pS25YWl5aKeMjQ1Je+8jOWdh+i2heWIhuaekOW4iOmihOacn++8mzIwMjfotKLlubRBSeaUtuWFpeaMh+W8leS4iuiwg+iHszEyNTDkur/nvo7lhYPjgIInCiAgICAnQ0VP6ZmI56aP6Ziz56ewMjAyN+i0ouW5tExQU+acuuaIv+mFjeWll+WfuuacrOmUgeWumu+8jOaZtuWchuOAgeWGheWtmOOAgeWfuuadv+Wdh+W3sue6s+WFpeaOkuS6p+OAgicKICAgICfvvIjmnaXmupDvvJpb5LiK5rW36K+B5Yi45oqlwrfkuJzmlrnotKLlr4xdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMTAzOTUyMTM2MDQwLmh0bWwp772cMTLmnIgxMOaXpTEwOjQw77yJXG4nCikKcyA9IHNbOm0uc3RhcnQoKV0gKyBuZXdfYmNvbSArIHNbbS5lbmQoKTpdCmlvLm9wZW4oUCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzKQpwcmludCgnT0snKQ==
+# -*- coding: utf-8 -*-
+import io, re
+
+P = '05_归档/2026-12/新闻午报_2026-12-10.md'
+s = io.open(P, encoding='utf-8').read()
+
+m = re.search(r'- \*\*博通第四财季.*?\n', s)
+assert m, 'MISS bcom'
+new_bcom = (
+    '- **博通第四财季营收354亿美元同比增97%，AI半导体收入增245%**：博通12月9日公布截至11月1日的第四财季业绩，'
+    '收入354亿美元增97%、AI半导体收入增245%，均超分析师预期；2027财年AI收入指引上调至1250亿美元。'
+    'CEO陈福阳称2027财年LPS机房配套基本锁定，晶圆、内存、基板均已纳入排产。'
+    '（来源：[上海证券报·东方财富](https://finance.eastmoney.com/a/202612103952136040.html)｜12月10日10:40）\n'
+)
+s = s[:m.start()] + new_bcom + s[m.end():]
+io.open(P, 'w', encoding='utf-8').write(s)
+print('OK')

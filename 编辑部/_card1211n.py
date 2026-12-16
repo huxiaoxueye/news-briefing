@@ -1,1 +1,35 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpQID0gJzA3X+S4tOaXti/ml6XlpI3nm5jljaFfMjAyNi0xMi5tZCcKcyA9IGlvLm9wZW4oUCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCgpvbGQgPSAnfCAyMDI2LTEyLTExIOWNiOaKpSB8ICoqMS8x77yIMTI6MzAg5ZCOIGZpbmlzaO+8jOWuiOaXtu+8my0tc3RhdHVzIOi/lOWbnueggSAw77yJKiogfCAxLzEgfCAw77yPMO+8iOacuuajgCBBMC9CMO+8mzY3LzY3IOWUr+S4gOmTvuaOpeWFqCAyMDDjgIHlhoXlrrnnoa7orqQgNjQvNjfvvIwzIOadoeW3qOa9riBQREYg5bey6YCQ5Lu96K+75Y6f5paH5qC46YeR6aKd6IKh5pWw77yb5q2j5paHIDY4IOadoeOAgemAn+iniCA4IOadoeOAgeadpea6kOagh+azqCA2OCDlpITjgIHpk77mjqUgNzbvvIjllK/kuIAgNjfvvInjgIExNjc1MiDlrZfvvIkgfCcKbmV3ID0gKCd8IDIwMjYtMTItMTEg5Y2I5oqlIHwgKioxLzHvvIgxMjozMDowNCBmaW5pc2gg5o6o6YCB5oiQ5YqfIEhUVFAgMjAw77yM6L+fIDQg56eS77yMc3RhdHVzIOi/lOWbnueggSAw44CC5YWr5qyhIHN0YWdl77yIMTI6MDE6MjnvvI8xMjowNDozOe+8jzEyOjA4OjA577yPMTI6MDk6NDXvvI8xMjoxNDozM++8jzEyOjE4OjE177yPMTI6MjM6MjLvvI8xMjoyNjoxN++8ie+8i+mAkOasoeermeeCuemDqOe9su+8jOWdh+aXqeS6juWHhueCue+8iSoqIHwgJwogICAgICAgJzEvMSB8IDDvvI8w77yI5py65qOAIEEwL0Iw77ybKio3MC83MCDllK/kuIDpk77mjqXlhaggMjAwKirjgIHlhoXlrrnnoa7orqQgNjcvNzDvvIwzIOadoeW3qOa9riBQREYg5bey6YCQ5Lu96K+75Y6f5paH5qC46YeR6aKd6IKh5pWw77yb5q2j5paHIDcxIOadoeOAgemAn+iniCA4IOadoeOAgeadpea6kOagh+azqCA3MSDlpITjgIHpk77mjqUgNznvvIjllK/kuIAgNzDvvInjgIExNzQ1MCDlrZfvvIkgfCcpCmlmIG9sZCBpbiBzOgogICAgcyA9IHMucmVwbGFjZShvbGQsIG5ldykKICAgIHByaW50KCfmjIfmoIfooYzlt7Lmm7TmlrAnKQplbHNlOgogICAgcHJpbnQoJ+aMh+agh+ihjOacquWRveS4rScpCgpsaW5lcyA9IHMuc3BsaXQoJ1xuJykKaWR4ID0gTm9uZQpmb3IgaSwgbCBpbiBlbnVtZXJhdGUobGluZXMpOgogICAgaWYgbC5zdGFydHN3aXRoKCd8IDIwMjYtMTItMTEgfCDljYjmiqUgfCDmnIDotLnml7YnKToKICAgICAgICBpZHggPSBpCiAgICAgICAgYnJlYWsKCm5ldzMgPSAoJ3wgMjAyNi0xMi0xMSB8IOWNiOaKpSB8IOacgOi0ueaXtu+8mioq5bC+6YOoIDExOjUw4oCUMTI6MjYg55qE5LiD6L2u5omr5o6g5LiO6YCQ5p2h6KGl5YWlKirvvIjnuqYgMjUg5YiG6ZKf77yJ44CCMTE6NTIg6LW36I2J44CBMTI6MDEg6aaWIHN0YWdl77yL6YOo572y77yM5q2k5ZCO6KGl5YWl6YeR6aWw5YWL5Lu344CBTWluaU1heCBNSU0g5YaF5rWL44CB5Lqa5aSq5pmu6LeM44CB6YKm5rO95Yib56eR5YyX5Lqk5omA5LiK5biC44CB572R5piT44CK54eV5LqR5Y2B5YWt5aOw44CLVEdBIOWlluOAgeWwj+exszE4IOmmlumUgOOAgea4r+iCoeWNiOebmOOAgeaZuuiwsSAxLjQ5NiDkur/lhYMgTWFhUyDkuK3moIfjgIHnj57nn7PmnLrlmajkurrovazpgZMgQSDogqHkuZ3mnaHjgIIgJwogICAgICAgICd8IOKRoCoq5riv6IKh5p2h6aaW56i/55SoIDEwOjE3IOebmOS4reaVsOaNrioq77yIMjIwNDQuMTIg54K544CB6LeMIDEuNzAl77yJ77yMMTI6MDEg5pS544CM5Y2I6Ze05paw6Ze757K+6YCJ44CN5Y2K5pel5Y+j5b6E5Y205Y+R546w5piv5rGH57yW6aG15LiN6IO95L2c5Ye65aSE77yMMTI6MTAg5om+5Yiw5LiT5paH44CK5riv6IKh5Y2I55uY77ya5oGS5oyH6LeMMS4wNCUg5p6B5YWU6YCf6YCSLVfpoobot4zjgIvmiY3lrprnqL/igJTigJTkuInluqbmlLnlhpnvvIzov57nu63nrKzkuInmnJ/lkIzkuIDpl67popjjgILikaEqKuaZuuiwseadoemmluWGmSAyMjcg5a2X6LaFIDIwMCDnoazkuIrpmZAqKuiiq+WIpCBCIOe6p++8jOWOi+e8qeWIsCAxNTQg5a2X5omN6L+H44CC4pGiKipB6IKh5oyH5pWw5Lic6LSi5o6l5Y+j5YWo56iL6L+U56m6KirvvIhwdXNoMiB1bGlzdC5ucCDkuI4gc3RvY2svZ2V0IOWdhyByYz0xMDDvvInvvIzmlLnnlKjmlrDmtaogaHEuc2luYWpzLmNuIOW4piBSZWZlcmVy77yLR0JLIOi9rOeggeWPluWIsOayquaMhyAzNjE1LjQwNDTjgIHljJfor4E1MCA4MDEuMDA077yI6LeMIDIuNzYl77yJ44CCICcKICAgICAgICAnfCDikaAqKkEwL0IwIOS4jumTvuaOpeWFqCAyMDAg5Y+I5LiA5qyh5LiN6K+B5piO5LiN5ryP6YeHKirvvJoxMjowMSDpppYgc3RhZ2Ug5pe256i/5bey5YWo57u/77yM5L2G5Lmd5p2h56Gs5aKe6YeP5YWo5Zyo5YiK5aSW77yM6Z2gIDEyOjAy4oCUMTI6MjUg5LiD6L2u5omr5o6g5o2e5Zue4oCU4oCU44CMQTAvQjAg5piv5YWo57u/5L+h5Y+377yM5LiN5piv5a6M5oiQ5L+h5Y+344CN44CC4pGhKirmsYfnvJbpobXkvJrkvKroo4XmiJDkuJPmlocqKu+8mjEyOjAxIOmCo+adoeOAjOWNiOmXtOaWsOmXu+eyvumAieOAjeagh+mimOeci+S4jeWHuuaYr+axh+e8lu+8jOmhu+ivu+ato+aWh+mmluihjOaJjeWIpOWIq++8jOWIpOWumuWQjuWPquS9nOe6v+e0ouOAgeWPpuaMguS4k+aWh+OAguKRoioq5YyX6K+BNTAg5Y2V5p+l5pyJ5pWIKirvvJpBIOiCoeWNiOebmOWGmeWujOWQjuWPpuafpeS4gOasoeWMl+ivgTUw77yM5Y+W5Yiw6LeMIDIuNzYl77yM5LiO6YKm5rO95Yib56eR5LiK5biC6aaW5pel5aSn5rao5b2i5oiQ5a+554Wn77yM5piv5b2T5pel5ZSv5LiA44CM5omT5paw6LWa6ZKx44CB5p2/5Z2X5LqP6ZKx44CN55qE5bGC5qyh44CCICcKICAgICAgICAnfCDikaAqKua4r+iCoeadoeWbuuWumiAxMjoxMCDlkI7lhpkqKu+8jOi1t+iNieacn+S4jemihOWGmeOAgeS4jeetiSAxMjowMe+8iOmCo+aXtuWPquacieaxh+e8lumhteWPo+W+hO+8ie+8m+KRoSoq5paw5aKe5p2h55uu5Yqo56yU5YmN5YWI5a6aIDE3MCDlrZfnm67moIcqKu+8jOacrOacn+aZuuiwseadoeWGmeWujCAyMjcg5a2X5YaN5Y6L77yM5aSa6Iqx5LiA6L2u77yb4pGiKipBIOiCoeihjOaDheWkh+eUqOa6kOWbuuWMlioq77ya5Lic6LSi6L+U56m65Y2z5YiH5paw5rWqIGhxLnNpbmFqcy5jbu+8iOW4piBSZWZlcmVy44CBaWNvbnYg6L2sIEdCS++8ie+8jOS4jeWPjeWkjemHjeivleS4nOi0ou+8m+KRo+WwvumDqOaJq+aOoOWbuuWumuS4g+i9ru+8iDEyOjAy77yPMTI6MDTvvI8xMjowN++8jzEyOjA577yPMTI6MTPvvI8xMjoxN++8jzEyOjIw77yPMTI6MjXvvInjgIIgfCcpCgppZiBpZHggaXMgbm90IE5vbmU6CiAgICBsaW5lc1tpZHhdID0gbmV3MwogICAgcyA9ICdcbicuam9pbihsaW5lcykKICAgIHByaW50KCfkuInpl67ooYzlt7Lmm7/mjaIg6KGM5Y+3JywgaWR4ICsgMSkKZWxzZToKICAgIHByaW50KCfkuInpl67ooYzmnKrlkb3kuK0nKQoKaW8ub3BlbihQLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMp
+# -*- coding: utf-8 -*-
+import io
+
+P = '07_临时/日复盘卡_2026-12.md'
+s = io.open(P, encoding='utf-8').read()
+
+old = '| 2026-12-11 午报 | **1/1（12:30 后 finish，守时；--status 返回码 0）** | 1/1 | 0／0（机检 A0/B0；67/67 唯一链接全 200、内容确认 64/67，3 条巨潮 PDF 已逐份读原文核金额股数；正文 68 条、速览 8 条、来源标注 68 处、链接 76（唯一 67）、16752 字） |'
+new = ('| 2026-12-11 午报 | **1/1（12:30:04 finish 推送成功 HTTP 200，迟 4 秒，status 返回码 0。八次 stage（12:01:29／12:04:39／12:08:09／12:09:45／12:14:33／12:18:15／12:23:22／12:26:17）＋逐次站点部署，均早于准点）** | '
+       '1/1 | 0／0（机检 A0/B0；**70/70 唯一链接全 200**、内容确认 67/70，3 条巨潮 PDF 已逐份读原文核金额股数；正文 71 条、速览 8 条、来源标注 71 处、链接 79（唯一 70）、17450 字） |')
+if old in s:
+    s = s.replace(old, new)
+    print('指标行已更新')
+else:
+    print('指标行未命中')
+
+lines = s.split('\n')
+idx = None
+for i, l in enumerate(lines):
+    if l.startswith('| 2026-12-11 | 午报 | 最费时'):
+        idx = i
+        break
+
+new3 = ('| 2026-12-11 | 午报 | 最费时：**尾部 11:50—12:26 的七轮扫掠与逐条补入**（约 25 分钟）。11:52 起草、12:01 首 stage＋部署，此后补入金饰克价、MiniMax MIM 内测、亚太普跌、邦泽创科北交所上市、网易《燕云十六声》TGA 奖、小米18 首销、港股午盘、智谱 1.496 亿元 MaaS 中标、珞石机器人转道 A 股九条。 '
+        '| ①**港股条首稿用 10:17 盘中数据**（22044.12 点、跌 1.70%），12:01 改「午间新闻精选」半日口径却发现是汇编页不能作出处，12:10 找到专文《港股午盘：恒指跌1.04% 极兔速递-W领跌》才定稿——三度改写，连续第三期同一问题。②**智谱条首写 227 字超 200 硬上限**被判 B 级，压缩到 154 字才过。③**A股指数东财接口全程返空**（push2 ulist.np 与 stock/get 均 rc=100），改用新浪 hq.sinajs.cn 带 Referer＋GBK 转码取到沪指 3615.4044、北证50 801.004（跌 2.76%）。 '
+        '| ①**A0/B0 与链接全 200 又一次不证明不漏采**：12:01 首 stage 时稿已全绿，但九条硬增量全在刊外，靠 12:02—12:25 七轮扫掠捞回——「A0/B0 是全绿信号，不是完成信号」。②**汇编页会伪装成专文**：12:01 那条「午间新闻精选」标题看不出是汇编，须读正文首行才判别，判定后只作线索、另挂专文。③**北证50 单查有效**：A 股午盘写完后另查一次北证50，取到跌 2.76%，与邦泽创科上市首日大涨形成对照，是当日唯一「打新赚钱、板块亏钱」的层次。 '
+        '| ①**港股条固定 12:10 后写**，起草期不预写、不等 12:01（那时只有汇编页口径）；②**新增条目动笔前先定 170 字目标**，本期智谱条写完 227 字再压，多花一轮；③**A 股行情备用源固化**：东财返空即切新浪 hq.sinajs.cn（带 Referer、iconv 转 GBK），不反复重试东财；④尾部扫掠固定七轮（12:02／12:04／12:07／12:09／12:13／12:17／12:20／12:25）。 |')
+
+if idx is not None:
+    lines[idx] = new3
+    s = '\n'.join(lines)
+    print('三问行已替换 行号', idx + 1)
+else:
+    print('三问行未命中')
+
+io.open(P, 'w', encoding='utf-8').write(s)

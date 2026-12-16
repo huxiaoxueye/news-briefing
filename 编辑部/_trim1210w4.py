@@ -1,1 +1,23 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gIjA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+aZmuaKpV8yMDI2LTEyLTEwLm1kIgpzID0gaW8ub3BlbihwLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKCm9sZCA9ICgKICAgICIqKuWVhuWKoemDqOWwsee+juWbveS8muWwhua2ieWNjua2iOaegeazleahiOe6s+WFpeOAijIwMjfotKLlubTlm73pmLLmjojmnYPms5XmoYjjgIvnrZTorrDogIXpl67vvJrlvLrng4jkuI3mu6HjgIHlnZrlhrPlj43lr7kqKu+8miIKICAgICIxMuaciDEw5pelMjA6MzjvvIzllYbliqHpg6jmlrDpl7vlj5HoqIDkurrnp7DvvIznvo7mlrnlrqHorq7mlofmnKznurPlhaXjgIrnoazku7bmioDmnK/mjqfliLblpJrovrnljY/lkIzms5XmoYjjgIvjgIrkurrlt6Xmmbrog73nm5HnrqHms5XmoYjjgIsiCiAgICAi44CK6L+c56iL6K6/6Zeu5a6J5YWo5rOV5qGI44CL44CK6Iqv54mH5a6J5YWo5rOV5qGI44CL562J5raJ5Y2O5raI5p6B5rOV5qGI5Li76KaB5YaF5a6577yM5Y+v6IO95Zyo5LuK5bm05bqV5YmN5q2j5byP5oiQ5rOV77yb55u45YWz5rOV5qGI5ouf6L+b5LiA5q2l5Yqg5LilIgogICAgIuiKr+eJh+WSjOeul+WKm+WvueWNjuWHuuWPo+euoeWItuOAgeiDgei/q+esrOS4ieaWuemFjeWQiOiuvumZkO+8jOW5tueCruWItuaJgOiwk+KAnOaooeWei+aPkOWPluaUu+WHu+ihjOS4uuKAneWogeiDgeWItuijgeOAguWPkeiogOS6uuihqOekuuS4reaWueWwhuWvhuWIh+WFs+azqCIKICAgICLnq4vms5Xov5vlsZXvvIzlpoLnvo7mlrnkuIDmhI/lraTooYzlv4XlsIblnZrlhrPph4flj5bmjqrmlr3kuojku6Xlj43liLbjgIIiCikKbmV3ID0gKAogICAgIioq5ZWG5Yqh6YOo5bCx576O5bCG5raJ5Y2O5raI5p6B5rOV5qGI57qz5YWlMjAyN+i0ouW5tOWbvemYsuaOiOadg+azleahiOetlOiusOiAhemXru+8muW8uueDiOS4jea7oeOAgeWdmuWGs+WPjeWvuSoq77yaIgogICAgIjEy5pyIMTDml6UyMDozOO+8jOWVhuWKoemDqOaWsOmXu+WPkeiogOS6uuensO+8jOe+juaWueWuoeiuruaWh+acrOe6s+WFpeOAiuehrOS7tuaKgOacr+aOp+WItuWkmui+ueWNj+WQjOazleahiOOAi+OAiuS6uuW3peaZuuiDveebkeeuoeazleahiOOAiyIKICAgICLjgIroiq/niYflronlhajms5XmoYjjgIvnrYnmtonljY7mtojmnoHms5XmoYjkuLvopoHlhoXlrrnvvIzlj6/og73lnKjlubTlupXliY3mraPlvI/miJDms5XvvIzmi5/ov5vkuIDmraXliqDkuKXoiq/niYflkoznrpflipvlr7nljY7lh7rlj6PnrqHliLbjgIEiCiAgICAi6IOB6L+r56ys5LiJ5pa56YWN5ZCI6K6+6ZmQ44CC5Y+R6KiA5Lq66KGo56S65bCG5a+G5YiH5YWz5rOo56uL5rOV6L+b5bGV77yM5aaC576O5pa55LiA5oSP5a2k6KGM5b+F5bCG5Z2a5Yaz6YeH5Y+W5o6q5pa95LqI5Lul5Y+N5Yi244CCIgopCmFzc2VydCBvbGQgaW4gcwpzID0gcy5yZXBsYWNlKG9sZCwgbmV3LCAxKQppby5vcGVuKHAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUocykKcHJpbnQoIuW3suWOi+WIsOS9jSIp
+# -*- coding: utf-8 -*-
+import io
+
+p = "05_归档/2026-12/新闻晚报_2026-12-10.md"
+s = io.open(p, encoding="utf-8").read()
+
+old = (
+    "**商务部就美国会将涉华消极法案纳入《2027财年国防授权法案》答记者问：强烈不满、坚决反对**："
+    "12月10日20:38，商务部新闻发言人称，美方审议文本纳入《硬件技术控制多边协同法案》《人工智能监管法案》"
+    "《远程访问安全法案》《芯片安全法案》等涉华消极法案主要内容，可能在今年底前正式成法；相关法案拟进一步加严"
+    "芯片和算力对华出口管制、胁迫第三方配合设限，并炮制所谓“模型提取攻击行为”威胁制裁。发言人表示中方将密切关注"
+    "立法进展，如美方一意孤行必将坚决采取措施予以反制。"
+)
+new = (
+    "**商务部就美将涉华消极法案纳入2027财年国防授权法案答记者问：强烈不满、坚决反对**："
+    "12月10日20:38，商务部新闻发言人称，美方审议文本纳入《硬件技术控制多边协同法案》《人工智能监管法案》"
+    "《芯片安全法案》等涉华消极法案主要内容，可能在年底前正式成法，拟进一步加严芯片和算力对华出口管制、"
+    "胁迫第三方配合设限。发言人表示将密切关注立法进展，如美方一意孤行必将坚决采取措施予以反制。"
+)
+assert old in s
+s = s.replace(old, new, 1)
+io.open(p, "w", encoding="utf-8").write(s)
+print("已压到位")

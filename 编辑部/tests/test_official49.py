@@ -1,1 +1,257 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIC0qLSBjb2Rpbmc6IHV0Zi04IC0qLQoiIiLmjqrmlr0gNDkg5LiT6aG56Ieq5qOA77ya5a6Y5pa55py65p6E5qCH5rOo6KKr5pu/5o2i5Li66Z2e5a6Y5pa55Z+f5ZCN77yIc2VsZmNoZWNrIDZs77yJCu+8iyDmsYfnvJbmupDot6jliIrpu5HlkI3ljZXvvIhzZWxmY2hlY2sgNmQg5Yqg5Lil77yJCgrjgJDkuLrku4DkuYjpnIDopoEgNmzjgJEKMjAyNi0xMi0wNSDlhajph4/morPnkIbvvIgzOCDnr4fjgIEyNDk5IOadoemTvuaOpeOAgTI2OSDkuKrln5/lkI3vvInml7blj5HnjrDkuIDnsbvmlrDpl67popjvvIwK5a6D5q+UIDZpLzZqIOabtOS4pemHjeKAlOKAlCoq5LiN5piv5YaS5YWF5aqS5L2T77yM6ICM5piv5pu/5Luj5LqG5a6Y5pa55Y6f5paHKirvvJoKCiAgfCDnqL/ku7bmoIfms6ggICAgICAgfCDlrp7pmYXln5/lkI0gICAgICAgICAgICAgICAgfCDnnJ/lrp7mgKfotKggICAgICAgICAgICAgICAgICAgICB8CiAgfC0tLS0tLS0tLS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS18CiAgfCDllYbliqHpg6jlhazlkYogICAgIHwgc2hhbmdoYWlpbnZlc3QuY29tICAgICAgfCDllYbkuJrovazovb3nq5nvvIjpobXpnaLoh6rluKblrpjmlrlQREbpk77vvIl8CiAgfCDotKLmlrAgUE1JIDUxLjYgIHwgaXV4MjQuY29tICAgICAgICAgICAgICAgfCDlhoXlrrnlhpzlnLrvvIzmlLnlhpnoh6rmoIfmma7lhajnkIMgICAgICB8CiAgfCBERFI1IOeOsOi0p+S7tyAgICB8IG1lbW9yeWluZGV4LmlvICAgICAgICAgIHwg5LuY6LS55pWw5o2u6L2s5ZSu56uZICAgICAgICAgICAgICAgIHwKICB8IE9QRUMrIOmFjeminSAgICAgfCByb2NrZXRwYXJyb3QuY29tICAgICAgICB8IOacuuaehOS4jeaYjiAgICAgICAgICAgICAgICAgICAgICB8Cgrov5nlm5vmnaHlhajmmK/jgIrkv6HmupDlupPjgIs4LjEg5by65Yi25Y+M5rqQ5Lqk5Y+J55qE57G75Yir77yI5a6P6KeC5pWw5o2u44CB6YeN5aSn5pS/562W44CB5rW35aSW5pS/5rK777yJ77yMCuiAjCAyLjEvMi4yIOaYjuehruWGmeOAjOWumOaWueWOn+aWh+S4uuacgOmrmOaViOWKm+OAjeOAjOaVsOWtl+mAkOWtl+avlOWvueOAjeOAggo2aS82aiDlpITnkIbnmoTmmK/jgIzlqpLkvZPlkI3moIfplJnjgI3igJTigJTor7vogIXku43og73nnIvliLDlhoXlrrnvvJsKNmwg5aSE55CG55qE5piv44CM5oqKIFMg57qn5a6Y5pa55Y6f5paH5o2i5oiQ5LqG56ys5LiJ5pa56aG16Z2i44CN4oCU4oCU6K+76ICF55yL5Yiw55qE5piv5LqM5omL6L2s6L+w44CCCgrjgJDkuI4gNmkvNmog55qE5YiG5bel44CRCjZsIOWPqueuoSoq5a6Y5pa55py65p6EKirvvIhTIOe6p++8ie+8jDZpLzZqIOWPqueuoSoq5aqS5L2T6L2s6L29KirjgIIK5pWFIDZsIOeahOacuuaehOivjeihqCoq5LiN5ZCrKirmlrDljY7npL4v5Lq65rCR5pel5oqlL+WkruinhuKAlOKAlOmCo+aYr+WqkuS9k++8jOWxniA2aS82aiDnrqHovpbjgIIK5Lik6ICF5q2j5Lqk77yM5LqS5LiN6YeN5Y+g44CCCgrjgJDkuLrku4DkuYjnlKjnu5PmnoTliKTmja7ogIzpnZ7pgJDlrZfpu5HlkI3ljZXjgJEKZGlmZmNoZWNrIOeahOS4u+S9k+aPkOWPluW3suS4ieasoei4qeWdke+8muWtkOS4sum7keWQjeWNleaKiuOAjOaVsOaNrua4r+OAjeiiqyLmlbDmja4i6K+v5p2A44CBCuWNleWtl+m7keWQjeWNleiiqyLmuK8i6K+v5p2A44CB5L2N572u5Yik5pat5Zyo44CM5pWw5o2u5riv44CN5LiO44CM5LiK5Lqk5omA5ZCR5YmR5qGl56eR5oqA44CN5LiK5a6M5YWo55u45Y+N44CCCjZsIOeahOWIpOaNruaYryAqKuacuuaehOivjSDDlyDlrpjmlrnln5/lkI3nmb3lkI3ljZUqKiDnmoTkuqTlj4nvvIzkuI3mmK/pu5HlkI3ljZXvvIwK5pWF5LiN5Lya6YeN6LmI6KaG6L6Z44CCCgrjgJDliKTmja7mnaXmupDjgJEK5YWo6YOo55u05o6l5byV55SoIHNlbGZjaGVjayDnmoTmqKHlnZfnuqfluLjph4/vvIzkuI3lnKjmtYvor5XlhoXph43lhpnliKTmja7jgIIK77yIZHJhZnRjaGVjayAvIHRlc3RfZW1mZWVkNDIgLyB0ZXN0X2VtZmVlZDQzIOS4ieasoei4qei/hyLmtYvor5Xoh6rlt7HmioTkuIDku70i55qE5Z2R44CC77yJCiIiIgppbXBvcnQgb3MKaW1wb3J0IHN5cwoKQkFTRSA9IG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSkpCnN5cy5wYXRoLmluc2VydCgwLCBCQVNFKQoKaW1wb3J0IHNlbGZjaGVjayBhcyBzYyAgIyBub3FhOiBFNDAyCgpDQVNFUyA9IFtdCgoKZGVmIGNoZWNrKG5hbWUsIGNvbmQsIGRldGFpbD0iIik6CiAgICBDQVNFUy5hcHBlbmQoKG5hbWUsIGJvb2woY29uZCksIGRldGFpbCkpCgoKIyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09IDZsIOWIpOaNruW4uOmHjwoKY2hlY2soIk9GRklDSUFMX09SRyDljLnphY3lrpjmlrnmnLrmnoTlkI0iLAogICAgICBhbGwoc2MuT0ZGSUNJQUxfT1JHLnNlYXJjaChuKSBmb3IgbiBpbiAoCiAgICAgICAgICAi5ZWG5Yqh6YOoIiwgIuWVhuWKoemDqOWFrOWRiiIsICLor4Hnm5HkvJoiLCAi5aSu6KGMIiwgIuS4reWbveS6uuawkemTtuihjCIsCiAgICAgICAgICAi5Zu95a6257uf6K6h5bGAIiwgIuWPkeaUueWnlCIsICLotKLmlL/pg6giLCAi5bel5L+h6YOoIiwgIua1t+WFs+aAu+e9siIsCiAgICAgICAgICAi5Zu95a626IO95rqQ5bGAIiwgIuWkluS6pOmDqCIsICLlm73liqHpmaIiLCAi5Lit5Zu95pS/5bqc572RIiwgIuWbvei1hOWnlCIsCiAgICAgICAgICAi6YeR6J6N55uR566h5oC75bGAIiwgIuWbveWutuWkluaxh+WxgCIsICLoh6rnhLbotYTmupDpg6giLCAi55Sf5oCB546v5aKD6YOoIiwKICAgICAgICAgICLkvY/lu7rpg6giLCAi5Zu95a625pWw5o2u5bGAIiwgIuS4iuS6pOaJgCIsICLmt7HkuqTmiYAiLCAi5YyX5Lqk5omAIiwKICAgICAgICAgICLlt6jmva7otYTorq8iLCAi5YWo5Zu95Lq65aSnIiwgIuWbveWutue9keS/oeWKniIpKSkKCmNoZWNrKCJPRkZJQ0lBTF9PUkcgKirkuI3lkKvlqpLkvZPlkI0qKu+8iOmCo+aYryA2aS82aiDnmoTnrqHovpbojIPlm7TvvIkiLAogICAgICBub3QgYW55KHNjLk9GRklDSUFMX09SRy5zZWFyY2gobikgZm9yIG4gaW4gKAogICAgICAgICAgIuaWsOWNjuekviIsICLkurrmsJHml6XmiqUiLCAi5aSu6KeG5paw6Ze7IiwgIuWkruinhue9kSIsICLotKLogZTnpL4iLAogICAgICAgICAgIuivgeWIuOaXtuaKpSIsICLkuIrmtbfor4HliLjmiqUiLCAi5Lit5Zu96K+B5Yi45oqlIiwgIuaWsOWNjui0oue7jyIsCiAgICAgICAgICAi5aSu5bm/572RIiwgIuS4reWbvee7j+a1jue9kSIsICLlhYnmmI7nvZEiLCAi5Lit5Zu95paw6Ze7572RIiwgIua+jua5g+aWsOmXuyIsCiAgICAgICAgICAi5Y2O5bCU6KGX6KeB6Ze7IiwgIuS4nOaWuei0ouWvjCIsICLmlrDmtarotKLnu48iLCAi5ZCM6Iqx6aG6IiwgIumHkeWNgeaVsOaNriIpKSwKICAgICAgIjZsIOS4jiA2aS82aiDlv4XpobvmraPkuqTvvJrlqpLkvZPlkI3lvZIgNmkvNmoiKQoKY2hlY2soIk9GRklDSUFMX09SRyDkuI3ljLnphY3lkKvmnLrmnoTor43nmoTmma7pgJrlqpLkvZPmoIfms6giLAogICAgICBub3QgYW55KHNjLk9GRklDSUFMX09SRy5zZWFyY2gobikgZm9yIG4gaW4gKAogICAgICAgICAgIuS4reWbvee7j+a1jue9kSIsICLkuK3lm73lt6XkuJrmiqUiLCAi57uP5rWO5Y+C6ICD5oqlIiwgIuiDvea6kOadguW/lyIsCiAgICAgICAgICAi5Lit5Zu96LSi57uP5oqlIiwgIui0ouiBlOekvueUteaKpSIpKSkKCmNoZWNrKCJPRkZJQ0lBTF9ET01BSU5TIOimhuebluWFqOmDqCBTIOe6p+WumOaWueWfn+WQjSIsCiAgICAgIGFsbChzYy5pc19vZmZpY2lhbF9kb21haW4odSkgZm9yIHUgaW4gKAogICAgICAgICAgImh0dHBzOi8vd3d3Lmdvdi5jbi95YW93ZW4veC5odG0iLAogICAgICAgICAgImh0dHBzOi8vd3d3LnBiYy5nb3YuY24veC5odG0iLAogICAgICAgICAgImh0dHBzOi8vd3d3LmNzcmMuZ292LmNuL2NzcmMvYzEwMDAyOC94LnNodG1sIiwKICAgICAgICAgICJodHRwczovL3d3dy5tb2Zjb20uZ292LmNuL3guaHRtIiwKICAgICAgICAgICJodHRwczovL3RyYi5tb2Zjb20uZ292LmNuL215ampkYy9hcnQvMjAyNi94Lmh0bWwiLAogICAgICAgICAgImh0dHBzOi8vd3d3LnN0YXRzLmdvdi5jbi94Lmh0bSIsCiAgICAgICAgICAiaHR0cHM6Ly93d3cubmRyYy5nb3YuY24veC5odG0iLAogICAgICAgICAgImh0dHBzOi8vd3d3Lm1vZi5nb3YuY24veC5odG0iLAogICAgICAgICAgImh0dHBzOi8vd3d3Lm1paXQuZ292LmNuL3guaHRtIiwKICAgICAgICAgICJodHRwczovL3d3dy5jdXN0b21zLmdvdi5jbi94Lmh0bSIsCiAgICAgICAgICAiaHR0cHM6Ly93d3cubmVhLmdvdi5jbi94Lmh0bSIsCiAgICAgICAgICAiaHR0cHM6Ly93d3cubWZhLmdvdi5jbi94Lmh0bSIsCiAgICAgICAgICAiaHR0cHM6Ly93d3cuc2FmZS5nb3YuY24veC5odG0iLAogICAgICAgICAgImh0dHBzOi8vd3d3Lm5mcmEuZ292LmNuL3guaHRtIiwKICAgICAgICAgICJodHRwczovL3d3dy5tb2h1cmQuZ292LmNuL3guaHRtIiwKICAgICAgICAgICJodHRwczovL3d3dy5tbnIuZ292LmNuL3guaHRtIiwKICAgICAgICAgICJodHRwczovL3d3dy5tZWUuZ292LmNuL3guaHRtIiwKICAgICAgICAgICJodHRwczovL3d3dy5uZGEuZ292LmNuL3guaHRtIiwKICAgICAgICAgICJodHRwczovL3d3dy5zc2UuY29tLmNuL3guaHRtIiwKICAgICAgICAgICJodHRwczovL3d3dy5zenNlLmNuL3guaHRtIiwKICAgICAgICAgICJodHRwczovL3d3dy5ic2UuY24veC5odG0iLAogICAgICAgICAgImh0dHBzOi8vd3d3LmNuaW5mby5jb20uY24veC5odG0iLAogICAgICAgICAgImh0dHBzOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDUvMS5QREYiLAogICAgICAgICAgImh0dHBzOi8vd3d3LmNoaW5hbW9uZXkuY29tLmNuL3guaHRtIiwKICAgICAgICAgICJodHRwczovL3d3dy5ucGMuZ292LmNuL3guaHRtIikpKQoKY2hlY2soIk9GRklDSUFMX0RPTUFJTlMgKirlrZDln5/lkI3lj6/ljLnphY0qKu+8iHRyYi5tb2Zjb20uZ292LmNuIOi/meexu+W/hemhu+aUvuihjO+8iSIsCiAgICAgIHNjLmlzX29mZmljaWFsX2RvbWFpbigiaHR0cHM6Ly90cmIubW9mY29tLmdvdi5jbi9teWpqZGMvYXJ0LzIwMjYvYXJ0X3guaHRtbCIpLAogICAgICAi5a6e5rWLIDExLTMwIOaZmuaKpeacieOAjOWVhuWKoemDqOi0uOaYk+aVkea1juiwg+afpeWxgOOAjeKGknRyYi5tb2Zjb20uZ292LmNu77yM6K+v5oum5bCx5piv6ZSZIikKCmNoZWNrKCJPRkZJQ0lBTF9ET01BSU5TIOaUvuihjOWcsOaWueaUv+W6nOe9ke+8iCouZ292LmNu77yJIiwKICAgICAgc2MuaXNfb2ZmaWNpYWxfZG9tYWluKCJodHRwczovL3d3dy5jcS5nb3YuY24veC5odG0iKSkKCmNoZWNrKCJPRkZJQ0lBTF9ET01BSU5TICoq5LiNKirmlL7ooYzpnZ7lrpjmlrnln5/lkI0iLAogICAgICBub3QgYW55KHNjLmlzX29mZmljaWFsX2RvbWFpbih1KSBmb3IgdSBpbiAoCiAgICAgICAgICAiaHR0cHM6Ly93d3cuc2hhbmdoYWlpbnZlc3QuY29tL2NuL3ZpZXdmaWxlLnBocD9pZD0yMjA4NyIsCiAgICAgICAgICAiaHR0cHM6Ly93d3cuaXV4MjQuY29tL25ld3MveCIsCiAgICAgICAgICAiaHR0cHM6Ly9tZW1vcnlpbmRleC5pby96aC9kZHI1LXByaWNlIiwKICAgICAgICAgICJodHRwczovL3JvY2tldHBhcnJvdC5jb20vcm9ja2V0cGFycm90LXN0YW5kYWxvbmUveCIsCiAgICAgICAgICAiaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjExMjZBMDhUMTAwMCIsCiAgICAgICAgICAiaHR0cHM6Ly93d3cuY2UuY24veHd6eC9nbnN6L2dkeHcveC5zaHRtbCIsCiAgICAgICAgICAiaHR0cHM6Ly93d3cuY2xzLmNuL2RldGFpbC94IiwKICAgICAgICAgICJodHRwczovL3d3dy5jbmZpbi5jb20veCIsCiAgICAgICAgICAiaHR0cHM6Ly93d3cuY25yLmNuL3guc2h0bWwiLAogICAgICAgICAgImh0dHBzOi8vbS4xMGpxa2EuY29tLmNuLzIwMjYxMTI2L3guc2h0bWwiLAogICAgICAgICAgImh0dHBzOi8vd3d3Lm1hY2FvZGFpbHkuY29tL2NvbnRlbnQveC5odG1sIikpKQoKY2hlY2soIuWumOaWueWfn+WQjeWQjue8gOWMuemFjeS4jeS8muiiq+ebuOS8vOWfn+WQjemql+i/hyIsCiAgICAgIG5vdCBzYy5pc19vZmZpY2lhbF9kb21haW4oImh0dHBzOi8vd3d3Lmdvdi5jbi5ldmlsLmNvbS94IikKICAgICAgYW5kIG5vdCBzYy5pc19vZmZpY2lhbF9kb21haW4oImh0dHBzOi8vbm90Z292LmNuL3giKQogICAgICBhbmQgbm90IHNjLmlzX29mZmljaWFsX2RvbWFpbigiaHR0cHM6Ly93d3cuZmFrZS1jbmluZm8uY29tLmNuL3giKSwKICAgICAgIuW/hemhu+aYr+ecn+WQjue8gO+8jOS4jeaYr+WtkOS4siIpCgoKIyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09IDZsIOWIpOWumumAu+i+kQoKZGVmIHJ1bl82bChib2R5KToKICAgICIiIui3keecn+WuniBzZWxmY2hlY2suY2hlY2soKe+8jOWPliA2bCDlkb3kuK3nmoQgaXNzdWVz44CCIiIiCiAgICBpbXBvcnQgdGVtcGZpbGUKICAgIHdpdGggdGVtcGZpbGUuTmFtZWRUZW1wb3JhcnlGaWxlKCJ3Iiwgc3VmZml4PSIubWQiLCBkZWxldGU9RmFsc2UsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBlbmNvZGluZz0idXRmLTgiKSBhcyBmOgogICAgICAgIGYud3JpdGUoYm9keSkKICAgICAgICBwID0gZi5uYW1lCiAgICB0cnk6CiAgICAgICAgciA9IHNjLmNoZWNrKHApCiAgICBmaW5hbGx5OgogICAgICAgIG9zLnVubGluayhwKQogICAgcmV0dXJuIFtpIGZvciBpIGluIHJbImlzc3VlcyJdIGlmICI2bCIgaW4gaVsyXSBvciAi5a6Y5pa55py65p6EIiBpbiBpWzJdXQoKCkhFQUQgPSAiIyDmlrDpl7vljYjmiqXjgIAyMDI25bm0MTLmnIg15pel44CA5pif5pyf5YWt44CA5Yac5Y6G5Y2B5pyI5bu/5LiDXG5cbi0tLVxuXG4jIyDkuozjgIHlm73lhoXopoHpl7tcblxuIgoKY2hlY2soIjZsIOaLpuS9j+OAjOWVhuWKoemDqOWFrOWRiuOAjeKGkiBzaGFuZ2hhaWludmVzdC5jb23vvIjlrp7mtYvnnJ/plJnvvIkiLAogICAgICBsZW4ocnVuXzZsKEhFQUQgKyAiLSAqKuWvueaXpee+jumfqemprOi/m+WPo+iBmuiLr+ehq+mGmue7reW+geWPjeWAvumUgOeojjXlubQqKu+8iOadpea6kO+8mlvllYbliqHpg6jlhazlkYpdIgogICAgICAgICAgICAgICAgICIoaHR0cHM6Ly93d3cuc2hhbmdoYWlpbnZlc3QuY29tL2NuL3ZpZXdmaWxlLnBocD9pZD0yMjA4NynvvZzlj5HluIPvvJoxMuaciDHml6XvvIlcbiIpKSA+PSAxKQoKY2hlY2soIjZsIOaLpuS9j+OAjOS4reWbveaUv+W6nOe9kcK36IW+6K6v5paw6Ze744CN4oaSIG5ld3MucXEuY29t77yI5a6e5rWL55yf6ZSZ77yJIiwKICAgICAgbGVuKHJ1bl82bChIRUFEICsgIi0gKirmlrDkuIDku6PpgJrkv6HnvZHmlr3lt6Xlm77okL3lnLAqKu+8iOadpea6kO+8mlvkuK3lm73mlL/lupznvZHCt+iFvuiur+aWsOmXu10iCiAgICAgICAgICAgICAgICAgIihodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTEyNkEwOFQxMDAwKe+9nOWPkeW4g++8mjEx5pyIMjbml6XvvIlcbiIpKSA+PSAxKQoKY2hlY2soIjZsIOaLpuS9j+OAjOW3peS/oemDqMK35Lit5Zu957uP5rWO572R44CN4oaSIGNlLmNuIiwKICAgICAgbGVuKHJ1bl82bChIRUFEICsgIi0gKirkuInpg6jlp5TmmI7noa4yMDMw5bm05bu65oiQ5paw5LiA5Luj6YCa5L+h572RKirvvIjmnaXmupDvvJpb5bel5L+h6YOowrfkuK3lm73nu4/mtY7nvZFdIgogICAgICAgICAgICAgICAgICIoaHR0cHM6Ly93d3cuY2UuY24veHd6eC9nbnN6L2dkeHcvMjAyNjExL3QyMDI2MTEyNl8zMzA3OTY4LnNodG1sKe+9nOWPkeW4g++8mjEx5pyIMjbml6XvvIlcbiIpKSA+PSAxKQoKY2hlY2soIjZsIOaLpuS9j+OAjOWkruihjOOAjeKGkiDotKLogZTnpL7vvIjlrpjmlrnlhoXlrrnljbTlvJXlqpLkvZPvvIkiLAogICAgICBsZW4ocnVuXzZsKEhFQUQgKyAiLSAqKuWkruihjOW8gOWxlTgwMDDkur/lhYMz5Liq5pyI5pyf5Lmw5pat5byP6YCG5Zue6LStKirvvIjmnaXmupDvvJpb5aSu6KGMXSIKICAgICAgICAgICAgICAgICAiKGh0dHBzOi8vd3d3LmNscy5jbi9kZXRhaWwvMTIzNDU2NynvvZzlj5HluIPvvJoxMuaciDXml6XvvIlcbiIpKSA+PSAxKQoKY2hlY2soIjZsIOaUvuihjOOAjOWVhuWKoemDqOi0uOaYk+aVkea1juiwg+afpeWxgOOAjeKGkiB0cmIubW9mY29tLmdvdi5jbu+8iOWumOaWueWtkOWfn+WQje+8iSIsCiAgICAgIGxlbihydW5fNmwoSEVBRCArICItICoq5a+55pel576O6Z+p6ams6L+b5Y+j6IGa6Iuv56Gr6Yaa57ut5b6B5Y+N5YC+6ZSA56iONeW5tCoq77yI5p2l5rqQ77yaW+WVhuWKoemDqOi0uOaYk+aVkea1juiwg+afpeWxgF0iCiAgICAgICAgICAgICAgICAgIihodHRwczovL3RyYi5tb2Zjb20uZ292LmNuL215ampkYy9hcnQvMjAyNi9hcnRfODMwYzM5MTc0OTlhNGMzMzhhZTMzNWNjODc3ODRmMmYuaHRtbCkiCiAgICAgICAgICAgICAgICAgIu+9nOaXtumXtO+8mjEx5pyIMzDml6XvvIlcbiIpKSA9PSAwKQoKY2hlY2soIjZsIOaUvuihjOOAjOaWsOWNjuekvsK35Lit5Zu95pS/5bqc572R44CN4oaSIGdvdi5jbiIsCiAgICAgIGxlbihydW5fNmwoSEVBRCArICItICoqQVBFQ+mihuWvvOS6uumdnuato+W8j+S8muiurumAmui/h+Wuo+iogCoq77yI5p2l5rqQ77yaW+aWsOWNjuekvsK35Lit5Zu95pS/5bqc572RXSIKICAgICAgICAgICAgICAgICAiKGh0dHBzOi8vd3d3Lmdvdi5jbi95YW93ZW4vbGllYmlhby8yMDI2MTEvY29udGVudF83MDg2NjY1Lmh0bSnvvZzlj5HluIPvvJoxMeaciDE55pel77yJXG4iKSkgPT0gMCkKCmNoZWNrKCI2bCDmlL7ooYzjgIzor4Hnm5HkvJrjgI3ihpIgY3NyYy5nb3YuY24iLAogICAgICBsZW4ocnVuXzZsKEhFQUQgKyAiLSAqKuivgeebkeS8muWwseWGheW5leS6pOaYk+WkhOe9muinhOWImeW+geaxguaEj+ingSoq77yI5p2l5rqQ77yaW+ivgeebkeS8ml0iCiAgICAgICAgICAgICAgICAgIihodHRwczovL3d3dy5jc3JjLmdvdi5jbi9jc3JjL2MxMDAwMjgvYzc2NzUwODUvY29udGVudC5zaHRtbCnvvZzlj5HluIPvvJoxMuaciDTml6XvvIlcbiIpKSA9PSAwKQoKY2hlY2soIjZsIOaUvuihjOOAjOW3qOa9rui1hOiur+OAjeKGkiBzdGF0aWMuY25pbmZvLmNvbS5jbiBQREYiLAogICAgICBsZW4ocnVuXzZsKEhFQUQgKyAiLSAqKuaLm+WVhumTtuihjOS4reacn+WIhue6ouaLnzEw5rS+MTAuNDPlhYMqKu+8iOadpea6kO+8mlvlt6jmva7otYTorq9dIgogICAgICAgICAgICAgICAgICIoaHR0cHM6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0wNS8xMjI1NzA5OTAwLlBERinvvZzlj5HluIPvvJoxMuaciDTml6XvvIlcbiIpKSA9PSAwKQoKY2hlY2soIjZsIOaUvuihjOe6r+WqkuS9k+agh+azqO+8iOS4jeW9kiA2bCDnrqHvvIkiLAogICAgICBsZW4ocnVuXzZsKEhFQUQgKyAiLSAqKui0ouaWsDEx5pyI5Yi26YCg5LiaUE1J5oqlNTEuNioq77yI5p2l5rqQ77yaW+i0ouiBlOekvl0iCiAgICAgICAgICAgICAgICAgIihodHRwczovL3d3dy5jbHMuY24vZGV0YWlsLzc2NTQzMjEp772c5Y+R5biD77yaMTLmnIgx5pel77yJXG4iKSkgPT0gMCkKCmNoZWNrKCI2bCDmlL7ooYzjgIzlpK7lub/nvZHjgI3ihpIgY25yLmNu77yI5aqS5L2T77yM6Z2e5a6Y5pa55py65p6E77yJIiwKICAgICAgbGVuKHJ1bl82bChIRUFEICsgIi0gKirljJfkuqzmi5/lj5bmtojlhbHmnInkuqfmnYPmiL/ovazorqnpobvmu6E15bm06ZmQ5Yi2KirvvIjmnaXmupDvvJpb5aSu5bm/572RXSIKICAgICAgICAgICAgICAgICAiKGh0dHBzOi8vd3d3LmNuci5jbi9yZGpqL2hvdXNlL3NsLzIwMjYxMjA0L3QyMDI2MTIwNF81Mjc4OTI4Mzcuc2h0bWwp772c5Y+R5biD77yaMTLmnIg05pel77yJXG4iKSkgPT0gMCkKCmNoZWNrKCI2bCDliKQgQiDkuI3liKQgQe+8iOWPr+WbnuihpeeahOinhOiMg+mXrumimO+8jOaLpuaIkCBBIOS8muiuqeS6uuWIoOadoeebru+8iSIsCiAgICAgIGFsbChpWzBdID09ICJCIiBmb3IgaSBpbiBydW5fNmwoSEVBRCArICItICoq5ZWG5Yqh6YOo5YWs5ZGKMjAyNuW5tOesrDYy5Y+3KirvvIjmnaXmupDvvJpb5ZWG5Yqh6YOo5YWs5ZGKXSIKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICIoaHR0cHM6Ly93d3cuc2hhbmdoYWlpbnZlc3QuY29tL2NuL3ZpZXdmaWxlLnBocD9pZD0yMjA4NynvvZzlj5HluIPvvJoxMuaciDHml6XvvIlcbiIpKSkKCgojID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0gNmQg6Leo5YiK6buR5ZCN5Y2VCgpjaGVjaygiQUdHX1VSTF9CTEFDS0xJU1Qg5ZCr5a6e5rWL5rGH57yW5rqQIFVSTCIsCiAgICAgICJuZXdzLnFxLmNvbS9yYWluL2EvMjAyNjExMjhBMDRORUYwMCIgaW4gIiIuam9pbihzYy5BR0dfVVJMX0JMQUNLTElTVCksCiAgICAgICLlrp7mtYsgMjYg5p2h44CM6ZmG5a625Zi06LSi57uP5pep6aSQ44CN5YWx55So6L+Z5LiA5LiqIFVSTCIpCgpjaGVjaygiaXNfYWdnX2JsYWNrbGlzdGVkIOWRveS4rem7keWQjeWNlSBVUkwiLAogICAgICBzYy5pc19hZ2dfYmxhY2tsaXN0ZWQoImh0dHBzOi8vbmV3cy5xcS5jb20vcmFpbi9hLzIwMjYxMTI4QTA0TkVGMDAiKSkKCmNoZWNrKCJpc19hZ2dfYmxhY2tsaXN0ZWQg5ZG95Lit6buR5ZCN5Y2VIFVSTO+8iOW4puafpeivouS4si/ljY/orq7lt67lvILvvIkiLAogICAgICBzYy5pc19hZ2dfYmxhY2tsaXN0ZWQoImh0dHA6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjExMjhBMDRORUYwMD9mcm9tPXd4IikpCgpjaGVjaygiaXNfYWdnX2JsYWNrbGlzdGVkIOS4jeivr+S8pOWFtuS7lumTvuaOpSIsCiAgICAgIG5vdCBzYy5pc19hZ2dfYmxhY2tsaXN0ZWQoImh0dHBzOi8vd3d3LmNscy5jbi9kZXRhaWwvMTIzNDU2NyIpCiAgICAgIGFuZCBub3Qgc2MuaXNfYWdnX2JsYWNrbGlzdGVkKCJodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTIwNU9USEVSIikKICAgICAgYW5kIG5vdCBzYy5pc19hZ2dfYmxhY2tsaXN0ZWQoImh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMDUzOTQ4MTU4NDgyLmh0bWwiKSwKICAgICAgIuWPquaLpum7keWQjeWNlemHjOmCo+S4gOadoe+8jOS4jeaYr+aLpuaVtOS4qiBxcS5jb20iKQoKCmRlZiBydW5fNmQoYm9keSk6CiAgICBpbXBvcnQgdGVtcGZpbGUKICAgIHdpdGggdGVtcGZpbGUuTmFtZWRUZW1wb3JhcnlGaWxlKCJ3Iiwgc3VmZml4PSIubWQiLCBkZWxldGU9RmFsc2UsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBlbmNvZGluZz0idXRmLTgiKSBhcyBmOgogICAgICAgIGYud3JpdGUoYm9keSkKICAgICAgICBwID0gZi5uYW1lCiAgICB0cnk6CiAgICAgICAgciA9IHNjLmNoZWNrKHApCiAgICBmaW5hbGx5OgogICAgICAgIG9zLnVubGluayhwKQogICAgcmV0dXJuIFtpIGZvciBpIGluIHJbImlzc3VlcyJdIGlmICLmsYfmgLvnsbvmnaXmupAiIGluIGlbMl0gb3IgIum7keWQjeWNlSIgaW4gaVsyXV0KCgpjaGVjaygiNmQg6buR5ZCN5Y2V55Sf5pWI77ya5Y2V5p2h5byV55So6buR5ZCN5Y2VIFVSTCDljbPliKQgQiIsCiAgICAgIGxlbihydW5fNmQoSEVBRCArICItICoq5aSu6KGM5a2Y6LS35qy+5Yip546H6KeE5a6aKirvvIjmnaXmupDvvJpb6ZmG5a625Zi06LSi57uP5pep6aSQwrfohb7orq/mlrDpl7tdIgogICAgICAgICAgICAgICAgICIoaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjExMjhBMDRORUYwMCnvvZzlj5HluIPvvJoxMeaciDI45pel77yJXG4iKSkgPj0gMSwKICAgICAgIui/meaYryA2ZCDliqDkuKXnmoTmoLjlv4PvvJrot6jliIrljZXmnaHlpI3nlKjmraTliY3ooqvmlL7ooYwiKQoKY2hlY2soIjZkIOm7keWQjeWNleS4jeivr+S8pOato+W4uOWNleadoeW8leeUqCIsCiAgICAgIGxlbihydW5fNmQoSEVBRCArICItICoq576O6IKhQUnkuqfkuJrpk77lho3pga3mipvllK4qKu+8iOadpea6kO+8mlvkuJzmlrnotKLlr4xdIgogICAgICAgICAgICAgICAgICIoaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIwNTM5NDgxNTg0ODIuaHRtbCnvvZzlj5HluIPvvJoxMuaciDXml6XvvIlcbiIpKSA9PSAwKQoKY2hlY2soIjZkIOm7keWQjeWNleWIpCBCIOS4jeWIpCBB77yI5Y+q5Yqg5Lil5LiN5pS+5a6977yJIiwKICAgICAgYWxsKGlbMF0gPT0gIkIiIGZvciBpIGluIHJ1bl82ZCgKICAgICAgICAgIEhFQUQgKyAiLSAqKuWkruihjOWtmOi0t+asvuWIqeeOh+inhOWumioq77yI5p2l5rqQ77yaW+mZhuWutuWYtOi0oue7j+aXqemkkMK36IW+6K6v5paw6Ze7XSIKICAgICAgICAgICIoaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjExMjhBMDRORUYwMCnvvZzlj5HluIPvvJoxMeaciDI45pel77yJXG4iKSkpCgoKIyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09IOaxh+aAuwoKZGVmIG1haW4oKToKICAgIG9rID0gc3VtKDEgZm9yIF9uLCBjLCBfZCBpbiBDQVNFUyBpZiBjKQogICAgcHJpbnQoIj0iICogNzIpCiAgICBmb3IgbiwgYywgZCBpbiBDQVNFUzoKICAgICAgICBwcmludCgiJXMgJXMlcyIgJSAoIlBBU1MiIGlmIGMgZWxzZSAiRkFJTCIsIG4sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICgi44CA772cIiArIGQpIGlmIGQgZWxzZSAiIikpCiAgICBwcmludCgiPSIgKiA3MikKICAgIHByaW50KCLpgJrov4cgJWQgLyAlZCIgJSAob2ssIGxlbihDQVNFUykpKQogICAgcmV0dXJuIDAgaWYgb2sgPT0gbGVuKENBU0VTKSBlbHNlIDEKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgc3lzLmV4aXQobWFpbigpKQo=
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""措施 49 专项自检：官方机构标注被替换为非官方域名（selfcheck 6l）
+＋ 汇编源跨刊黑名单（selfcheck 6d 加严）
+
+【为什么需要 6l】
+2026-12-05 全量梳理（38 篇、2499 条链接、269 个域名）时发现一类新问题，
+它比 6i/6j 更严重——**不是冒充媒体，而是替代了官方原文**：
+
+  | 稿件标注       | 实际域名                | 真实性质                     |
+  |----------------|-------------------------|------------------------------|
+  | 商务部公告     | shanghaiinvest.com      | 商业转载站（页面自带官方PDF链）|
+  | 财新 PMI 51.6  | iux24.com               | 内容农场，改写自标普全球      |
+  | DDR5 现货价    | memoryindex.io          | 付费数据转售站                |
+  | OPEC+ 配额     | rocketparrot.com        | 机构不明                      |
+
+这四条全是《信源库》8.1 强制双源交叉的类别（宏观数据、重大政策、海外政治），
+而 2.1/2.2 明确写「官方原文为最高效力」「数字逐字比对」。
+6i/6j 处理的是「媒体名标错」——读者仍能看到内容；
+6l 处理的是「把 S 级官方原文换成了第三方页面」——读者看到的是二手转述。
+
+【与 6i/6j 的分工】
+6l 只管**官方机构**（S 级），6i/6j 只管**媒体转载**。
+故 6l 的机构词表**不含**新华社/人民日报/央视——那是媒体，属 6i/6j 管辖。
+两者正交，互不重叠。
+
+【为什么用结构判据而非逐字黑名单】
+diffcheck 的主体提取已三次踩坑：子串黑名单把「数据港」被"数据"误杀、
+单字黑名单被"港"误杀、位置判断在「数据港」与「上交所向剑桥科技」上完全相反。
+6l 的判据是 **机构词 × 官方域名白名单** 的交叉，不是黑名单，
+故不会重蹈覆辙。
+
+【判据来源】
+全部直接引用 selfcheck 的模块级常量，不在测试内重写判据。
+（draftcheck / test_emfeed42 / test_emfeed43 三次踩过"测试自己抄一份"的坑。）
+"""
+import os
+import sys
+
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, BASE)
+
+import selfcheck as sc  # noqa: E402
+
+CASES = []
+
+
+def check(name, cond, detail=""):
+    CASES.append((name, bool(cond), detail))
+
+
+# ================================================================ 6l 判据常量
+
+check("OFFICIAL_ORG 匹配官方机构名",
+      all(sc.OFFICIAL_ORG.search(n) for n in (
+          "商务部", "商务部公告", "证监会", "央行", "中国人民银行",
+          "国家统计局", "发改委", "财政部", "工信部", "海关总署",
+          "国家能源局", "外交部", "国务院", "中国政府网", "国资委",
+          "金融监管总局", "国家外汇局", "自然资源部", "生态环境部",
+          "住建部", "国家数据局", "上交所", "深交所", "北交所",
+          "巨潮资讯", "全国人大", "国家网信办")))
+
+check("OFFICIAL_ORG **不含媒体名**（那是 6i/6j 的管辖范围）",
+      not any(sc.OFFICIAL_ORG.search(n) for n in (
+          "新华社", "人民日报", "央视新闻", "央视网", "财联社",
+          "证券时报", "上海证券报", "中国证券报", "新华财经",
+          "央广网", "中国经济网", "光明网", "中国新闻网", "澎湃新闻",
+          "华尔街见闻", "东方财富", "新浪财经", "同花顺", "金十数据")),
+      "6l 与 6i/6j 必须正交：媒体名归 6i/6j")
+
+check("OFFICIAL_ORG 不匹配含机构词的普通媒体标注",
+      not any(sc.OFFICIAL_ORG.search(n) for n in (
+          "中国经济网", "中国工业报", "经济参考报", "能源杂志",
+          "中国财经报", "财联社电报")))
+
+check("OFFICIAL_DOMAINS 覆盖全部 S 级官方域名",
+      all(sc.is_official_domain(u) for u in (
+          "https://www.gov.cn/yaowen/x.htm",
+          "https://www.pbc.gov.cn/x.htm",
+          "https://www.csrc.gov.cn/csrc/c100028/x.shtml",
+          "https://www.mofcom.gov.cn/x.htm",
+          "https://trb.mofcom.gov.cn/myjjdc/art/2026/x.html",
+          "https://www.stats.gov.cn/x.htm",
+          "https://www.ndrc.gov.cn/x.htm",
+          "https://www.mof.gov.cn/x.htm",
+          "https://www.miit.gov.cn/x.htm",
+          "https://www.customs.gov.cn/x.htm",
+          "https://www.nea.gov.cn/x.htm",
+          "https://www.mfa.gov.cn/x.htm",
+          "https://www.safe.gov.cn/x.htm",
+          "https://www.nfra.gov.cn/x.htm",
+          "https://www.mohurd.gov.cn/x.htm",
+          "https://www.mnr.gov.cn/x.htm",
+          "https://www.mee.gov.cn/x.htm",
+          "https://www.nda.gov.cn/x.htm",
+          "https://www.sse.com.cn/x.htm",
+          "https://www.szse.cn/x.htm",
+          "https://www.bse.cn/x.htm",
+          "https://www.cninfo.com.cn/x.htm",
+          "https://static.cninfo.com.cn/finalpage/2026-12-05/1.PDF",
+          "https://www.chinamoney.com.cn/x.htm",
+          "https://www.npc.gov.cn/x.htm")))
+
+check("OFFICIAL_DOMAINS **子域名可匹配**（trb.mofcom.gov.cn 这类必须放行）",
+      sc.is_official_domain("https://trb.mofcom.gov.cn/myjjdc/art/2026/art_x.html"),
+      "实测 11-30 晚报有「商务部贸易救济调查局」→trb.mofcom.gov.cn，误拦就是错")
+
+check("OFFICIAL_DOMAINS 放行地方政府网（*.gov.cn）",
+      sc.is_official_domain("https://www.cq.gov.cn/x.htm"))
+
+check("OFFICIAL_DOMAINS **不**放行非官方域名",
+      not any(sc.is_official_domain(u) for u in (
+          "https://www.shanghaiinvest.com/cn/viewfile.php?id=22087",
+          "https://www.iux24.com/news/x",
+          "https://memoryindex.io/zh/ddr5-price",
+          "https://rocketparrot.com/rocketparrot-standalone/x",
+          "https://news.qq.com/rain/a/20261126A08T1000",
+          "https://www.ce.cn/xwzx/gnsz/gdxw/x.shtml",
+          "https://www.cls.cn/detail/x",
+          "https://www.cnfin.com/x",
+          "https://www.cnr.cn/x.shtml",
+          "https://m.10jqka.com.cn/20261126/x.shtml",
+          "https://www.macaodaily.com/content/x.html")))
+
+check("官方域名后缀匹配不会被相似域名骗过",
+      not sc.is_official_domain("https://www.gov.cn.evil.com/x")
+      and not sc.is_official_domain("https://notgov.cn/x")
+      and not sc.is_official_domain("https://www.fake-cninfo.com.cn/x"),
+      "必须是真后缀，不是子串")
+
+
+# ================================================================ 6l 判定逻辑
+
+def run_6l(body):
+    """跑真实 selfcheck.check()，取 6l 命中的 issues。"""
+    import tempfile
+    with tempfile.NamedTemporaryFile("w", suffix=".md", delete=False,
+                                     encoding="utf-8") as f:
+        f.write(body)
+        p = f.name
+    try:
+        r = sc.check(p)
+    finally:
+        os.unlink(p)
+    return [i for i in r["issues"] if "6l" in i[2] or "官方机构" in i[2]]
+
+
+HEAD = "# 新闻午报　2026年12月5日　星期六　农历十月廿七\n\n---\n\n## 二、国内要闻\n\n"
+
+check("6l 拦住「商务部公告」→ shanghaiinvest.com（实测真错）",
+      len(run_6l(HEAD + "- **对日美韩马进口聚苯硫醚续征反倾销税5年**（来源：[商务部公告]"
+                 "(https://www.shanghaiinvest.com/cn/viewfile.php?id=22087)｜发布：12月1日）\n")) >= 1)
+
+check("6l 拦住「中国政府网·腾讯新闻」→ news.qq.com（实测真错）",
+      len(run_6l(HEAD + "- **新一代通信网施工图落地**（来源：[中国政府网·腾讯新闻]"
+                 "(https://news.qq.com/rain/a/20261126A08T1000)｜发布：11月26日）\n")) >= 1)
+
+check("6l 拦住「工信部·中国经济网」→ ce.cn",
+      len(run_6l(HEAD + "- **三部委明确2030年建成新一代通信网**（来源：[工信部·中国经济网]"
+                 "(https://www.ce.cn/xwzx/gnsz/gdxw/202611/t20261126_3307968.shtml)｜发布：11月26日）\n")) >= 1)
+
+check("6l 拦住「央行」→ 财联社（官方内容却引媒体）",
+      len(run_6l(HEAD + "- **央行开展8000亿元3个月期买断式逆回购**（来源：[央行]"
+                 "(https://www.cls.cn/detail/1234567)｜发布：12月5日）\n")) >= 1)
+
+check("6l 放行「商务部贸易救济调查局」→ trb.mofcom.gov.cn（官方子域名）",
+      len(run_6l(HEAD + "- **对日美韩马进口聚苯硫醚续征反倾销税5年**（来源：[商务部贸易救济调查局]"
+                 "(https://trb.mofcom.gov.cn/myjjdc/art/2026/art_830c3917499a4c338ae335cc87784f2f.html)"
+                 "｜时间：11月30日）\n")) == 0)
+
+check("6l 放行「新华社·中国政府网」→ gov.cn",
+      len(run_6l(HEAD + "- **APEC领导人非正式会议通过宣言**（来源：[新华社·中国政府网]"
+                 "(https://www.gov.cn/yaowen/liebiao/202611/content_7086665.htm)｜发布：11月19日）\n")) == 0)
+
+check("6l 放行「证监会」→ csrc.gov.cn",
+      len(run_6l(HEAD + "- **证监会就内幕交易处罚规则征求意见**（来源：[证监会]"
+                 "(https://www.csrc.gov.cn/csrc/c100028/c7675085/content.shtml)｜发布：12月4日）\n")) == 0)
+
+check("6l 放行「巨潮资讯」→ static.cninfo.com.cn PDF",
+      len(run_6l(HEAD + "- **招商银行中期分红拟10派10.43元**（来源：[巨潮资讯]"
+                 "(https://static.cninfo.com.cn/finalpage/2026-12-05/1225709900.PDF)｜发布：12月4日）\n")) == 0)
+
+check("6l 放行纯媒体标注（不归 6l 管）",
+      len(run_6l(HEAD + "- **财新11月制造业PMI报51.6**（来源：[财联社]"
+                 "(https://www.cls.cn/detail/7654321)｜发布：12月1日）\n")) == 0)
+
+check("6l 放行「央广网」→ cnr.cn（媒体，非官方机构）",
+      len(run_6l(HEAD + "- **北京拟取消共有产权房转让须满5年限制**（来源：[央广网]"
+                 "(https://www.cnr.cn/rdjj/house/sl/20261204/t20261204_527892837.shtml)｜发布：12月4日）\n")) == 0)
+
+check("6l 判 B 不判 A（可回补的规范问题，拦成 A 会让人删条目）",
+      all(i[0] == "B" for i in run_6l(HEAD + "- **商务部公告2026年第62号**（来源：[商务部公告]"
+                                     "(https://www.shanghaiinvest.com/cn/viewfile.php?id=22087)｜发布：12月1日）\n")))
+
+
+# ================================================================ 6d 跨刊黑名单
+
+check("AGG_URL_BLACKLIST 含实测汇编源 URL",
+      "news.qq.com/rain/a/20261128A04NEF00" in "".join(sc.AGG_URL_BLACKLIST),
+      "实测 26 条「陆家嘴财经早餐」共用这一个 URL")
+
+check("is_agg_blacklisted 命中黑名单 URL",
+      sc.is_agg_blacklisted("https://news.qq.com/rain/a/20261128A04NEF00"))
+
+check("is_agg_blacklisted 命中黑名单 URL（带查询串/协议差异）",
+      sc.is_agg_blacklisted("http://news.qq.com/rain/a/20261128A04NEF00?from=wx"))
+
+check("is_agg_blacklisted 不误伤其他链接",
+      not sc.is_agg_blacklisted("https://www.cls.cn/detail/1234567")
+      and not sc.is_agg_blacklisted("https://news.qq.com/rain/a/20261205OTHER")
+      and not sc.is_agg_blacklisted("https://finance.eastmoney.com/a/202612053948158482.html"),
+      "只拦黑名单里那一条，不是拦整个 qq.com")
+
+
+def run_6d(body):
+    import tempfile
+    with tempfile.NamedTemporaryFile("w", suffix=".md", delete=False,
+                                     encoding="utf-8") as f:
+        f.write(body)
+        p = f.name
+    try:
+        r = sc.check(p)
+    finally:
+        os.unlink(p)
+    return [i for i in r["issues"] if "汇总类来源" in i[2] or "黑名单" in i[2]]
+
+
+check("6d 黑名单生效：单条引用黑名单 URL 即判 B",
+      len(run_6d(HEAD + "- **央行存贷款利率规定**（来源：[陆家嘴财经早餐·腾讯新闻]"
+                 "(https://news.qq.com/rain/a/20261128A04NEF00)｜发布：11月28日）\n")) >= 1,
+      "这是 6d 加严的核心：跨刊单条复用此前被放行")
+
+check("6d 黑名单不误伤正常单条引用",
+      len(run_6d(HEAD + "- **美股AI产业链再遭抛售**（来源：[东方财富]"
+                 "(https://finance.eastmoney.com/a/202612053948158482.html)｜发布：12月5日）\n")) == 0)
+
+check("6d 黑名单判 B 不判 A（只加严不放宽）",
+      all(i[0] == "B" for i in run_6d(
+          HEAD + "- **央行存贷款利率规定**（来源：[陆家嘴财经早餐·腾讯新闻]"
+          "(https://news.qq.com/rain/a/20261128A04NEF00)｜发布：11月28日）\n")))
+
+
+# ================================================================ 汇总
+
+def main():
+    ok = sum(1 for _n, c, _d in CASES if c)
+    print("=" * 72)
+    for n, c, d in CASES:
+        print("%s %s%s" % ("PASS" if c else "FAIL", n,
+                           ("　｜" + d) if d else ""))
+    print("=" * 72)
+    print("通过 %d / %d" % (ok, len(CASES)))
+    return 0 if ok == len(CASES) else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

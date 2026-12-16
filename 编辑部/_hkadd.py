@@ -1,1 +1,14 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gIjA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+WNiOaKpV8yMDI2LTEyLTA3Lm1kIgpzID0gaW8ub3BlbihwLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKCmFuY2hvciA9ICItICoq6IKh56Wo5Z6LRVRG6L+R5Lik5pyI5YeA55Sz6LSt6L+RODAwMOS6v+WFgyIKaSA9IHMuaW5kZXgoYW5jaG9yKQphZGQgPSAoIi0gKirmuK/ogqHljYjnm5jmgZLmjIflvq7ot4wwLjAzJeOAgeaBkueUn+enkeaKgOaMh+aVsOa2qDAuNTElKirvvJrmgZLmjIfmlLbmiqUyMjI2Ni43OOeCueOAgei3jDUuNzTngrnvvIzmgZLnlJ/np5HmioDmjIfmlbDmlLbmiqUzNDg2Ljky54K544CB5raoMTcuNzjngrnjgIIiCiAgICAgICAi5oiQ5YiG6IKh5Lit5Y2O5ram5ZWk6YWS44CB6ICB6ZO66buE6YeR44CB5ZGo5aSn56aP5rao5bmF5bGF5YmN77yM5Lit6ZO26aaZ5riv44CB5bu66K6+6ZO26KGM44CB6Iic5a6H5YWJ5a2m56eR5oqA6LeM5bmF6Z2g5YmN77yb5oGS55Sf56eR5oqA5oiQ5YiG6IKhIE1JTklNQVgtV+OAgeaQuueoi+mbhuWbouOAgeWcsOW5s+e6v+acuuWZqOS6ui1XIOmihua2qOOAgiIKICAgICAgICLvvIjmnaXmupDvvJpb5Lic5pa56LSi5a+M5Zu96ZmFXShodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjA3Mzk0ODc4NzQzOS5odG1sKe+9nDEy5pyIN+aXpTEyOjEw77yJXG5cbiIpCnMgPSBzWzppXSArIGFkZCArIHNbaTpdCmlvLm9wZW4ocCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZShzKQpwcmludCgib2siKQ==
+# -*- coding: utf-8 -*-
+import io
+
+p = "05_归档/2026-12/新闻午报_2026-12-07.md"
+s = io.open(p, encoding="utf-8").read()
+
+anchor = "- **股票型ETF近两月净申购近8000亿元"
+i = s.index(anchor)
+add = ("- **港股午盘恒指微跌0.03%、恒生科技指数涨0.51%**：恒指收报22266.78点、跌5.74点，恒生科技指数收报3486.92点、涨17.78点。"
+       "成分股中华润啤酒、老铺黄金、周大福涨幅居前，中银香港、建设银行、舜宇光学科技跌幅靠前；恒生科技成分股 MINIMAX-W、携程集团、地平线机器人-W 领涨。"
+       "（来源：[东方财富国际](https://finance.eastmoney.com/a/202612073948787439.html)｜12月7日12:10）\n\n")
+s = s[:i] + add + s[i:]
+io.open(p, "w", encoding="utf-8").write(s)
+print("ok")

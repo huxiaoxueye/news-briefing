@@ -1,1 +1,33 @@
-c2VsZmNoZWNrLnB5IHYyLjgNCiAg4oCm5bey6aqMIDEwLzU1DQogIOKApuW3sumqjCAyMC81NQ0KICDigKblt7LpqowgMzAvNTUNCiAg4oCm5bey6aqMIDQwLzU1DQogIOKApuW3sumqjCA1MC81NQ0KPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0NCuOAiuaWsOmXu+aXqeaKpV8yMDI2LTEyLTA4Lm1k44CLDQogIOe7n+iuoe+8mjEwLzEwIOiKgiDvvZwg6YCf6KeIIDgg5p2hIO+9nCDmnaXmupDmoIfms6ggNTUg5aSEIO+9nCDpk77mjqUgNjTvvIjllK/kuIAgNTXvvInvvZwgMTI2NzAg5a2XDQogIChDKSDmnaXmupDvvJrjgIzor4HliLjml7bmiqXjgI3kuLrovazovb3vvIzmnKrmoIflubPlj7DlkI7nvIDvvIjor6Xln5/lkI3lr7nlupQg5Lit5Zu96K+B5Yi4572R77yJ77yM6KeE6IyD6KaB5rGC5YaZ5L2c44CM6K+B5Yi45pe25oqlwrfkuK3lm73or4HliLjnvZHjgI0NCiAgKEMpIOadpea6kO+8muadpea6kOWQjeOAjFRyZW5kRm9yY2XjgI3kuI7ln5/lkI0gd3d3LnRyZW5kZm9yY2UuY24g55aR5LiN5Yy56YWN77yI6K+l5Z+f5ZCN6YCa5bi45a+55bqU77ya5Lit5Zu957uP5rWO572R77yJDQogIChDKSDmnaXmupDvvJrmnaXmupDlkI3jgIzmsYfpgJrotKLnu4/jgI3kuI7ln5/lkI0gbmV3cy5meDY3OC5jb20g55aR5LiN5Yy56YWN77yI6K+l5Z+f5ZCN6YCa5bi45a+55bqU77ya5rGH6YCa572R77yJDQogIChDKSDplb/lj6XvvJoxMDQg5a2X6ZO66ZmI5Y+l77yI5pWw5a2X5a+G5bqmNCXjgIHml6DlubbliJfmoIforrDvvInvvIzlrpzmi4bvvJrlj5HmlLnlp5Tov5DooYzlsYDlj6zlvIAyMDI35bm05pil6L+Q6aKE5aSH5Lya6K6u77yM5paw6IO95rqQ5rG96L2m5YWF55S16ZyA5rGC5bCG5YaN5aKe6ZW/77ya5Lya6K6u5Yik5pat5pil6L+Q4oCmDQogIChDKSDplb/lj6XvvJoxMTEg5a2X6ZO66ZmI5Y+l77yI5pWw5a2X5a+G5bqmMCXjgIHml6DlubbliJfmoIforrDvvInvvIzlrpzmi4bvvJrlhajlm73njq/looPnpL7kvJrmsrvnkIbmoIflh4bljJbmioDmnK/lp5TlkZjkvJrojrfmibnnu4Tlu7rvvJrluILlnLrnm5HnrqHmgLvlsYDmibnlh4bnu4Tlu7rvvIzlsIbnu5/nrblFU0fpoobln5/igKYNCiAgKEMpIOmVv+WPpe+8mjEwNCDlrZfpk7rpmYjlj6XvvIjmlbDlrZflr4bluqY5JeOAgeaXoOW5tuWIl+agh+iusO+8ie+8jOWunOaLhu+8muS4ieWto+W6puWFqOeQg+WJjeS6lOWkp0VudGVycHJpc2VTU0Tlk4HniYzokKXmlLY1NTYuOeS6v+e+juWFg++8jOWto+WinjQ4LjLigKYNCiAgKEMpIOmVv+WPpe+8mjEyNiDlrZfpk7rpmYjlj6XvvIjmlbDlrZflr4bluqY1JeOAgeaXoOW5tuWIl+agh+iusO+8ie+8jOWunOaLhu+8muWwgeijheWfuuadv+a2qOS7t+S4jktW57yT5a2Y5LiL5pS+77yM5oyH5ZCR5ZCM5LiA5Liq5oiQ5pys57qm5p2f77ya5LiJ5pif5bCGRERSNeWwgeijheWfuuadv+mHh+i0reS7t+S4iuiwg+KApg0KICAoQykg5L+h5rqQ77ya5pS/562W57G75p2h55uu57y65L+h5rqQ5Lqk5Luj77yI5peg44CM57uPWOaJueWHhuOAjeS5n+aXoOOAiuaWh+S7tuWQjeOAi++8ie+8jOW7uuiuruihpe+8iOOAiuWlveeov+agh+WHhuOAizMuMe+8ie+8muOAkOacquivgeWunuOAkeWtmOWCqOWfuuadv+a2qOS7t+W5heW6puadpeiHqiLkuJrlhoXkurrlo6si77yM5LiJ5pif5LiOU0vmtbflipvlo6sNCiAg4oCU4oCUIOmTvuaOpemqjOa0u++8iEdFVO+8i+WGheWuueaguOmqjO+8ieKAlOKAlA0KICDpqozmtLvvvJo1NS81NSDov5Tlm54gMjAwIO+9nCDlhoXlrrnnoa7orqTvvJo0Ni81NSDvvZwg5b6F5Lq65bel5aSN5qC477yaOSDvvZwg5YGH5rS76ZO+77yaMA0KICBb5b6F5aSN5qC4XSDku6XkuIsgOSDmnaHlj5bkuI3liLDmraPmlofvvIzlpJrkuLrlj43niKzmi6bmiKrmiJZKU+a4suafk++8jOmdnuWkseaViO+8m+mhu+S6uuW3peWcqOa1j+iniOWZqOaJk+W8gOehruiupOWQjuWGjeetvuWPke+8mg0KICAgICAgwrcg5pegIHRpdGxl77yI5aSa5Li6SlPmuLLmn5PpobXvvInvvIzpnIDkurrlt6XlpI3moLjvvJpodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDgvMTIyNTcxMjEzMi5QREYNCiAgICAgIMK3IOaXoCB0aXRsZe+8iOWkmuS4ukpT5riy5p+T6aG177yJ77yM6ZyA5Lq65bel5aSN5qC477yaaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MTI0OTQuUERGDQogICAgICDCtyDml6AgdGl0bGXvvIjlpJrkuLpKU+a4suafk+mhte+8ie+8jOmcgOS6uuW3peWkjeaguO+8mmh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0wOC8xMjI1NzEyMDgwLlBERg0KICAgICAgwrcg5pegIHRpdGxl77yI5aSa5Li6SlPmuLLmn5PpobXvvInvvIzpnIDkurrlt6XlpI3moLjvvJpodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDgvMTIyNTcxMjQ4Ny5QREYNCiAgICAgIMK3IOaXoCB0aXRsZe+8iOWkmuS4ukpT5riy5p+T6aG177yJ77yM6ZyA5Lq65bel5aSN5qC477yaaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA4LzEyMjU3MTE5OTIuUERGDQogICAgICDCtyDml6AgdGl0bGXvvIjlpJrkuLpKU+a4suafk+mhte+8ie+8jOmcgOS6uuW3peWkjeaguO+8mmh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0wOC8xMjI1NzExNjQxLlBERg0KICAgICAgwrcg5pegIHRpdGxl77yI5aSa5Li6SlPmuLLmn5PpobXvvInvvIzpnIDkurrlt6XlpI3moLjvvJpodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDgvMTIyNTcxMjAwMy5QREYNCiAgICAgIMK3IOaXoCB0aXRsZe+8iOWkmuS4ukpT5riy5p+T6aG177yJ77yM6ZyA5Lq65bel5aSN5qC477yaaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA4LzEyMjU3MTI4NDMuUERGDQogICAgICDCtyDml6AgdGl0bGXvvIjlpJrkuLpKU+a4suafk+mhte+8ie+8jOmcgOS6uuW3peWkjeaguO+8mmh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0wOC8xMjI1NzEyMTEzLlBERg0KPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0NCuWFseaguOWvuSAxIOacn++8jEEg57qn6Zeu6aKYIDAg6aG5IO+9nCDlvoXkurrlt6XlpI3moLggOSDmnaEg772cIOWNj+iuruW+heaUuSAwIOadoQ0K6K+05piO77ya5b6F5aSN5qC46aG55LiN562J5LqO5aSx5pWI44CC5Y+N54is6aqM6K+B6aG144CBSlMg5riy5p+T6aG144CB5a6i5oi356uvIEg1IOmmlumhteWdh+WPluS4jeWIsCA8dGl0bGU+77yM5L2G6ZO+5o6l5pys6Lqr5pyJ5pWI77ybDQogICAgICDlv4Xpobvkurrlt6XlvIDmtY/op4jlmajnoa7orqTlhoXlrrnlr7nlvpfkuIrvvIznoa7orqTlkI7mnKzmnaHkuI3mnoTmiJAgQSDnuqfjgIINCg==
+selfcheck.py v2.8
+  …已验 10/55
+  …已验 20/55
+  …已验 30/55
+  …已验 40/55
+  …已验 50/55
+====================================================================
+《新闻早报_2026-12-08.md》
+  统计：10/10 节 ｜ 速览 8 条 ｜ 来源标注 55 处 ｜ 链接 64（唯一 55）｜ 12670 字
+  (C) 来源：「证券时报」为转载，未标平台后缀（该域名对应 中国证券网），规范要求写作「证券时报·中国证券网」
+  (C) 来源：来源名「TrendForce」与域名 www.trendforce.cn 疑不匹配（该域名通常对应：中国经济网）
+  (C) 来源：来源名「汇通财经」与域名 news.fx678.com 疑不匹配（该域名通常对应：汇通网）
+  (C) 长句：104 字铺陈句（数字密度4%、无并列标记），宜拆：发改委运行局召开2027年春运预备会议，新能源汽车充电需求将再增长：会议判断春运…
+  (C) 长句：111 字铺陈句（数字密度0%、无并列标记），宜拆：全国环境社会治理标准化技术委员会获批组建：市场监管总局批准组建，将统筹ESG领域…
+  (C) 长句：104 字铺陈句（数字密度9%、无并列标记），宜拆：三季度全球前五大EnterpriseSSD品牌营收556.9亿美元，季增48.2…
+  (C) 长句：126 字铺陈句（数字密度5%、无并列标记），宜拆：封装基板涨价与KV缓存下放，指向同一个成本约束：三星将DDR5封装基板采购价上调…
+  (C) 信源：政策类条目缺信源交代（无「经X批准」也无《文件名》），建议补（《好稿标准》3.1）：【未证实】存储基板涨价幅度来自"业内人士"，三星与SK海力士
+  —— 链接验活（GET＋内容核验）——
+  验活：55/55 返回 200 ｜ 内容确认：46/55 ｜ 待人工复核：9 ｜ 假活链：0
+  [待复核] 以下 9 条取不到正文，多为反爬拦截或JS渲染，非失效；须人工在浏览器打开确认后再签发：
+      · 无 title（多为JS渲染页），需人工复核：http://static.cninfo.com.cn/finalpage/2026-12-08/1225712132.PDF
+      · 无 title（多为JS渲染页），需人工复核：http://static.cninfo.com.cn/finalpage/2026-12-07/1225712494.PDF
+      · 无 title（多为JS渲染页），需人工复核：http://static.cninfo.com.cn/finalpage/2026-12-08/1225712080.PDF
+      · 无 title（多为JS渲染页），需人工复核：http://static.cninfo.com.cn/finalpage/2026-12-08/1225712487.PDF
+      · 无 title（多为JS渲染页），需人工复核：http://static.cninfo.com.cn/finalpage/2026-12-08/1225711992.PDF
+      · 无 title（多为JS渲染页），需人工复核：http://static.cninfo.com.cn/finalpage/2026-12-08/1225711641.PDF
+      · 无 title（多为JS渲染页），需人工复核：http://static.cninfo.com.cn/finalpage/2026-12-08/1225712003.PDF
+      · 无 title（多为JS渲染页），需人工复核：http://static.cninfo.com.cn/finalpage/2026-12-08/1225712843.PDF
+      · 无 title（多为JS渲染页），需人工复核：http://static.cninfo.com.cn/finalpage/2026-12-08/1225712113.PDF
+====================================================================
+共核对 1 期，A 级问题 0 项 ｜ 待人工复核 9 条 ｜ 协议待改 0 条
+说明：待复核项不等于失效。反爬验证页、JS 渲染页、客户端 H5 首页均取不到 <title>，但链接本身有效；
+      必须人工开浏览器确认内容对得上，确认后本条不构成 A 级。

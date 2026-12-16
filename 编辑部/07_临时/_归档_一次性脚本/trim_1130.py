@@ -1,1 +1,55 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi5oyJIHRyaW0ucHkg57qq5b6L5om56YeP5Y6L57yp77ya6aaW5Y+l5a+86K+t5rC45LiN5Yig77yM5LuO5pyr5Y+l6LW35pW05Y+l5Yig44CCIiIiCmltcG9ydCByZSwgc3lzCgpwID0gc3lzLmFyZ3ZbMV0KcyA9IG9wZW4ocCwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpCmxpbmVzID0gcy5zcGxpdCgiXG4iKQoKQ0FQX04sIENBUF9GID0gMjAwLCAyNTAKb3V0ID0gW10KY3VyX3NlYyA9ICIiCmNoYW5nZWQgPSBbXQoKZGVmIHBsYWluX2xlbihpdCk6CiAgICB0ID0gcmUuc3ViKHIiW++8iChdXHMqXFtbXlxdXSpcXVwoW14pXSpcKVte77yJKV0qW++8iSldIiwgIiIsIGl0KQogICAgdCA9IHJlLnN1YihyIlvvvIgoXVxzKlxbW15cXV0qXF1cKFteKV0qXClccypb77yJKV0iLCAiIiwgdCkKICAgIHQgPSByZS5zdWIociJcWyhbXlxdXSopXF1cKFteKV0qXCkiLCByIlwxIiwgdCkKICAgIHQgPSByZS5zdWIociJcKlwqfF9ffFsqYD5dIiwgIiIsIHQpCiAgICByZXR1cm4gbGVuKHJlLnN1YihyIlxzIiwgIiIsIHQpKQoKZm9yIGxuIGluIGxpbmVzOgogICAgbSA9IHJlLm1hdGNoKHIiXiMjXHMqW+S4gOS6jOS4ieWbm+S6lOWFreS4g+WFq+S5neWNgV0r44CBKC4rKSQiLCBsbikKICAgIGlmIG06CiAgICAgICAgY3VyX3NlYyA9IG0uZ3JvdXAoMSkuc3RyaXAoKQogICAgICAgIG91dC5hcHBlbmQobG4pOyBjb250aW51ZQogICAgbW0gPSByZS5tYXRjaChyIl4oXHMqWy0qXVxzKykoLispJCIsIGxuKQogICAgaWYgbm90IG1tIG9yIGN1cl9zZWMgaW4gKCLmmZrmiqXpgJ/op4giLCk6CiAgICAgICAgb3V0LmFwcGVuZChsbik7IGNvbnRpbnVlCgogICAgY2FwID0gQ0FQX0YgaWYgY3VyX3NlYyA9PSAi54m55Yir5YWz5rOoIiBlbHNlIENBUF9OCiAgICBpZiBwbGFpbl9sZW4obW0uZ3JvdXAoMikpIDw9IGNhcDoKICAgICAgICBvdXQuYXBwZW5kKGxuKTsgY29udGludWUKCiAgICBib2R5ID0gbW0uZ3JvdXAoMikKICAgIHNtID0gcmUuc2VhcmNoKHIi77yI5p2l5rqQW++8mjpdLiokIiwgYm9keSkKICAgIHNyYyA9ICIiCiAgICBpZiBzbToKICAgICAgICBzcmMgPSBzbS5ncm91cCgwKQogICAgICAgIGJvZHkgPSBib2R5WzpzbS5zdGFydCgpXQogICAgIyDmi4blj6XvvJrkv53nlZnlj6XmnKvmoIfngrkKICAgIHBhcnRzID0gcmUuZmluZGFsbChyIlte44CCXSrjgIJ8W17jgIJdKyQiLCBib2R5KQogICAgcGFydHMgPSBbeCBmb3IgeCBpbiBwYXJ0cyBpZiB4LnN0cmlwKCldCiAgICB3aGlsZSBsZW4ocGFydHMpID4gMSBhbmQgcGxhaW5fbGVuKCIiLmpvaW4ocGFydHMpICsgc3JjKSA+IGNhcDoKICAgICAgICBwYXJ0cy5wb3AoKQogICAgbmV3Ym9keSA9ICIiLmpvaW4ocGFydHMpLnJzdHJpcCgpCiAgICBpZiBub3QgbmV3Ym9keS5lbmRzd2l0aCgoIuOAgiIsICLvvJsiLCAi77yJIiwgIuKAnSIpKToKICAgICAgICBuZXdib2R5ID0gbmV3Ym9keS5yc3RyaXAoIu+8jOOAge+8myIpICsgIuOAgiIKICAgIG5ld2xpbmUgPSBtbS5ncm91cCgxKSArIG5ld2JvZHkgKyBzcmMKICAgIGNoYW5nZWQuYXBwZW5kKChwbGFpbl9sZW4obW0uZ3JvdXAoMikpLCBwbGFpbl9sZW4obmV3Ym9keSArIHNyYyksIG5ld2JvZHlbOjI0XSkpCiAgICBvdXQuYXBwZW5kKG5ld2xpbmUpCgpvcGVuKHAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUoIlxuIi5qb2luKG91dCkpCnByaW50KCLljovnvKkgJWQg5p2h77yaIiAlIGxlbihjaGFuZ2VkKSkKZm9yIGEsIGIsIGggaW4gY2hhbmdlZDoKICAgIHByaW50KCIgICUzZCAtPiAlM2QgICVzIiAlIChhLCBiLCBoKSk=
+# -*- coding: utf-8 -*-
+"""按 trim.py 纪律批量压缩：首句导语永不删，从末句起整句删。"""
+import re, sys
+
+p = sys.argv[1]
+s = open(p, encoding="utf-8").read()
+lines = s.split("\n")
+
+CAP_N, CAP_F = 200, 250
+out = []
+cur_sec = ""
+changed = []
+
+def plain_len(it):
+    t = re.sub(r"[（(]\s*\[[^\]]*\]\([^)]*\)[^）)]*[）)]", "", it)
+    t = re.sub(r"[（(]\s*\[[^\]]*\]\([^)]*\)\s*[）)]", "", t)
+    t = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", t)
+    t = re.sub(r"\*\*|__|[*`>]", "", t)
+    return len(re.sub(r"\s", "", t))
+
+for ln in lines:
+    m = re.match(r"^##\s*[一二三四五六七八九十]+、(.+)$", ln)
+    if m:
+        cur_sec = m.group(1).strip()
+        out.append(ln); continue
+    mm = re.match(r"^(\s*[-*]\s+)(.+)$", ln)
+    if not mm or cur_sec in ("晚报速览",):
+        out.append(ln); continue
+
+    cap = CAP_F if cur_sec == "特别关注" else CAP_N
+    if plain_len(mm.group(2)) <= cap:
+        out.append(ln); continue
+
+    body = mm.group(2)
+    sm = re.search(r"（来源[：:].*$", body)
+    src = ""
+    if sm:
+        src = sm.group(0)
+        body = body[:sm.start()]
+    # 拆句：保留句末标点
+    parts = re.findall(r"[^。]*。|[^。]+$", body)
+    parts = [x for x in parts if x.strip()]
+    while len(parts) > 1 and plain_len("".join(parts) + src) > cap:
+        parts.pop()
+    newbody = "".join(parts).rstrip()
+    if not newbody.endswith(("。", "；", "）", "”")):
+        newbody = newbody.rstrip("，、；") + "。"
+    newline = mm.group(1) + newbody + src
+    changed.append((plain_len(mm.group(2)), plain_len(newbody + src), newbody[:24]))
+    out.append(newline)
+
+open(p, "w", encoding="utf-8").write("\n".join(out))
+print("压缩 %d 条：" % len(changed))
+for a, b, h in changed:
+    print("  %3d -> %3d  %s" % (a, b, h))

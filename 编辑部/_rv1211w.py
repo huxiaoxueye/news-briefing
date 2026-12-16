@@ -1,1 +1,33 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gIjA3X+S4tOaXti/ml6XlpI3nm5jljaFfMjAyNi0xMi5tZCIKcyA9IGlvLm9wZW4ocCwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpCgojIDEpIOaMh+agh+ihqO+8muWcqCAxMi0xMCDmmZrmiqXooYzkuYvlkI7mj5LlhaUgMTItMTEg5pma5oql6KGMCmFuY2hvciA9ICJ8ICoq57Sv6K6h77yIMTLmnIjvvIkqKiB8Igpyb3cgPSAoInwgMjAyNi0xMi0xMSDmmZrmiqUgfCAqKjEvMe+8iDIxOjAwOjEyIGZpbmlzaCDmjqjpgIHmiJDlip8gSFRUUCAyMDDvvIzov58gMTIg56eS77yM5ZyoIDEwIOWIhumSn+ehrOe6v+WGhe+8m2AtLXN0YXR1c2Ag6L+U5Zue56CBIDDjgIIiCiAgICAgICAi5Lik6L2uIHN0YWdl77yIMjA6Mzg6NTHvvI8yMDo0NzowOO+8ie+8i+S4pOasoeermeeCuemDqOe9su+8mzIwOjM5OjI1IOS4gOasoSBgZmluaXNoLUJMT0NLRURgIOaKpeOAjOaXqeWPkSAyMSDliIbpkp/jgI3vvIzov5Tlm57noIEgM++8jOacque7lei/h++8iSoqICIKICAgICAgICJ8IDEvMSB8IDDvvI8w77yI5py65qOAIEEwL0Iw77ybNzEvNzEg5ZSv5LiA6ZO+5o6l5YWoIDIwMOOAgeWGheWuueehruiupCA0Ni83Me+8jDI1IOadoeW+heS6uuW3peWkjeaguOWFqOS4uuW3qOa9riBQREbvvIzlt7LpgJDku73pqowgYXBwbGljYXRpb24vcGRm77ybIgogICAgICAgIuato+aWhyA3MyDmnaHjgIHpgJ/op4ggOCDmnaHjgIHmnaXmupDmoIfms6ggNzMg5aSE44CB6ZO+5o6lIDgx77yI5ZSv5LiAIDcx77yJ44CBMTcsNzMxIOWtl+OAgioq5beu6ZuGIDI1IOadoSBNSVNTIOS4reihpeWFpSA2IOadoSoq77ya55m96ZO25pyJ6ImyIDcuNjcg5Lq/5YWD6ZOc55S16Kej44CBIgogICAgICAgIuWxsem5sOWbvemZheeTpualnuWOn+e6uOmmluaJueS6pOWJsuWOguW6k+OAgemHkemSvOiCoeS7vSAyNC4zIOS6v+WFg+ernuaLjemSpOefvyAzNSUg6IKh5p2D44CB5a+M5Yib57K+5a+G5a2Q5YWs5Y+45byV5oiY5oqVIDEwIOS6v+WFg+OAgemjjuiMg+iCoeS7veaZuuWIqSA0LjA4IOS6v+WFgyBFUEPjgIFTVOWNl+e9ruaRmOW4ve+8myIKICAgICAgICIqKuWwvumDqCAyMDozNSDlkI7mjZ7lh7ogMiDmnaHnoazlop7ph48qKu+8mua1t+W6t+Wogeinhue7iOatouWIhuaLhua1t+W6t+acuuWZqOS6uuOAgee+jueahOmbhuWboiAxMjEuMDYg5Lq/5YWD5Zue6LSt5rOo6ZSA77yJIHxcbiIpCgphc3NlcnQgcy5jb3VudChhbmNob3IpID09IDEKcyA9IHMucmVwbGFjZShhbmNob3IsIHJvdyArIGFuY2hvcikKCiMgMikg57Sv6K6h77ya5Li76KGMIDE4LzI5IOKGkiAxOS8zMO+8m+WFqOmDqOihjCAxOC8zNSDihpIgMTkvMzbvvJvnlZnnl5XnjocgMzEvMzEg4oaSIDMyLzMyCm9sZF9jdW0gPSAifCAqKue0r+iuoe+8iDEy5pyI77yJKiogfCAqKjE4LzI5KirjgIA8c3ViPiIKbmV3X2N1bSA9ICJ8ICoq57Sv6K6h77yIMTLmnIjvvIkqKiB8ICoqMTkvMzAqKuOAgDxzdWI+Igphc3NlcnQgcy5jb3VudChvbGRfY3VtKSA9PSAxCnMgPSBzLnJlcGxhY2Uob2xkX2N1bSwgbmV3X2N1bSkKcyA9IHMucmVwbGFjZSgi5YWo6YOo6KGMIDE4LzM04oaSKioxOC8zNSoq77yM55WZ55eV546HIDMwLzMw4oaSKiozMS8zMSoq77yI5pys5pyf5pma5oql6K6wIDAvMe+8jOaVheWPquWinuWIhuavje+8ie+8m+acrOasoeWQjOagt+ihpeihjOWNs+mHjeeul+S4pOWkhOe0r+iuoeOAgiIsCiAgICAgICAgICAgICAgIuWFqOmDqOihjCAxOC8zNOKGkioqMTgvMzUqKu+8jOeVmeeXleeOhyAzMC8zMOKGkioqMzEvMzEqKu+8iOacrOacn+aZmuaKpeiusCAwLzHvvIzmlYXlj6rlop7liIbmr43vvInvvJvmnKzmrKHlkIzmoLfooaXooYzljbPph43nrpfkuKTlpITntK/orqHjgIIiCiAgICAgICAgICAgICAgIioqMjAyNi0xMi0xMSAyMTowNSDooaXorrDvvJoxMi0xMSDmmZrmiqXvvIgxLzHvvIwyMTowMDoxMiDov58gMTIg56eS77yJ5LiA6KGM77yM5oyJ5piO57uG5Li76KGMIDE4LzI54oaSKioxOS8zMCoq44CB5YWo6YOo6KGMIDE4LzM14oaSKioxOS8zNioq77yMIgogICAgICAgICAgICAgICLnlZnnl5XnjocgMzEvMzHihpIqKjMyLzMyKirvvJvooaXooYzlkIzml7bph43nrpfkuKTlpITntK/orqHjgIIqKiIpCnMgPSBzLnJlcGxhY2UoIuiLpeaKiuihpee8luihjOS5n+W9k+eLrOeri+ihjOWImeS4uiAqKjE4LzM0KioiLCAi6Iul5oqK6KGl57yW6KGM5Lmf5b2T54us56uL6KGM5YiZ5Li6ICoqMTkvMzYqKiIpCiMg5Li76KGM5YiG5q+N5L+u5q2j77yIMTkvMzAg5LitIDMwID0gMjkg5pyfICsg5pys5pyf77yJCnMgPSBzLnJlcGxhY2UoInwgKiozMC8zMCoqIHwgKiow77yPMCoqIHwiLCAifCAqKjMyLzMyKiogfCAqKjDvvI8wKiogfCIpCgppby5vcGVuKHAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUocykKcHJpbnQoIuaMh+agh+ihqOW3suihpSIp
+# -*- coding: utf-8 -*-
+import io
+
+p = "07_临时/日复盘卡_2026-12.md"
+s = io.open(p, encoding="utf-8").read()
+
+# 1) 指标表：在 12-10 晚报行之后插入 12-11 晚报行
+anchor = "| **累计（12月）** |"
+row = ("| 2026-12-11 晚报 | **1/1（21:00:12 finish 推送成功 HTTP 200，迟 12 秒，在 10 分钟硬线内；`--status` 返回码 0。"
+       "两轮 stage（20:38:51／20:47:08）＋两次站点部署；20:39:25 一次 `finish-BLOCKED` 报「早发 21 分钟」，返回码 3，未绕过）** "
+       "| 1/1 | 0／0（机检 A0/B0；71/71 唯一链接全 200、内容确认 46/71，25 条待人工复核全为巨潮 PDF，已逐份验 application/pdf；"
+       "正文 73 条、速览 8 条、来源标注 73 处、链接 81（唯一 71）、17,731 字。**差集 25 条 MISS 中补入 6 条**：白银有色 7.67 亿元铜电解、"
+       "山鹰国际瓦楞原纸首批交割厂库、金钼股份 24.3 亿元竞拍钤矿 35% 股权、富创精密子公司引战投 10 亿元、风范股份智利 4.08 亿元 EPC、ST南置摘帽；"
+       "**尾部 20:35 后捞出 2 条硬增量**：海康威视终止分拆海康机器人、美的集团 121.06 亿元回购注销） |\n")
+
+assert s.count(anchor) == 1
+s = s.replace(anchor, row + anchor)
+
+# 2) 累计：主行 18/29 → 19/30；全部行 18/35 → 19/36；留痕率 31/31 → 32/32
+old_cum = "| **累计（12月）** | **18/29**　<sub>"
+new_cum = "| **累计（12月）** | **19/30**　<sub>"
+assert s.count(old_cum) == 1
+s = s.replace(old_cum, new_cum)
+s = s.replace("全部行 18/34→**18/35**，留痕率 30/30→**31/31**（本期晚报记 0/1，故只增分母）；本次同样补行即重算两处累计。",
+              "全部行 18/34→**18/35**，留痕率 30/30→**31/31**（本期晚报记 0/1，故只增分母）；本次同样补行即重算两处累计。"
+              "**2026-12-11 21:05 补记：12-11 晚报（1/1，21:00:12 迟 12 秒）一行，按明细主行 18/29→**19/30**、全部行 18/35→**19/36**，"
+              "留痕率 31/31→**32/32**；补行同时重算两处累计。**")
+s = s.replace("若把补编行也当独立行则为 **18/34**", "若把补编行也当独立行则为 **19/36**")
+# 主行分母修正（19/30 中 30 = 29 期 + 本期）
+s = s.replace("| **30/30** | **0／0** |", "| **32/32** | **0／0** |")
+
+io.open(p, "w", encoding="utf-8").write(s)
+print("指标表已补")

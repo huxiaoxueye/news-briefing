@@ -1,1 +1,141 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi5o6q5pa9IDM2IOi+ueeVjOagt+acrO+8muS4gOadoemTvuaOpeiiqyBOIOS4quato+aWh+adoeebruWFseeUqO+8iOacuuajgCA2Z++8iQoK5L6d5o2u44CK57yW5Yqh5a2m5Lmg5LiO6IO95Yqb5o+Q5Y2H5py65Yi244CLMS4y77ya6IO95py65qOA55qE5YaZ6L+bIHNlbGZjaGVjay5wee+8jOW5tueUqOi+ueeVjOagt+acrOmqjOivgQrvvIjoh7PlsJEgMTAg57uE77yM6aG75ZCrIuW6lOS/neeVmSLnmoTmraPlkJHmoLfmnKzpmLLor6/mnYDvvInjgIIKCuiiq+a1i+WHveaVsO+8mnNlbGZjaGVjay5fc2hhcmVfZW50cmllcyhib2R5KSAtPiB7dXJsOiAo5p2h55uu5pWwLCDpppbmnaHmoLfkvospfQogICAgICAgICAgc2VsZmNoZWNrLlNIQVJFX0JfVEhSRVNIT0xEID0gOAoK6IOM5pmv77yIMjAyNi0xMi0wMyDmmZrmiqXvvInvvJoKICAgIOS4gOadoSBlYXN0bW9uZXkg6ZO+5o6l6KKrICoqMTIg5Liq5q2j5paH5p2h55uuKirlhbHnlKjvvIzlrp7pmYXmoIfpopjmmK8KICAgIOOAijEy5pyIM+aXpeaZmumXtOayqua3seS4iuW4guWFrOWPuOmHjeWkp+S6i+mhueWFrOWRiuacgOaWsOW/q+mAkuOAi+KAlOKAlOWHoOWNgeadoeWFrOWRiueahOaxh+aAu+mhteOAggogICAg6K+76ICF54K5IumHkemSvOiCoeS7veaUtui0rSLkvJrokL3liLDmlbTnr4flhazlkYrmuIXljZXvvIznrYnkuo7msqHmnInlh7rlpITjgIIKICAgICoqNmTvvI82ZSDlj4zlj4zmlL7ooYzvvIzlj6rlm6DjgIzmnIDmlrDlv6vpgJLjgI3kuI3lnKggQUdHX1BBVCDor43ooajph4zjgIIqKgoKICAgIOi/meaYr+acrOaciOesrOS4ieasoeagveWcqCLor43ooajpnaDnqbfkuL4i77yI5YmN5Lik5qyh77ya5o6q5pa9IDIz44CM57uP57qs5pep54+t6L2m44CN44CB5o6q5pa9IDMyIHYxL3Yy77yJ44CCCiAgICDmlYUgNmcg5LiN5YaN55yL5qCH6aKY77yM5Y+q55yL57uT5p6E77yaTiDkuKrmraPmlofmnaHnm67lhbHnlKjlkIzkuIDmnaHpk77mjqXjgIIKCiAgICDkuLrku4DkuYjkuI3nlKjmoIfpopjliKTmja7vvJrlh6HmmK/jgIzmoIfpopjlg4/kuI3lg48gWOOAje+8jOWwseS4gOWumuS8muiiqyBYJyDnu5Xov4fjgIIKICAgIOS7iuWkqei/meS4quivjeWPqyLmnIDmlrDlv6vpgJIi77yM5piO5aSp5Y+v5Lul5Y+rIuebmOWQjumAn+iniCIi5YWs5ZGK5LiA6KeIIiLopoHpl7vov73ouKoi4oCU4oCUCiAgICDooaXor43msLjov5zmhaLkuIDmraXvvIzogIwiMTIg5p2h5YWx55So5LiA5p2h6ZO+Iui/meS4que7k+aehOS/oeWPt+i3keS4jeaOieOAggoK5YWr57G75qC35pys77yaCiAgQSDlvZPlpKnlrp7lhrXvvIjlv4XpobvmiqXvvInigJTigJTmnKzmnaHopoHpmLLnmoTlsLHmmK/lroMKICBCIOWOhuWPsuWQjOWei++8iDExLTI4IOaXqemkkCAyNOOAgTExLTI0IOaWsOmXu+iBlOaSrSAxMO+8jOW/hemhu+aKpe+8iQogIEMg5q2j5ZCR6Ziy6K+v5p2A77ya5ZCM5LiA5pS/562W55qE5aSa5p2h5YiG6aG55YWx55So5a6Y5pa55Y+R5biD77yMNyDmnaHpobvmlL7ooYwKICBEIOi+ueeVjOWAvO+8mjcg5LiN5oql77yPOCDmiqXvvI85IOaKpeKAlOKAlOmYiOWAvOS9jee9ruacrOi6qwogIEUg6YCf6KeI5LiN5b6X6K6h5YWl77ya6YCf6KeI5piv57Si5byV77yM5ZCM5LiA5p2h5paw6Ze75Zyo6YCf6KeI5LiO5q2j5paH5ZCE5Ye6546w5LiA5qyh5bGe5q2j5bi4CiAgRiDkuIDooYzmjILlpJrpk77nmoTorqHmlbDlj6PlvoTigJTigJTkuI3lvpflsJHnrpfvvIzkuZ/kuI3lvpfmiorpgJ/op4jnrpfov5vmnaUKICBHIOiEj+i+k+WFpeS4jeW+l+W0qQogIEgg6ZiI5YC85bi46YeP5pys6Lqr77ya5pS55Yqo5b+F6aG75pi+5byP77yM5LiN6K646KKr6aG65omL6LCD5L2OCgrov5DooYzvvJpweXRob24gMDdf5Li05pe2L3Rlc3Rfc2hhcmUzNi5weQoiIiIKaW1wb3J0IG9zCmltcG9ydCBzeXMKCkhFUkUgPSBvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSkKc3lzLnBhdGguaW5zZXJ0KDAsIG9zLnBhdGguZGlybmFtZShIRVJFKSkKaW1wb3J0IHNlbGZjaGVjayBhcyBzYyAgIyBub3FhOiBFNDAyCgpVID0gImh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMDMzOTQ2NjgwNDczLmh0bWwiClUyID0gImh0dHBzOi8vd3d3Lm1mYS5nb3YuY24vZnlyYnQvMjAyNjEyL3QxLnNodG1sIgoKCmRlZiBkb2Mobl9pdGVtcywgcGVyPTEsIHNraW09MCwgdXJsPVUsIG11bHRpPUZhbHNlKToKICAgICIiIumAoOS4gOS7veacgOWwj+aIkOeov++8mumAn+iniOiKgiArIOS5neS4quato+aWh+iKgu+8jOato+aWh+aUviBuX2l0ZW1zIOS4quadoeebruOAgiIiIgogICAgbGluZXMgPSBbIiMg5rWL6K+V56i/IiwgIiIsICIjIyDkuIDjgIHpgJ/op4giLCAiIl0KICAgIGZvciBpIGluIHJhbmdlKHNraW0pOgogICAgICAgIGxpbmVzLmFwcGVuZChmIi0g6YCf6KeI56yse2krMX3mnaHvvIjmnaXmupDvvJpb5Lic5pa56LSi5a+M572RXSh7dXJsfSnvvZzlj5HluIPvvJoxMuaciDPml6XvvIkiKQogICAgbGluZXMgKz0gWyIiLCAiIyMg5LqM44CB5Zu95YaF6KaB6Ze7IiwgIiJdCiAgICBmb3IgaSBpbiByYW5nZShuX2l0ZW1zKToKICAgICAgICBpZiBtdWx0aToKICAgICAgICAgICAgbGluZXMuYXBwZW5kKGYiLSDnrKx7aSsxfeadoeWGheWuue+8iOadpea6kO+8mlvkuJzmlrnotKLlr4znvZFdKHt1cmx9Ke+9nOWPpuingSIKICAgICAgICAgICAgICAgICAgICAgICAgIGYiW+WkluS6pOmDqF0oe1UyfSnvvZzlj5HluIPvvJoxMuaciDPml6XvvIkiKQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIGZvciBfIGluIHJhbmdlKHBlcik6CiAgICAgICAgICAgICAgICBwYXNzCiAgICAgICAgICAgIGxpbmVzLmFwcGVuZChmIi0g56yse2krMX3mnaHlhoXlrrnvvIjmnaXmupDvvJpb5Lic5pa56LSi5a+M572RXSh7dXJsfSnvvZzlj5HluIPvvJoxMuaciDPml6XvvIkiKQogICAgcmV0dXJuICJcbiIuam9pbihsaW5lcykKCgpDQVNFUyA9IFsKICAgICMgKOe8luWPtywg6K+05piOLCBib2R5LCB1cmwsIOacn+acm+adoeebruaVsCwg57G75YirKQogICAgKCIwMSIsICIxMi0wMyDmmZrmiqXlrp7lhrXvvJrkuIDmnaHpk77mjqUgMTIg5Liq5q2j5paH5p2h55uu5YWx55So77yI5YWs5ZGK5riF5Y2V5rGH5oC76aG177yJIiwKICAgICBkb2MoMTIpLCBVLCAxMiwgIkEg5b2T5aSp5a6e5Ya1IiksCiAgICAoIjAyIiwgIjExLTI4IOaXqeaKpeWunuWGte+8muOAiumZhuWutuWYtOi0oue7j+aXqemkkOOAi+iiqyAyNCDkuKrmnaHnm67lhbHnlKgiLAogICAgIGRvYygyNCksIFUsIDI0LCAiQiDljoblj7LlkIzlnosiKSwKICAgICgiMDMiLCAiMTEtMjQg5pma5oql5a6e5Ya177ya44CK5paw6Ze76IGU5pKt44CL5LiA5p2h5YWs5LyX5Y+36KKrIDEwIOS4quadoeebruWFseeUqCIsCiAgICAgZG9jKDEwKSwgVSwgMTAsICJCIOWOhuWPsuWQjOWeiyIpLAoKICAgICgiMDQiLCAi5q2j5ZCR77ya5ZCM5LiA5pS/562W55qE5aSa5p2h5YiG6aG55YWx55So5LiA5Lu95a6Y5pa55Y+R5biD77yMNyDmnaHigJTigJTpobvmlL7ooYwiLAogICAgIGRvYyg3KSwgVSwgNywgIkMg5q2j5ZCR6Ziy6K+v5p2AIiksCiAgICAoIjA1IiwgIuato+WQke+8mjMg5p2h5YWx55So4oCU4oCU5q2j5bi477yI5ZCM5LiA5p2h5paw6Ze755qE5aSa6aG55pWw5o2u77yJIiwKICAgICBkb2MoMyksIFUsIDMsICJDIOato+WQkemYsuivr+adgCIpLAogICAgKCIwNiIsICLmraPlkJHvvJoxIOadoeeLrOWNoOKAlOKAlOacgOW4uOingeW9ouaAgSIsCiAgICAgZG9jKDEpLCBVLCAxLCAiQyDmraPlkJHpmLLor6/mnYAiKSwKCiAgICAoIjA3IiwgIui+ueeVjO+8mjcg5p2h5LiN5oql77yI5L2O5LqO6ZiI5YC877yJIiwKICAgICBkb2MoNyksIFUsIDcsICJEIOi+ueeVjOWAvCIpLAogICAgKCIwOCIsICLovrnnlYzvvJo4IOadoemhu+aKpe+8iOetieS6jumYiOWAvO+8iSIsCiAgICAgZG9jKDgpLCBVLCA4LCAiRCDovrnnlYzlgLwiKSwKICAgICgiMDkiLCAi6L6555WM77yaOSDmnaHpobvmiqUiLAogICAgIGRvYyg5KSwgVSwgOSwgIkQg6L6555WM5YC8IiksCgogICAgKCIxMCIsICLpgJ/op4ggOCDmnaHlhajmjILlkIzkuIDpk77vvIzmraPmloflj6rmnIkgMiDmnaHigJTigJTpgJ/op4jkuI3orqHvvIzpobvmiqUgMiDkuI3miqUgMTAiLAogICAgIGRvYygyLCBza2ltPTgpLCBVLCAyLCAiRSDpgJ/op4jkuI3orqEiKSwKICAgICgiMTEiLCAi6YCf6KeIIDIwIOadoSArIOato+aWhyAxIOadoe+8muiLpeaKiumAn+iniOeul+i/m+adpeWwseivr+aKpe+8jOmhu+aKpSAxIiwKICAgICBkb2MoMSwgc2tpbT0yMCksIFUsIDEsICJFIOmAn+iniOS4jeiuoSIpLAoKICAgICgiMTIiLCAi5LiA6KGM5oyC5aSa6ZO+77yaOCDmnaHlkITmjILlkIzkuIDmnaHkuLvpk77vvIvkuIDmnaHlia/pk77vvIzkuLvpk77pobvorqEgOCIsCiAgICAgZG9jKDgsIG11bHRpPVRydWUpLCBVLCA4LCAiRiDlpJrpk77orqHmlbAiKSwKICAgICgiMTMiLCAi5LiA6KGM5oyC5aSa6ZO+5pe25Ymv6ZO+5ZCM5qC36K6h5pWw77yIRiDlj6PlvoTvvJrpk77mjqXmmK/orqHmlbDlr7nosaHvvIkiLAogICAgIGRvYyg4LCBtdWx0aT1UcnVlKSwgVTIsIDgsICJGIOWkmumTvuiuoeaVsCIpLAoKICAgICgiMTQiLCAi6ISP6L6T5YWl77ya56m65paH5qGj5LiN5b6X5bSpIiwKICAgICAiIiwgVSwgMCwgIkcg6ISP6L6T5YWlIiksCiAgICAoIjE1IiwgIuiEj+i+k+WFpe+8muWPquacieagh+mimOayoeacieato+aWh+iKgiIsCiAgICAgIiMg5Y+q5pyJ5qCH6aKYXG4iLCBVLCAwLCAiRyDohI/ovpPlhaUiKSwKICAgICgiMTYiLCAi6ISP6L6T5YWl77ya5q2j5paH6IqC5L2G5rKh5pyJ5p2h55uu6KGMIiwKICAgICAiIyDmtYvor5VcblxuIyMg5LiA44CB6YCf6KeIXG5cbiMjIOS6jOOAgeWbveWGheimgemXu1xuXG7mraPmlofmrrXokL3kuI3luKYgLSDliY3nvIDjgIJcbiIsCiAgICAgVSwgMCwgIkcg6ISP6L6T5YWlIiksCgogICAgKCIxNyIsICLpmIjlgLzluLjph4/pobvkuLogOOKAlOKAlOS7iuWkqeWumuS6hiA477yM5piO5aSp5LiN6K646KKr5Lq66Z2Z6buY5pS55oiQIDQiLAogICAgIE5vbmUsIE5vbmUsIDgsICJIIOmYiOWAvOW4uOmHjyIpLApdCgoKZGVmIG1haW4oKToKICAgIGJhZCA9IDAKICAgIHByaW50KGYi5o6q5pa9IDM2IOacuuajgCA2ZyDovrnnlYzmoLfmnKzjgIDlhbEge2xlbihDQVNFUyl9IOe7hCIpCiAgICBwcmludCgiPSIgKiA2OCkKICAgIGZvciBubywgZGVzYywgYm9keSwgdXJsLCB3YW50LCBjYXQgaW4gQ0FTRVM6CiAgICAgICAgaWYgYm9keSBpcyBOb25lOiAgICAgICAgICAgICAgICAgICAgICMgSCDnsbvvvJrnm7TmjqXmn6XluLjph48KICAgICAgICAgICAgZ290ID0gc2MuU0hBUkVfQl9USFJFU0hPTEQKICAgICAgICAgICAgb2sgPSBnb3QgPT0gd2FudAogICAgICAgICAgICBkZXRhaWwgPSBmIlNIQVJFX0JfVEhSRVNIT0xEPXtnb3R9IgogICAgICAgIGVsc2U6CiAgICAgICAgICAgIGNudCA9IHNjLl9zaGFyZV9lbnRyaWVzKGJvZHkpCiAgICAgICAgICAgIGdvdCA9IGNudC5nZXQodXJsLCAoMCwgIiIpKVswXSBpZiB1cmwgZWxzZSAwCiAgICAgICAgICAgIG9rID0gZ290ID09IHdhbnQKICAgICAgICAgICAgZGV0YWlsID0gZiLorqHlvpcge2dvdH0g5p2h77yI6ZiI5YC8IHtzYy5TSEFSRV9CX1RIUkVTSE9MRH3vvIwiCiAgICAgICAgICAgIGRldGFpbCArPSAi5bqU5oqlIiBpZiBnb3QgPj0gc2MuU0hBUkVfQl9USFJFU0hPTEQgZWxzZSAi5bqU5pS+6KGMIgogICAgICAgICAgICBkZXRhaWwgKz0gIu+8iSIKICAgICAgICBpZiBub3Qgb2s6CiAgICAgICAgICAgIGJhZCArPSAxCiAgICAgICAgcHJpbnQoZiIgIHtub30gW3sn4pyTJyBpZiBvayBlbHNlICfinJcnfV0ge2NhdH3jgIB7ZGVzY30iKQogICAgICAgIGlmIG5vdCBvazoKICAgICAgICAgICAgcHJpbnQoZiIgICAgICAg5pyf5pybIHt3YW50feOAgOWunuW+lyB7Z290fSIpCiAgICAgICAgZWxzZToKICAgICAgICAgICAgcHJpbnQoZiIgICAgICAge2RldGFpbH0iKQogICAgcHJpbnQoIj0iICogNjgpCiAgICBpZiBiYWQ6CiAgICAgICAgcHJpbnQoZiLinJcge2JhZH0ve2xlbihDQVNFUyl9IOe7hOWksei0pSIpCiAgICAgICAgcmV0dXJuIDEKICAgIHByaW50KGYi4pyFIHtsZW4oQ0FTRVMpfS97bGVuKENBU0VTKX0g57uE5YWo6YCa6L+HIikKICAgIHJldHVybiAwCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHN5cy5leGl0KG1haW4oKSk=
+# -*- coding: utf-8 -*-
+"""措施 36 边界样本：一条链接被 N 个正文条目共用（机检 6g）
+
+依据《编务学习与能力提升机制》1.2：能机检的写进 selfcheck.py，并用边界样本验证
+（至少 10 组，须含"应保留"的正向样本防误杀）。
+
+被测函数：selfcheck._share_entries(body) -> {url: (条目数, 首条样例)}
+          selfcheck.SHARE_B_THRESHOLD = 8
+
+背景（2026-12-03 晚报）：
+    一条 eastmoney 链接被 **12 个正文条目**共用，实际标题是
+    《12月3日晚间沪深上市公司重大事项公告最新快递》——几十条公告的汇总页。
+    读者点"金钼股份收购"会落到整篇公告清单，等于没有出处。
+    **6d／6e 双双放行，只因「最新快递」不在 AGG_PAT 词表里。**
+
+    这是本月第三次栽在"词表靠穷举"（前两次：措施 23「经纬早班车」、措施 32 v1/v2）。
+    故 6g 不再看标题，只看结构：N 个正文条目共用同一条链接。
+
+    为什么不用标题判据：凡是「标题像不像 X」，就一定会被 X' 绕过。
+    今天这个词叫"最新快递"，明天可以叫"盘后速览""公告一览""要闻追踪"——
+    补词永远慢一步，而"12 条共用一条链"这个结构信号跑不掉。
+
+八类样本：
+  A 当天实况（必须报）——本条要防的就是它
+  B 历史同型（11-28 早餐 24、11-24 新闻联播 10，必须报）
+  C 正向防误杀：同一政策的多条分项共用官方发布，7 条须放行
+  D 边界值：7 不报／8 报／9 报——阈值位置本身
+  E 速览不得计入：速览是索引，同一条新闻在速览与正文各出现一次属正常
+  F 一行挂多链的计数口径——不得少算，也不得把速览算进来
+  G 脏输入不得崩
+  H 阈值常量本身：改动必须显式，不许被顺手调低
+
+运行：python 07_临时/test_share36.py
+"""
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.dirname(HERE))
+import selfcheck as sc  # noqa: E402
+
+U = "https://finance.eastmoney.com/a/202612033946680473.html"
+U2 = "https://www.mfa.gov.cn/fyrbt/202612/t1.shtml"
+
+
+def doc(n_items, per=1, skim=0, url=U, multi=False):
+    """造一份最小成稿：速览节 + 九个正文节，正文放 n_items 个条目。"""
+    lines = ["# 测试稿", "", "## 一、速览", ""]
+    for i in range(skim):
+        lines.append(f"- 速览第{i+1}条（来源：[东方财富网]({url})｜发布：12月3日）")
+    lines += ["", "## 二、国内要闻", ""]
+    for i in range(n_items):
+        if multi:
+            lines.append(f"- 第{i+1}条内容（来源：[东方财富网]({url})｜另见"
+                         f"[外交部]({U2})｜发布：12月3日）")
+        else:
+            for _ in range(per):
+                pass
+            lines.append(f"- 第{i+1}条内容（来源：[东方财富网]({url})｜发布：12月3日）")
+    return "\n".join(lines)
+
+
+CASES = [
+    # (编号, 说明, body, url, 期望条目数, 类别)
+    ("01", "12-03 晚报实况：一条链接 12 个正文条目共用（公告清单汇总页）",
+     doc(12), U, 12, "A 当天实况"),
+    ("02", "11-28 早报实况：《陆家嘴财经早餐》被 24 个条目共用",
+     doc(24), U, 24, "B 历史同型"),
+    ("03", "11-24 晚报实况：《新闻联播》一条公众号被 10 个条目共用",
+     doc(10), U, 10, "B 历史同型"),
+
+    ("04", "正向：同一政策的多条分项共用一份官方发布，7 条——须放行",
+     doc(7), U, 7, "C 正向防误杀"),
+    ("05", "正向：3 条共用——正常（同一条新闻的多项数据）",
+     doc(3), U, 3, "C 正向防误杀"),
+    ("06", "正向：1 条独占——最常见形态",
+     doc(1), U, 1, "C 正向防误杀"),
+
+    ("07", "边界：7 条不报（低于阈值）",
+     doc(7), U, 7, "D 边界值"),
+    ("08", "边界：8 条须报（等于阈值）",
+     doc(8), U, 8, "D 边界值"),
+    ("09", "边界：9 条须报",
+     doc(9), U, 9, "D 边界值"),
+
+    ("10", "速览 8 条全挂同一链，正文只有 2 条——速览不计，须报 2 不报 10",
+     doc(2, skim=8), U, 2, "E 速览不计"),
+    ("11", "速览 20 条 + 正文 1 条：若把速览算进来就误报，须报 1",
+     doc(1, skim=20), U, 1, "E 速览不计"),
+
+    ("12", "一行挂多链：8 条各挂同一条主链＋一条副链，主链须计 8",
+     doc(8, multi=True), U, 8, "F 多链计数"),
+    ("13", "一行挂多链时副链同样计数（F 口径：链接是计数对象）",
+     doc(8, multi=True), U2, 8, "F 多链计数"),
+
+    ("14", "脏输入：空文档不得崩",
+     "", U, 0, "G 脏输入"),
+    ("15", "脏输入：只有标题没有正文节",
+     "# 只有标题\n", U, 0, "G 脏输入"),
+    ("16", "脏输入：正文节但没有条目行",
+     "# 测试\n\n## 一、速览\n\n## 二、国内要闻\n\n正文段落不带 - 前缀。\n",
+     U, 0, "G 脏输入"),
+
+    ("17", "阈值常量须为 8——今天定了 8，明天不许被人静默改成 4",
+     None, None, 8, "H 阈值常量"),
+]
+
+
+def main():
+    bad = 0
+    print(f"措施 36 机检 6g 边界样本　共 {len(CASES)} 组")
+    print("=" * 68)
+    for no, desc, body, url, want, cat in CASES:
+        if body is None:                     # H 类：直接查常量
+            got = sc.SHARE_B_THRESHOLD
+            ok = got == want
+            detail = f"SHARE_B_THRESHOLD={got}"
+        else:
+            cnt = sc._share_entries(body)
+            got = cnt.get(url, (0, ""))[0] if url else 0
+            ok = got == want
+            detail = f"计得 {got} 条（阈值 {sc.SHARE_B_THRESHOLD}，"
+            detail += "应报" if got >= sc.SHARE_B_THRESHOLD else "应放行"
+            detail += "）"
+        if not ok:
+            bad += 1
+        print(f"  {no} [{'✓' if ok else '✗'}] {cat}　{desc}")
+        if not ok:
+            print(f"       期望 {want}　实得 {got}")
+        else:
+            print(f"       {detail}")
+    print("=" * 68)
+    if bad:
+        print(f"✗ {bad}/{len(CASES)} 组失败")
+        return 1
+    print(f"✅ {len(CASES)}/{len(CASES)} 组全通过")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,1 +1,20 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLHJlCiMg56i/5Lit5omA5pyJVVJMCmRvYz1pby5vcGVuKCcwNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vljYjmiqVfMjAyNi0xMi0xNC5tZCcsZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCmRvY3VybHM9c2V0KHJlLmZpbmRhbGwocidcXVwoKGh0dHBzPzovL1teKV0rKVwpJyxkb2MpKQojIOWFqOmHj+W/q+iurwpsaW5lcz1pby5vcGVuKCcwN1/kuLTml7Yvd2luMTIxNC50eHQnLGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKS5zcGxpdCgnXG4nKQpub3RfaW49W10KZm9yIGxuIGluIGxpbmVzOgogICAgcGFydHM9bG4uc3BsaXQoJyB8ICcpCiAgICBpZiBsZW4ocGFydHMpPDM6IGNvbnRpbnVlCiAgICB0PXBhcnRzWzBdOyB0aXRsZT1wYXJ0c1sxXTsgdXJsPXBhcnRzWzJdLnN0cmlwKCkKICAgIGlmIHVybCBpbiBkb2N1cmxzOiBjb250aW51ZQogICAgIyDov4fmu6Tlmarpn7MKICAgIGlmIHJlLnNlYXJjaChyJ0VURnzmtqjlgZx86L+e5p2/fOiejei1hOS9meminXzlh4DmtYHlhaV85YeA55Sz6LStfOS8sOWAvHzph43ku5PogqF85pep5Y+CfOaXqeefpemBk3znm5jliY186YG/6Zu36ZKIfOaKlei1hOaXpeWOhnzpm4blkIjnq57ku7d856ue5Lu355yLfOm+meiZjuamnHzkuKTono186J6N6LWE6J6N5Yi4fOaNouaJi+eOh3zotYTph5HmtYHlkJF85o+t56eYfOWdh+e6v3zlpI3nm5h86LWE6YeR5YWz5rOofEVURnzln7rph5F855CG6LSifOWAuuWIuOeUs+i0rScsdGl0bGUpOiBjb250aW51ZQogICAgaWYgcmUuc2VhcmNoKHIn6auY5byAfOS9juW8gHzlvILliqh86LWw5by6fOaLieWNh3zotbDpq5h85LiL5oyrfOWPjeW8uXznm5jkuK1855uY5YidfOmch+iNoXzmtqjluYV86LeM5bmFfOWwgeadv3zop6bmnb8nLHRpdGxlKTogY29udGludWUKICAgIG5vdF9pbi5hcHBlbmQoKHQsdGl0bGUsdXJsKSkKcHJpbnQoJ+acquWcqOeov+S4reeahOWunui0qOadoeebrjonLGxlbihub3RfaW4pKQpmb3IgdCx0aXRsZSx1cmwgaW4gbm90X2luOgogICAgcHJpbnQodCwnfCcsdGl0bGVbOjUyXSkK
+# -*- coding: utf-8 -*-
+import io,re
+# 稿中所有URL
+doc=io.open('05_归档/2026-12/新闻午报_2026-12-14.md',encoding='utf-8').read()
+docurls=set(re.findall(r'\]\((https?://[^)]+)\)',doc))
+# 全量快讯
+lines=io.open('07_临时/win1214.txt',encoding='utf-8').read().split('\n')
+not_in=[]
+for ln in lines:
+    parts=ln.split(' | ')
+    if len(parts)<3: continue
+    t=parts[0]; title=parts[1]; url=parts[2].strip()
+    if url in docurls: continue
+    # 过滤噪音
+    if re.search(r'ETF|涨停|连板|融资余额|净流入|净申购|估值|重仓股|早参|早知道|盘前|避雷针|投资日历|集合竞价|竞价看|龙虎榜|两融|融资融券|换手率|资金流向|揭秘|均线|复盘|资金关注|ETF|基金|理财|债券申购',title): continue
+    if re.search(r'高开|低开|异动|走强|拉升|走高|下挫|反弹|盘中|盘初|震荡|涨幅|跌幅|封板|触板',title): continue
+    not_in.append((t,title,url))
+print('未在稿中的实质条目:',len(not_in))
+for t,title,url in not_in:
+    print(t,'|',title[:52])

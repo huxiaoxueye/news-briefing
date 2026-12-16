@@ -1,1 +1,52 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IHJlLCBpbwoKUCA9IHIiQzovVXNlcnMvQWRtaW5pc3RyYXRvci9Xb3JrQnVkZHkvc3BhY2VzLzIwMjZfMTFfMTlfMjEtMDktMjEv57yW6L6R6YOoLzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+aXqeaKpV8yMDI2LTEyLTAxLm1kIgpzID0gaW8ub3BlbihQLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKbGluZXMgPSBzLnNwbGl0KCJcbiIpCgpOViA9ICctICoq6Iux5Lyf6L6+6IGU5ZCI5Zub5a625LyZ5Ly05Zyo5Lul6Imy5YiX6YOo572y6LaFMjDkuIflnZdHUFXvvIwyMDMw5bm05YmN5a6M5oiQKirvvJoxMeaciDMw5pel5a6Y5a6j77yMQ3J1c29l44CBSGlnaHJpc2UgQUnjgIFOZWJpdXPjgIFTRFMgQUkg6YeH6LSt6Iqv54mH5Y+K572R57uc6K6+5aSH5LiO6L2v5Lu277yM5YiG6Zi25q616YOo572y5LqO5b2T5Zyw5pWw5o2u5Lit5b+D77yM6YeH55SoQmxhY2t3ZWxs5LiOUnViaW4gR1BV44CCU0RTIEFJIDIwMjflubTpg6jnvbIzMDI0MOWdl1J1Ymlu44CBMjAyOeW5tOe0r+iuoTEw5LiH5Z2X44CC6YeR6aKd5pyq5oqr6Zyy77yM5aqS5L2T5LywMjAw5Lq/6IezMzAw5Lq/576O5YWD44CC77yI5p2l5rqQ77yaW+iFvuiur+aWsOmXu10oaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjEyMDFBMDREQjUwMCnvvZzlj5HluIPvvJoxMuaciDHml6XvvIknCgpQUSA9ICctICoqQW50aHJvcGlj5Y+R5biD5qC85a+G56CB55CG6K666K665paH77yM56ew5bCa5LiN5p6E5oiQ546w5a6e5aiB6IOBKirvvJoxMeaciDMw5pel5Y+R5biD57O75YiX6K665paH77yM55Sx5pyq5YWs5byA55qEQ2xhdWRl5qih5Z6L6L6F5Yqp5Y+R546w44CC5qC45b+D5piv5LiA56eN6YeP5a2Q566X5rOV77yM55CG6K665LiK5rGC6Kej6YOo5YiG57uT5p6E5YyW5qC86Zeu6aKY5riQ6L+R5b+r5LqO5pei5pyJ5pa55qGI77yM5L2G5LuF6YCC55So5LqO6L+c5aSn5LqO546w5a6e55qE5a+G6ZKl6KeE5qih77yM5a+5546w6KGM6KeE5qC85LuN6L+c5oWi5LqO5bey5pyJ5pa55rOV44CCQ0lSR+ivhOS8sOehruiupOWxnueQhuiuuui/m+Wxle+8jOaUu+WHu+acgOWwj+WPguaVsOmbhumcgOmHj+WtkOaTjeS9nOi/nOi2hTLnmoQxMDAw5qyh5pa544CC77yI5p2l5rqQ77yaW+iFvuiur+aWsOmXu10oaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjEyMDFBMDRLWjkwMCnvvZzlj5HluIPvvJoxMuaciDHml6XvvIknCgpETCA9ICctICoqQW50aHJvcGlj5bCG5LiL5LiA5Luj5qih5Z6L6aKE6K6t57uD5o6o6L+f6Iez5bCR5YWt5ZGo77yMQ0VP5ZG85ZCB56uL5rOV6ZmQ6YCfKirvvJrpmL/ojqvku6PkvIoxMeaciDMw5pel5Y+R5paH5oqr6Zyy77yM6aKE6K6t57uD55Sx5Y6f5a6aMTHmnIjmjqjov5/oh7MyMDI35bm0MeaciO+8jOeUqOS6juWKoOW8uuaooeWei+adg+mHjeWuieWFqOS4juWvuem9kOi0qOmHj++8jOmdnuWboOWuieWFqOS6i+S7tu+8m+iLpTHmnIjku43kuI3mu6HmhI/lsIbnu6fnu63mjqjov5/jgILlt7LosIPmlbDljYHkurroh7Plronlhajlm6LpmJ/jgIHlj6bmnInotoUxMDDkurrlvoXosIPlspfvvIzkv67lpI3otoUxLjjkuIfkuKrlhoXpg6jlronlhajpl67popjvvIzmlrDmqKHlnovorr4xNOWkqeWGt+mdmeacn+OAguaPkOWHuuS6lOmhueeri+azleWOn+WImeWQqzYw6IezOTDlpKnnrYnlvoXmnJ/jgILvvIjmnaXmupDvvJpb56ys5LiA6LSi57uPXShodHRwczovL3d3dy55aWNhaS5jb20vYnJpZWYvMTAzNDYxMDYxLmh0bWwp772c5Y+R5biD77yaMTLmnIgx5pelMDc6MzbvvIknCgojIDEpIOenkeaKgOWIm+aWsOiKgu+8muWcqCLlupTmgKXnrqHnkIbpg6gi5p2h5LmL5ZCO6L+95Yqg5LiJ5p2hCmlkeCA9IFtpIGZvciBpLCBsIGluIGVudW1lcmF0ZShsaW5lcykgaWYgbC5zdGFydHN3aXRoKCItICoq5bqU5oCl566h55CG6YOo6YOo572y5L2O5rip6Zuo6Zuq5Yaw5Ya754G+5a6z5bqU5a+5IildCmFzc2VydCBsZW4oaWR4KSA9PSAxLCBpZHgKcG9zID0gaWR4WzBdICsgMQpsaW5lc1twb3M6cG9zXSA9IFsiIiwgTlYsICIiLCBQUSwgIiIsIERMXQoKIyAyKSDpgJ/op4jnrKwgOCDmnaHmm7/mjaLkuLroi7HkvJ/ovr7vvIjpgJ/op4jkuIrpmZAgOCDmnaHvvIkKTEVBRF9OViA9ICc4LiAqKuiLseS8n+i+vuiBlOWQiOWbm+WutuS8meS8tOWcqOS7peiJsuWIl+mDqOe9sui2hTIw5LiH5Z2XR1BV77yMMjAzMOW5tOWJjeaKlei/kOOAgioqIOmHh+eUqEJsYWNrd2VsbOS4jlJ1Ymlu5bmz5Y+w77yM5Lul6Imy5YiX566X5Yqb55uu5qCH57qmMzDkuIflnZfjgILvvIhb6IW+6K6v5paw6Ze7XShodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTIwMUEwNERCNTAwKe+9nOaXtumXtO+8mjEy5pyIMeaXpe+8iScKaiA9IFtpIGZvciBpLCBsIGluIGVudW1lcmF0ZShsaW5lcykgaWYgbC5zdGFydHN3aXRoKCI4LiAqKuenkeaKgOmDqOWPkeW4g+OAiuaZuuiDveacuuWZqOS6uueglOWPkeS8pueQhuaMh+W8leOAiyIpXQphc3NlcnQgbGVuKGopID09IDEsIGoKbGluZXNbalswXV0gPSBMRUFEX05WCgpzMiA9ICJcbiIuam9pbihsaW5lcykKCiMgMykg5paH5pyr5aOw5piO55qE5ZSv5LiA6ZO+5o6l5pWw55Sx6ISa5pys57uf6K6hCnVybHMgPSByZS5maW5kYWxsKHIiXF1cKChodHRwcz86Ly9bXildKylcKSIsIHMyKQp1bmlxID0gbGVuKHNldCh1cmxzKSkKczIgPSByZS5zdWIociJcZCvmnaHllK/kuIDpk77mjqUiLCAiJWTmnaHllK/kuIDpk77mjqUiICUgdW5pcSwgczIpCgojIDQpIOWjsOaYjueahOi/veWKoOivtOaYjgpvbGRfdGFpbCA9ICLmnKznroDmiqXku4Xkvpvlj4LogIPvvIzkuI3mnoTmiJDmipXotYTlu7rorq7jgIIqIgpuZXdfdGFpbCA9ICgi5pys5pyf57uP6KGl5YWF6YeH57yW77yM5aKe6KGl56eR5oqA5Yib5paw6IqC5LiJ5p2h77yI6Iux5Lyf6L6+5Lul6Imy5YiX566X5Yqb6YOo572y44CBQW50aHJvcGlj5qC85a+G56CB55CG6K666K665paH44CBQW50aHJvcGlj5o6o6L+f5LiL5LiA5Luj5qih5Z6L6aKE6K6t57uD77yJ77yMIgogICAgICAgICAgICAi5Z2H5Li6MTHmnIgzMOaXpeW9k+WcsOWPkeW4g+OAgTEy5pyIMeaXpeingeaKpe+8jOS7jeWcqOeql+WPo+WGheOAguWFtuS4reagvOWvhueggeS4gOmhue+8jOWqkuS9k+i9rOi/sOWkmuS9nOKAnOegtOino+aKl+mHj+WtkOWKoOWvhuKAne+8jCIKICAgICAgICAgICAgIuWunueJqeS4uueQhuiuuuWxgumdoueahOmHj+WtkOeul+azleWKoOmAn++8jOS7heWvuei/nOi2heeOsOWunuinhOaooeeahOWvhumSpeaIkOeri++8jOacrOacn+aMieWOn+Wni+iuuuaWh+S4jkNJUkfor4TkvLDlj6PlvoTooajov7DvvIzmnKrph4flpLjlpKfor7Tms5XjgIIiCiAgICAgICAgICAgICLmnKznroDmiqXku4Xkvpvlj4LogIPvvIzkuI3mnoTmiJDmipXotYTlu7rorq7jgIIqIikKYXNzZXJ0IHMyLmNvdW50KG9sZF90YWlsKSA9PSAxCnMyID0gczIucmVwbGFjZShvbGRfdGFpbCwgbmV3X3RhaWwpCgppby5vcGVuKFAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUoczIpCgojIOagoemqjApwcmludCgi6ZO+5o6l5oC75pWwIiwgbGVuKHVybHMpLCAi5ZSv5LiAIiwgdW5pcSkKdHh0ID0gaW8ub3BlbihQLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKcHJpbnQoIuiKguaVsCIsIGxlbihyZS5maW5kYWxsKHIiXiMjICIsIHR4dCwgcmUuTSkpKQpwcmludCgi5q2j5paH5p2h5pWwIiwgbGVuKHJlLmZpbmRhbGwociJeLSBcKlwqIiwgdHh0LCByZS5NKSkpCnByaW50KCLpgJ/op4jmnaHmlbAiLCBsZW4ocmUuZmluZGFsbChyIl5cZFwuIFwqXCoiLCB0eHQsIHJlLk0pKSkKcHJpbnQoIuWtl+aVsCIsIGxlbihyZS5zdWIociJccyIsICIiLCB0eHQpKSkKZm9yIGt3IGluIFsiMjAyNuW5tDIwMjblubQiLCAiTuadoeWUr+S4gOmTvuaOpSIsICJYWFgiLCAie3siXToKICAgIHByaW50KCLljaDkvY3nrKYiLCBrdywgdHh0LmNvdW50KGt3KSk=
+# -*- coding: utf-8 -*-
+import re, io
+
+P = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻早报_2026-12-01.md"
+s = io.open(P, encoding="utf-8").read()
+lines = s.split("\n")
+
+NV = '- **英伟达联合四家伙伴在以色列部署超20万块GPU，2030年前完成**：11月30日官宣，Crusoe、Highrise AI、Nebius、SDS AI 采购芯片及网络设备与软件，分阶段部署于当地数据中心，采用Blackwell与Rubin GPU。SDS AI 2027年部署30240块Rubin、2029年累计10万块。金额未披露，媒体估200亿至300亿美元。（来源：[腾讯新闻](https://news.qq.com/rain/a/20261201A04DB500)｜发布：12月1日）'
+
+PQ = '- **Anthropic发布格密码理论论文，称尚不构成现实威胁**：11月30日发布系列论文，由未公开的Claude模型辅助发现。核心是一种量子算法，理论上求解部分结构化格问题渐近快于既有方案，但仅适用于远大于现实的密钥规模，对现行规格仍远慢于已有方法。CIRG评估确认属理论进展，攻击最小参数集需量子操作远超2的1000次方。（来源：[腾讯新闻](https://news.qq.com/rain/a/20261201A04KZ900)｜发布：12月1日）'
+
+DL = '- **Anthropic将下一代模型预训练推迟至少六周，CEO呼吁立法限速**：阿莫代伊11月30日发文披露，预训练由原定11月推迟至2027年1月，用于加强模型权重安全与对齐质量，非因安全事件；若1月仍不满意将继续推迟。已调数十人至安全团队、另有超100人待调岗，修复超1.8万个内部安全问题，新模型设14天冷静期。提出五项立法原则含60至90天等待期。（来源：[第一财经](https://www.yicai.com/brief/103461061.html)｜发布：12月1日07:36）'
+
+# 1) 科技创新节：在"应急管理部"条之后追加三条
+idx = [i for i, l in enumerate(lines) if l.startswith("- **应急管理部部署低温雨雪冰冻灾害应对")]
+assert len(idx) == 1, idx
+pos = idx[0] + 1
+lines[pos:pos] = ["", NV, "", PQ, "", DL]
+
+# 2) 速览第 8 条替换为英伟达（速览上限 8 条）
+LEAD_NV = '8. **英伟达联合四家伙伴在以色列部署超20万块GPU，2030年前投运。** 采用Blackwell与Rubin平台，以色列算力目标约30万块。（[腾讯新闻](https://news.qq.com/rain/a/20261201A04DB500)｜时间：12月1日）'
+j = [i for i, l in enumerate(lines) if l.startswith("8. **科技部发布《智能机器人研发伦理指引》")]
+assert len(j) == 1, j
+lines[j[0]] = LEAD_NV
+
+s2 = "\n".join(lines)
+
+# 3) 文末声明的唯一链接数由脚本统计
+urls = re.findall(r"\]\((https?://[^)]+)\)", s2)
+uniq = len(set(urls))
+s2 = re.sub(r"\d+条唯一链接", "%d条唯一链接" % uniq, s2)
+
+# 4) 声明的追加说明
+old_tail = "本简报仅供参考，不构成投资建议。*"
+new_tail = ("本期经补充采编，增补科技创新节三条（英伟达以色列算力部署、Anthropic格密码理论论文、Anthropic推迟下一代模型预训练），"
+            "均为11月30日当地发布、12月1日见报，仍在窗口内。其中格密码一项，媒体转述多作“破解抗量子加密”，"
+            "实物为理论层面的量子算法加速，仅对远超现实规模的密钥成立，本期按原始论文与CIRG评估口径表述，未采夸大说法。"
+            "本简报仅供参考，不构成投资建议。*")
+assert s2.count(old_tail) == 1
+s2 = s2.replace(old_tail, new_tail)
+
+io.open(P, "w", encoding="utf-8").write(s2)
+
+# 校验
+print("链接总数", len(urls), "唯一", uniq)
+txt = io.open(P, encoding="utf-8").read()
+print("节数", len(re.findall(r"^## ", txt, re.M)))
+print("正文条数", len(re.findall(r"^- \*\*", txt, re.M)))
+print("速览条数", len(re.findall(r"^\d\. \*\*", txt, re.M)))
+print("字数", len(re.sub(r"\s", "", txt)))
+for kw in ["2026年2026年", "N条唯一链接", "XXX", "{{"]:
+    print("占位符", kw, txt.count(kw))

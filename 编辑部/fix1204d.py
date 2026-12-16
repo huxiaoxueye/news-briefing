@@ -1,1 +1,34 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpQID0gIjA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+aZmuaKpV8yMDI2LTEyLTA0Lm1kIgp0ID0gaW8ub3BlbihQLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKbiA9IDAKZGVmIHJlcChhLCBiKToKICAgIGdsb2JhbCB0LCBuCiAgICBpZiBhIG5vdCBpbiB0OgogICAgICAgIHByaW50KCJNSVNTOiIsIGFbOjI2XSk7IHJldHVybgogICAgdCA9IHQucmVwbGFjZShhLCBiKTsgbiArPSAxCgojIDEpIOmAn+iniOesrDHmnaHljovliLAgNzAg5Lul5YaFCnJlcCgn5Lik5biC5oiQ5LqkMi4wMuS4h+S6v+WFg+OAgeaUvumHjzM5NTDkur/vvIw1MDk25Y+q5Liq6IKh5LiL6LeM77yM55m96YWS5LiO6ZO26KGM6YCG5Yq/5LiK5rao44CCJywKICAgICfkuKTluILmiJDkuqQyLjAy5LiH5Lq/5YWD44CB5pS+6YePMzk1MOS6v++8jDUwOTbogqHkuIvot4zvvIznmb3phZLpk7booYzpgIblir/mlLbnuqLjgIInKQoKIyAyKSDogZTlpKfmnaHmjaLkurrmsJHnvZHni6znq4vpk77mjqXvvIjpgb/lhY3lpJbkuqTpg6jpk77mjqXooqsz5p2h5YWx55So77yJCnJlcCgn5Lit5pa556ew5Yaz6K6u6auY56Wo6YCa6L+H6KGo5piO5rul55So5Ye65Y+j566h5Yi244CB5p6E562RIuenkeaKgOmTgeW5lSLkuI3lvpfkurrlv4PvvIzmhL/mjqjliqjlhrPorq7lhajpnaLmnInmlYjokL3lrp7jgILvvIjmnaXmupDvvJpb5aSW5Lqk6YOoXShodHRwczovL3d3dy5tZmEuZ292LmNuL2Z5cmJ0XzY3MzAyMS8yMDI2MTIvdDIwMjYxMjA0XzEyMDczNDM2LnNodG1sKe+9nOWPkeW4g++8mjEy5pyINOaXpe+8iScsCiAgICAn5Lit5pa556ew5Yaz6K6u6auY56Wo6YCa6L+H6KGo5piO5rul55So5Ye65Y+j566h5Yi244CB5p6E562RIuenkeaKgOmTgeW5lSLkuI3lvpfkurrlv4PvvIzmhL/mjqjliqjlhrPorq7lhajpnaLmnInmlYjokL3lrp7jgILvvIjmnaXmupDvvJpb5Lq65rCR572RXShodHRwczovL3dvcmxkLnBlb3BsZS5jb20uY24vbjEvMjAyNi8xMjA0L2MxMDAyLTQwODQ1OTYyLmh0bWwp772c5Y+R5biD77yaMTLmnIg05pel77yJJykKCiMgMykg5riv6IKh5p2h5o2i6LSi6IGU56S+5LiT5paH77yI5Y6f5oyC5Lic6LSi5pma5oql5rGH57yW6aG177yJCnJlcCgn77yI5p2l5rqQ77yaW+S4nOaWuei0ouWvjOe9kV0oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIwNDM5NDc3OTcwMTAuaHRtbCnvvZzlj5HluIPvvJoxMuaciDTml6XvvIlcblxuLSAqKuaXpemfqeiCoeW4gicsCiAgICAn77yI5p2l5rqQ77yaW+i0ouiBlOekvl0oaHR0cHM6Ly93d3cuY2xzLmNuL2RldGFpbC8yNTUzMjM2Ke+9nOWPkeW4g++8mjEy5pyINOaXpe+8iVxuXG4tICoq5pel6Z+p6IKh5biCJykKCiMgNCkg54m55pav5ouJU3BhY2VYIOWQiOW5tuadoeaNoui0ouiBlOekvuS4k+aWhwpyZXAoJ+S6pOaYk+WtmOWcqOS4juWQpuOAgeadoeasvuS4juaXtumXtOihqOWdh+acque7j+WFrOWPuOehruiupOOAgu+8iOadpea6kO+8mlvkuJzmlrnotKLlr4znvZFdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMDQzOTQ3Nzk3MDEwLmh0bWwp772c5Y+R5biD77yaMTLmnIg05pel77yJJywKICAgICfkuqTmmJPlrZjlnKjkuI7lkKbjgIHmnaHmrL7kuI7ml7bpl7TooajlnYfmnKrnu4/lhazlj7jnoa7orqTjgILvvIjmnaXmupDvvJpb6LSi6IGU56S+XShodHRwczovL3d3dy5jbHMuY24vZGV0YWlsLzI1NTI2MDIp772c5Y+R5biD77yaMTLmnIg05pel77yJJykKCiMgNSkg54m55Yir5YWz5rOo6aaW5p2h77ya5o2i5Y+v6L6+6ZO+5o6l77yI6ZuF6JmOIDQwM++8ie+8jOW5tuaMieS4u+a1geWPo+W+hOS/ruato+i3jOW5heS4juWGl+S9meaVsOaNrgpyZXAoJ+Wug+aYr+WFqOeQg+acgOWkp0FJ566X5Yqb5Lmw5a6277yM5om/6K+65Yiw5pys5Y2B5bm05pyr5oqV5YWl57qmNzUwMOS6v+e+juWFg++8jOe6puS4uuW5tOiQpeaUtjE15YCN77yb5a+555Sy6aqo5paH55qE5ZCI5ZCM57qm5Y2g5ZCO6ICF6K6i5Y2V5YKo5aSHNDUl44CC55Sy6aqo5paH55uY5YmN6LeMNS4yJeOAgUFybei3jOe6pjcl44CC5Lik56eN6K+75rOV77ya5a6i5oi36L2s5ZCRQW50aHJvcGlj5YiZ566X5Yqb6ZyA5rGC5LiN5YeP77yb5LuY6LS55omp5byg5pS+57yT5YiZMjAyN+W5tOi1hOacrOW8gOaUr+mihOacn+mcgOS4i+S/ruOAguS7t+agvOW3suWFiOaMieWQjuiAheWumuS7t+OAgu+8iOadpea6kO+8mlvpm4XomY7otKLnu49dKGh0dHBzOi8vZmluYW5jZS55YWhvby5jb20vbWFya2V0cy9zdG9ja3MvYXJ0aWNsZXMvd2h5LW52aWRpYS1zdG9jay1kb3duLXRvZGF5LTEwNTMwMDExNS5odG1sKe+9nOWPkeW4g++8mjEy5pyINOaXpe+8iScsCiAgICAn5a6D5piv5YWo55CD5pyA5aSnQUnnrpflipvkubDlrrbvvIzmib/or7rliLDmnKzljYHlubTmnKvmipXlhaXnuqY3NTAw5Lq/576O5YWD77yM57qm5Li65bm06JCl5pS2MTXlgI3jgILnlLLpqqjmlofnm5jliY3ot4zotoU0JeOAgeiLseS8n+i+vui3jOi/kTQl44CBQU1E6LeM6L+RNiXjgIFDb3JlV2VhdmXot4zotoU2JeOAguS4pOenjeivu+azle+8muWuouaIt+i9rOWQkUFudGhyb3BpY+WImeeul+WKm+mcgOaxguS4jeWHj++8m+S7mOi0ueaJqeW8oOaUvue8k+WImTIwMjflubTotYTmnKzlvIDmlK/pooTmnJ/pnIDkuIvkv67jgILku7fmoLzlt7LlhYjmjInlkI7ogIXlrprku7fjgILvvIjmnaXmupDvvJpb5Lit5Zu95Z+66YeR5oqlXShodHRwczovL3d3dy5jaG5mdW5kLmNvbS9hcnRpY2xlL0FSOWU0YjRkOGQtNTQ3My0wZDkzLTY3YmQtM2EyNTUxNWExYjk2Ke+9nOWPkeW4g++8mjEy5pyINOaXpe+8iScpCgppby5vcGVuKFAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04IiwgbmV3bGluZT0iXG4iKS53cml0ZSh0KQpwcmludCgicmVwbGFjZWQgJWQiICUgbik=
+# -*- coding: utf-8 -*-
+import io
+
+P = "05_归档/2026-12/新闻晚报_2026-12-04.md"
+t = io.open(P, encoding="utf-8").read()
+n = 0
+def rep(a, b):
+    global t, n
+    if a not in t:
+        print("MISS:", a[:26]); return
+    t = t.replace(a, b); n += 1
+
+# 1) 速览第1条压到 70 以内
+rep('两市成交2.02万亿元、放量3950亿，5096只个股下跌，白酒与银行逆势上涨。',
+    '两市成交2.02万亿元、放量3950亿，5096股下跌，白酒银行逆势收红。')
+
+# 2) 联大条换人民网独立链接（避免外交部链接被3条共用）
+rep('中方称决议高票通过表明滥用出口管制、构筑"科技铁幕"不得人心，愿推动决议全面有效落实。（来源：[外交部](https://www.mfa.gov.cn/fyrbt_673021/202612/t20261204_12073436.shtml)｜发布：12月4日）',
+    '中方称决议高票通过表明滥用出口管制、构筑"科技铁幕"不得人心，愿推动决议全面有效落实。（来源：[人民网](https://world.people.com.cn/n1/2026/1204/c1002-40845962.html)｜发布：12月4日）')
+
+# 3) 港股条换财联社专文（原挂东财晚报汇编页）
+rep('（来源：[东方财富网](https://finance.eastmoney.com/a/202612043947797010.html)｜发布：12月4日）\n\n- **日韩股市',
+    '（来源：[财联社](https://www.cls.cn/detail/2553236)｜发布：12月4日）\n\n- **日韩股市')
+
+# 4) 特斯拉SpaceX 合并条换财联社专文
+rep('交易存在与否、条款与时间表均未经公司确认。（来源：[东方财富网](https://finance.eastmoney.com/a/202612043947797010.html)｜发布：12月4日）',
+    '交易存在与否、条款与时间表均未经公司确认。（来源：[财联社](https://www.cls.cn/detail/2552602)｜发布：12月4日）')
+
+# 5) 特别关注首条：换可达链接（雅虎 403），并按主流口径修正跌幅与冗余数据
+rep('它是全球最大AI算力买家，承诺到本十年末投入约7500亿美元，约为年营收15倍；对甲骨文的合同约占后者订单储备45%。甲骨文盘前跌5.2%、Arm跌约7%。两种读法：客户转向Anthropic则算力需求不减；付费扩张放缓则2027年资本开支预期需下修。价格已先按后者定价。（来源：[雅虎财经](https://finance.yahoo.com/markets/stocks/articles/why-nvidia-stock-down-today-105300115.html)｜发布：12月4日）',
+    '它是全球最大AI算力买家，承诺到本十年末投入约7500亿美元，约为年营收15倍。甲骨文盘前跌超4%、英伟达跌近4%、AMD跌近6%、CoreWeave跌超6%。两种读法：客户转向Anthropic则算力需求不减；付费扩张放缓则2027年资本开支预期需下修。价格已先按后者定价。（来源：[中国基金报](https://www.chnfund.com/article/AR9e4b4d8d-5473-0d93-67bd-3a25515a1b96)｜发布：12月4日）')
+
+io.open(P, "w", encoding="utf-8", newline="\n").write(t)
+print("replaced %d" % n)

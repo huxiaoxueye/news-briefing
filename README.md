@@ -1,1 +1,66 @@
-IyDmlrDpl7vnroDmiqXnvJbovpHpg6gKCuS4gOWll+mdouWQkeS4reaWh+ivu+iAheeahCoq5pep5oql77yP5Y2I5oql77yP5pma5oqlKirkuInliIroh6rliqjljJbph4fnvJbkuI7lj5HluIPkvZPns7vjgIIKCueUqOacgOWwkeeahOaXtumXtO+8jOaKiuS4gOWkqemHjOecn+ato+W9seWTjemSseiii+WtkOWSjOWIpOaWreWKm+eahOS6i+iusua4healmuOAguS4jei/veaxgiLlhagi77yM6L+95rGCKirlh4bjgIHlv6vjgIHmnInnlKgqKuOAggoKIyMg5LiJ5p2h5bqV57q/Cgp8IOW6lee6vyB8IOWumuS5iSB8CnwtLS18LS0tfAp8ICoq5LiN6IeG6YCgKiogfCDku7vkvZXmnKrop4Hkuo7lj6/pqozor4HmnaXmupDnmoTkuovlrp7jgIHmlbDlrZfjgIHlvJXor63jgIHlm6Dmnpzmjqjmlq3vvIzkuIDlvovkuI3lhpkgfAp8ICoq5LiN5a2k6K+BKiogfCDpq5jpo47pmanmnaHnm67pobvkuIDmiYvmnaXmupDmiJbkuKTlrrbku6XkuIrni6znq4vlqpLkvZPkuqTlj4nljbDor4EgfAp8ICoq5LiN6LaK57q/KiogfCDkuI3op6bnorDms5Xlvovms5Xop4TkuI7lhazluo/oia/kv5fnuqLnur/vvIzkuI3kvKDmkq3mnKrnu4/or4Hlrp7nmoTkvKDpl7vkuLrkuovlrp4gfAoKIyMg55uu5b2V57uT5p6ECgpgYGAK57yW6L6R6YOoLwrilJzilIDilIAgMDFf57yW6L6R5pa56ZKILyAgICAg57yW6L6R6YOo56ug56iL4oCU4oCU5qCP55uu5L2/5ZG944CB5bqV57q/44CB57yW6L6R5pa56ZKI44CB5LiJ5YiK5a6a5L2NCuKUnOKUgOKUgCAwMl/op4TojIPliLbluqYvICAgICDph4fnvJblhajmtYHnqItTT1DjgIHlhoXlrrnop4TojIPkuI7lt67plJnorqTlrprmoIflh4bjgIHplJnmg4Xlj7DotKYK4pSc4pSA4pSAIDAzX+S/oea6kOW6ky8gICAgICAg5L+h5rqQ5YiG5bGC5LiO5ZCI6KeE57qi57q/44CB5L+h5rqQ5riF5Y2V5LiO5p2D6YeN5LyY5YWI57qn44CB5rGH57yW5rqQ6buR5ZCN5Y2VCuKUnOKUgOKUgCAwNF/mqKHmnb8vICAgICAgICAg5LiJ5YiKIFByb21wdCDmqKHmnb/jgIHlvq7kv6HmjqjpgIHmqKHmnb/jgIHplJnmg4Xlj7DotKYK4pSc4pSA4pSAIDA1X+W9kuahoy8gICAgICAgICDlt7Lnrb7lj5HnqL/ku7bvvIzmjIkgMjAyNi0xMSAvIDIwMjYtMTIg5pyI5Lu95b2S5qGjCuKUnOKUgOKUgCAwNl/mlofnq6DpobUvICAgICAgIOa4suafk+WQjueahOmdmeaAgSBIVE1MIOaWh+eroOmhtQrilJzilIDilIAgMDdf5Li05pe2LyAgICAgICAgIOmHh+e8lui/h+eoi+iEmuacrOOAgeS4remXtOS6p+eJqeOAgeWkh+S7ve+8iOi/h+eoi+eVmeeXle+8jOmdnuacgOe7iOS6p+WHuu+8iQrilJzilIDilIAgdGVzdHMvICAgICAgICAgICDlm57lvZLmtYvor5XvvIgxOSDnu4TvvIkK4pSU4pSA4pSAICoucHkgICAgICAgICAgICAg5qC45b+D5bel5YW36ZO+77yI6KeB5LiL77yJCmBgYAoKIyMg5qC45b+D5bel5YW36ZO+Cgp8IOiEmuacrCB8IOeUqOmAlCB8CnwtLS18LS0tfAp8IGBlbWZlZWQucHlgIHwg5Lic5pa56LSi5a+M5aSa5qCP55uu5b+r6K6v6YeH6ZuGIHwKfCBgY25mZWVkLnB5YCB8IOW3qOa9rui1hOiur+e9keWFrOWRiumHh+mbhu+8jOi+k+WHuiBQREYg5Y6f5paH55u06ZO+IHwKfCBgZGlmZmNoZWNrLnB5YCB8IOWumueov+WJjeS4juS6lOexu+axh+e8luato+aWh+mhteiHquWKqOWBmuW3rumbhu+8jOafpea8j+mHhyB8CnwgYHNlbGZjaGVjay5weWAgfCDmnLrmo4DvvJrmnaXmupDlkIjop4TjgIHmlbDlrZfjgIHpk77mjqXjgIHmlofmnKvkuIDoh7TmgKfnrYnvvIjmjqrmlr0gMeKAlDUw77yJIHwKfCBgcmVuZGVyX2FydGljbGUucHlgIHwg56i/5Lu25riy5p+T5Li65ZON5bqU5byPIEhUTUwg5paH56ug6aG177yI5rex5rWF5Li76aKY44CB5a2X5Y+35qGj5L2N44CB55uu5b2V77yJIHwKfCBgcHVzaF9jYXJkLnB5YCAvIGBwdXNoX3dlY2hhdC5weWAgfCDlvq7kv6HmjqjpgIHmoLzlvI/ljJbkuI7lj5HpgIEgfAp8IGBwdWJsaXNoLnB5YCB8IOaWh+eroOmhteWPkeW4gyB8CnwgYGRheWJyaWVmLnB5YCB8IOWFqOWkqemHh+e8luaVsOaNruS6i+WunuW6leW6p++8iOS6p+WHuuOAgeWuiOaXtuOAgeW3rumUmeOAgeWPsOi0pu+8iSB8CnwgYHN0YWdlY2xvY2sucHlgIC8gYGRhaWx5X2NoZWNrLnB5YCB8IOetvuWPkeaXtuW6j+S4juaXpeW4uOajgOafpSB8CgrmiYDmnInohJrmnKzlnYflj6/nm7TmjqUgYHB5dGhvbiA86ISa5pys5ZCNPmAg6L+Q6KGM77yM5Y+C5pWw6KeB5ZCE5paH5Lu25aS06YOo5rOo6YeK44CCCgojIyDph4fnvJbpl63njq8KCmBgYArikaDnm5HmtYsg4oaSIOKRoemAiemimCDihpIg4pGi6YeH6ZuGIOKGkiDikaPmoLjmn6Ug4oaSIOKRpOWQiOinhCDihpIg4pGl57yW5o6SIOKGkiDikabkuInlrqHkuInmoKEg4oaSIOKRp+etvuWPkeWPkeW4gwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIOKGkwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICDikajlpI3nm5jlvZLmoaMKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICDilIIKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICDilJTilIDilIDihpIg5Zue5rWB6Iez5L+h5rqQ5bqT5LiO6KeE6IyDCmBgYAoKKirmoLjlv4Pljp/liJnvvJrkuLLooYzkuI3lubbooYzjgIIqKiDmoLjmn6XmnKrov4fkuI3ov5vlkIjop4TvvIzlkIjop4TmnKrov4fkuI3ov5vnvJbmjpLjgIIKCiMjIOi0qOmHj+aOp+WItgoKLSAqKuacuuajgCoq77yaYHNlbGZjaGVjay5weWAg6KaG55uWIDUwIOmhueaOquaWve+8jOWQq+adpea6kOWxgue6p+OAgeWumOaWueacuuaehOagh+azqOOAgeaxh+e8lua6kOm7keWQjeWNleOAgemTvuaOpemqjOa0u++8iOivhuWIq+WPjeeIrOepuuWjs+mhte+8ieetiQotICoq5beu6ZuGKirvvJpgZGlmZmNoZWNrLnB5YCDlrprnqL/liY3kuLvliqjmr5Tlr7nkupTnsbvmsYfnvJbpobXvvIzovpPlh7ogTUlTU++8j01BWUJF77yPQ09WRVJFRAotICoq5Zue5b2SKirvvJpgdGVzdHMvYCDkuIsgMTkg57uE5rWL6K+V5YWo57u/77yM5paw5aKe5Yik5o2u5b+F6aG75YWI5YaZ5rWL6K+V44CB5YaN5YGa6LSf5ZCR6aqM6K+B77yI56Gu6K6k5rWL6K+V55yf5a6e5aSx6LSl77yJ5omN6JC95ZywCgojIyDlo7DmmI4KCuacrOS7k+W6k+S4uuaWsOmXu+mHh+e8luS9k+ezu+eahOi/h+eoi+S4juS6p+WHuuW9kuaho+OAgueov+S7tuWGheWuueS7heS+m+WPguiAg++8jOS4jeaehOaIkOaKlei1hOW7uuiuruOAggo=
+# 新闻简报编辑部
+
+一套面向中文读者的**早报／午报／晚报**三刊自动化采编与发布体系。
+
+用最少的时间，把一天里真正影响钱袋子和判断力的事讲清楚。不追求"全"，追求**准、快、有用**。
+
+## 三条底线
+
+| 底线 | 定义 |
+|---|---|
+| **不臆造** | 任何未见于可验证来源的事实、数字、引语、因果推断，一律不写 |
+| **不孤证** | 高风险条目须一手来源或两家以上独立媒体交叉印证 |
+| **不越线** | 不触碰法律法规与公序良俗红线，不传播未经证实的传闻为事实 |
+
+## 目录结构
+
+```
+编辑部/
+├── 01_编辑方针/     编辑部章程——栏目使命、底线、编辑方针、三刊定位
+├── 02_规范制度/     采编全流程SOP、内容规范与差错认定标准、错情台账
+├── 03_信源库/       信源分层与合规红线、信源清单与权重优先级、汇编源黑名单
+├── 04_模板/         三刊 Prompt 模板、微信推送模板、错情台账
+├── 05_归档/         已签发稿件，按 2026-11 / 2026-12 月份归档
+├── 06_文章页/       渲染后的静态 HTML 文章页
+├── 07_临时/         采编过程脚本、中间产物、备份（过程留痕，非最终产出）
+├── tests/           回归测试（19 组）
+└── *.py             核心工具链（见下）
+```
+
+## 核心工具链
+
+| 脚本 | 用途 |
+|---|---|
+| `emfeed.py` | 东方财富多栏目快讯采集 |
+| `cnfeed.py` | 巨潮资讯网公告采集，输出 PDF 原文直链 |
+| `diffcheck.py` | 定稿前与五类汇编正文页自动做差集，查漏采 |
+| `selfcheck.py` | 机检：来源合规、数字、链接、文末一致性等（措施 1—50） |
+| `render_article.py` | 稿件渲染为响应式 HTML 文章页（深浅主题、字号档位、目录） |
+| `push_card.py` / `push_wechat.py` | 微信推送格式化与发送 |
+| `publish.py` | 文章页发布 |
+| `daybrief.py` | 全天采编数据事实底座（产出、守时、差错、台账） |
+| `stageclock.py` / `daily_check.py` | 签发时序与日常检查 |
+
+所有脚本均可直接 `python <脚本名>` 运行，参数见各文件头部注释。
+
+## 采编闭环
+
+```
+①监测 → ②选题 → ③采集 → ④核查 → ⑤合规 → ⑥编排 → ⑦三审三校 → ⑧签发发布
+                                                                    ↓
+                                                            ⑨复盘归档
+                                                                    │
+                                                        └──→ 回流至信源库与规范
+```
+
+**核心原则：串行不并行。** 核查未过不进合规，合规未过不进编排。
+
+## 质量控制
+
+- **机检**：`selfcheck.py` 覆盖 50 项措施，含来源层级、官方机构标注、汇编源黑名单、链接验活（识别反爬空壳页）等
+- **差集**：`diffcheck.py` 定稿前主动比对五类汇编页，输出 MISS／MAYBE／COVERED
+- **回归**：`tests/` 下 19 组测试全绿，新增判据必须先写测试、再做负向验证（确认测试真实失败）才落地
+
+## 声明
+
+本仓库为新闻采编体系的过程与产出归档。稿件内容仅供参考，不构成投资建议。

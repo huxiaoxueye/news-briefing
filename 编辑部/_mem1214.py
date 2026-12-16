@@ -1,1 +1,35 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IG9zCgphdXRvID0gcidDOlxVc2Vyc1xBZG1pbmlzdHJhdG9yXFdvcmtCdWRkeVxzcGFjZXNcMjAyNl8xMV8xOV8yMS0wOS0yMVwud29ya2J1ZGR5XG1lbW9yeVxhdXRvbWF0aW9uc1w4ODZmODAyYy1lN2EyLTRiYTktYTFlNi0xODZiNmRmMTM2YjRcbWVtb3J5Lm1kJwplbnRyeSA9ICIiIgojIyAyMDI2LTEyLTE0IOaXqeaKpe+8iOWRqOS4gO+8jDU5IOWwj+aXtueql+WPoyAxMi0xMSAyMTowMOKAlDEyLTE0IDA4OjAw77yJ4oCU4oCUKirnq5nngrnlh4bngrnjgIHlvq7kv6HmnKrpgIHovr7vvIhyZXQgLTLvvIkqKgotIOaXtuW6j++8mjA3OjIwIOW8gOWIiiDihpIgMDc6Mjc6MTYg6aaW6L2uIHN0YWdlIOKGkiDnrYnlvoXmnJ/ooaUgNCDmnaHlkI4gMDc6Mjk6MTDvvI8wNzozMDo1NyDlho0gc3RhZ2XvvIvpg6jnvbIg4oaSIOermeS4iue6v+W5tue6v+S4iuWbnuW9kuWFqOi/hyDihpIgKiowODowMDowOSBmaW5pc2jvvJrlvq7kv6HmjqjpgIEgYHJldCAtMiBwcmVwYXJlIGZhaWxlZGDvvIwwODowMDoxOCDph43or5Xku43lpLHotKUqKu+8jGAtLXN0YXR1c2DjgIzmjqjpgIHlpLHotKUgMiDmrKHvvIzor7vogIXmnKrmlLbliLDjgI3jgIIKLSDnu4jnqL/vvJoxMC8xMCDoioLjgIHpgJ/op4ggOCDmnaHjgIHmraPmlocgMzUg5p2h44CB5p2l5rqQ5qCH5rOoIDM1IOWkhOOAgemTvuaOpSA0M++8iOWUr+S4gCAzNu+8ieOAgTksNjA5IOWtl+OAgSoqQTAvQjAqKuOAgTM2LzM2IOWUr+S4gOmTvuaOpSAyMDDjgIHlhoXlrrnnoa7orqQgMzUvMzbvvIgxIOadoeW3qOa9riBQREYg5beyIGN1cmwg6aqMIGFwcGxpY2F0aW9uL3BkZu+8ieOAgue6v+S4iu+8mjIwMOOAgTQ2LDU2OCDlrZfoioLjgIExMCBoMuOAgTQzIGhyZWbjgIHljaDkvY3nrKblhaggMOOAgeihjOmmluagh+eCuSAw44CCCi0gKirmnKzmnJ/mlrnms5Xmsonmt4AqKu+8mgogIDEuIOWRqOS4gCA1OSDlsI/ml7bnqpflj6PnmoTpmr7ngrnkuI3mmK/jgIzmlLblkajmnKvjgI3vvIzogIzmmK/liKTmlq3lk6rkupvlt7LooqsgMTItMTIg5pep5oql77yPMTItMTMg5pep5oql77yPMTItMTMg5pma5oql6KaG55uW44CC5byA56i/56ys5LiA5q2l55SoIGdyZXAg5oq95LiJ5YiKIDIwMCDkvZnmnaHmoIfpopjvvIgxIOWIhumSn++8ie+8jOW3rumbhiA0NiDmnaEgTUlTUyDpgJDmnaHov4fnrZvlkI4gMCDmnaHlsZ4gMTItMTMgMjA6MDAg5ZCO5paw5aKe44CCCiAgMi4g5rGH57yW6aG15beu6ZuG5b2T44CM5pWw5a2X5qCh6aqM5Zmo44CN6ICM6Z2e44CM5ryP6YeH5riF5Y2V44CN77ya5pm25Y2O5b6u55qEIDEuNTIg5Lq/5YWD572a5rKh44CBMTUg5pel6LW3ICpTVCDmmbbljY7jgIHnvZrmrL7liIbpobnlnYflj6rlnKjmsYfnvJbmiJDmrrXlh7rnjrDvvIzkuJPmlofvvIjnjq/nkIPnvZHvvI/ljJfkuqzllYbmiqXvvI8yMSDkuJbnuqrvvInlj6bmkJzjgIIKICAzLiDlhazlkYrnsbvmnaHnm67otbfojYnljbPlhpnlhajjgIzlpITnvZrph5Hpop3vvI/nlJ/mlYjml6XvvI/nroDnp7Dlj5jmm7TjgI3kuInopoHntKDvvIzpppbniYjlj6rlhpnjgIzlgZzniYzvvIvlkK/liqjpgIDluILnqIvluo/jgI3lsZ7nspfniYjvvIzpnaDlt67pm4blgJLpgLzooaXjgIIKICA0LiDnrYnlvoXmnJ/vvIgwNzoyOeKAlDA3OjMx77yJ6KGl5YWlIDQg5p2h56Gs5aKe6YeP77ya5YaA5Lit6IO95rqQ56uL5qGI77yI5pma5oql6YeN5Y+g5q616YeN5aSN6YeH57yW77yJ44CB56iz5biC5Yi25bqm5YyW44CB5bm/5Lic5aSW6LS4IDEwLjgxIOS4h+S6v+WFg++8iOKRo++8ieOAgeWhnuWwlOe7tOS6miAxNCDkurrvvIjikajvvInjgIIKLSDnq5nngrnkuI3lj5jvvJpodHRwczovL2RhaWx5LWJyaWVmLTgyOTk0LmFwcC53b3JrYnVkZHkuaG9zdC9tb3JuaW5nLTIwMjYtMTItMTQuaHRtbD9zaGFyZWNvZGU9NzNFM0hSTzJRTgotIOWkjeebmOWNoeW3suihpSAxMi0xNCDml6nmiqXkuKTooYzvvIzntK/orqHph43nrpcgMjUvMzfvvIjkuLvooYzvvInjgIEyNS80M++8iOWFqOmDqOihjO+8ieOAgeeVmeeXlSAzNS8zNeOAggoiIiIKd2l0aCBvcGVuKGF1dG8sICdhJywgZW5jb2Rpbmc9J3V0Zi04JykgYXMgZjoKICAgIGYud3JpdGUoZW50cnkpCnByaW50KCdhdXRvIG1lbW9yeSBhcHBlbmRlZCcpCgpsb2cgPSByJ0M6XFVzZXJzXEFkbWluaXN0cmF0b3JcV29ya0J1ZGR5XHNwYWNlc1wyMDI2XzExXzE5XzIxLTA5LTIxXC53b3JrYnVkZHlcbWVtb3J5XDIwMjYtMTItMTQubWQnCm9zLm1ha2VkaXJzKG9zLnBhdGguZGlybmFtZShsb2cpLCBleGlzdF9vaz1UcnVlKQpkYXkgPSAiIiIjIDIwMjYtMTItMTQKCiMjIOaWsOmXu+aXqeaKpe+8iOWRqOS4gO+8jOeql+WPoyAxMi0xMSAyMTowMOKAlDEyLTE0IDA4OjAw77yJCi0g5oiQ56i/77yaYOe8lui+kemDqC8wNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vml6nmiqVfMjAyNi0xMi0xNC5tZGDvvIwzNSDmnaHmraPmlofvvIs4IOadoemAn+iniO+8jEEwL0Iw77yMMzYvMzYg5ZSv5LiA6ZO+5o6lIDIwMOOAggotIOermeeCue+8mmh0dHBzOi8vZGFpbHktYnJpZWYtODI5OTQuYXBwLndvcmtidWRkeS5ob3N0L21vcm5pbmctMjAyNi0xMi0xNC5odG1sP3NoYXJlY29kZT03M0UzSFJPMlFOIO+8iDA3OjMxIOS4iue6v++8jDIwMO+8ieOAggotIOW+ruS/oe+8mjA4OjAwOjA544CBMDg6MDA6MTgg5Lik5qyhIGByZXQgLTIgcHJlcGFyZSBmYWlsZWRg77yM6K+76ICF5pyq5pS25Yiw77yb6Kej5rOV5LuN5piv55So5oi355So5omL5py657uZIGJvdCDlj5HkuIDmnaHmtojmga/lkI7ph43ot5EgYC0tZmluaXNoYOOAggotIOe7k+iuuuayiea3gO+8muWRqOS4gOWFiOaKveWJjeS4pOacn+aXqeaKpe+8i+WJjeS4gOaXpeaZmuaKpeeahOadoeebruagh+mimOa4heWNleWGjeaJq+aOoO+8m+axh+e8lumhteW3rumbhueUqOadpeagoemqjOaVsOWtl++8jOS4jeeUqOadpeWIl+a8j+mHh+OAggoiIiIKaWYgbm90IG9zLnBhdGguZXhpc3RzKGxvZyk6CiAgICBvcGVuKGxvZywgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZShkYXkpCmVsc2U6CiAgICBvcGVuKGxvZywgJ2EnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZSgnXG4jIyDmlrDpl7vml6nmiqXvvIgwODowMCDmoaPvvIlcbi0g5oiQ56i/IDM1IOadoeOAgUEwL0Iw44CB56uZ54K5IDIwMO+8m+W+ruS/oeS4pOasoSByZXQgLTIg5pyq6YCB6L6+77yM6aG755So5oi35r+A5rS75Lya6K+d5ZCO6YeN5o6o44CCXG4nKQpwcmludCgnZGFpbHkgbG9nIG9rJykK
+# -*- coding: utf-8 -*-
+import os
+
+auto = r'C:\Users\Administrator\WorkBuddy\spaces\2026_11_19_21-09-21\.workbuddy\memory\automations\886f802c-e7a2-4ba9-a1e6-186b6df136b4\memory.md'
+entry = """
+## 2026-12-14 早报（周一，59 小时窗口 12-11 21:00—12-14 08:00）——**站点准点、微信未送达（ret -2）**
+- 时序：07:20 开刊 → 07:27:16 首轮 stage → 等待期补 4 条后 07:29:10／07:30:57 再 stage＋部署 → 站上线并线上回归全过 → **08:00:09 finish：微信推送 `ret -2 prepare failed`，08:00:18 重试仍失败**，`--status`「推送失败 2 次，读者未收到」。
+- 终稿：10/10 节、速览 8 条、正文 35 条、来源标注 35 处、链接 43（唯一 36）、9,609 字、**A0/B0**、36/36 唯一链接 200、内容确认 35/36（1 条巨潮 PDF 已 curl 验 application/pdf）。线上：200、46,568 字节、10 h2、43 href、占位符全 0、行首标点 0。
+- **本期方法沉淀**：
+  1. 周一 59 小时窗口的难点不是「收周末」，而是判断哪些已被 12-12 早报／12-13 早报／12-13 晚报覆盖。开稿第一步用 grep 抽三刊 200 余条标题（1 分钟），差集 46 条 MISS 逐条过筛后 0 条属 12-13 20:00 后新增。
+  2. 汇编页差集当「数字校验器」而非「漏采清单」：晶华微的 1.52 亿元罚没、15 日起 *ST 晶华、罚款分项均只在汇编成段出现，专文（环球网／北京商报／21 世纪）另搜。
+  3. 公告类条目起草即写全「处罚金额／生效日／简称变更」三要素，首版只写「停牌＋启动退市程序」属粗版，靠差集倒逼补。
+  4. 等待期（07:29—07:31）补入 4 条硬增量：冀中能源立案（晚报重叠段重复采编）、稳市制度化、广东外贸 10.81 万亿元（④）、塞尔维亚 14 人（⑨）。
+- 站点不变：https://daily-brief-82994.app.workbuddy.host/morning-2026-12-14.html?sharecode=73E3HRO2QN
+- 复盘卡已补 12-14 早报两行，累计重算 25/37（主行）、25/43（全部行）、留痕 35/35。
+"""
+with open(auto, 'a', encoding='utf-8') as f:
+    f.write(entry)
+print('auto memory appended')
+
+log = r'C:\Users\Administrator\WorkBuddy\spaces\2026_11_19_21-09-21\.workbuddy\memory\2026-12-14.md'
+os.makedirs(os.path.dirname(log), exist_ok=True)
+day = """# 2026-12-14
+
+## 新闻早报（周一，窗口 12-11 21:00—12-14 08:00）
+- 成稿：`编辑部/05_归档/2026-12/新闻早报_2026-12-14.md`，35 条正文＋8 条速览，A0/B0，36/36 唯一链接 200。
+- 站点：https://daily-brief-82994.app.workbuddy.host/morning-2026-12-14.html?sharecode=73E3HRO2QN （07:31 上线，200）。
+- 微信：08:00:09、08:00:18 两次 `ret -2 prepare failed`，读者未收到；解法仍是用户用手机给 bot 发一条消息后重跑 `--finish`。
+- 结论沉淀：周一先抽前两期早报＋前一日晚报的条目标题清单再扫掠；汇编页差集用来校验数字，不用来列漏采。
+"""
+if not os.path.exists(log):
+    open(log, 'w', encoding='utf-8').write(day)
+else:
+    open(log, 'a', encoding='utf-8').write('\n## 新闻早报（08:00 档）\n- 成稿 35 条、A0/B0、站点 200；微信两次 ret -2 未送达，须用户激活会话后重推。\n')
+print('daily log ok')

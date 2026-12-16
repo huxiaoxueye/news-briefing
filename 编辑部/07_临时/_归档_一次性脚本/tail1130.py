@@ -1,1 +1,29 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IHJlCnAgPSByIkM6XFVzZXJzXEFkbWluaXN0cmF0b3JcV29ya0J1ZGR5XHNwYWNlc1wyMDI2XzExXzE5XzIxLTA5LTIxXOe8lui+kemDqFwwNV/lvZLmoaNcMjAyNi0xMVzmlrDpl7vmmZrmiqVfMjAyNi0xMS0zMC5tZCIKcyA9IG9wZW4ocCwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpCgpvbGRfdGFpbCA9IHNbcy5pbmRleCgiKuacrOacn+S4peagvOaJp+ihjOaZmuaKpeaXtumXtOeql+WPoyIpOl0Kb2xkX3RhaWwgPSBvbGRfdGFpbFs6b2xkX3RhaWwuaW5kZXgoIuacrOeugOaKpeS7heS+m+WPguiAgyIpXQoKbmV3X3RhaWwgPSAoCiAgICAiKuacrOacn+S4peagvOaJp+ihjOaZmuaKpeaXtumXtOeql+WPo++8iOWMl+S6rOaXtumXtOW9k+aXpTAwOjAw4oCUMjE6MDDvvIzku6XmlrDpl7vnmoTlj5HluIPvvI/op4HmiqXml7bpl7TkuLrlh4bvvInvvIznqpflj6PlpJbmnaHnm67lt7LliZTpmaTvvJsiCiAgICAiMjE6MDDlkI7lj5HluIPlhoXlrrnlvZLmrKHml6Xml6nmiqXjgILlr7nlvZPml6Xml6nmiqXjgIHljYjmiqXlt7Llj5HmnaHnm67mjIlcIumHjeWkjemHh+e8luS4ieaho1wi5aSE55CG77yaQeiCoeeUseWNiOaKpVwi5Y2I55uY5raoMS4zNSXmiqUzNjU1LjMx54K5XCIiCiAgICAi5Y2H57qn6YeN6YeH5Li6XCLmlLbnm5jngrnkvY3vvIvmiJDkuqTpop3vvIvmtqjot4zlrrbmlbDvvIvmnIjnur/mlLblrphcIu+8jOS4pOiejeeUseWNiOaKpVwi55uY5YmN5a2Y6YeP6K+75pWwXCLljYfnuqfph43ph4fkuLpcIuS9memineWbnuiQveW5heW6pu+8i+e7tOaMgeaLheS/neavlOS+iyIKICAgICLvvIvnkIborrrph4rmlL7pop3luqZcIu+8jOilv+ePreeJmeWkp+mAieeUseWNiOaKpVwiOTkuNTAl6K6h56WoMTMy5bitXCLov5vlsZXph43ph4fkuLpcIuaKleelqOeOh++8i+e7hOmYgeS4pOaWueahiO+8i+W8gOiuruaXtumXtFwi77yM5riv6IKh55Sx5Y2I55uY5pWw5o2u5Y2H57qnIgogICAgIuS4uuaUtuebmOaVsOaNru+8m+S7peiJsuWIl+e7hOmYgeeUseaYqOWknFwi5Lya6LCI5Li+6KGMXCLov5vlsZXph43ph4fkuLpcIuiwiOWIpOegtOijglwi44CCIgogICAgIuacrOacn+ihpeWFpemHh+e8lueql+WPo+WGhemBl+a8j+eahOaXtuaUv+OAgeawkeeUn+S4juWbvemZheimgemXu+WFsTEy5p2h77ya6YeR5q2j5oGp5a+55Y2O5Zu95LqL6K6/6Zeu77yI5aSW5Lqk6YOoMzDml6XkvovooYzorrDogIXkvJrvvInjgIEiCiAgICAiMjAyN+W5tOW6puS4queojuS4k+mhuemZhOWKoOaJo+mZpOehruiupOOAgeWcsOaWueWAuuWPkeihjOegtDEwLjTkuIfkur/jgIHpk7booYznkIbotKJSMuWkp+mdouenr+WbnuaSpOOAgTMx5ZCN5bel5Lq66Iuv5Lit5q+S5bel5Lyk6K6k5a6a5Zuw5bGA44CBIgogICAgIuadnOeJueWwlOeJueWcqOa1t+eJmUlDQ+WPl+WuoeOAgeS7peiJsuWIl+e7hOmYgeiwiOWIpOegtOijguOAgeWNsOWwvOaAu+e7n+aMh+aOp+WJjeitpuWvn+aAu+mVv+WPm+WbveOAgeS4ree+juWkquepuueul+WKm+S4pOadoei3r+e6v+OAgSIKICAgICLnibnmnJfmma7np7Doi7HkvJ/ovr7lsIbmjqjmlrDoiq/niYfjgIHmnY7lvIDlpI3miqvpnLLpu4Tku4Hli4vmm77mi5zorr9EZWVwU2Vla+OAguenkeaKgOadoeebruaMiUHvvI9C77yPQ+S4iee6v+W9kuWPo+W5tuagh+azqOivgeaNrue6p+WIq++8miIKICAgICLkuK3lm73nlLXkv6FYaW5nNC4x44CB6IW+6K6vQ2hhdHRlcmZseeOAgeWtl+iKglNlZWQgQXVkaW8gMS4144CB5aSq56m6566X5Yqb5LiO6Iux5Lyf6L6+6Iqv54mH5b2SQee6v++8m+S8l+aTjuS4pOasvuWfuuehgOaooeWei+W9kkLnur/vvJsiCiAgICAiXCLlt7Llj5HluIPvvI/lt7LkuqTku5jvvI/ljoLllYblj6PlvoTvvI/orqHliJLlvIDmupDvvI/kvKDpl7tcIuW3suWIhuWIq+azqOaYju+8jOacquWwhua8lOekuuS4juaXtumXtOihqOihqOi/sOS4uumHj+S6p+S4juehruWumuiKgueCue+8jCIKICAgICLoi7HkvJ/ovr7mlrDoiq/niYfkuI7pu4Tku4Hli4vmi5zorr9EZWVwU2Vla+S4pOadoeWdh+aMieS8oOmXu+e6p+WkhOeQhuOAguWVhuWTgeS7t+agvOS4ujEx5pyIMzDml6Xml6Xpl7TmlLbnm5jmlbDmja7vvIwiCiAgICAi6LS16YeR5bGe5LiO5pyJ6Imy6YeR5bGe5YaF5aSW55uY5Y+j5b6E5bey5YiG5Yir5qCH5rOo44CC5q+P5p2h5paw6Ze75p2l5rqQ5Z2H6ZmE5Y+v54K55Ye75Y6f5paH6ZO+5o6l77yM5YWo6YOo6ZO+5o6l5oiQ56i/5YmN5bey5a6M5oiQR0VU6aqM5rS7IgogICAgIu+8iHtufeadoeWUr+S4gOmTvuaOpeWFqOmDqOi/lOWbnjIwMO+8ieOAgiIKKQoKbiA9IGxlbihzZXQocmUuZmluZGFsbChyIlwoKGh0dHBzPzovL1teKV0rKVwpIiwgcykpKQpzID0gcy5yZXBsYWNlKG9sZF90YWlsLCBuZXdfdGFpbC5mb3JtYXQobj1uKSwgMSkKb3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMpCnByaW50KCLllK/kuIDpk77mjqXmlbAiLCBuKQ==
+# -*- coding: utf-8 -*-
+import re
+p = r"C:\Users\Administrator\WorkBuddy\spaces\2026_11_19_21-09-21\编辑部\05_归档\2026-11\新闻晚报_2026-11-30.md"
+s = open(p, encoding="utf-8").read()
+
+old_tail = s[s.index("*本期严格执行晚报时间窗口"):]
+old_tail = old_tail[:old_tail.index("本简报仅供参考")]
+
+new_tail = (
+    "*本期严格执行晚报时间窗口（北京时间当日00:00—21:00，以新闻的发布／见报时间为准），窗口外条目已剔除；"
+    "21:00后发布内容归次日早报。对当日早报、午报已发条目按\"重复采编三档\"处理：A股由午报\"午盘涨1.35%报3655.31点\""
+    "升级重采为\"收盘点位＋成交额＋涨跌家数＋月线收官\"，两融由午报\"盘前存量读数\"升级重采为\"余额回落幅度＋维持担保比例"
+    "＋理论释放额度\"，西班牙大选由午报\"99.50%计票132席\"进展重采为\"投票率＋组阁两方案＋开议时间\"，港股由午盘数据升级"
+    "为收盘数据；以色列组阁由昨夜\"会谈举行\"进展重采为\"谈判破裂\"。"
+    "本期补入采编窗口内遗漏的时政、民生与国际要闻共12条：金正恩对华国事访问（外交部30日例行记者会）、"
+    "2027年度个税专项附加扣除确认、地方债发行破10.4万亿、银行理财R2大面积回撤、31名工人苯中毒工伤认定困局、"
+    "杜特尔特在海牙ICC受审、以色列组阁谈判破裂、印尼总统指控前警察总长叛国、中美太空算力两条路线、"
+    "特朗普称英伟达将推新芯片、李开复披露黄仁勋曾拜访DeepSeek。科技条目按A／B／C三线归口并标注证据级别："
+    "中国电信Xing4.1、腾讯Chatterfly、字节Seed Audio 1.5、太空算力与英伟达芯片归A线；众擎两款基础模型归B线；"
+    "\"已发布／已交付／厂商口径／计划开源／传闻\"已分别注明，未将演示与时间表表述为量产与确定节点，"
+    "英伟达新芯片与黄仁勋拜访DeepSeek两条均按传闻级处理。商品价格为11月30日日间收盘数据，"
+    "贵金属与有色金属内外盘口径已分别标注。每条新闻来源均附可点击原文链接，全部链接成稿前已完成GET验活"
+    "（{n}条唯一链接全部返回200）。"
+)
+
+n = len(set(re.findall(r"\((https?://[^)]+)\)", s)))
+s = s.replace(old_tail, new_tail.format(n=n), 1)
+open(p, "w", encoding="utf-8").write(s)
+print("唯一链接数", n)

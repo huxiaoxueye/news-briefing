@@ -1,1 +1,33 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZSwgc3lzCnN5cy5wYXRoLmluc2VydCgwLCAnLicpCmZyb20gdGV4dG1ldHJpYyBpbXBvcnQgcGxhaW5fbGVuCgpwID0gJzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+aXqeaKpV8yMDI2LTEyLTExLm1kJwp0ID0gaW8ub3BlbihwLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKCkUgPSAoJy0gKioqU1TkuInmiL/mjqfogqHogqHkuJwzMS42MSXogqHmnYPlj7jms5Xmi43ljZbmtYHmi43vvIzmjqfliLbmnYPotbDlkJHmt7vlj5jmlbAqKu+8muWFrOWPuDEy5pyIMTDml6XlhazlkYrvvIwnCiAgICAgJ+axn+mYtOW4guazlemZojEy5pyIOeaXpTEw5pe26IezMTDml6UxMOaXtuWcqOS6rOS4nOe9keaLjeWNluS4ieaIv+W3t+mbhuWbouaJgOaMgTEyLjcy5Lq/6IKh77yI5Y2g5oC76IKh5pysMzEuNjEl77yJ77yMJwogICAgICfliIbkupTnrJTov5vooYzvvIzlm6Dml6Dkurrlh7rku7flhajpg6jmtYHmi43jgILkuInmiL/lt7fpm4blm6LnjrDmjIEyOS42N+S6v+iCoeOAgeWNoDczLjc2Je+8mycKICAgICAn6Iul5ZCO57ut6YeN5ZCv5ouN5Y2W5oiQ5Lqk77yM5Y+v6IO95a+86Ie05o6n6IKh6IKh5Lic5Y+K5a6e5o6n5Lq65Y+Y5pu044CC77yI5p2l5rqQ77yaJwogICAgICdb5Lit5Zu95Z+66YeR5oqlXShodHRwczovL3d3dy5jaG5mdW5kLmNvbS9hcnRpY2xlL2I4YzhiNWJmLWMzOGMtNzBiYy1kMjBiLTNhMjU3MTg0ZDk1ZCnvvZwxMuaciDEw5pel77yJJykKCnByaW50KCdFIOadoScsIHBsYWluX2xlbihFKSkKCmxpbmVzID0gdC5zcGxpdCgnXG4nKQppNyA9IG5leHQoaSBmb3IgaSwgbCBpbiBlbnVtZXJhdGUobGluZXMpIGlmIGwuc3RhcnRzd2l0aCgnIyMg5LiD44CB5YWs5Y+45paw6Ze7JykpCmo3ID0gaTcgKyAxCndoaWxlIG5vdCBsaW5lc1tqN10uc3RhcnRzd2l0aCgnLS0tJyk6CiAgICBqNyArPSAxCms3ID0gajcgLSAxCndoaWxlIGxpbmVzW2s3XS5zdHJpcCgpID09ICcnOgogICAgazcgLT0gMQpsaW5lcy5pbnNlcnQoazcgKyAxLCAnJykKbGluZXMuaW5zZXJ0KGs3ICsgMiwgRSkKCnQyID0gJ1xuJy5qb2luKGxpbmVzKQp1cmxzID0gcmUuZmluZGFsbChyJ1xdXCgoaHR0cHM/Oi8vW14pXHNdKylcKScsIHQyKQp1bmlxID0gbGVuKHNldCh1cmxzKSkKdDIgPSByZS5zdWIocifvvIhcZCvmnaHllK/kuIDpk77mjqXlnYfov5Tlm54gMjAw77yJJywgJ++8iCVk5p2h5ZSv5LiA6ZO+5o6l5Z2H6L+U5ZueIDIwMO+8iScgJSB1bmlxLCB0MikKaW8ub3BlbihwLCAndycsIGVuY29kaW5nPSd1dGYtOCcsIG5ld2xpbmU9J1xuJykud3JpdGUodDIpCnByaW50KCfmnaHnm64nLCBsZW4ocmUuZmluZGFsbChyJ14tIFwqXConLCB0MiwgZmxhZ3M9cmUuTSkpLCAn6ZO+5o6lJywgbGVuKHVybHMpLCAn5ZSv5LiAJywgdW5pcSk=
+# -*- coding: utf-8 -*-
+import io, re, sys
+sys.path.insert(0, '.')
+from textmetric import plain_len
+
+p = '05_归档/2026-12/新闻早报_2026-12-11.md'
+t = io.open(p, encoding='utf-8').read()
+
+E = ('- ***ST三房控股股东31.61%股权司法拍卖流拍，控制权走向添变数**：公司12月10日公告，'
+     '江阴市法院12月9日10时至10日10时在京东网拍卖三房巷集团所持12.72亿股（占总股本31.61%），'
+     '分五笔进行，因无人出价全部流拍。三房巷集团现持29.67亿股、占73.76%；'
+     '若后续重启拍卖成交，可能导致控股股东及实控人变更。（来源：'
+     '[中国基金报](https://www.chnfund.com/article/b8c8b5bf-c38c-70bc-d20b-3a257184d95d)｜12月10日）')
+
+print('E 条', plain_len(E))
+
+lines = t.split('\n')
+i7 = next(i for i, l in enumerate(lines) if l.startswith('## 七、公司新闻'))
+j7 = i7 + 1
+while not lines[j7].startswith('---'):
+    j7 += 1
+k7 = j7 - 1
+while lines[k7].strip() == '':
+    k7 -= 1
+lines.insert(k7 + 1, '')
+lines.insert(k7 + 2, E)
+
+t2 = '\n'.join(lines)
+urls = re.findall(r'\]\((https?://[^)\s]+)\)', t2)
+uniq = len(set(urls))
+t2 = re.sub(r'（\d+条唯一链接均返回 200）', '（%d条唯一链接均返回 200）' % uniq, t2)
+io.open(p, 'w', encoding='utf-8', newline='\n').write(t2)
+print('条目', len(re.findall(r'^- \*\*', t2, flags=re.M)), '链接', len(urls), '唯一', uniq)

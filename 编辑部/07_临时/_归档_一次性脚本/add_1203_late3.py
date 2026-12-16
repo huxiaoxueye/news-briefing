@@ -1,1 +1,29 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBzeXMsIHJlCnN5cy5zdGRvdXQucmVjb25maWd1cmUoZW5jb2Rpbmc9J3V0Zi04JykKUCA9ICcwNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vmmZrmiqVfMjAyNi0xMi0wMy5tZCcKTCA9IGlvLm9wZW4oUCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpLnNwbGl0KCdcbicpCgojIC0tLS0tLS0tLS0gNS4g5aSW5Lqk6YOo5p2h77ya6KGl5YWl6buE5LuB5YuL6Iqv54mH6L2s6L+Q5LiO56aB5Lit5Zu95rG96L2m5oqV56Wo5Lik6ZeuIC0tLS0tLS0tLS0KbmV3X3dqID0gKCctICoq5aSW5Lqk6YOo77ya5pel5pa55bqU56uL5Y2z5YGc5q2i5LiA5YiH5L615p2D5oyR6KGF5Li+5Yqo77yb5bCx6buE5LuB5YuL6Iqv54mH6L2s6L+Q6KGo5oCBIueri+WcuuS4gOi0ryIqKu+8mjEy5pyIM+aXpeS+i+ihjOiusOiAheS8muS4iu+8jCcKICAgICAgICAgICflj5HoqIDkurrmr5vlroHlsLHkuJzpg6jmiJjljLrlhpvmnLrkvY3kuJzmtbfnm7jlhbPnqbrln5/miJjlpIflt6HoiKrnrZTpl67np7DvvIzpkojlr7nov5HmnJ/ml6XmlrnlnKjmtbfnqbrpoobln5/nmoTkvrXmnYPmjJHooYXooYzkuLrvvIzkuK3mlrnlt7Lmj5Dlh7rkuqTmtonvvIwnCiAgICAgICAgICAn5pel5pa55a+55q2k5piv5riF5qWa55qE44CC5bCx576O5Zu96K6u5ZGY56ew6buE5LuB5YuL5om/6K6k6YOo5YiG6Iux5Lyf6L6+6Iqv54mH6KKr6L2s6L+Q6Iez5Lit5Zu977yM5q+b5a6B56ew5YW35L2T5oOF5Ya15LiN5LqG6Kej77yMJwogICAgICAgICAgJ+S4reaWueWvuee+juWbveWvueWNjuiKr+eJh+WHuuWPo+euoeWItueahOeri+WcuuaYr+S4gOi0r+eahOOAguWQjOaXpei/mOWwseWwvOaXpeWIqeS6muiuruS8muWQr+WKqOWvueS4reWbveWVhuaIt+iwg+afpeOAgee+juWbveS8l+iurumZouaLn+ihqOWGsycKICAgICAgICAgICfmsLjkuYXnpoHmraLkuK3lm73msb3ovabov5vlhaXnvo7lm73luILlnLrnrYnnrZTpl67vvIzooajnpLrmkJ7kv53miqTkuLvkuYnlj6rkvJrmjZ/lrrPnvo7lm73kvIHkuJrlkozmtojotLnogIXliKnnm4rjgILvvIjmnaXmupDvvJpb5aSW5Lqk6YOoXScKICAgICAgICAgICcoaHR0cHM6Ly93d3cubWZhLmdvdi5jbi9meXJidF82NzMwMjEvMjAyNjEyL3QyMDI2MTIwM18xMjA3MjU4NC5zaHRtbCnvvZwxMuaciDPml6XvvIknKQoKaGl0ID0gMApmb3IgaSwgbCBpbiBlbnVtZXJhdGUoTCk6CiAgICBpZiBsLnN0YXJ0c3dpdGgoJy0gKirlpJbkuqTpg6jvvJrml6XmlrnlupTnq4vljbPlgZzmraLkuIDliIfkvrXmnYPmjJHooYXkuL7liqgnKToKICAgICAgICBMW2ldID0gbmV3X3dqCiAgICAgICAgaGl0ICs9IDEKYXNzZXJ0IGhpdCA9PSAxLCBoaXQKcHJpbnQoJ+WkluS6pOmDqOadoeW3suihpeWinumHjycpCgojIC0tLS0tLS0tLS0gNi4g6YCf6KeI77ya5oqK5riv5Lqk5omA5p2h5o+Q5Y2H5Li66YCf6KeI56ysIDkg5p2h5LiN546w5a6e77yI6YCf6KeI6ZmQIDbigJQ4IOadoe+8ie+8jOaUueabv+aNouesrCA2IOadoSAtLS0tLS0tLS0tCiMg5Y6f6YCf6KeIIDbvvJozMOW5tOacn+WbveWAuu+8m+a4r+S6pOaJgOaYr+W9k+aXpeaWsOaUv+etluOAgeivu+iAheWFs+iBlOW6pumrmO+8jOS4juWbveWAuuWQjOWxnuW4guWcuuWfuuehgOiuvuaWvS/liKnnjofvvIwKIyDmjInjgIzlpKfkuovkvJjlhYjjgI3kv53nlZnlm73lgLrvvIjmnInnoa7liIfmlbDlrZfvvInvvIzkuI3liqjpgJ/op4jjgILmraTlpITku4Xnoa7orqTpgJ/op4jku43kuLogOCDmnaHjgIIKY250ID0gc3VtKDEgZm9yIGwgaW4gTCBpZiByZS5tYXRjaChyJ15cZCtcLlxzK1wqXConLCBsKSkKcHJpbnQoJ+mAn+iniOadoeaVsCcsIGNudCkKCmlvLm9wZW4oUCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZSgnXG4nLmpvaW4oTCkp
+# -*- coding: utf-8 -*-
+import io, sys, re
+sys.stdout.reconfigure(encoding='utf-8')
+P = '05_归档/2026-12/新闻晚报_2026-12-03.md'
+L = io.open(P, encoding='utf-8').read().split('\n')
+
+# ---------- 5. 外交部条：补入黄仁勋芯片转运与禁中国汽车投票两问 ----------
+new_wj = ('- **外交部：日方应立即停止一切侵权挑衅举动；就黄仁勋芯片转运表态"立场一贯"**：12月3日例行记者会上，'
+          '发言人毛宁就东部战区军机位东海相关空域战备巡航答问称，针对近期日方在海空领域的侵权挑衅行为，中方已提出交涉，'
+          '日方对此是清楚的。就美国议员称黄仁勋承认部分英伟达芯片被转运至中国，毛宁称具体情况不了解，'
+          '中方对美国对华芯片出口管制的立场是一贯的。同日还就尼日利亚议会启动对中国商户调查、美国众议院拟表决'
+          '永久禁止中国汽车进入美国市场等答问，表示搞保护主义只会损害美国企业和消费者利益。（来源：[外交部]'
+          '(https://www.mfa.gov.cn/fyrbt_673021/202612/t20261203_12072584.shtml)｜12月3日）')
+
+hit = 0
+for i, l in enumerate(L):
+    if l.startswith('- **外交部：日方应立即停止一切侵权挑衅举动'):
+        L[i] = new_wj
+        hit += 1
+assert hit == 1, hit
+print('外交部条已补增量')
+
+# ---------- 6. 速览：把港交所条提升为速览第 9 条不现实（速览限 6—8 条），改替换第 6 条 ----------
+# 原速览 6：30年期国债；港交所是当日新政策、读者关联度高，与国债同属市场基础设施/利率，
+# 按「大事优先」保留国债（有确切数字），不动速览。此处仅确认速览仍为 8 条。
+cnt = sum(1 for l in L if re.match(r'^\d+\.\s+\*\*', l))
+print('速览条数', cnt)
+
+io.open(P, 'w', encoding='utf-8').write('\n'.join(L))

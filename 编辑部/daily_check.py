@@ -1,1 +1,261 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIC0qLSBjb2Rpbmc6IHV0Zi04IC0qLQoiIiIK5o6o6YCB6YCa6YGT5q+P5pel5beh5qOAICBkYWlseV9jaGVjay5weSAgdjEuMAo9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0K6Zu25omT5omw5beh5qOA77yaKirkuI3lj5HpgIHku7vkvZXlvq7kv6Hmtojmga8qKu+8jOWPqueUqOWPquivu+aOpeWPo+WIpOaWreaOqOmAgemAmumBk+eahOWBpeW6t+W6pu+8jArlubbmiorjgIzku4rlpKnlj6/og73kvJrmjqjkuI3lh7rljrvjgI3ov5nku7bkuovmj5DliY3or7Tlh7rmnaXjgIIKCuS4uuS7gOS5iOmcgOimgeWug++8iDIwMjYtMTEtMjQg5a6e5rWL5pWZ6K6t77yJ77yaCiAg5Y6f55SfIC0ta2VlcGFsaXZlIOWPqueciyBjb250ZXh0X3Rva2VuIOeahOW5tOm+hO+8iDcg5aSp6ZiI5YC877yJ77yM5L2G5b2T5aSp55yf5a6e5pWF6Zqc5pivCiAgKirkuIvooYzkvJror53lpLHmlYgqKu+8mjEwOjIzIOi/mOiDveWPke+8jDEyOjI2IOWwseaKpSByZXQgLTIgcHJlcGFyZSBmYWlsZWTvvIzpl7TpmpTku4UgMiDlsI/ml7bjgIIKICB0b2tlbiDmmI7mmI4i57yT5a2YIDAuMiDlpKnjgIHnirbmgIHmraPluLgi77yM5Y205Y+R5LiN5Ye65Y6744CCNyDlpKnpmIjlgLzlr7nmraTlrozlhajml6DmlYjjgIIKCiAg5a6e5rWL5b6X5Yiw5Lya6K+dIFRUTCDokL3lnKggMi4zM2jigJQ0LjM4aCDkuYvpl7TvvJoKICAgIDA4OjAzIOeUqOaIt+WPkea2iOaBryDihpIgMTA6MDYg5oiQ5YqfKDIuMDVoKSDihpIgMTA6MjMg5oiQ5YqfKDIuMzNoKSDihpIgMTI6MjYg5aSx6LSlKDQuMzhoKQogIOiAjOS4ieWIiuWPkeW4g+eahOmXtOmalOaYryA0LjBo77yI5pep5oql4oaS5Y2I5oql77yJ5LiOIDguNWjvvIjljYjmiqXihpLmmZrmiqXvvInvvIzlv4XnhLbot6jotoogVFRM44CCCgrmnKzohJrmnKznmoTlm5vkuKrmo4Dmn6XvvIjlhajpg6jlj6ror7vvvInvvJoKICAxKSDlh63or4HvvJpib3RUb2tlbiDog73lkKblj5bliLDvvIhjcmVkZW50aWFscy5qc29uIC8gaUxpbmsg5ri45qCH6Ieq5oSI77yJCiAgMikg6Ym05p2D77yaUE9TVCBnZXR1cGRhdGVzIOaYr+WQpiAyMDAg5LiU5pegIGVycmNvZGUKICAzKSDkvJror53vvJpnZXRjb25maWcg6IO95ZCm5ou/5YiwIHR5cGluZ190aWNrZXTjgIFzZW5kdHlwaW5nIOaYr+WQpiByZXQ6MAogIDQpIOaXtuaViO+8mui3neS4iuS4gOasoeOAjOaIkOWKn+aOqOmAgeOAjei/h+WOu+WkmuS5he+8iOivuyBwdWJsaXNoX3RpbWluZy5sb2cg55qEIGZpbmlzaCDooYzvvIkKICAgICDov5nmmK/mnIDlhbPplK7nmoTliKTmja4g4oCU4oCUIOi2hei/hyAyLjUg5bCP5pe25Y2z6KeG5Li644CM5LiL6KGM5Lya6K+d5aSn5qaC546H5bey5aSx5pWI44CNCgrovpPlh7rliIbnuqfvvJoKICBPSyAgICAgICDpgJrpgZPlgaXlurfkuJTot53kuIrmrKHmiJDlip/mjqjpgIEgPCAyLjVo77yM5Y+v5pS+5b+D5o6oCiAgV0FSTiAgICAg6Led5LiK5qyh5oiQ5Yqf5o6o6YCBID4gMi41aO+8iOS8muivneWPr+iDveW3suWkseaViO+8ie+8jOaOqOS5i+WJjeWFiOiuqeeUqOaIt+WPkeadoea2iOaBrwogIFJJU0sgICAgIOi3neS4iuasoeaIkOWKn+aOqOmAgSA+IDRo77yM5Yeg5LmO5b+F5a6aIHJldCAtMgogIEZBSUwgICAgIOWHreivgS/pibTmnYMv5Lya6K+d5pWF6Zqc77yI5LiO5pe26Ze05peg5YWz77yJCgrnlKjms5XvvJoKICAgIHB5dGhvbiBkYWlseV9jaGVjay5weSAgICAgICAgICAgICAjIOW3oeajgOW5tui+k+WHuue7k+iuugogICAgcHl0aG9uIGRhaWx5X2NoZWNrLnB5IC0tcXVpZXQgICAgICMg5LuF6L6T5Ye65LiA6KGM57uT6K6677yI5L6b5a6a5pe25Lu75Yqh77yJCiAgICBweXRob24gZGFpbHlfY2hlY2sucHkgLS1qc29uICAgICAgIyDmnLrlmajlj6/or7sKCumAgOWHuuegge+8mjAgT0vvvI9XQVJO77ybMSBSSVNL77yPRkFJTO+8iOS+v+S6juWumuaXtuS7u+WKoeWIpOaWreaYr+WQpuimgeaPkOmGkueUqOaIt++8iQoiIiIKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBpbXBvcnRsaWIudXRpbAppbXBvcnQganNvbgppbXBvcnQgb3MKaW1wb3J0IHJlCmltcG9ydCBzeXMKaW1wb3J0IHRpbWUKZnJvbSBkYXRldGltZSBpbXBvcnQgZGF0ZXRpbWUKCkhFUkUgPSBvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSkKQlJJREdFID0gb3MucGF0aC5leHBhbmR1c2VyKAogICAgIn4vLndvcmtidWRkeS9za2lsbHMvd2VjaGF0LWNsYXdib3QtcHVzaC9zY3JpcHRzL3dlY2hhdF9jbGF3Ym90X3B1c2hfbWNwLnB5IikKVElNSU5HX0xPRyA9IG9zLnBhdGguam9pbihIRVJFLCAiMDdf5Li05pe2IiwgInB1Ymxpc2hfdGltaW5nLmxvZyIpCgpWRVJTSU9OID0gInYxLjAiCgojIOS8muivneWkseaViOeahOS4pOS4quitpuaIkue6v++8iOWwj+aXtu+8ieOAgjIuNWgg5Y+W5a6e5rWLIDIuMzNoIOaIkOWKnyArIOS4gOeCueS9memHj++8mwojIDQuMGgg5Y+W5a6e5rWLIDQuMzhoIOWksei0peeahOS/neWuiOWGheS+p+OAggpXQVJOX0hPVVJTID0gMi41ClJJU0tfSE9VUlMgPSA0LjAKCgpkZWYgbG9hZF9icmlkZ2UoKToKICAgIGlmIG5vdCBvcy5wYXRoLmlzZmlsZShCUklER0UpOgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoZiLmib7kuI3liLDmjqjpgIHmoaXvvJp7QlJJREdFfSIpCiAgICBzcGVjID0gaW1wb3J0bGliLnV0aWwuc3BlY19mcm9tX2ZpbGVfbG9jYXRpb24oIl9kYWlseV9icmlkZ2UiLCBCUklER0UpCiAgICBtb2QgPSBpbXBvcnRsaWIudXRpbC5tb2R1bGVfZnJvbV9zcGVjKHNwZWMpCiAgICBzcGVjLmxvYWRlci5leGVjX21vZHVsZShtb2QpCiAgICByZXR1cm4gbW9kCgoKZGVmIGxhc3Rfc3VjY2Vzc19wdXNoKCk6CiAgICAiIiLku44gcHVibGlzaF90aW1pbmcubG9nIOaJvuacgOi/keS4gOadoSBmaW5pc2gg6K6w5b2V77yIZmluaXNoIOWPquWcqOaOqOmAgeaIkOWKn+WQjuaJjeWGme+8ieOAggogICAg6L+U5ZueIChkYXRldGltZSwg5YiK5ZCNLCDpk77mjqUpIOaIliAoTm9uZSwgTm9uZSwgTm9uZSnjgIIiIiIKICAgIGlmIG5vdCBvcy5wYXRoLmlzZmlsZShUSU1JTkdfTE9HKToKICAgICAgICByZXR1cm4gTm9uZSwgTm9uZSwgTm9uZQogICAgbGF0ZXN0ID0gTm9uZQogICAgdHJ5OgogICAgICAgIHdpdGggb3BlbihUSU1JTkdfTE9HLCBlbmNvZGluZz0idXRmLTgiKSBhcyBmOgogICAgICAgICAgICBmb3IgbG4gaW4gZjoKICAgICAgICAgICAgICAgIHBhcnRzID0gbG4ucnN0cmlwKCJcbiIpLnNwbGl0KCJcdCIpCiAgICAgICAgICAgICAgICBpZiBsZW4ocGFydHMpIDwgNSBvciBwYXJ0c1syXSAhPSAiZmluaXNoIjoKICAgICAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgICAgIHRzID0gZGF0ZXRpbWUuc3RycHRpbWUocGFydHNbMF0sICIlWS0lbS0lZCAlSDolTTolUyIpCiAgICAgICAgICAgICAgICBleGNlcHQgVmFsdWVFcnJvcjoKICAgICAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICAgICAgaWYgbGF0ZXN0IGlzIE5vbmUgb3IgdHMgPiBsYXRlc3RbMF06CiAgICAgICAgICAgICAgICAgICAgbGF0ZXN0ID0gKHRzLCBwYXJ0c1sxXSwgcGFydHNbNF0pCiAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgIHJldHVybiBOb25lLCBOb25lLCBOb25lCiAgICByZXR1cm4gbGF0ZXN0IGlmIGxhdGVzdCBlbHNlIChOb25lLCBOb25lLCBOb25lKQoKCmRlZiBjaGVjaygpOgogICAgIiIi5omn6KGM5Zub6aG55Y+q6K+75qOA5p+l77yM6L+U5Zue57uT5p6cIGRpY3TjgIIiIiIKICAgIHIgPSB7InZlcnNpb24iOiBWRVJTSU9OLCAidHMiOiBkYXRldGltZS5ub3coKS5zdHJmdGltZSgiJVktJW0tJWQgJUg6JU06JVMiKSwKICAgICAgICAgImNoZWNrcyI6IHt9LCAibGV2ZWwiOiAiT0siLCAicmVhc29ucyI6IFtdLCAiYWR2aWNlIjogIiJ9CiAgICBtID0gbG9hZF9icmlkZ2UoKQoKICAgICMgLS0tLSAxKSDlh63or4EgLS0tLQogICAgdHJ5OgogICAgICAgIGJlYXJlciA9IG0uZ2V0X3Rva2VuX2Zyb21fc2V0dGluZ3MoKQogICAgICAgIHJbImNoZWNrcyJdWyJjcmVkZW50aWFsIl0gPSB7CiAgICAgICAgICAgICJvayI6IFRydWUsICJib3RfaWQiOiBiZWFyZXIuc3BsaXQoIjoiLCAxKVswXSwgImxlbiI6IGxlbihiZWFyZXIpfQogICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOgogICAgICAgIHJbImNoZWNrcyJdWyJjcmVkZW50aWFsIl0gPSB7Im9rIjogRmFsc2UsICJlcnJvciI6IHN0cihlKVs6MjAwXX0KICAgICAgICByWyJsZXZlbCJdID0gIkZBSUwiCiAgICAgICAgclsicmVhc29ucyJdLmFwcGVuZCgiYm90VG9rZW4g5LiN5Y+v6K+7IikKICAgICAgICByWyJhZHZpY2UiXSA9ICgi5Yet6K+B5LiN5Y+v6K+744CC6LeRIC0tcmVzeW5jIOeUqCBpTGluayDmuLjmoIfmnIDmlrDlgLzliLfmlrAgIgogICAgICAgICAgICAgICAgICAgICAgICJjcmVkZW50aWFscy5qc29u77yb5LuN5LiN6KGM5oyJIFNLSUxMLm1k44CM6Lev5b6EIELjgI3orqkgV29ya0J1ZGR5IOino+WvhuOAgiIpCiAgICAgICAgcmV0dXJuIHIKCiAgICAjIC0tLS0gMikg6Ym05p2DIC0tLS0KICAgIHN0LCByZXNwID0gbS5pbGlua19wb3N0KAogICAgICAgICIvaWxpbmsvYm90L2dldHVwZGF0ZXMiLAogICAgICAgIHsiZ2V0X3VwZGF0ZXNfYnVmIjogIiIsICJiYXNlX2luZm8iOiB7ImNoYW5uZWxfdmVyc2lvbiI6IG0uQ0hBTk5FTF9WRVJTSU9OfX0sCiAgICAgICAgYmVhcmVyKQogICAgYXV0aF9vayA9IChzdCA9PSAyMDAgYW5kICJlcnJjb2RlIiBub3QgaW4gKHJlc3Agb3Ige30pKQogICAgclsiY2hlY2tzIl1bImF1dGgiXSA9IHsib2siOiBhdXRoX29rLCAiaHR0cCI6IHN0LAogICAgICAgICAgICAgICAgICAgICAgICAgICAiZXJybXNnIjogKHJlc3Agb3Ige30pLmdldCgiZXJybXNnIil9CiAgICBpZiBub3QgYXV0aF9vazoKICAgICAgICByWyJsZXZlbCJdID0gIkZBSUwiCiAgICAgICAgclsicmVhc29ucyJdLmFwcGVuZCgiYm90VG9rZW4g6Ym05p2D5aSx6LSlIikKICAgICAgICByWyJhZHZpY2UiXSA9ICgi6Ym05p2D5aSx6LSl77yMc2VjcmV0IOWPr+iDveW3sui9rui9rO+8mui3kSAtLXJlc3luYyDliLfmlrAgY3JlZGVudGlhbHMuanNvbuOAgiIpCiAgICAgICAgcmV0dXJuIHIKCiAgICAjIC0tLS0gMykg5Lya6K+d5Y+v5YaZ5oCn77yIc2VuZHR5cGluZ++8jOS4jeS6p+eUn+a2iOaBr+OAgeS4jea2iOiAl+S4i+ihjOmFjemine+8iS0tLS0KICAgIGNhY2hlID0gbS5sb2FkX2NhY2hlKCkKICAgIHVpZCA9IGNhY2hlLmdldCgidXNlcl9pZCIpCiAgICBjdHggPSBjYWNoZS5nZXQoImNvbnRleHRfdG9rZW4iKQogICAgc2Vzc19vayA9IEZhbHNlCiAgICBpZiB1aWQ6CiAgICAgICAgc3QxLCBjZmcgPSBtLmlsaW5rX3Bvc3QoCiAgICAgICAgICAgICIvaWxpbmsvYm90L2dldGNvbmZpZyIsCiAgICAgICAgICAgIHsiYmFzZV9pbmZvIjogeyJjaGFubmVsX3ZlcnNpb24iOiBtLkNIQU5ORUxfVkVSU0lPTn0sICJpbGlua191c2VyX2lkIjogdWlkfSwKICAgICAgICAgICAgYmVhcmVyKQogICAgICAgIHRpY2tldCA9IChjZmcgb3Ige30pLmdldCgidHlwaW5nX3RpY2tldCIpCiAgICAgICAgaWYgdGlja2V0OgogICAgICAgICAgICBzdDIsIHIyID0gbS5pbGlua19wb3N0KAogICAgICAgICAgICAgICAgIi9pbGluay9ib3Qvc2VuZHR5cGluZyIsCiAgICAgICAgICAgICAgICB7ImJhc2VfaW5mbyI6IHsiY2hhbm5lbF92ZXJzaW9uIjogbS5DSEFOTkVMX1ZFUlNJT059LAogICAgICAgICAgICAgICAgICJpbGlua191c2VyX2lkIjogdWlkLCAidHlwaW5nX3RpY2tldCI6IHRpY2tldH0sCiAgICAgICAgICAgICAgICBiZWFyZXIpCiAgICAgICAgICAgIHNlc3Nfb2sgPSAoKHIyIG9yIHt9KS5nZXQoInJldCIpID09IDApCiAgICAgICAgclsiY2hlY2tzIl1bInNlc3Npb24iXSA9IHsib2siOiBzZXNzX29rLCAiaGFzX3VpZCI6IFRydWV9CiAgICBlbHNlOgogICAgICAgIHJbImNoZWNrcyJdWyJzZXNzaW9uIl0gPSB7Im9rIjogRmFsc2UsICJoYXNfdWlkIjogRmFsc2V9CgogICAgclsiY2hlY2tzIl1bInRva2VuIl0gPSB7CiAgICAgICAgImhhc19jb250ZXh0X3Rva2VuIjogYm9vbChjdHgpLAogICAgICAgICJsZW4iOiBsZW4oY3R4KSBpZiBjdHggZWxzZSAwLAogICAgICAgICJhZ2VfZGF5cyI6IChyb3VuZCgodGltZS50aW1lKCkgLSBjYWNoZS5nZXQoImFjcXVpcmVkX2F0IiwgMCkpIC8gODY0MDAsIDIpCiAgICAgICAgICAgICAgICAgICAgIGlmIGNhY2hlLmdldCgiYWNxdWlyZWRfYXQiKSBlbHNlIE5vbmUpLAogICAgfQogICAgaWYgbm90IChjdHggYW5kIHVpZCk6CiAgICAgICAgclsibGV2ZWwiXSA9ICJGQUlMIgogICAgICAgIHJbInJlYXNvbnMiXS5hcHBlbmQoIue8uiBjb250ZXh0X3Rva2VuIC8gdXNlcl9pZCIpCiAgICAgICAgclsiYWR2aWNlIl0gPSAoIuWwmuacquWujOaIkOe7keWumu+8muaJi+acuuW+ruS/oee7mSBib3Qg5Y+R5LiA5p2h5raI5oGv77yMIgogICAgICAgICAgICAgICAgICAgICAgICLlho3ot5EgLS1hY3F1aXJl44CCIikKICAgICAgICByZXR1cm4gcgoKICAgICMgLS0tLSA0KSDml7bmlYjvvJrot53kuIrmrKHmiJDlip/mjqjpgIHlpJrkuYXvvIjmnIDlhbPplK7liKTmja7vvIktLS0tCiAgICB0cywgbmFtZSwgX3VybCA9IGxhc3Rfc3VjY2Vzc19wdXNoKCkKICAgIGlmIHRzIGlzIE5vbmU6CiAgICAgICAgclsiY2hlY2tzIl1bImZyZXNobmVzcyJdID0geyJvayI6IEZhbHNlLCAiaG91cnMiOiBOb25lLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAibm90ZSI6ICJ0aW1pbmcg5pel5b+X6YeM5rKh5pyJIGZpbmlzaCDorrDlvZUifQogICAgICAgIHJbImxldmVsIl0gPSAiV0FSTiIKICAgICAgICByWyJyZWFzb25zIl0uYXBwZW5kKCLml6Dljoblj7LmiJDlip/mjqjpgIHorrDlvZXvvIzml6Dms5XliKTmlq3kvJror53mlrDpspzluqYiKQogICAgICAgIHJbImFkdmljZSJdID0gKCLmsqHmnInlj6/lj4LnhafnmoTmiJDlip/mjqjpgIHjgILkv53lrojotbfop4HvvIzmraPlvI/mjqjpgIHliY3or7flhYjlnKjmiYvmnLrnu5kgYm90ICIKICAgICAgICAgICAgICAgICAgICAgICAi5Y+R5LiA5p2h5raI5oGv5r+A5rS75Lya6K+d44CCIikKICAgICAgICByZXR1cm4gcgoKICAgIGhvdXJzID0gKGRhdGV0aW1lLm5vdygpIC0gdHMpLnRvdGFsX3NlY29uZHMoKSAvIDM2MDAKICAgIHJbImNoZWNrcyJdWyJmcmVzaG5lc3MiXSA9IHsKICAgICAgICAib2siOiBob3VycyA8IFdBUk5fSE9VUlMsICJob3VycyI6IHJvdW5kKGhvdXJzLCAyKSwKICAgICAgICAibGFzdF9wdXNoIjogdHMuc3RyZnRpbWUoIiVZLSVtLSVkICVIOiVNOiVTIiksICJpc3N1ZSI6IG5hbWUsCiAgICB9CgogICAgaWYgaG91cnMgPj0gUklTS19IT1VSUzoKICAgICAgICByWyJsZXZlbCJdID0gIlJJU0siCiAgICAgICAgclsicmVhc29ucyJdLmFwcGVuZChmIui3neS4iuasoeaIkOWKn+aOqOmAgSB7aG91cnM6LjFmfWjvvIjiiaV7UklTS19IT1VSU31o77yJ77yM5Lya6K+d5Yeg5LmO5b+F5a6a5bey5aSx5pWIIikKICAgICAgICByWyJhZHZpY2UiXSA9ICgi5Yeg5LmO5b+F5a6a5oqlIHJldCAtMiBwcmVwYXJlIGZhaWxlZOOAgiIKICAgICAgICAgICAgICAgICAgICAgICAiKiror7flnKjmiYvmnLrlvq7kv6Hnu5kgYm90IOWPkeS4gOadoeS7u+aEj+a2iOaBryoq77yM5YaN6LeR5o6o6YCB44CCIikKICAgIGVsaWYgaG91cnMgPj0gV0FSTl9IT1VSUzoKICAgICAgICByWyJsZXZlbCJdID0gIldBUk4iCiAgICAgICAgclsicmVhc29ucyJdLmFwcGVuZChmIui3neS4iuasoeaIkOWKn+aOqOmAgSB7aG91cnM6LjFmfWjvvIjiiaV7V0FSTl9IT1VSU31o77yJ77yM5Lya6K+d5Y+v6IO95bey5aSx5pWIIikKICAgICAgICByWyJhZHZpY2UiXSA9ICgi5Lya6K+d5Y+v6IO95bey5aSx5pWI77yI5a6e5rWLIFRUTCDnuqYgMi404oCUNC40aO+8ieOAgiIKICAgICAgICAgICAgICAgICAgICAgICAi5bu66K6u5YWI5Zyo5omL5py657uZIGJvdCDlj5HkuIDmnaHmtojmga/vvIzlho3mjqjjgIIiKQogICAgZWxzZToKICAgICAgICByWyJhZHZpY2UiXSA9ICLpgJrpgZPlgaXlurfvvIzlj6/nm7TmjqXmjqjpgIHjgIIiCgogICAgaWYgbm90IHNlc3Nfb2s6CiAgICAgICAgaWYgclsibGV2ZWwiXSBpbiAoIk9LIiwgIldBUk4iKToKICAgICAgICAgICAgclsibGV2ZWwiXSA9ICJXQVJOIgogICAgICAgIHJbInJlYXNvbnMiXS5hcHBlbmQoInNlbmR0eXBpbmcg5pyq6YCa6L+H77yI5Lya6K+d5bGC5byC5bi477yJIikKCiAgICByZXR1cm4gcgoKCmRlZiByZW5kZXIociwgcXVpZXQ9RmFsc2UpOgogICAgaWYgcXVpZXQ6CiAgICAgICAgbGluZSA9IGYiW3tyWydsZXZlbCddfV0gIgogICAgICAgIGZyID0gclsiY2hlY2tzIl0uZ2V0KCJmcmVzaG5lc3MiKSBvciB7fQogICAgICAgIGlmIGZyLmdldCgiaG91cnMiKSBpcyBub3QgTm9uZToKICAgICAgICAgICAgbGluZSArPSBmIui3neS4iuasoeaIkOWKn+aOqOmAgSB7ZnJbJ2hvdXJzJ106LjFmfWgiCiAgICAgICAgZWxzZToKICAgICAgICAgICAgbGluZSArPSAoclsicmVhc29ucyJdWzBdIGlmIHJbInJlYXNvbnMiXSBlbHNlICLnirbmgIHmnKrnn6UiKQogICAgICAgIGlmIHJbImxldmVsIl0gIT0gIk9LIjoKICAgICAgICAgICAgbGluZSArPSAiIHwgIiArIHJbImFkdmljZSJdCiAgICAgICAgcHJpbnQobGluZSkKICAgICAgICByZXR1cm4KCiAgICBwcmludChmImRhaWx5X2NoZWNrLnB5IHtyWyd2ZXJzaW9uJ11944CAe3JbJ3RzJ119IikKICAgIHByaW50KCLvvIjpm7bmiZPmibDlt6Hmo4DvvJrkuI3lj5HpgIHku7vkvZXlvq7kv6Hmtojmga/vvIlcbiIpCiAgICBjID0gclsiY2hlY2tzIl0KCiAgICBjciA9IGMuZ2V0KCJjcmVkZW50aWFsIikgb3Ige30KICAgIHByaW50KGYiWzEvNF0g5Yet6K+B44CA44CAeydPSycgaWYgY3IuZ2V0KCdvaycpIGVsc2UgJ0ZBSUwnfSIKICAgICAgICAgICsgKGYi44CAYm90IGlkIHtjci5nZXQoJ2JvdF9pZCcpfSIgaWYgY3IuZ2V0KCJvayIpIGVsc2UgIiIpKQoKICAgIGF1ID0gYy5nZXQoImF1dGgiKSBvciB7fQogICAgcHJpbnQoZiJbMi80XSDpibTmnYPjgIDjgIB7J09LJyBpZiBhdS5nZXQoJ29rJykgZWxzZSAnRkFJTCd944CASFRUUCB7YXUuZ2V0KCdodHRwJyl9IgogICAgICAgICAgKyAoIiIgaWYgYXUuZ2V0KCJvayIpIGVsc2UgZiLjgIB7YXUuZ2V0KCdlcnJtc2cnKX0iKSkKCiAgICBzZSA9IGMuZ2V0KCJzZXNzaW9uIikgb3Ige30KICAgIHByaW50KGYiWzMvNF0g5Lya6K+d44CA44CAeydPSycgaWYgc2UuZ2V0KCdvaycpIGVsc2UgJ0ZBSUwnfeOAgCIKICAgICAgICAgIGYieydzZW5kdHlwaW5nIHJldDowJyBpZiBzZS5nZXQoJ29rJykgZWxzZSAnc2VuZHR5cGluZyDmnKrpgJrov4cnfSIpCgogICAgdGsgPSBjLmdldCgidG9rZW4iKSBvciB7fQogICAgZnIgPSBjLmdldCgiZnJlc2huZXNzIikgb3Ige30KICAgIGFnZSA9IHRrLmdldCgiYWdlX2RheXMiKQogICAgcHJpbnQoZiJbNC80XSDlvoXlj5HjgIDjgIBjb250ZXh0X3Rva2VuIHsn5bCx57uqJyBpZiB0ay5nZXQoJ2hhc19jb250ZXh0X3Rva2VuJykgZWxzZSAn57y65aSxJ30iCiAgICAgICAgICBmIu+8iHthZ2V9IOWkqeWJjeWPluW+l++8iSIgaWYgYWdlIGlzIG5vdCBOb25lIGVsc2UKICAgICAgICAgIGYiWzQvNF0g5b6F5Y+R44CA44CAY29udGV4dF90b2tlbiB7J+Wwsee7qicgaWYgdGsuZ2V0KCdoYXNfY29udGV4dF90b2tlbicpIGVsc2UgJ+e8uuWksSd9IikKCiAgICBpZiBmci5nZXQoImhvdXJzIikgaXMgbm90IE5vbmU6CiAgICAgICAgcHJpbnQoZiIgICAgICAg6Led5LiK5qyh5oiQ5Yqf5o6o6YCB44CAe2ZyWydob3VycyddOi4xZn0g5bCP5pe2IgogICAgICAgICAgICAgIGYi77yIe2ZyWydsYXN0X3B1c2gnXX3jgIB7ZnJbJ2lzc3VlJ11977yJIikKCiAgICBwcmludCgiXG4iICsgIj0iICogNTgpCiAgICBwcmludChmIue7k+iuuu+8mntyWydsZXZlbCddfSIpCiAgICBmb3IgeCBpbiByWyJyZWFzb25zIl06CiAgICAgICAgcHJpbnQoZiIgIMK3IHt4fSIpCiAgICBwcmludChmIlxu5bu66K6u77yae3JbJ2FkdmljZSddfSIpCiAgICBwcmludCgiPSIgKiA1OCkKCgpkZWYgbWFpbigpOgogICAgYXAgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcigpCiAgICBhcC5hZGRfYXJndW1lbnQoIi0tcXVpZXQiLCBhY3Rpb249InN0b3JlX3RydWUiLCBoZWxwPSLku4XovpPlh7rkuIDooYznu5PorroiKQogICAgYXAuYWRkX2FyZ3VtZW50KCItLWpzb24iLCBhY3Rpb249InN0b3JlX3RydWUiLCBoZWxwPSLovpPlh7ogSlNPTiIpCiAgICBhcmdzID0gYXAucGFyc2VfYXJncygpCgogICAgciA9IGNoZWNrKCkKICAgIGlmIGFyZ3MuanNvbjoKICAgICAgICBwcmludChqc29uLmR1bXBzKHIsIGVuc3VyZV9hc2NpaT1GYWxzZSwgaW5kZW50PTIpKQogICAgZWxzZToKICAgICAgICByZW5kZXIociwgcXVpZXQ9YXJncy5xdWlldCkKICAgIHJldHVybiAwIGlmIHJbImxldmVsIl0gaW4gKCJPSyIsICJXQVJOIikgZWxzZSAxCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHN5cy5leGl0KG1haW4oKSk=
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+推送通道每日巡检  daily_check.py  v1.0
+=======================================
+零打扰巡检：**不发送任何微信消息**，只用只读接口判断推送通道的健康度，
+并把「今天可能会推不出去」这件事提前说出来。
+
+为什么需要它（2026-11-24 实测教训）：
+  原生 --keepalive 只看 context_token 的年龄（7 天阈值），但当天真实故障是
+  **下行会话失效**：10:23 还能发，12:26 就报 ret -2 prepare failed，间隔仅 2 小时。
+  token 明明"缓存 0.2 天、状态正常"，却发不出去。7 天阈值对此完全无效。
+
+  实测得到会话 TTL 落在 2.33h—4.38h 之间：
+    08:03 用户发消息 → 10:06 成功(2.05h) → 10:23 成功(2.33h) → 12:26 失败(4.38h)
+  而三刊发布的间隔是 4.0h（早报→午报）与 8.5h（午报→晚报），必然跨越 TTL。
+
+本脚本的四个检查（全部只读）：
+  1) 凭证：botToken 能否取到（credentials.json / iLink 游标自愈）
+  2) 鉴权：POST getupdates 是否 200 且无 errcode
+  3) 会话：getconfig 能否拿到 typing_ticket、sendtyping 是否 ret:0
+  4) 时效：距上一次「成功推送」过去多久（读 publish_timing.log 的 finish 行）
+     这是最关键的判据 —— 超过 2.5 小时即视为「下行会话大概率已失效」
+
+输出分级：
+  OK       通道健康且距上次成功推送 < 2.5h，可放心推
+  WARN     距上次成功推送 > 2.5h（会话可能已失效），推之前先让用户发条消息
+  RISK     距上次成功推送 > 4h，几乎必定 ret -2
+  FAIL     凭证/鉴权/会话故障（与时间无关）
+
+用法：
+    python daily_check.py             # 巡检并输出结论
+    python daily_check.py --quiet     # 仅输出一行结论（供定时任务）
+    python daily_check.py --json      # 机器可读
+
+退出码：0 OK／WARN；1 RISK／FAIL（便于定时任务判断是否要提醒用户）
+"""
+import argparse
+import importlib.util
+import json
+import os
+import re
+import sys
+import time
+from datetime import datetime
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+BRIDGE = os.path.expanduser(
+    "~/.workbuddy/skills/wechat-clawbot-push/scripts/wechat_clawbot_push_mcp.py")
+TIMING_LOG = os.path.join(HERE, "07_临时", "publish_timing.log")
+
+VERSION = "v1.0"
+
+# 会话失效的两个警戒线（小时）。2.5h 取实测 2.33h 成功 + 一点余量；
+# 4.0h 取实测 4.38h 失败的保守内侧。
+WARN_HOURS = 2.5
+RISK_HOURS = 4.0
+
+
+def load_bridge():
+    if not os.path.isfile(BRIDGE):
+        raise SystemExit(f"找不到推送桥：{BRIDGE}")
+    spec = importlib.util.spec_from_file_location("_daily_bridge", BRIDGE)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def last_success_push():
+    """从 publish_timing.log 找最近一条 finish 记录（finish 只在推送成功后才写）。
+    返回 (datetime, 刊名, 链接) 或 (None, None, None)。"""
+    if not os.path.isfile(TIMING_LOG):
+        return None, None, None
+    latest = None
+    try:
+        with open(TIMING_LOG, encoding="utf-8") as f:
+            for ln in f:
+                parts = ln.rstrip("\n").split("\t")
+                if len(parts) < 5 or parts[2] != "finish":
+                    continue
+                try:
+                    ts = datetime.strptime(parts[0], "%Y-%m-%d %H:%M:%S")
+                except ValueError:
+                    continue
+                if latest is None or ts > latest[0]:
+                    latest = (ts, parts[1], parts[4])
+    except Exception:
+        return None, None, None
+    return latest if latest else (None, None, None)
+
+
+def check():
+    """执行四项只读检查，返回结果 dict。"""
+    r = {"version": VERSION, "ts": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+         "checks": {}, "level": "OK", "reasons": [], "advice": ""}
+    m = load_bridge()
+
+    # ---- 1) 凭证 ----
+    try:
+        bearer = m.get_token_from_settings()
+        r["checks"]["credential"] = {
+            "ok": True, "bot_id": bearer.split(":", 1)[0], "len": len(bearer)}
+    except Exception as e:
+        r["checks"]["credential"] = {"ok": False, "error": str(e)[:200]}
+        r["level"] = "FAIL"
+        r["reasons"].append("botToken 不可读")
+        r["advice"] = ("凭证不可读。跑 --resync 用 iLink 游标最新值刷新 "
+                       "credentials.json；仍不行按 SKILL.md「路径 B」让 WorkBuddy 解密。")
+        return r
+
+    # ---- 2) 鉴权 ----
+    st, resp = m.ilink_post(
+        "/ilink/bot/getupdates",
+        {"get_updates_buf": "", "base_info": {"channel_version": m.CHANNEL_VERSION}},
+        bearer)
+    auth_ok = (st == 200 and "errcode" not in (resp or {}))
+    r["checks"]["auth"] = {"ok": auth_ok, "http": st,
+                           "errmsg": (resp or {}).get("errmsg")}
+    if not auth_ok:
+        r["level"] = "FAIL"
+        r["reasons"].append("botToken 鉴权失败")
+        r["advice"] = ("鉴权失败，secret 可能已轮转：跑 --resync 刷新 credentials.json。")
+        return r
+
+    # ---- 3) 会话可写性（sendtyping，不产生消息、不消耗下行配额）----
+    cache = m.load_cache()
+    uid = cache.get("user_id")
+    ctx = cache.get("context_token")
+    sess_ok = False
+    if uid:
+        st1, cfg = m.ilink_post(
+            "/ilink/bot/getconfig",
+            {"base_info": {"channel_version": m.CHANNEL_VERSION}, "ilink_user_id": uid},
+            bearer)
+        ticket = (cfg or {}).get("typing_ticket")
+        if ticket:
+            st2, r2 = m.ilink_post(
+                "/ilink/bot/sendtyping",
+                {"base_info": {"channel_version": m.CHANNEL_VERSION},
+                 "ilink_user_id": uid, "typing_ticket": ticket},
+                bearer)
+            sess_ok = ((r2 or {}).get("ret") == 0)
+        r["checks"]["session"] = {"ok": sess_ok, "has_uid": True}
+    else:
+        r["checks"]["session"] = {"ok": False, "has_uid": False}
+
+    r["checks"]["token"] = {
+        "has_context_token": bool(ctx),
+        "len": len(ctx) if ctx else 0,
+        "age_days": (round((time.time() - cache.get("acquired_at", 0)) / 86400, 2)
+                     if cache.get("acquired_at") else None),
+    }
+    if not (ctx and uid):
+        r["level"] = "FAIL"
+        r["reasons"].append("缺 context_token / user_id")
+        r["advice"] = ("尚未完成绑定：手机微信给 bot 发一条消息，"
+                       "再跑 --acquire。")
+        return r
+
+    # ---- 4) 时效：距上次成功推送多久（最关键判据）----
+    ts, name, _url = last_success_push()
+    if ts is None:
+        r["checks"]["freshness"] = {"ok": False, "hours": None,
+                                    "note": "timing 日志里没有 finish 记录"}
+        r["level"] = "WARN"
+        r["reasons"].append("无历史成功推送记录，无法判断会话新鲜度")
+        r["advice"] = ("没有可参照的成功推送。保守起见，正式推送前请先在手机给 bot "
+                       "发一条消息激活会话。")
+        return r
+
+    hours = (datetime.now() - ts).total_seconds() / 3600
+    r["checks"]["freshness"] = {
+        "ok": hours < WARN_HOURS, "hours": round(hours, 2),
+        "last_push": ts.strftime("%Y-%m-%d %H:%M:%S"), "issue": name,
+    }
+
+    if hours >= RISK_HOURS:
+        r["level"] = "RISK"
+        r["reasons"].append(f"距上次成功推送 {hours:.1f}h（≥{RISK_HOURS}h），会话几乎必定已失效")
+        r["advice"] = ("几乎必定报 ret -2 prepare failed。"
+                       "**请在手机微信给 bot 发一条任意消息**，再跑推送。")
+    elif hours >= WARN_HOURS:
+        r["level"] = "WARN"
+        r["reasons"].append(f"距上次成功推送 {hours:.1f}h（≥{WARN_HOURS}h），会话可能已失效")
+        r["advice"] = ("会话可能已失效（实测 TTL 约 2.4—4.4h）。"
+                       "建议先在手机给 bot 发一条消息，再推。")
+    else:
+        r["advice"] = "通道健康，可直接推送。"
+
+    if not sess_ok:
+        if r["level"] in ("OK", "WARN"):
+            r["level"] = "WARN"
+        r["reasons"].append("sendtyping 未通过（会话层异常）")
+
+    return r
+
+
+def render(r, quiet=False):
+    if quiet:
+        line = f"[{r['level']}] "
+        fr = r["checks"].get("freshness") or {}
+        if fr.get("hours") is not None:
+            line += f"距上次成功推送 {fr['hours']:.1f}h"
+        else:
+            line += (r["reasons"][0] if r["reasons"] else "状态未知")
+        if r["level"] != "OK":
+            line += " | " + r["advice"]
+        print(line)
+        return
+
+    print(f"daily_check.py {r['version']}　{r['ts']}")
+    print("（零打扰巡检：不发送任何微信消息）\n")
+    c = r["checks"]
+
+    cr = c.get("credential") or {}
+    print(f"[1/4] 凭证　　{'OK' if cr.get('ok') else 'FAIL'}"
+          + (f"　bot id {cr.get('bot_id')}" if cr.get("ok") else ""))
+
+    au = c.get("auth") or {}
+    print(f"[2/4] 鉴权　　{'OK' if au.get('ok') else 'FAIL'}　HTTP {au.get('http')}"
+          + ("" if au.get("ok") else f"　{au.get('errmsg')}"))
+
+    se = c.get("session") or {}
+    print(f"[3/4] 会话　　{'OK' if se.get('ok') else 'FAIL'}　"
+          f"{'sendtyping ret:0' if se.get('ok') else 'sendtyping 未通过'}")
+
+    tk = c.get("token") or {}
+    fr = c.get("freshness") or {}
+    age = tk.get("age_days")
+    print(f"[4/4] 待发　　context_token {'就绪' if tk.get('has_context_token') else '缺失'}"
+          f"（{age} 天前取得）" if age is not None else
+          f"[4/4] 待发　　context_token {'就绪' if tk.get('has_context_token') else '缺失'}")
+
+    if fr.get("hours") is not None:
+        print(f"       距上次成功推送　{fr['hours']:.1f} 小时"
+              f"（{fr['last_push']}　{fr['issue']}）")
+
+    print("\n" + "=" * 58)
+    print(f"结论：{r['level']}")
+    for x in r["reasons"]:
+        print(f"  · {x}")
+    print(f"\n建议：{r['advice']}")
+    print("=" * 58)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--quiet", action="store_true", help="仅输出一行结论")
+    ap.add_argument("--json", action="store_true", help="输出 JSON")
+    args = ap.parse_args()
+
+    r = check()
+    if args.json:
+        print(json.dumps(r, ensure_ascii=False, indent=2))
+    else:
+        render(r, quiet=args.quiet)
+    return 0 if r["level"] in ("OK", "WARN") else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

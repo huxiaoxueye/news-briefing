@@ -1,1 +1,7 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnA9JzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+WNiOaKpV8yMDI2LTEyLTE0Lm1kJwpzPWlvLm9wZW4ocCxlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKcz1zLnJlcGxhY2UoJ+ernuS6ieaAp+aLm+agh+aXtumXtOS4ujExOjA14oCUMTE6MzXjgIInLCfnq57kuonmgKfmi5vmoIflronmjpLlnKgxMTowNeW8gOWni+OAgicpCmlvLm9wZW4ocCwndycsZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKcHJpbnQoJ2RvbmUnKQo=
+# -*- coding: utf-8 -*-
+import io
+p='05_归档/2026-12/新闻午报_2026-12-14.md'
+s=io.open(p,encoding='utf-8').read()
+s=s.replace('竞争性招标时间为11:05—11:35。','竞争性招标安排在11:05开始。')
+io.open(p,'w',encoding='utf-8').write(s)
+print('done')

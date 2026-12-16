@@ -1,1 +1,23 @@
-aW1wb3J0IHVybGxpYi5yZXF1ZXN0LCBzeXMsIHN1YnByb2Nlc3MsIG9zCmlkcyA9IHsKICfplb/pkasxJzogJ2h0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0xNi8xMjI1NzI5MDUzLlBERicsCiAn5YCN6L275p2+JzogJ2h0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0xNi8xMjI1NzI5MDE3LlBERicsCiAn55uf5Y2HJzogJ2h0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0xNi8xMjI1NzI5MDE5LlBERicsCiAn5Y2P6ZGr6ZuG5oiQJzogJ2h0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0xNi8xMjI1NzI4Njk4LlBERicsCiAn5Y2P6ZGr6IO956eRJzogJ2h0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0xNi8xMjI1NzI4NzY2LlBERicsCn0KZm9yIGssIHUgaW4gaWRzLml0ZW1zKCk6CiAgICBwID0gZidfcDEyMTZfe2t9LnBkZicKICAgIGlmIG5vdCBvcy5wYXRoLmV4aXN0cyhwKToKICAgICAgICB0cnk6CiAgICAgICAgICAgIHJlcSA9IHVybGxpYi5yZXF1ZXN0LlJlcXVlc3QodSwgaGVhZGVycz17J1VzZXItQWdlbnQnOidNb3ppbGxhLzUuMCd9KQogICAgICAgICAgICBvcGVuKHAsJ3diJykud3JpdGUodXJsbGliLnJlcXVlc3QudXJsb3BlbihyZXEsIHRpbWVvdXQ9MjApLnJlYWQoKSkKICAgICAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6CiAgICAgICAgICAgIHByaW50KGssICdET1dOTE9BRCBGQUlMJywgZSk7IGNvbnRpbnVlCiAgICB0cnk6CiAgICAgICAgb3V0ID0gc3VicHJvY2Vzcy5jaGVja19vdXRwdXQoW3N5cy5leGVjdXRhYmxlLCAnX3BkZnRleHQucHknLCBwXSwgdGltZW91dD02MCkuZGVjb2RlKCd1dGYtOCcsICdpZ25vcmUnKQogICAgICAgIG91dCA9ICcgJy5qb2luKG91dC5zcGxpdCgpKQogICAgICAgIHByaW50KCc9PT09PScsIGssIGxlbihvdXQpKQogICAgICAgIHByaW50KG91dFs6MTMwMF0pCiAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6CiAgICAgICAgcHJpbnQoaywgJ1BBUlNFIEZBSUwnLCBlKQo=
+import urllib.request, sys, subprocess, os
+ids = {
+ '长鑫1': 'http://static.cninfo.com.cn/finalpage/2026-12-16/1225729053.PDF',
+ '倍轻松': 'http://static.cninfo.com.cn/finalpage/2026-12-16/1225729017.PDF',
+ '盟升': 'http://static.cninfo.com.cn/finalpage/2026-12-16/1225729019.PDF',
+ '协鑫集成': 'http://static.cninfo.com.cn/finalpage/2026-12-16/1225728698.PDF',
+ '协鑫能科': 'http://static.cninfo.com.cn/finalpage/2026-12-16/1225728766.PDF',
+}
+for k, u in ids.items():
+    p = f'_p1216_{k}.pdf'
+    if not os.path.exists(p):
+        try:
+            req = urllib.request.Request(u, headers={'User-Agent':'Mozilla/5.0'})
+            open(p,'wb').write(urllib.request.urlopen(req, timeout=20).read())
+        except Exception as e:
+            print(k, 'DOWNLOAD FAIL', e); continue
+    try:
+        out = subprocess.check_output([sys.executable, '_pdftext.py', p], timeout=60).decode('utf-8', 'ignore')
+        out = ' '.join(out.split())
+        print('=====', k, len(out))
+        print(out[:1300])
+    except Exception as e:
+        print(k, 'PARSE FAIL', e)

@@ -1,1 +1,132 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi5o6q5pa9IDM1IOi+ueeVjOagt+acrO+8muWPsOi0piBzdGF0dXMg55qEIuWGmeerr+KAlOivu+erryLlv4XpobvkuIDkuIDlr7nlupQKCuS+neaNruOAiue8luWKoeWtpuS5oOS4juiDveWKm+aPkOWNh+acuuWItuOAizEuMu+8muiDveacuuajgOeahOWGmei/m+S7o+egge+8jOW5tueUqOi+ueeVjOagt+acrOmqjOivgQrvvIjoh7PlsJEgMTAg57uE77yM6aG75ZCrIuW6lOS/neeVmSLnmoTmraPlkJHmoLfmnKzpmLLor6/mnYDvvInjgIIKCuiiq+a1i+WHveaVsO+8mmRheWJyaWVmLmNsYXNzaWZ5X2FjdGlvbihhY3Rpb24pIC0+IOivreS5ieagh+etvgoK6IOM5pmv77yIMjAyNi0xMi0wM++8jOS4gOWkqei/nuaSnuS4pOS+i++8ie+8mgogICAg4pGgMjE6MDA6MTnjgIEyMTowMDoyOCDkuKTnrJQgYGZpbmlzaC1GQUlMRURg77yI5b6u5L+hIHJldCAtMu+8jOivu+iAhembtuaUtuWIsO+8ie+8jAogICAgICBkYXlicmllZiDor7vmiJDjgIzml6Dlj5HluIPorrDlvZXjgI3igJTigJTmiorlt7Llj5HnlJ/nmoTmjqjpgIHmlYXpmpzorrDmiJAi5LuO5p2l5rKh6LeR6L+HIGZpbmlzaCLjgIIKICAgICAg5Lik6ICF5aSE572u55u45Y+N77ya5pWF6Zqc5piv6YCa6YGT6Zeu6aKY77yI5YaN5o6o5LiA5qyh77yJ77yM5rKh6LeR5piv5rWB56iL6Zeu6aKY77yI6KGl5YWo6ZO+6Lev77yJ44CCCiAgICDikaExMS0yNSAyMToxNTozNyDpgqPnrJQgYGZpbmlzaCjooaXmjqgpYO+8iOecn+WPkeWHuuWOu+S6hu+8jOaZmiAxNSDliIbvvInvvIwKICAgICAg5ZCM5qC36K+75oiQ44CM5peg5Y+R5biD6K6w5b2V44CN4oCU4oCU5oqK5oiQ5Yqf5Y+R5biD6K6w5oiQ5qyg5Y+R5biD77yM5LiA5qyg5bCx5pivIDgg5aSp44CCCiAgICDlhbHlkIzmoLnlm6DvvJoqKuWGmeerr+WKoOS6hiBzdGF0dXPvvIzor7vnq6/lj6rorqTlrZfpnaIgYGZpbmlzaGAqKuOAggogICAg6L+Z5piv5pys5pyI56ys5LiJ5qyh5ZCM5Z6L77yI5YmN5Lik5qyh77yadHJhY2UucHkg55Sf5oiQ56uvL+ivu+aVsOerr+OAgXB1Ymxpc2gucHkg55qEIGZpbmlzaC1EUlnvvInjgIIKCuS4g+exu+agt+acrO+8mgogIEEg5b2T5aSp5Lik5L6L77yI5b+F6aG75b2S5a+577yJ4oCU4oCU5pys5p2h6KaB6Ziy55qE5bCx5piv5a6DCiAgQiDlt7Lnn6XnirbmgIHor43lhajopobnm5bigJTigJTnjrDlnKjlj7DotKbph4zlt7Llh7rnjrDnmoQgOSDkuKror43kuIDkuKrkuI3orrjmvI8KICBDIOato+WQkeagt+acrO+8muecn+WPkeW4g+S4jeW+l+iiq+ivr+WIpOaIkOWksei0pS/mnKrnn6XigJTigJTpmLLor6/mnYAKICBEIOacquefpeivjeW/hemhu+iQvSB1bmtub3du77yM5LiN6K646Z2Z6buY6L+bIGZpbmlzaCDmiJYgc3RhZ2UKICBFIOiEj+i+k+WFpeS4jeW+l+W0qQogIEYg5LiOIHB1Ymxpc2gucHkgLS1zdGF0dXMg55qE5YiG57uE5Y+j5b6E5LiA6Ie0CiAgRyDnnJ/lrp7lj7DotKblm57mlL7vvJrlhajph48gc3RhdHVzIOivjemAkOS4qui/h+S4gOmBjQoK6L+Q6KGM77yacHl0aG9uIDA3X+S4tOaXti90ZXN0X3N0YXR1czM1LnB5CiIiIgppbXBvcnQgb3MKaW1wb3J0IHN5cwoKSEVSRSA9IG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKQpzeXMucGF0aC5pbnNlcnQoMCwgb3MucGF0aC5kaXJuYW1lKEhFUkUpKQppbXBvcnQgZGF5YnJpZWYgYXMgZGIgICMgbm9xYTogRTQwMgoKQ0FTRVMgPSBbCiAgICAjICjnvJblj7csIOivtOaYjiwg6L6T5YWlLCDmnJ/mnJssIOexu+WIqykKICAgICgiMDEiLCAiMTItMDMg5pma5oql5a6e5Ya177ya5o6o6YCB5aSx6LSl77yM6K+76ICF6Zu25pS25Yiw4oCU4oCU5pen54mI6K+75oiQ44CM5peg5Y+R5biD6K6w5b2V44CNIiwKICAgICAiZmluaXNoLUZBSUxFRCIsICJmYWlsZWQiLCAiQSDlvZPlpKnkuKTkvosiKSwKICAgICgiMDIiLCAiMTEtMjUg5pma5oql5a6e5Ya177ya6KGl5o6o5oiQ5Yqf77yI5pmaIDE1IOWIhu+8ieKAlOKAlOaXp+eJiOivu+aIkOOAjOaXoOWPkeW4g+iusOW9leOAje+8jOasoOS6hiA4IOWkqSIsCiAgICAgImZpbmlzaCjooaXmjqgpIiwgImZpbmlzaCIsICJBIOW9k+WkqeS4pOS+iyIpLAoKICAgICgiMDMiLCAi5q2j5bi45Y+R5biD77ya5Y+w6LSm6YeMIDMzIOeslOeahOS4u+WKm+W9ouaAgSIsCiAgICAgImZpbmlzaCIsICJmaW5pc2giLCAiQiDlt7Lnn6Xor43lhajopobnm5YiKSwKICAgICgiMDQiLCAi5YWo5rWB56iL5YiG5pSv77yIcHVibGlzaC5weSDkuIDplK7ot5HlrozvvIkiLAogICAgICJmaW5pc2gtRlVMTEZMT1ciLCAiZmluaXNoIiwgIkIg5bey55+l6K+N5YWo6KaG55uWIiksCiAgICAoIjA1IiwgInB1c2hfY2FyZCDnm7TosIPmiJDlip/vvIjljYjmiqXluLjnlKjvvIkiLAogICAgICJmaW5pc2gtRElSRUNUIiwgImZpbmlzaCIsICJCIOW3suefpeivjeWFqOimhuebliIpLAogICAgKCIwNiIsICLmvJTnu4PvvJrpqozor4HliqjkvZzkuI3lvpfmsaHmn5Plh4bml7bnjofvvIjmjqrmlr0gMzHvvIkiLAogICAgICJmaW5pc2gtRFJZIiwgImRyeSIsICJCIOW3suefpeivjeWFqOimhuebliIpLAogICAgKCIwNyIsICLnlZnnl5Xpl6jnpoHmi6bmiKrvvJo4IOeslO+8jOaYr+OAjOayoeWPkeOAjeiAjOS4jeaYr+OAjOWPkeS6huOAjSIsCiAgICAgImZpbmlzaC1CTE9DS0VELVRSQUNFIiwgImJsb2NrZWQiLCAiQiDlt7Lnn6Xor43lhajopobnm5YiKSwKICAgICgiMDgiLCAi5pep5Y+R5oum5oiqIiwKICAgICAiZmluaXNoLUJMT0NLRUQiLCAiYmxvY2tlZCIsICJCIOW3suefpeivjeWFqOimhuebliIpLAogICAgKCIwOSIsICLmiJDnqL/ihpTpobXpnaLkuI3lkIzmraXmi6bmiKoiLAogICAgICJmaW5pc2gtQkxPQ0tFRC1TWU5DIiwgImJsb2NrZWQiLCAiQiDlt7Lnn6Xor43lhajopobnm5YiKSwKICAgICgiMTAiLCAi5omL5bel6KGl6K6w55qE6YeN5aSN5o6o6YCB77ya56Gu5bey6YCB6L6+77yM5L2G6Z2e6aaW5qyh77yM5LiN6IO95Yik5a6I5pe2IiwKICAgICAiZmluaXNoLURVUC1NQU5VQUwiLCAiZHVwbGljYXRlIiwgIkIg5bey55+l6K+N5YWo6KaG55uWIiksCiAgICAoIjExIiwgInN0YWdl77ya5Y+q5piv5riy5p+T77yM6K+76ICF5pS25LiN5Yiw5Lu75L2V5Lic6KW/IiwKICAgICAic3RhZ2UiLCAic3RhZ2UiLCAiQiDlt7Lnn6Xor43lhajopobnm5YiKSwKCiAgICAoIjEyIiwgIuato+WQke+8mkRSWSDkuI3lvpfooqvlvZPmiJDnnJ/lj5HluIPigJTigJToi6XlvZIgZmluaXNoIOS8mumAoOWHuuWBh+WHhuaXtueOhyIsCiAgICAgImZpbmlzaC1EUlkiLCAiZHJ5IiwgIkMg5q2j5ZCR6Ziy6K+v5p2AIiksCiAgICAoIjEzIiwgIuato+WQke+8mkJMT0NLRUQg5LiN5b6X6KKr5b2T5oiQ5Y+R5biD4oCU4oCUMDk6NTkg6KKr5oum5ZCOIDEwOjMwIOaJjeeul+ecn+WPkSIsCiAgICAgImZpbmlzaC1CTE9DS0VEIiwgImJsb2NrZWQiLCAiQyDmraPlkJHpmLLor6/mnYAiKSwKICAgICgiMTQiLCAi5q2j5ZCR77ya5q2j5bi4IGZpbmlzaCDkuI3lvpflm6DkuLrluKbkuobnp5LnuqflkI7nvIDlsLHooqvliKTmnKrnn6UiLAogICAgICJmaW5pc2ggIiwgImZpbmlzaCIsICJDIOato+WQkemYsuivr+adgCIpLAoKICAgICgiMTUiLCAi5pyq55+l6K+N77ya5bCG5p2l5Yqg55qE5paw54q25oCB77yM5b+F6aG76JC9IHVua25vd24g5bm26L+b5byC5bi45riF5Y2VIiwKICAgICAiZmluaXNoLVJFVFJZLVBFTkRJTkciLCAidW5rbm93biIsICJEIOacquefpeivjSIpLAogICAgKCIxNiIsICLmnKrnn6Xor43vvJrmi7zplJnnmoQgc3RhdHVzIOS4jeiuuOmdmem7mOa3t+i/myBzdGFnZSIsCiAgICAgInN0YWciLCAidW5rbm93biIsICJEIOacquefpeivjSIpLAogICAgKCIxNyIsICLmnKrnn6Xor43vvJrkuK3mlofmj4/ov7Dor6/lhaXnrKzkuInliJfnmoTohI/ooYwiLAogICAgICLmjqjpgIHmnKrmiJDlip8iLCAidW5rbm93biIsICJEIOacquefpeivjSIpLAoKICAgICgiMTgiLCAi6ISP6L6T5YWl77ya56m65Liy5LiN5b6X5bSpIiwKICAgICAiIiwgInVua25vd24iLCAiRSDohI/ovpPlhaUiKSwKICAgICgiMTkiLCAi6ISP6L6T5YWl77yaTm9uZSDkuI3lvpfltKkiLAogICAgIE5vbmUsICJ1bmtub3duIiwgIkUg6ISP6L6T5YWlIiksCiAgICAoIjIwIiwgIuiEj+i+k+WFpe+8mue6r+epuueZvSIsCiAgICAgIiAgICIsICJ1bmtub3duIiwgIkUg6ISP6L6T5YWlIiksCgogICAgKCIyMSIsICLlj6PlvoTkuIDoh7TvvJpwdWJsaXNoLnB5IOiupCBmaW5pc2gg5Li65bey5Y+R5biD77yM5q2k5aSE5b+F6aG75ZCM5YikIiwKICAgICAiZmluaXNoIiwgImZpbmlzaCIsICJGIOWPo+W+hOS4gOiHtCIpLAogICAgKCIyMiIsICLlj6PlvoTkuIDoh7TvvJpwdWJsaXNoLnB5IOeahCBmYWlsZWQg5YiG5pSv6KaB44CM5YaN5o6o5LiA5qyh44CN77yM5q2k5aSE5b+F6aG75ZCM5YikIiwKICAgICAiZmluaXNoLUZBSUxFRCIsICJmYWlsZWQiLCAiRiDlj6PlvoTkuIDoh7QiKSwKXQoKIyBHIOexu++8muecn+WunuWPsOi0pumHjOWHuueOsOi/h+eahOWFqOmDqCBzdGF0dXPvvIgyMDI2LTEyLTAzIOWunua1iyBjdXQgLWYzIHwgc29ydCAtde+8iQpMSVZFX1dPUkRTID0gewogICAgInN0YWdlIjogInN0YWdlIiwgImZpbmlzaCI6ICJmaW5pc2giLCAiZmluaXNoLUJMT0NLRUQtVFJBQ0UiOiAiYmxvY2tlZCIsCiAgICAiZmluaXNoLURSWSI6ICJkcnkiLCAiZmluaXNoLUJMT0NLRUQiOiAiYmxvY2tlZCIsICJmaW5pc2gtRkFJTEVEIjogImZhaWxlZCIsCiAgICAiZmluaXNoLURVUC1NQU5VQUwiOiAiZHVwbGljYXRlIiwgImZpbmlzaC1CTE9DS0VELVNZTkMiOiAiYmxvY2tlZCIsCiAgICAiZmluaXNoKOihpeaOqCkiOiAiZmluaXNoIiwKfQoKCmRlZiBtYWluKCk6CiAgICBiYWQgPSAwCiAgICBwcmludChmIuaOquaWvSAzNSDovrnnlYzmoLfmnKzjgIDlhbEge2xlbihDQVNFUyl9IOe7hCArIOecn+WunuWPsOi0puWbnuaUviB7bGVuKExJVkVfV09SRFMpfSDnu4QiKQogICAgcHJpbnQoIj0iICogNjgpCiAgICBmb3Igbm8sIGRlc2MsIGlucCwgd2FudCwgY2F0IGluIENBU0VTOgogICAgICAgIGdvdCA9IGRiLmNsYXNzaWZ5X2FjdGlvbihpbnApCiAgICAgICAgb2sgPSBnb3QgPT0gd2FudAogICAgICAgIGlmIG5vdCBvazoKICAgICAgICAgICAgYmFkICs9IDEKICAgICAgICBwcmludChmIiAge25vfSBbeyfinJMnIGlmIG9rIGVsc2UgJ+Kclyd9XSB7Y2F0feOAgHtkZXNjfSIpCiAgICAgICAgaWYgbm90IG9rOgogICAgICAgICAgICBwcmludChmIiAgICAgICDovpPlhaUge2lucCFyfeOAgOacn+acmyB7d2FudH3jgIDlrp7lvpcge2dvdH0iKQoKICAgIHByaW50KCItIiAqIDY4KQogICAgcHJpbnQoIkcg55yf5a6e5Y+w6LSm5Zue5pS+77yIMjAyNi0xMi0wMyDlhajph48gc3RhdHVzIOivje+8iSIpCiAgICBmb3Igdywgd2FudCBpbiBMSVZFX1dPUkRTLml0ZW1zKCk6CiAgICAgICAgZ290ID0gZGIuY2xhc3NpZnlfYWN0aW9uKHcpCiAgICAgICAgb2sgPSBnb3QgPT0gd2FudAogICAgICAgIGlmIG5vdCBvazoKICAgICAgICAgICAgYmFkICs9IDEKICAgICAgICBwcmludChmIiAgW3sn4pyTJyBpZiBvayBlbHNlICfinJcnfV0ge3c6MjRzfSDihpIge2dvdH0iKQogICAgICAgIGlmIG5vdCBvazoKICAgICAgICAgICAgcHJpbnQoZiIgICAgICAg5pyf5pybIHt3YW50feOAgOWunuW+lyB7Z290fSIpCgogICAgcHJpbnQoIj0iICogNjgpCiAgICB0b3RhbCA9IGxlbihDQVNFUykgKyBsZW4oTElWRV9XT1JEUykKICAgIGlmIGJhZDoKICAgICAgICBwcmludChmIuKclyB7YmFkfS97dG90YWx9IOe7hOWksei0pSIpCiAgICAgICAgcmV0dXJuIDEKICAgIHByaW50KGYi4pyFIHt0b3RhbH0ve3RvdGFsfSDnu4TlhajpgJrov4ciKQogICAgcmV0dXJuIDAKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgc3lzLmV4aXQobWFpbigpKQ==
+# -*- coding: utf-8 -*-
+"""措施 35 边界样本：台账 status 的"写端—读端"必须一一对应
+
+依据《编务学习与能力提升机制》1.2：能机检的写进代码，并用边界样本验证
+（至少 10 组，须含"应保留"的正向样本防误杀）。
+
+被测函数：daybrief.classify_action(action) -> 语义标签
+
+背景（2026-12-03，一天连撞两例）：
+    ①21:00:19、21:00:28 两笔 `finish-FAILED`（微信 ret -2，读者零收到），
+      daybrief 读成「无发布记录」——把已发生的推送故障记成"从来没跑过 finish"。
+      两者处置相反：故障是通道问题（再推一次），没跑是流程问题（补全链路）。
+    ②11-25 21:15:37 那笔 `finish(补推)`（真发出去了，晚 15 分），
+      同样读成「无发布记录」——把成功发布记成欠发布，一欠就是 8 天。
+    共同根因：**写端加了 status，读端只认字面 `finish`**。
+    这是本月第三次同型（前两次：trace.py 生成端/读数端、publish.py 的 finish-DRY）。
+
+七类样本：
+  A 当天两例（必须归对）——本条要防的就是它
+  B 已知状态词全覆盖——现在台账里已出现的 9 个词一个不许漏
+  C 正向样本：真发布不得被误判成失败/未知——防误杀
+  D 未知词必须落 unknown，不许静默进 finish 或 stage
+  E 脏输入不得崩
+  F 与 publish.py --status 的分组口径一致
+  G 真实台账回放：全量 status 词逐个过一遍
+
+运行：python 07_临时/test_status35.py
+"""
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.dirname(HERE))
+import daybrief as db  # noqa: E402
+
+CASES = [
+    # (编号, 说明, 输入, 期望, 类别)
+    ("01", "12-03 晚报实况：推送失败，读者零收到——旧版读成「无发布记录」",
+     "finish-FAILED", "failed", "A 当天两例"),
+    ("02", "11-25 晚报实况：补推成功（晚 15 分）——旧版读成「无发布记录」，欠了 8 天",
+     "finish(补推)", "finish", "A 当天两例"),
+
+    ("03", "正常发布：台账里 33 笔的主力形态",
+     "finish", "finish", "B 已知词全覆盖"),
+    ("04", "全流程分支（publish.py 一键跑完）",
+     "finish-FULLFLOW", "finish", "B 已知词全覆盖"),
+    ("05", "push_card 直调成功（午报常用）",
+     "finish-DIRECT", "finish", "B 已知词全覆盖"),
+    ("06", "演练：验证动作不得污染准时率（措施 31）",
+     "finish-DRY", "dry", "B 已知词全覆盖"),
+    ("07", "留痕门禁拦截：8 笔，是「没发」而不是「发了」",
+     "finish-BLOCKED-TRACE", "blocked", "B 已知词全覆盖"),
+    ("08", "早发拦截",
+     "finish-BLOCKED", "blocked", "B 已知词全覆盖"),
+    ("09", "成稿↔页面不同步拦截",
+     "finish-BLOCKED-SYNC", "blocked", "B 已知词全覆盖"),
+    ("10", "手工补记的重复推送：确已送达，但非首次，不能判守时",
+     "finish-DUP-MANUAL", "duplicate", "B 已知词全覆盖"),
+    ("11", "stage：只是渲染，读者收不到任何东西",
+     "stage", "stage", "B 已知词全覆盖"),
+
+    ("12", "正向：DRY 不得被当成真发布——若归 finish 会造出假准时率",
+     "finish-DRY", "dry", "C 正向防误杀"),
+    ("13", "正向：BLOCKED 不得被当成发布——09:59 被拦后 10:30 才算真发",
+     "finish-BLOCKED", "blocked", "C 正向防误杀"),
+    ("14", "正向：正常 finish 不得因为带了秒级后缀就被判未知",
+     "finish ", "finish", "C 正向防误杀"),
+
+    ("15", "未知词：将来加的新状态，必须落 unknown 并进异常清单",
+     "finish-RETRY-PENDING", "unknown", "D 未知词"),
+    ("16", "未知词：拼错的 status 不许静默混进 stage",
+     "stag", "unknown", "D 未知词"),
+    ("17", "未知词：中文描述误入第三列的脏行",
+     "推送未成功", "unknown", "D 未知词"),
+
+    ("18", "脏输入：空串不得崩",
+     "", "unknown", "E 脏输入"),
+    ("19", "脏输入：None 不得崩",
+     None, "unknown", "E 脏输入"),
+    ("20", "脏输入：纯空白",
+     "   ", "unknown", "E 脏输入"),
+
+    ("21", "口径一致：publish.py 认 finish 为已发布，此处必须同判",
+     "finish", "finish", "F 口径一致"),
+    ("22", "口径一致：publish.py 的 failed 分支要「再推一次」，此处必须同判",
+     "finish-FAILED", "failed", "F 口径一致"),
+]
+
+# G 类：真实台账里出现过的全部 status（2026-12-03 实测 cut -f3 | sort -u）
+LIVE_WORDS = {
+    "stage": "stage", "finish": "finish", "finish-BLOCKED-TRACE": "blocked",
+    "finish-DRY": "dry", "finish-BLOCKED": "blocked", "finish-FAILED": "failed",
+    "finish-DUP-MANUAL": "duplicate", "finish-BLOCKED-SYNC": "blocked",
+    "finish(补推)": "finish",
+}
+
+
+def main():
+    bad = 0
+    print(f"措施 35 边界样本　共 {len(CASES)} 组 + 真实台账回放 {len(LIVE_WORDS)} 组")
+    print("=" * 68)
+    for no, desc, inp, want, cat in CASES:
+        got = db.classify_action(inp)
+        ok = got == want
+        if not ok:
+            bad += 1
+        print(f"  {no} [{'✓' if ok else '✗'}] {cat}　{desc}")
+        if not ok:
+            print(f"       输入 {inp!r}　期望 {want}　实得 {got}")
+
+    print("-" * 68)
+    print("G 真实台账回放（2026-12-03 全量 status 词）")
+    for w, want in LIVE_WORDS.items():
+        got = db.classify_action(w)
+        ok = got == want
+        if not ok:
+            bad += 1
+        print(f"  [{'✓' if ok else '✗'}] {w:24s} → {got}")
+        if not ok:
+            print(f"       期望 {want}　实得 {got}")
+
+    print("=" * 68)
+    total = len(CASES) + len(LIVE_WORDS)
+    if bad:
+        print(f"✗ {bad}/{total} 组失败")
+        return 1
+    print(f"✅ {total}/{total} 组全通过")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

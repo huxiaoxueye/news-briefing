@@ -1,1 +1,37 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZQpwID0gcidDOi9Vc2Vycy9BZG1pbmlzdHJhdG9yL1dvcmtCdWRkeS9zcGFjZXMvMjAyNl8xMV8xOV8yMS0wOS0yMS/nvJbovpHpg6gvMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDEubWQnCmxpbmVzID0gaW8ub3BlbihwLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkuc3BsaXQoJ1xuJykKCkZJWCA9IHsKICfotKLmlrAxMeaciOWItumAoOS4mlBNSeaKpTUxLjYnOgogICgn6LSi5pawMTHmnIjliLbpgKDkuJpQTUnmiqU1MS42JywKICAgJ+agh+aZruWFqOeQg+e8luWItueahOi0ouaWsOS4reWbveWItumAoOS4mlBNSeeUsTEw5pyINTIuMOmZjeiHszUxLjbvvIznlaXpq5jkuo7pooTmnJ81MS4177yM6L+e57utMTLkuKrmnIjkvY3kuo7ojaPmnq/nur/kuIrmlrnvvIzliJsyMDIx5bm05Lit5Lul5p2l5pyA6ZW/5omp5byg57qq5b2V44CC5paw6K6i5Y2V6L+e57utMTjkuKrmnIjlop7plb/kvYblop7pgJ/kuLo45pyI5Lul5p2l5pyA5L2O77yb5paw5Ye65Y+j6K6i5Y2V5aKe6YCf6ZmN6Iez5Zub5Liq5pyI5L2O54K577yM5LyB5Lia5Y+N5pig5aSW6ZyA55ay5byx5LiO5Lq65rCR5biB5Y2H5YC85Y6L5Yqb77yb5bCx5Lia6IeqNeaciOmmluasoeS4i+mZje+8jOijgeWRmOmAn+W6puS4uui/keS4gOW5tOacgOW/q+OAguWHuuWOguS7t+agvOi/nue7reesrOS6jOS4quaciOS4i+iwg++8jOaKmOiuqeW5heW6pui/keS4gOW5tOacgOWkp+OAgicpLAogJ+WcsOS6p+ihjOaDheS4u+e6v+W3suS7jumUgOWUruaUvumHj+aNouaIkOS+m+e7meWHuua4hSc6CiAgKCflnLDkuqfkuLvnur/lt7Lku47plIDllK7mlL7ph4/mjaLmiJDkvpvnu5nlh7rmuIUnLAogICAn5LiH56eRQea2qOWBnOihqOmdoueUseWJjTEx5pyI55m+5by65oi/5LyB6ZSA5ZSu44CB5ou/5Zyw6ZmN5bmF5Y+M5Y+M5pS256qE6Kem5Y+R77yM5L2G6LWE6YeR55yf5q2j5Lqk5piT55qE5piv6KGM5Lia5qC85bGA6YeN5p6E4oCU4oCU6auY5p2g5p2G5oi/5LyB6YCA5Ye65ZCO77yM5a2Y5rS76b6Z5aS055qE5Zyf5YKo6LSo6YeP44CB6J6N6LWE5rig6YGT5LiO5Lqk5LuY6IO95Yqb6KKr6YeN5paw5a6a5Lu377yM5Lit6K+BODAw5Zyw5Lqn5oyH5pWwUELku4UwLjXlgI3jgIHkvY7kuo7ov5HljYHlubQ5OCXml7bpl7TljLrpl7TvvIzmj5DkvpvkuobkvLDlgLzplJrjgILlj6/mk43kvZzliKTmlq3lnKjkuo7mlL/nrZblkJHkuInlm5vnur/lu7bkvLjlkI7vvIjpg5Hlt57jgIHpnZLlspvlt7Llh7rnu4bliJnvvIzotoUzMOWfjui3n+i/m++8ieeahOaJp+ihjOWKm+W6pu+8jOS7peWPiuaIv+S8geeOsOmHkea1geiDveWQpuaOpeS9j+eOsOaIv+mUgOWUrueahOWbnuasvuiKguWlj+OAguaLv+WcsOaAu+mineS7jeWQjOavlOmZjTE2Ljgl77yM5oqV6LWE56uv5bm25pyq6L2s5ZCR44CC5bGe5pys5oql6KeC5a+f44CCJyksCn0KaGl0ID0gMApvdXQgPSBbXQpmb3IgbGluZSBpbiBsaW5lczoKICAgIG0gPSByZS5tYXRjaChyJy0gXCpcKiguKz8pXCpcKihb77yaOl0pKC4qKSQnLCBsaW5lKQogICAgaWYgbSBhbmQgJ++8iOadpea6kCcgaW4gbGluZToKICAgICAgICB0aXRsZSwgYm9keV9zcmMgPSBtLmdyb3VwKDEpLCBtLmdyb3VwKDMpCiAgICAgICAgYm9keSwgdGFpbCA9IGJvZHlfc3JjLnNwbGl0KCfvvIjmnaXmupAnLCAxKQogICAgICAgIHRhaWwgPSAn77yI5p2l5rqQJyArIHRhaWwKICAgICAgICBmb3IgYW5jLCAobnQsIG5iKSBpbiBGSVguaXRlbXMoKToKICAgICAgICAgICAgaWYgYW5jIGluIHRpdGxlOgogICAgICAgICAgICAgICAgb3V0LmFwcGVuZCgnLSAqKiVzKirvvJolcyVzJyAlIChudCwgbmIsIHRhaWwpKTsgaGl0ICs9IDE7IGJyZWFrCiAgICAgICAgZWxzZToKICAgICAgICAgICAgb3V0LmFwcGVuZChsaW5lKQogICAgZWxzZToKICAgICAgICBvdXQuYXBwZW5kKGxpbmUpCmlvLm9wZW4ocCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZSgnXG4nLmpvaW4ob3V0KSkKcHJpbnQoJ2hpdCcsIGhpdCkKZm9yIGxpbmUgaW4gJ1xuJy5qb2luKG91dCkuc3BsaXQoJ1xuJyk6CiAgICBtID0gcmUubWF0Y2gocictIFwqXCooLis/KVwqXCpb77yaOl0oLiopJCcsIGxpbmUpCiAgICBpZiBtIGFuZCAn77yI5p2l5rqQJyBpbiBsaW5lOgogICAgICAgIGIgPSBtLmdyb3VwKDIpLnNwbGl0KCfvvIjmnaXmupAnKVswXQogICAgICAgIHRvdCA9IGxlbihtLmdyb3VwKDEpKSArIGxlbihiKQogICAgICAgIGlmIHRvdCA+IDIwMDoKICAgICAgICAgICAgcHJpbnQoJ1NUSUxMJywgdG90LCBtLmdyb3VwKDEpWzozNF0p
+# -*- coding: utf-8 -*-
+import io, re
+p = r'C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻午报_2026-12-01.md'
+lines = io.open(p, encoding='utf-8').read().split('\n')
+
+FIX = {
+ '财新11月制造业PMI报51.6':
+  ('财新11月制造业PMI报51.6',
+   '标普全球编制的财新中国制造业PMI由10月52.0降至51.6，略高于预期51.5，连续12个月位于荣枯线上方，创2021年中以来最长扩张纪录。新订单连续18个月增长但增速为8月以来最低；新出口订单增速降至四个月低点，企业反映外需疲弱与人民币升值压力；就业自5月首次下降，裁员速度为近一年最快。出厂价格连续第二个月下调，折让幅度近一年最大。'),
+ '地产行情主线已从销售放量换成供给出清':
+  ('地产主线已从销售放量换成供给出清',
+   '万科A涨停表面由前11月百强房企销售、拿地降幅双双收窄触发，但资金真正交易的是行业格局重构——高杠杆房企退出后，存活龙头的土储质量、融资渠道与交付能力被重新定价，中证800地产指数PB仅0.5倍、低于近十年98%时间区间，提供了估值锚。可操作判断在于政策向三四线延伸后（郑州、青岛已出细则，超30城跟进）的执行力度，以及房企现金流能否接住现房销售的回款节奏。拿地总额仍同比降16.8%，投资端并未转向。属本报观察。'),
+}
+hit = 0
+out = []
+for line in lines:
+    m = re.match(r'- \*\*(.+?)\*\*([：:])(.*)$', line)
+    if m and '（来源' in line:
+        title, body_src = m.group(1), m.group(3)
+        body, tail = body_src.split('（来源', 1)
+        tail = '（来源' + tail
+        for anc, (nt, nb) in FIX.items():
+            if anc in title:
+                out.append('- **%s**：%s%s' % (nt, nb, tail)); hit += 1; break
+        else:
+            out.append(line)
+    else:
+        out.append(line)
+io.open(p, 'w', encoding='utf-8').write('\n'.join(out))
+print('hit', hit)
+for line in '\n'.join(out).split('\n'):
+    m = re.match(r'- \*\*(.+?)\*\*[：:](.*)$', line)
+    if m and '（来源' in line:
+        b = m.group(2).split('（来源')[0]
+        tot = len(m.group(1)) + len(b)
+        if tot > 200:
+            print('STILL', tot, m.group(1)[:34])

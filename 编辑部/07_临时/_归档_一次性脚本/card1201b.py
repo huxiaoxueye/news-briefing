@@ -1,1 +1,22 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0NCiIiIui/veWKoOmHjee8luihpeWPkeeahOS4iemXruiusOW9leWIsOWkjeebmOWNoSIiIg0KaW1wb3J0IGlvLCBvcw0KDQpQID0gb3MucGF0aC5hYnNwYXRoKG9zLnBhdGguam9pbihvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSksDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAiLi4iLCAiMDdf5Li05pe2IiwgIuaXpeWkjeebmOWNoV8yMDI2LTEyLm1kIikpDQpzID0gaW8ub3BlbihQLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkNCg0Kcm93ID0gKCJ8IDIwMjYtMTItMDEgfCDmmZrmiqXvvIjotKjor6LlkI7ph43nvJbvvIkgfCDnlKjmiLflj5HmnaXkuJzotKIgMjE6MDAg6LSi57uP5pma5oql6ZO+5o6l6LSo6K+i5ryP6YeH77yb6YCQ5p2h5q+U5a+55ZCO6KGl5YWlIDExIOadoe+8iOmHkeato+aBqeS8muiwiOOAgeS4nOebnyAzLjAg55Sf5pWI44CB5rGC5piv5paH56ug44CB5ZWG5Yqh6YOo562U6Zeu44CB6Iux5Lyf6L6+56ef6YeR5pq06LeM44CBTkFORCDpppbot4zjgIHkuIrmtbfkvY/miL/mlrnmoYjjgIHlmInlkoznvo7lurfnq4vmoYjjgIFEZWVwU2VlayDlvIDmupDjgIHnqbrpl7Tnq5nmoLflk4HjgIHooYzkupHnp5HmioDop6PnuqbvvInvvIzpgJ/op4ggOCDmnaHlhajpg6jph43mjpLjgIHph5HmraPmgannva7pppbvvJs3MyDmnaHvvI83NCDllK/kuIDpk77mjqXvvI8xOSwwMzgg5a2X77yMQTAvQjDvvIwyMTo1MzozMiDmjqjpgIEgfCAiDQogICAgICAgIioq5LiOIDExLTMwIOWQjOS4gOWkseivr+WGjeW6puWPkeeUnyoq77ya5LiL5Y2I55qE5YWD6aaW5aSW5Lqk77yI5Lmg6L+R5bmz5ZCM6YeR5q2j5oGp5Lya6LCI44CBMjEg5ZON56S854Ku44CB5qyi6L+O5a605Lya77yJ5a6M5YWo5rKh6L+b5omr5o6g6IyD5Zu044CCMTEtMzAg5bey5YaZ5piO44CMMTY6MDAg5YmN5Y2V54us6L+H5LiA6YGN5b+F6YeH5Lmd57G75omr5o6g44CN77yM5b2T5aSp5rKh5omn6KGM4oCU4oCUKirmlLnov5vliqjkvZzlhpnlnKjlpI3nm5jljaHkuIrvvIzkvYbmsqHmnInlj5jmiJDmtYHnqIvph4znmoTkuIDkuKrliqjkvZzvvIzlsLHnrYnkuo7msqHlhpkqKuOAguWPpuWPkeeOsOWQjOS4gOadoeaUv+etluiiq+S4pOS4qumDqOmXqOWQhOWbnuW6lOS4gOasoe+8iOWkluS6pOmDqOS+i+ihjOiusOiAheS8miB2cyDllYbliqHpg6jmlrDpl7vlip7nrZTpl67vvInvvIzlj6rph4fkuIDmnaHljbPmvI/kuIDmnaEgfCAiDQogICAgICAgIuKRoCoq5aSN55uY5Y2h5LiK55qE5pS56L+b5Yqo5L2c5b+F6aG76JC95Yiw6ISa5pys5oiW5Zu65a6a5pe25Yi777yM5ZCm5YiZ5piv6Ieq5oiR5a6J5oWwKirvvJoxMS0zMCDlhpnnmoTpgqPmnaHjgIwxNjowMCDkuJPpobnmiavmjqDjgI3ku4rlpKnpm7bmiafooYzvvIzmnKzmnJ/mlLnkuLrohJrmnKzljJbmoKHpqozmiY3lj6/og73nnJ/nlJ/mlYjvvJvikaEqKuaxh+e8lumhteWPquiDveW9k+e6v+e0ouS4jeiDveW9k+WtpOivgSoq77ya5Lic6LSiIDIxOjAwIOaxh+aAu+mHjCAxMSDmnaHlhajpg6jlm57ljp/lp4vlqpLkvZPmoLjlrp7lkI7miY3ooaXvvIzjgIzllYbliqHpg6gv5aSW5Lqk6YOo44CN5Li75L2T5beu5byC5LiA5p+l5Y2z5YiG5Ye65Lik5p2h5LiN5ZCM5paw6Ze777yb4pGiKirog73lj5Hmtojmga/nmoTot6/lvoTlv4XpobvnlZnnl5UqKu+8muivr+eUqCBgLS1zdGF0dXNg77yI5pyq5o6l5YWl77yJ6JC95YWl5YWo5rWB56iL5YiG5pSv77yM55yf5a6e6YeN5aSN5o6o6YCB5LiA5qyh5LiU5Y+w6LSm5peg6K6w5b2V77yM6K+76ICF5pS25Yiw5Lik5p2h44CB5pWw5o2u5bqV5bqn5Y+q6K6w5LiA5p2hIHwgIg0KICAgICAgICLikaDmmI7ml6UgMTU6MzAg6K6+56Gs5o+Q6YaS77ya5aSW5Lqk6YOo5L6L6KGM6K6w6ICF5Lya77yI5bel5L2c5pelIDE1OjAwIOWQju+8ie+8i+WFg+mmluWkluS6pOS4k+mhueaJq+aOoO+8jOS4jeW5tuWFpei0oue7j+a1ge+8m+KRoeaJgOacieOAjOiDveWvueWkluWPkemAgeOAjeeahOWIhuaUr+e7n+S4gCBgbG9nX3RpbWluZ2DvvIzmnKrnn6Xlj4LmlbDkuIDlvovmi5Lnu53miafooYzvvJvikaJgdHJhY2UucHlgIOWGheWuueaMh+e6ue+8i2AtLXN0YXR1c2Ag5bey6JC95Zyw77yM5LiL5pyf6aqM6K+B44CM6Zu25omL5bel6KGl5Yu+44CB6ZqP5pe25Y+v5p+l5Y+R5biD54q25oCB44CNIHxcbiIpDQoNCiMg5o+S5Yiw6KGo5qC85pyA5ZCO5LiA6KGM5LmL5ZCO77yI5paH5Lu25pyr5bC+55qE5pyI5bqm5bCP57uT5LmL5YmN77yJDQptYXJrZXIgPSAiXG4jIyDmnIjluqblsI/nu5MiDQppZiBtYXJrZXIgaW4gczoNCiAgICBpID0gcy5pbmRleChtYXJrZXIpDQogICAgcyA9IHNbOmldICsgIlxuIiArIHJvdyArIHNbaTpdDQplbHNlOg0KICAgIHMgPSBzLnJzdHJpcCgiXG4iKSArICJcbiIgKyByb3cNCmlvLm9wZW4oUCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZShzKQ0KcHJpbnQoIuS4iemXruihjOW3sui/veWKoCIp
+# -*- coding: utf-8 -*-
+"""追加重编补发的三问记录到复盘卡"""
+import io, os
+
+P = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                 "..", "07_临时", "日复盘卡_2026-12.md"))
+s = io.open(P, encoding="utf-8").read()
+
+row = ("| 2026-12-01 | 晚报（质询后重编） | 用户发来东财 21:00 财经晚报链接质询漏采；逐条比对后补入 11 条（金正恩会谈、东盟 3.0 生效、求是文章、商务部答问、英伟达租金暴跌、NAND 首跌、上海住房方案、嘉和美康立案、DeepSeek 开源、空间站样品、行云科技解约），速览 8 条全部重排、金正恩置首；73 条／74 唯一链接／19,038 字，A0/B0，21:53:32 推送 | "
+       "**与 11-30 同一失误再度发生**：下午的元首外交（习近平同金正恩会谈、21 响礼炮、欢迎宴会）完全没进扫掠范围。11-30 已写明「16:00 前单独过一遍必采九类扫掠」，当天没执行——**改进动作写在复盘卡上，但没有变成流程里的一个动作，就等于没写**。另发现同一条政策被两个部门各回应一次（外交部例行记者会 vs 商务部新闻办答问），只采一条即漏一条 | "
+       "①**复盘卡上的改进动作必须落到脚本或固定时刻，否则是自我安慰**：11-30 写的那条「16:00 专项扫掠」今天零执行，本期改为脚本化校验才可能真生效；②**汇编页只能当线索不能当孤证**：东财 21:00 汇总里 11 条全部回原始媒体核实后才补，「商务部/外交部」主体差异一查即分出两条不同新闻；③**能发消息的路径必须留痕**：误用 `--status`（未接入）落入全流程分支，真实重复推送一次且台账无记录，读者收到两条、数据底座只记一条 | "
+       "①明日 15:30 设硬提醒：外交部例行记者会（工作日 15:00 后）＋元首外交专项扫掠，不并入财经流；②所有「能对外发送」的分支统一 `log_timing`，未知参数一律拒绝执行；③`trace.py` 内容指纹＋`--status` 已落地，下期验证「零手工补勾、随时可查发布状态」 |\n")
+
+# 插到表格最后一行之后（文件末尾的月度小结之前）
+marker = "\n## 月度小结"
+if marker in s:
+    i = s.index(marker)
+    s = s[:i] + "\n" + row + s[i:]
+else:
+    s = s.rstrip("\n") + "\n" + row
+io.open(P, "w", encoding="utf-8").write(s)
+print("三问行已追加")

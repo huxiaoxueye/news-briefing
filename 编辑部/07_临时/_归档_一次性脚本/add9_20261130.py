@@ -1,1 +1,18 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gciJDOi9Vc2Vycy9BZG1pbmlzdHJhdG9yL1dvcmtCdWRkeS9zcGFjZXMvMjAyNl8xMV8xOV8yMS0wOS0yMS/nvJbovpHpg6gvMDVf5b2S5qGjLzIwMjYtMTEv5paw6Ze75Y2I5oqlXzIwMjYtMTEtMzAubWQiCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQoKYW5jaG9yID0gIi0gKiror4Hnm5HkvJoxMeaciDMw5pel5oqr6Zyy77yM5LuK5bm05Lul5p2l5YWs5Yuf5Z+66YeR44CB5Yi45ZWG6Ieq6JClIgphZGQgPSAiIiItICoq5Lit6K+B5oyH5pWw5YWs5Y+4MTHmnIgzMOaXpeWFrOW4g+ayqua3sTMwMOetieaguOW/g+aMh+aVsOagt+acrOWumuacn+iwg+aVtOaWueahiO+8jOayqua3sTMwMOabtOaNojMw5Y+q5qC35pys77yM6LCD5pW05LqOMTLmnIgxMeaXpeaUtuW4guWQjueUn+aViOOAgioqIOS4iuS6pOaJgOS4juS4reivgeaMh+aVsOWFrOWPuOWQjOatpeiwg+aVtOWkmuWPquaguOW/g+aMh+aVsOagt+acrO+8jOS8mOWMluaMh+aVsOe7k+aehO+8m+acrOasoeiwg+aVtOS4juiejei1hOS/neivgemHkeS4i+iwg+WQjOaXpeaKq+mcsu+8jOiiq+WKqOi1hOmHkeiwg+S7k+eql+WPo+eUseatpOaYjuehruOAgu+8iOadpea6kO+8mlvph5HljYHmlbDmja5dKGh0dHBzOi8vZmxhc2guamluMTAuY29tL2RldGFpbC8yMDI2MTEzMDA5MDUzOTA0MDgwMCnvvZzml7bpl7TvvJoxMeaciDMw5pelOeaXtjA15YiG77yJCgotICoq55uR566h6YOo6ZeoMTHmnIgzMOaXpeaKq+mcsu+8jOW5tOWGheayqua3seS4pOW4guaWsOWinuaKq+mcsui/keWNg+WNleWbnui0reiuoeWIkuOAgemHkemineS4iumZkOi2hTMwMDDkur/lhYPvvIznuqbkuLrljrvlubTlhajlubTkuKTlgI3vvIzliJvljZXlubTluqbmlrDpq5jvvJvkuIrluILlhazlj7jlm57otK3lop7mjIHlt7Llrp7mlr3ph5Hpop3ov5E2MDDkur/lhYPjgIIqKiAxMOaciDjml6Xku6XmnaU1MOS9meWutum+meWktOenkeaKgOWFrOWPuOWPkeW4g+Wbnui0reWinuaMgeiuoeWIku+8jOmHkemineS4iumZkOi/kTMwMOS6v+WFg++8mzEx5pyIMuaXpeS7peadpTEzMOS9meWutuWFrOWPuOaKq+mcsuWbnui0reWinuaMgei0t+asvuWFrOWRiuOAgemineW6puS4iumZkDI2NeS6v+WFg++8jOWIm+WNleaciOeUs+ivt+aWsOmrmOOAgu+8iOadpea6kO+8mlvmlrDljY7otKLnu49dKGh0dHBzOi8vd3d3LmNuZmluLmNvbS9oZy1sYi9kZXRhaWwvMjAyNjExMzAvNDUwMTkwNV8xLmh0bWwp772c5pe26Ze077yaMTHmnIgzMOaXpe+8iQoKIiIiCmFzc2VydCBhbmNob3IgaW4gcywgImFuY2hvciBtaXNzaW5nIgphc3NlcnQgIuayqua3sTMwMOabtOaNojMw5Y+q5qC35pysIiBub3QgaW4gcwpzID0gcy5yZXBsYWNlKGFuY2hvciwgYWRkICsgYW5jaG9yLCAxKQoKaW8ub3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMpCnByaW50KCJPSywgbGVuOiIsIGxlbihzKSk=
+# -*- coding: utf-8 -*-
+import io
+
+p = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-11/新闻午报_2026-11-30.md"
+s = io.open(p, encoding="utf-8").read()
+
+anchor = "- **证监会11月30日披露，今年以来公募基金、券商自营"
+add = """- **中证指数公司11月30日公布沪深300等核心指数样本定期调整方案，沪深300更换30只样本，调整于12月11日收市后生效。** 上交所与中证指数公司同步调整多只核心指数样本，优化指数结构；本次调整与融资保证金下调同日披露，被动资金调仓窗口由此明确。（来源：[金十数据](https://flash.jin10.com/detail/20261130090539040800)｜时间：11月30日9时05分）
+
+- **监管部门11月30日披露，年内沪深两市新增披露近千单回购计划、金额上限超3000亿元，约为去年全年两倍，创单年度新高；上市公司回购增持已实施金额近600亿元。** 10月8日以来50余家龙头科技公司发布回购增持计划，金额上限近300亿元；11月2日以来130余家公司披露回购增持贷款公告、额度上限265亿元，创单月申请新高。（来源：[新华财经](https://www.cnfin.com/hg-lb/detail/20261130/4501905_1.html)｜时间：11月30日）
+
+"""
+assert anchor in s, "anchor missing"
+assert "沪深300更换30只样本" not in s
+s = s.replace(anchor, add + anchor, 1)
+
+io.open(p, "w", encoding="utf-8").write(s)
+print("OK, len:", len(s))

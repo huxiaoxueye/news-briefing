@@ -1,1 +1,13 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnAgPSByJ0M6XFVzZXJzXEFkbWluaXN0cmF0b3JcV29ya0J1ZGR5XHNwYWNlc1wyMDI2XzExXzE5XzIxLTA5LTIxXC53b3JrYnVkZHlcbWVtb3J5XGF1dG9tYXRpb25zXDZiNzljNjA0LTZjODEtNGI4NS04M2IwLTIzNTMzMTJhOWUxNFxtZW1vcnkubWQnCmFkZCA9ICIiIgojIyMgMjAyNi0xMi0wOCDmmZrmiqUgwrcg6YeN5o6o5oiQ5Yqf77yIMjE6MTI6MjPvvIkKLSDnlKjmiLcgMjE6MTIg5Y+R5p2l5raI5oGv5r+A5rS75LiL6KGM5Lya6K+d77yMYC0tZmluaXNoIC0tZm9yY2UtZHVwbGljYXRlYCDkuIDmrKHph43mjqjmiJDlip/vvIhIVFRQIDIwMO+8jDMuMXPvvInvvJtgLS1zdGF0dXNgIOi/lOWbnueggSAqKjAqKu+8jOWPsOi0puOAjGZpbmlzaCAyMToxMjoyM++8iOWFsSAxIOasoe+8ie+8jOatpOWJjeWksei0pSAyIOasoe+8jOi/nyAxMiDliIYgMjMg56eS44CN44CCCi0gKirlrojml7bliKTlrprnu7TmjIEgMC8xKirigJTigJTov58gMTIg5YiGIDIzIOenkuWwseaYr+i/n+WIsO+8iOS4jiAxMi0wNiDov5/liLAgNDYg5YiGIDQ3IOenkuWQjOS4gOWumuiuuu+8ieOAggotIOacrOaciOesrCoq5YWtKirmrKEgYHJldCAtMiBwcmVwYXJlIGZhaWxlZGDjgILkuKTmrKHph43or5XljbPlgZzmiYvnmoTlrprlvI/lho3mrKHmnInmlYjvvJrku44gMjE6MDA6NTEg5YiwIDIxOjEyOjIzIOS5i+mXtOmbtuepuuiAl++8jOayoeacieWPjeWkjSBgLS1hY3F1aXJlYOOAggotIHRva2VuIOe8k+WtmOW3siAxNC4zIOWkqe+8iOi2hSA3IOWkqeWIt+aWsOmYiOWAvO+8ie+8jGAtLWZpbmlzaGAg5oiQ5Yqf6L6T5Ye66YeM5bey5bim57ut5pyf5o+Q56S644CCKirmmI7ml6Xml6nmiqXliY3lu7rorq7lhYjlnKjmiYvmnLrnu5kgYm90IOWPkeS4gOadoea2iOaBr+W5tui3kSBgLS1hY3F1aXJlYCDliLfmlrAgY29udGV4dF90b2tlbioq77yM5ZCm5YiZ5pep5oql5aSn5qaC546H5YaN5pKe5LiA5qyhIHJldCAtMuOAggoiIiIKcyA9IGlvLm9wZW4ocCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCmlvLm9wZW4ocCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzLnJzdHJpcCgpICsgYWRkKQpwcmludCgnb2snKQ==
+# -*- coding: utf-8 -*-
+import io
+p = r'C:\Users\Administrator\WorkBuddy\spaces\2026_11_19_21-09-21\.workbuddy\memory\automations\6b79c604-6c81-4b85-83b0-2353312a9e14\memory.md'
+add = """
+### 2026-12-08 晚报 · 重推成功（21:12:23）
+- 用户 21:12 发来消息激活下行会话，`--finish --force-duplicate` 一次重推成功（HTTP 200，3.1s）；`--status` 返回码 **0**，台账「finish 21:12:23（共 1 次），此前失败 2 次，迟 12 分 23 秒」。
+- **守时判定维持 0/1**——迟 12 分 23 秒就是迟到（与 12-06 迟到 46 分 47 秒同一定论）。
+- 本月第**六**次 `ret -2 prepare failed`。两次重试即停手的定式再次有效：从 21:00:51 到 21:12:23 之间零空耗，没有反复 `--acquire`。
+- token 缓存已 14.3 天（超 7 天刷新阈值），`--finish` 成功输出里已带续期提示。**明日早报前建议先在手机给 bot 发一条消息并跑 `--acquire` 刷新 context_token**，否则早报大概率再撞一次 ret -2。
+"""
+s = io.open(p, encoding='utf-8').read()
+io.open(p, 'w', encoding='utf-8').write(s.rstrip() + add)
+print('ok')

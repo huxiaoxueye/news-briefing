@@ -1,1 +1,24 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi5pS55YaZ5o6q5pa9IDYyIOWQjeensO+8jOmBv+W8gOS4jiA1NiDnmoTlkIzkuYnph43lpI3vvIhKYWNjYXJkIOWtl+espumHjeWQiCA+NTUl77yJIiIiCmltcG9ydCBpbwppbXBvcnQgb3MKCkJBU0UgPSBvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChfX2ZpbGVfXykpKQpQID0gb3MucGF0aC5qb2luKEJBU0UsICIwNF/mqKHmnb8iLCAiMDRf6ZSZ5oOF5Y+w6LSmLm1kIikKdCA9IGlvLm9wZW4oUCwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpCgpPTEQgPSAoIioq5LiJ6Zeu5YaF5a655YaZ5a+55LqG44CB5L2N572u5YaZ6ZSZ5LqG77ya5Lik6KGM5LiJ6Zeu6L+95Yqg5Yiw44CM5Zub44CB5pyI5bqm5bCP57uT44CN77yMIgogICAgICAgIuS4pOWll+eOsOaIkOWIpOaNrumDveeci+S4jeingSoq4oCU4oCUMTItMTQg5pep77yP5Y2I5Lik6KGM5LiJ6ZeuIDYg5YiX44CB5pel5pyf5YiK5qyh6b2Q5YWo77yMIgogICAgICAgIuiQveWcqOaWh+acq+Wbm+iKgu+8m2BkYXlicmllZmAg5oyJ5LqM6IqC5omr5oql44CM5LiJ6ZeuIDAg5pyf57y6IDIg5pyf44CN77yMIgogICAgICAgImAtLW9udGltZWAg5o6q5pa9IDU2IOWPquaJq+S4gO+8j+S6jOS4pOiKguaKpeOAjDAg6KGM6ZSZ5L2N44CN77yMIgogICAgICAgIuWQhOiHqumDveWvue+8jOWQiOi1t+adpeeahOivu+azleWNtOaYr+OAjOS7iuWkqeS4iemXruayoeWGmeOAjeKAlOKAlOS6uuiLpeWOu+ihpeWGme+8jCIKICAgICAgICLooaXlh7rmnaXnmoTph43lpI3ooYzlj4jkvJrorqnntK/orqHlho3plJnkuIDmrKEiKQpORVcgPSAoIioq5a6I5Y2r55qE5omr5o+P6L6555WM5pys6Lqr6ZSZ5LqG77ya5Lik6KGM5LiJ6Zeu5pW05q616JC95Yiw44CM5Zub44CB5pyI5bqm5bCP57uT44CN77yMIgogICAgICAgIuS4pOS4quivu+aVsOerr+WNtOmDveaKpeW5suWHgCoq4oCU4oCUMTItMTQg5pep77yP5Y2I5Lik6KGMIDYg5YiX5LiJ6Zeu6ZmE5Zyo5paH5pyr5Zub6IqC55qEIDIg5YiX6KGo5ZCO6Z2i77yMYGRheWJyaWVmYCDlj6rorqTkuozoioLjgIEiCiAgICAgICAi5o6q5pa9IDU2IOWPquafpeS4gO+8j+S6jOiKguWGheeahOWIl+aVsO+8jOS4pOiAhemDveeci+S4jeingeiMg+WbtOWklueahOihjO+8jOS4gOS4quaKpeOAjOS4iemXrue8uiAyIOacn+OAjeOAgeS4gOS4quaKpeOAjOmUmeS9jSAwIOihjOOAjeOAgiIKICAgICAgICLovrnnlYzlpJbnmoTorrDlvZXnrYnkuo7kuI3lrZjlnKjvvJvoi6Xmja7mraTooaXlhpnvvIzph43lpI3ooYzkvJrmiorntK/orqHlho3mrKHluKblgY8iKQoKYXNzZXJ0IE9MRCBpbiB0LCAi5pyq5om+5Yiw5pen5ZCN56ewIgp0ID0gdC5yZXBsYWNlKE9MRCwgTkVXLCAxKQppby5vcGVuKFAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04IiwgbmV3bGluZT0iXG4iKS53cml0ZSh0KQpwcmludCgi5o6q5pa9IDYyIOWQjeensOW3suaUueWGmSIpCg==
+# -*- coding: utf-8 -*-
+"""改写措施 62 名称，避开与 56 的同义重复（Jaccard 字符重合 >55%）"""
+import io
+import os
+
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+P = os.path.join(BASE, "04_模板", "04_错情台账.md")
+t = io.open(P, encoding="utf-8").read()
+
+OLD = ("**三问内容写对了、位置写错了：两行三问追加到「四、月度小结」，"
+       "两套现成判据都看不见**——12-14 早／午两行三问 6 列、日期刊次齐全，"
+       "落在文末四节；`daybrief` 按二节扫报「三问 0 期缺 2 期」，"
+       "`--ontime` 措施 56 只扫一／二两节报「0 行错位」，"
+       "各自都对，合起来的读法却是「今天三问没写」——人若去补写，"
+       "补出来的重复行又会让累计再错一次")
+NEW = ("**守卫的扫描边界本身错了：两行三问整段落到「四、月度小结」，"
+       "两个读数端却都报干净**——12-14 早／午两行 6 列三问附在文末四节的 2 列表后面，`daybrief` 只认二节、"
+       "措施 56 只查一／二节内的列数，两者都看不见范围外的行，一个报「三问缺 2 期」、一个报「错位 0 行」。"
+       "边界外的记录等于不存在；若据此补写，重复行会把累计再次带偏")
+
+assert OLD in t, "未找到旧名称"
+t = t.replace(OLD, NEW, 1)
+io.open(P, "w", encoding="utf-8", newline="\n").write(t)
+print("措施 62 名称已改写")

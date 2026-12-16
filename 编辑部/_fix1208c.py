@@ -1,1 +1,17 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnAgPSAnMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDgubWQnCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQoKb2xkID0gJy0gKirmvrPlpKfliKnkuprlpK7ooYznu7TmjIHnjrDph5HliKnnjofnm67moIc0Ljg1JeS4jeWPmO+8jOespuWQiOmihOacnyoq77ya5Li66L+e57ut56ys5LqM5qyh5oyJ5YW15LiN5Yqo44CC5aOw5piO5pyq57uZ5Ye65piO56Gu55qE5YmN55675oyH5byV77yM5biC5Zy65bCG5YW26Kej6K+75Li65Zyo6YCa6IOA5Zue6JC95LiO5aKe6ZW/5pS+57yT5LmL6Ze05L+d5oyB6KeC5pyb44CC77yI5p2l5rqQ77yaW+S4nOaWuei0ouWvjF0oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIwODM5NDk4OTE4MjYuaHRtbCnvvZwxMuaciDjml6UxMTozMO+8iScKbmV3ID0gJy0gKirmvrPmtLLogZTlgqjnu7TmjIHmlL/nrZbliKnnjoc0Ljg1JeS4jeWPmO+8jOWGs+iuruiOt+S4gOiHtOmAmui/hyoq77ya56ym5ZCI5biC5Zy66aKE5pyf77yM5Li66L+e57ut56ys5LqM5qyh5oyJ5YW15LiN5Yqo44CC5aOw5piO56ew5aeU5ZGY5Lya5bCG57un57ut6YeH5Y+W5b+F6KaB5o6q5pa95L2/6YCa6IOA5Zue5b2S55uu5qCH5rC05bmz77yM5pyq57uZ5Ye65piO56Gu5YmN55675oyH5byV77yM5biC5Zy66Kej6K+75Li65Zyo6YCa6IOA5Zue6JC95LiO5aKe6ZW/5pS+57yT5LmL6Ze05L+d5oyB6KeC5pyb44CC77yI5p2l5rqQ77yaW+S4nOaWuei0ouWvjF0oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIwODM5NDk4OTk4OTAuaHRtbCnvvZwxMuaciDjml6UxMTo1Nu+8iScKYXNzZXJ0IG9sZCBpbiBzLCAnYXVzJwpzID0gcy5yZXBsYWNlKG9sZCwgbmV3KQoKYW5jaG9yID0gJy0gKirmnb7lj5HogqHku73or4HliLjnroDnp7Doh6oxMuaciDEx5pel6LW35Y+Y5pu05Li6JwphZGQgPSAnLSAqKuaZuueVjOaxvei9puesrDIw5LiH5Y+w6L2m6L6G5Zyo5pm655WM6LaF57qn5bel5Y6C5Lqk5LuYKirvvJror6Xlk4HniYznlLHljY7kuLrkuI7lpYfnkZ7ogZTlkIjmiZPpgKDvvIznrKwyMOS4h+WPsOS4i+e6v+agh+W/l+WFtuS6p+iDveS4juS6pOS7mOiKguWlj+i/m+WFpeaWsOeahOmHj+S6p+mYtuauteOAguWFrOWPuOacquaKq+mcsuW9k+aciOS6pOS7mOmHj+S4juWcqOaJi+iuouWNleinhOaooeOAgu+8iOadpea6kO+8mlvkuJzmlrnotKLlr4xdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMDgzOTQ5ODk5NTU4Lmh0bWwp772cMTLmnIg45pelMTE6NTTvvIlcblxuJwphc3NlcnQgYW5jaG9yIGluIHMsICdhbmNob3InCnMgPSBzLnJlcGxhY2UoYW5jaG9yLCBhZGQgKyBhbmNob3IsIDEpCgppby5vcGVuKHAsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKcHJpbnQoJ2RvbmUnKQo=
+# -*- coding: utf-8 -*-
+import io
+p = '05_归档/2026-12/新闻午报_2026-12-08.md'
+s = io.open(p, encoding='utf-8').read()
+
+old = '- **澳大利亚央行维持现金利率目标4.85%不变，符合预期**：为连续第二次按兵不动。声明未给出明确的前瞻指引，市场将其解读为在通胀回落与增长放缓之间保持观望。（来源：[东方财富](https://finance.eastmoney.com/a/202612083949891826.html)｜12月8日11:30）'
+new = '- **澳洲联储维持政策利率4.85%不变，决议获一致通过**：符合市场预期，为连续第二次按兵不动。声明称委员会将继续采取必要措施使通胀回归目标水平，未给出明确前瞻指引，市场解读为在通胀回落与增长放缓之间保持观望。（来源：[东方财富](https://finance.eastmoney.com/a/202612083949899890.html)｜12月8日11:56）'
+assert old in s, 'aus'
+s = s.replace(old, new)
+
+anchor = '- **松发股份证券简称自12月11日起变更为'
+add = '- **智界汽车第20万台车辆在智界超级工厂交付**：该品牌由华为与奇瑞联合打造，第20万台下线标志其产能与交付节奏进入新的量产阶段。公司未披露当月交付量与在手订单规模。（来源：[东方财富](https://finance.eastmoney.com/a/202612083949899558.html)｜12月8日11:54）\n\n'
+assert anchor in s, 'anchor'
+s = s.replace(anchor, add + anchor, 1)
+
+io.open(p, 'w', encoding='utf-8').write(s)
+print('done')

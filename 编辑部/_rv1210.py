@@ -1,1 +1,47 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpQID0gJzA3X+S4tOaXti/ml6XlpI3nm5jljaFfMjAyNi0xMi5tZCcKcyA9IGlvLm9wZW4oUCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCgpyb3cgPSAoCiAgICAnfCAyMDI2LTEyLTEwIHwg5Y2I5oqlIHwgJwogICAgJ+acgOi0ueaXtu+8mioq5bC+6YOo5omr5o6g5ZCO55qE6KGl5p2h5LiO5LqM5qyh5Y6L5bmFKirvvIgxMjoxMeKAlDEyOjE277yM57qmIDUg5YiG6ZKf77yJ44CCMTE6NTAg6LW36I2J77yMMTI6MDU6Mjcg6aaWIHN0YWdl77yL6YOo572y77yMJwogICAgJzEyOjA3OjI5IOS6jOasoSBzdGFnZe+8mzEyOjEyOjE2IOS4ieasoSBzdGFnZSDlkI7ooaXlhaXljZrpgJogUTQg6LSi5oql44CB6YeR5Lu35Y+M57q/44CB5riv6IKh5a6Y5pa55Y2I55uY5LiJ5p2h77yMJwogICAgJ+WNmumAmuS4jumHkeS7t+S4pOadoemmluWGmeWIhuWIqyAyOTDvvI8yNDgg5a2X77yM5ZCE5Y6L5Lik6L2u5omN6JC95YiwIDE3Me+8jzE4MCDlrZfjgIIgfCAnCiAgICAn4pGgKirljZrpgJogUTQg6LSi5oql5LiO6YeR5Lu35Y+M57q/6aaW56i/5a6M5YWo5ryP6YeHKirvvJrnqL/lrZDlt7LmmK8gQTAvQjDjgIHpgJ/op4jihpTmraPmlocgOCDlr7kgOCDlhajlkb3kuK3jgIE2MiDmnaHpk77mjqXlhaggMjAw77yMJwogICAgJ+aJgOacieajgOafpemDvee7v++8jOS9hiAwOTo0MOKAlDEyOjAwIOeahOWNmumAmui0ouaKpe+8iOiQpeaUtiAzNTQg5Lq/576O5YWD5aKeIDk3JeOAgUFJIOWNiuWvvOS9k+WiniAyNDUl44CBMjAyNyDotKLlubQgQUkg5oyH5byVIDEyNTAg5Lq/576O5YWD77yJJwogICAgJ+S4jumHkemlsCAxMTQxIOWFg++8j+WFi+OAgeeOsOi0p+mHkei3jCAyJSDkuIDmnaHpg73msqHov5vnqL/igJTigJQqKuacuuajgOWFqOe7v+S4jeetieS6juS4jea8j+mHhyoq44CCJwogICAgJ+KRoSoq5riv6IKh6aaW56i/5LuN55So5Lit5Zu95Z+66YeR5oqlIDEwOjU0IOebmOS4reaVsOaNrioq77yI5oGS56eR5raoIDIlIOaKpSAzNTk0LjkzIOeCue+8ie+8jDEyOjEwIOS4nOi0ouWumOaWueWNiOebmOiQveWcsOWQjicKICAgICfvvIjmgZLmjIcgMjI0MzkuNiDngrnot4wgMC4wMiXjgIHmgZLnp5EgMzU3MC40MSDngrnmtqggMS4zNSXvvInmiY3mjaLmiJDljYrml6Xlj6PlvoTvvIzlkKbliJnov53jgIzpobvlhpnljYjnm5jjgI3lj6PlvoTjgIInCiAgICAn4pGiKirmlrDlop7kuKTmnaHlkITotoUgMjAwIOWtl+S4iumZkCoq77yIMjkw77yPMjQ477yJ77yM56ys5LiA6L2u5Y6L5YiwIDE5MO+8jzE4OSDku43ooqsgQiDnuqfliKQgMjAyIOWtl++8jOesrOS6jOi9ruaJjea4heOAgiB8ICcKICAgICfikaAqKuOAjEEwL0Iw77yL6ZO+5o6l5YWoIDIwMO+8i+mAn+iniOato+aWh+WvueW6lOOAjei/meS4iemhueWFqOe7v++8jOWPquivgeaYjueov+WtkOayoeavm+eXhe+8jOS4jeivgeaYjuivpemHh+eahOmDvemHh+S6hioq4oCU4oCUJwogICAgJ+acrOacn+a8j+eahOWNmumAmui0ouaKpeaYr+W9k+aXpeWFqOeQg+enkeaKgOiCoeacgOWkp+WPmOmHj++8jOS4pOasoeacuuajgOmDveayoeaKpeitpu+8jOmdoCAxMjowNSDlkI7kuIDova4gYC0tbGltaXQgNjAwYCDlhajph4/mipPlj5bmr5Tlr7knCiAgICAn44CM56i/5Lit5pyq5Ye6546w44CN5omN5o2e5Ye65p2l44CC4pGhKirph5HppbDpm7bllK7ku7fkuI7lm73pmYXnjrDotKfph5Hku7fmmK/kuKTmnaHmnInmu57nmoTnur8qKu+8mumHkemlsOi3n+maj+S4iuS4gOS6pOaYk+aXpeWbvemZhemHkeS7t+OAgScKICAgICflvZPml6Xnm5jkuK3ph5Hku7fljbTlnKjot4zvvIzmt7flhpnljbPlpLHnnJ/vvIzlv4XpobvliIblvIDooajov7DlubbngrnmmI7ml7bmu57jgILikaIqKuS4nOi0oua4r+iCoeWNiOebmCAxMjoxMCDmiY3lh7oqKu+8jCcKICAgICfkuI4gMTItMDkg5pWZ6K6t5a6M5YWo5LiA6Ie077yI5riv6IKh5LiN6IO95LiOIEEg6IKh5ZCM5pe25YaZ77yJ77yM56ys5LqM5pyf6L+e57ut6aqM6K+B44CCIHwgJwogICAgJ+KRoCoqMTI6MDUg5ZCO5Zu65a6a6LeR5LiA6L2uIGBlbWZlZWQgLS1saW1pdCA2MDBgIOWFqOmHj++8jOeUqOOAjOeov+S4reacquWHuueOsOeahCBVUkzjgI3lgZrlt67pm4YqKu+8jCcKICAgICfkuI3lho3lj6rnnIvlsL7pg6ggMjUg5p2h4oCU4oCU5pys5pyf5Y2a6YCa44CB6YeR5Lu35Lik5p2h6YO95Zyo6L+ZIDU1NSDmnaHjgIzmnKrov5vnqL/jgI3ph4zvvIzpnaDmoIfpopjmiavkuIDnnLzmiY3nnIvop4HjgIInCiAgICAn4pGhKirmlrDlop7mnaHnm67lhYjlrprnm67moIflrZfmlbAgMTcwIOWGjeWKqOeslCoq77ya5pys5pyf5Lik5p2h6YO95piv44CM5YWI5YaZ5YWo44CB5YaN5Y6L5Lik6L2u44CN77yM5aSa6IqxIDQg5YiG6ZKf44CCJwogICAgJ+KRoioq5riv6IKh5LiA5b6L55WZ5YiwIDEyOjEwIOWQjuWGmSoq77yMMTI6MTAg5YmN5LiN5Y2g5L2N44CB5LiN6aKE5YaZ44CCIHxcbicKKQoKIyDmj5LliLDkuInpl67ooajmnIDlkI7kuIDooYzkuYvlkI7vvIjooajlsL7ku6UgXG5cbi0tLSDmiJYgXG5cbnwgMjAyNiDnu5PlsL7vvIkKbWFya2VyID0gJ1xuXG4tLS0nCmlkeCA9IHMuZmluZCgnIyMg5LqM44CB5LiJ6Zeu6K6w5b2VJykKZW5kID0gcy5maW5kKCcjIyDkuInjgIHmnKzljaHoh6rouqvnmoTkvb/nlKjnuqbmnZ8nKQphc3NlcnQgaWR4ID4gMCBhbmQgZW5kID4gaWR4LCAnTUlTUyBzZWN0aW9uJwoKc2VnID0gc1tpZHg6ZW5kXQojIOaJvuWIsOauteWGheacgOWQjuS4gOS4quihqOagvOihjApsaW5lcyA9IHNlZy5yc3RyaXAoJ1xuJykuc3BsaXQoJ1xuJykKbGFzdCA9IGxlbihsaW5lcykgLSAxCndoaWxlIGxhc3QgPj0gMCBhbmQgbm90IGxpbmVzW2xhc3RdLnN0YXJ0c3dpdGgoJ3wnKToKICAgIGxhc3QgLT0gMQphc3NlcnQgbGFzdCA+PSAwLCAnTUlTUyB0YWJsZSBsYXN0IHJvdycKbGluZXMuaW5zZXJ0KGxhc3QgKyAxLCByb3cucnN0cmlwKCdcbicpKQpuZXdzZWcgPSAnXG4nLmpvaW4obGluZXMpICsgJ1xuXG4nCgpzID0gc1s6aWR4XSArIG5ld3NlZyArIHNbZW5kOl0KaW8ub3BlbihQLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMpCnByaW50KCflt7Lmj5LlhaXkuInpl67ooYzvvIzmlofku7blrZfmlbAnLCBsZW4ocykp
+# -*- coding: utf-8 -*-
+import io
+
+P = '07_临时/日复盘卡_2026-12.md'
+s = io.open(P, encoding='utf-8').read()
+
+row = (
+    '| 2026-12-10 | 午报 | '
+    '最费时：**尾部扫掠后的补条与二次压幅**（12:11—12:16，约 5 分钟）。11:50 起草，12:05:27 首 stage＋部署，'
+    '12:07:29 二次 stage；12:12:16 三次 stage 后补入博通 Q4 财报、金价双线、港股官方午盘三条，'
+    '博通与金价两条首写分别 290／248 字，各压两轮才落到 171／180 字。 | '
+    '①**博通 Q4 财报与金价双线首稿完全漏采**：稿子已是 A0/B0、速览↔正文 8 对 8 全命中、62 条链接全 200，'
+    '所有检查都绿，但 09:40—12:00 的博通财报（营收 354 亿美元增 97%、AI 半导体增 245%、2027 财年 AI 指引 1250 亿美元）'
+    '与金饰 1141 元／克、现货金跌 2% 一条都没进稿——**机检全绿不等于不漏采**。'
+    '②**港股首稿仍用中国基金报 10:54 盘中数据**（恒科涨 2% 报 3594.93 点），12:10 东财官方午盘落地后'
+    '（恒指 22439.6 点跌 0.02%、恒科 3570.41 点涨 1.35%）才换成半日口径，否则违「须写午盘」口径。'
+    '③**新增两条各超 200 字上限**（290／248），第一轮压到 190／189 仍被 B 级判 202 字，第二轮才清。 | '
+    '①**「A0/B0＋链接全 200＋速览正文对应」这三项全绿，只证明稿子没毛病，不证明该采的都采了**——'
+    '本期漏的博通财报是当日全球科技股最大变量，两次机检都没报警，靠 12:05 后一轮 `--limit 600` 全量抓取比对'
+    '「稿中未出现」才捞出来。②**金饰零售价与国际现货金价是两条有滞的线**：金饰跟随上一交易日国际金价、'
+    '当日盘中金价却在跌，混写即失真，必须分开表述并点明时滞。③**东财港股午盘 12:10 才出**，'
+    '与 12-09 教训完全一致（港股不能与 A 股同时写），第二期连续验证。 | '
+    '①**12:05 后固定跑一轮 `emfeed --limit 600` 全量，用「稿中未出现的 URL」做差集**，'
+    '不再只看尾部 25 条——本期博通、金价两条都在这 555 条「未进稿」里，靠标题扫一眼才看见。'
+    '②**新增条目先定目标字数 170 再动笔**：本期两条都是「先写全、再压两轮」，多花 4 分钟。'
+    '③**港股一律留到 12:10 后写**，12:10 前不占位、不预写。 |\n'
+)
+
+# 插到三问表最后一行之后（表尾以 \n\n--- 或 \n\n| 2026 结尾）
+marker = '\n\n---'
+idx = s.find('## 二、三问记录')
+end = s.find('## 三、本卡自身的使用约束')
+assert idx > 0 and end > idx, 'MISS section'
+
+seg = s[idx:end]
+# 找到段内最后一个表格行
+lines = seg.rstrip('\n').split('\n')
+last = len(lines) - 1
+while last >= 0 and not lines[last].startswith('|'):
+    last -= 1
+assert last >= 0, 'MISS table last row'
+lines.insert(last + 1, row.rstrip('\n'))
+newseg = '\n'.join(lines) + '\n\n'
+
+s = s[:idx] + newseg + s[end:]
+io.open(P, 'w', encoding='utf-8').write(s)
+print('已插入三问行，文件字数', len(s))

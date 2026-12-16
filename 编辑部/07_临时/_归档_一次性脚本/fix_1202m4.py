@@ -1,1 +1,16 @@
-aW1wb3J0IHJlCnAgPSAiQzovVXNlcnMvQWRtaW5pc3RyYXRvci9Xb3JrQnVkZHkvc3BhY2VzLzIwMjZfMTFfMTlfMjEtMDktMjEv57yW6L6R6YOoLzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+WNiOaKpV8yMDI2LTEyLTAyLm1kIgpzID0gb3BlbihwLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKCiMg5Lik5p2h6LaK56qX77ya5LyY5b+F6YCJIFdhbGtlciBTM++8iDExLTI5IOWPkeW4g++8ieOAgemHkeWKm+awuOejge+8iDEyLTAxIOaKq+mcsu+8ieKAlOKAlOeql+WPo+S4uuW9k+aXpSAwODowMOKAlDEyOjMw77yM5pKk6ZmkCnJtMSA9ICJcblxuLSAqKuS8mOW/hemAiVdhbGtlciBTM+WPkeW4g++8jOerr+S+p+eul+WKmzIwNzBUT1BT6L6D5LiK5Luj5o+Q5Y2HNeiHszblgI0qKu+8mjEx5pyIMjnml6Xlj5HluIPvvIzmkK3ovb3lhazlj7jnp7DkuLrlhajnkIPpppbkuKrkurrlvaLmnLrlmajkurrnuq/op4bop4nnqbrpl7Tmmbrog73mlrnmoYjjgILor6XmnLrlnovkuLvmiZPlt6XljoLlnLrmma/ku7vliqHmiafooYzvvIzlhbfkvZPkuqTku5jmlbDph4/kuI7lrqLmiLflkI3ljZXmnKrmiqvpnLLjgILvvIjmnaXmupDvvJpb6IW+6K6v5paw6Ze7XShodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTIwMkEwNzdBVzAwKe+9nOWPkeW4g++8mjEy5pyIMuaXpe+8iSIKcm0yID0gIlxuXG4tICoq6YeR5Yqb5rC456OB5YW36Lqr5py65Zmo5Lq655S15py66L2s5a2Q5qih57uE6I6356eR5oqA5YWs5Y+45a6a54K577yM5bey6L+b5YWl54is5Z2h5LiK6YePKirvvJrlhazlj7jlnKjmipXotYTogIXlhbPns7vmtLvliqjorrDlvZXooajkuK3miqvpnLLvvIzor6Xkuqflk4HliqDlt6Xnsr7luqblt7Lovr7lvq7nsbPnuqfvvIznm67liY3lt7Lojrfpobnnm67lrprngrnlubbmjInlrqLmiLforqLljZXniKzlnaHjgILnjrDmnInno4HkvZPkuqfog7005LiH5ZCo77yP5bm077yMMjAyN+W5tOWwhuWFt+WkhzXkuIflkKjlrp7pmYXkuqfog73vvIwyMDI35bm05pyr5oC75Lqn6IO95pyJ5pyb5o+Q5Y2H6IezNuS4h+WQqO+8j+W5tOOAgu+8iOadpea6kO+8mlvohb7orq/mlrDpl7tdKGh0dHBzOi8vZ3UucXEuY29tL3Jlc291cmNlcy9zaHkvbmV3cy9kZXRhaWwtdjIvaW5kZXguaHRtbD90PTEjL2luZGV4P190ZW50cmVlc190cmFucz0wJmlkPVNOMjAyNjEyMDExNzQ2MjI5OGQzZDdlNCnvvZzlj5HluIPvvJoxMuaciDHml6XvvIkiCgpmb3IgciBpbiAocm0xLCBybTIpOgogICAgaWYgciBpbiBzOgogICAgICAgIHMgPSBzLnJlcGxhY2UociwgIiIpCgp1cmxzID0gc29ydGVkKHNldChyZS5maW5kYWxsKHIiXF1cKChodHRwW14pXSspXCkiLCBzKSkpCnMgPSByZS5zdWIociLvvIhcZCvmnaHllK/kuIDpk77mjqXlnYfov5Tlm54gMjAw77yJIiwgIu+8iCVk5p2h5ZSv5LiA6ZO+5o6l5Z2H6L+U5ZueIDIwMO+8iSIgJSBsZW4odXJscyksIHMpCm9wZW4ocCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzKQpwcmludCgidW5pcXVlIiwgbGVuKHVybHMpKQ==
+import re
+p = "C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻午报_2026-12-02.md"
+s = open(p, encoding='utf-8').read()
+
+# 两条越窗：优必选 Walker S3（11-29 发布）、金力永磁（12-01 披露）——窗口为当日 08:00—12:30，撤除
+rm1 = "\n\n- **优必选Walker S3发布，端侧算力2070TOPS较上代提升5至6倍**：11月29日发布，搭载公司称为全球首个人形机器人纯视觉空间智能方案。该机型主打工厂场景任务执行，具体交付数量与客户名单未披露。（来源：[腾讯新闻](https://news.qq.com/rain/a/20261202A077AW00)｜发布：12月2日）"
+rm2 = "\n\n- **金力永磁具身机器人电机转子模组获科技公司定点，已进入爬坡上量**：公司在投资者关系活动记录表中披露，该产品加工精度已达微米级，目前已获项目定点并按客户订单爬坡。现有磁体产能4万吨／年，2027年将具备5万吨实际产能，2027年末总产能有望提升至6万吨／年。（来源：[腾讯新闻](https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&id=SN2026120117462298d3d7e4)｜发布：12月1日）"
+
+for r in (rm1, rm2):
+    if r in s:
+        s = s.replace(r, "")
+
+urls = sorted(set(re.findall(r"\]\((http[^)]+)\)", s)))
+s = re.sub(r"（\d+条唯一链接均返回 200）", "（%d条唯一链接均返回 200）" % len(urls), s)
+open(p, 'w', encoding='utf-8').write(s)
+print("unique", len(urls))

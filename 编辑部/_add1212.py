@@ -1,1 +1,43 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi562J5b6F5pyf6KGlIDYg5p2h56Gs5ryP6YeH77yM5oyJ6IqC5o+S5YWl5oiQ56i/IiIiCmltcG9ydCBpbwoKUCA9IHIiQzovVXNlcnMvQWRtaW5pc3RyYXRvci9Xb3JrQnVkZHkvc3BhY2VzLzIwMjZfMTFfMTlfMjEtMDktMjEv57yW6L6R6YOoLzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+aXqeaKpV8yMDI2LTEyLTEyLm1kIgpMID0gaW8ub3BlbihQLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkuc3BsaXQoIlxuIikKCk5FVyA9IHsKIiMjIOS6jOOAgeWbveWGheimgemXuyI6IFsKIi0gKipDOTE56aOe5py65a6J5YWo5om/6L+Q5peF5a6i56qB56C0MTAwMOS4h+S6uuasoSoq77ya5Lit5Zu95ZWG6aOeMTLmnIgxMeaXpeaKq+mcsu+8jOaIquiHszEy5pyIMTDml6VDOTE55bey5a6J5YWo5om/6L+Q5peF5a6i56qB56C0MTAwMOS4h+S6uuasoeOAguivpeacuuWei+aYr+aIkeWbvemmluasvuaMieWbvemZhemAmuihjOmAguiIquagh+WHhuiHquihjOeglOWItuOAgeWFt+acieiHquS4u+efpeivhuS6p+adg+eahOWWt+awlOW8j+W5sue6v+Wuouacuu+8jOiHquWVhuS4mui9veWuoummluiIquS7peadpeeUseS4nOiIquOAgeWbveiIquOAgeWNl+iIquWFqOmdouWPguS4jui/kOiQpe+8jOW3suW8gOmAmjcw5L2Z5p2h6Iiq57q/44CB6YCa6IiqMjfluqfln47luILvvIzlhbbkuK3looPlpJboiKrngrkx5Liq44CC77yI5p2l5rqQ77yaW+S6uuawkeaXpeaKpcK35Lic5pa56LSi5a+MXShodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjEyMzk1Mzk1NzI0MS5odG1sKe+9nOWPkeW4g++8mjEy5pyIMTLml6UwNjowMO+8iSIsCl0sCiIjIyDkuInjgIHlro/op4LmlL/nrZYiOiBbCiItICoq5Lmd6YOo6Zeo5Y2w5Y+R44CK5pm66IO9572R6IGU5paw6IO95rqQ5rG96L2m5Lqn5Lia5Y+R5bGVXCLljYHkupTkupRcIuinhOWIkuOAi++8jDIwMzDlubToh6rliqjpqb7pqbbmsb3ovablrp7njrDop4TmqKHlupTnlKgqKu+8muW3peS4muWSjOS/oeaBr+WMlumDqOetieS5nemDqOmXqOiBlOWQiOWNsOWPke+8jOaPkOWHuuWIsDIwMzDlubTlhbflpIfoh6rliqjpqb7pqbblip/og73nmoTmsb3ovablrp7njrDop4TmqKHlupTnlKjjgILlt6Xkv6Hpg6jlia/pg6jplb/ovpvlm73mlozooajnpLrvvIzmiJHlm73mmbrog73nvZHogZTmlrDog73mupDmsb3ovabkuqfkuJrmraPlpITkuo7mioDmnK/mlLvlnZrkuI7llYbkuJrljJbokL3lnLDlubbooYzmjqjov5vnmoTlhbPplK7nqpflj6PmnJ/jgILku4rlubTliY035pyITDLnuqfnu4TlkIjpqb7pqbbovoXliqnkuZjnlKjovabmlrDovabmuJfpgI/njofovr43Mi4zNCXvvIzpppbmiblMM+e6p+acieadoeS7tuiHquWKqOmpvumptui9puWei+W3suWcqOeJueWumuWMuuWfn+S4iui3r+ivleeCue+8m+mihOiuoTIwMzDlubRMMue6p+a4l+mAj+eOh+Wwhui2hTk1JeOAgUwz57qn6LaFMzUl44CC77yI5p2l5rqQ77yaW+S6uuawkeaXpeaKpcK35Lic5pa56LSi5a+MXShodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjEyMzk1Mzk1MTQxNy5odG1sKe+9nOWPkeW4g++8mjEy5pyIMTLml6UwNjowMO+8iSIsCiItICoq5Lit5aSu5a6a6LCDXCLlm73ooaVcIuS4jeS8muWBnO+8jOWwhuWItuWumuWunuaWveS/g+i/m+WxheawkeWinuaUtueahOaUv+etluaOquaWvSoq77yaMjAyNuW5tOS4reWkrue7j+a1juW3peS9nOS8muiurjEy5pyIOeaXpeiHszEw5pel5Zyo5YyX5Lqs5Li+6KGM77yM5Z+56IKy5ZKM5r+A5Y+R5YaF6ZyA5r2c5Yqb5YaN5bqm572u5LqO5piO5bm057uP5rWO5bel5L2c6YOo572y6aaW5L2N77yM5Lya6K6u5o+Q5Ye65Yi25a6a5a6e5pa95Lul6auY6LSo6YeP5Y+R5bGV5L+D6L+b5bGF5rCR5aKe5pS255qE5pS/562W5o6q5pa944CC5Y+X6K6/5LiT5a626Kej6K+777yM5Lya6K6u5Yik5pat5YaF6ZyAXCLmvZzlipvlt6jlpKfjgIHlhbPplK7lnKjnoLTpmaTljaHngrnloLXngrlcIu+8jOaEj+WRs+edgOaUv+etlumHjeW/g+S7juaAu+mHj+WIuua/gOi9rOWQkeaLhumZpOacuuWItumanOeije+8m+S4nOaWuemHkeivmueOi+mdkuiupOS4ujIwMjflubTlh7rlj6Plop7pgJ/miJbpq5jkvY3kuIvooYzvvIzlhoXpnIDkvZznlKjmm7TliqDlh7jmmL7jgILvvIjmnaXmupDvvJpbMjHkuJbnuqrnu4/mtY7miqXpgZPCt+S4nOaWuei0ouWvjF0oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIxMjM5NTM5NjI4MzguaHRtbCnvvZzlj5HluIPvvJoxMuaciDEy5pelMDc6MDDvvIkiLApdLAoiIyMg5Zub44CB6KGM5Lia5Yqo5oCBIjogWwoiLSAqKuWNiuW5tOWGhTjlrrbph5Hono3np5/otYHlhazlj7jlop7otYTvvIzooYzkuJrms6jlhozotYTmnKzpl6jmp5vljovlipvmmL7njrAqKu+8mua1memTtumHkeenn+OAgea1t+ilv+mHkeenn+aXpeWJjeWIhuWIq+iOt+aJueWinui1hO+8jOemj+W7uumHkeiejeebkeeuoeWxgDEy5pyI5Yid5om55aSN5rW36KW/6YeR56ef5rOo5YaM6LWE5pys55SxMTLkur/lhYPlop7oh7MxNC4yOOS6v+WFg++8jOWOpumXqOmTtuihjOaMgeiCoemZjeiHszYxLjY3Je+8m+a1memTtumHkeennzEx5pyI5LiL5pes6I635om55aKe6LWEN+S6v+WFg+iHszQ35Lq/5YWD77yM5rWZ5ZWG6ZO26KGM44CB5rWZ5rGf55yB5Yib5paw5oqV6LWE6ZuG5Zui44CB6Iif5bGx5rW35oqV5YiG5Yir5oyB6IKhNTQuMDQl44CBMjQuNjgl44CBMjEuMjgl44CC5Zu95YaF6YeR56ef5YWs5Y+45ZCI6K6hNjXlrrbvvIzlhbbkuK3lhbDpk7bph5Hnp5/jgIHkuZ3pk7bph5Hnp5/jgIHlub/ono3ovr7ph5Hnp5/lsJrkuI3mu6HotrMxMOS6v+WFg+acgOS9juazqOWGjOi1hOacrOebkeeuoeimgeaxguOAgu+8iOadpea6kO+8mlvliLjllYbkuK3lm73Ct+S4nOaWuei0ouWvjF0oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIxMjM5NTM5NjU4NjUuaHRtbCnvvZzlj5HluIPvvJoxMuaciDEy5pelMDc6MjPvvIkiLApdLAoiIyMg5YWt44CB6LSi57uP5paw6Ze7IjogWwoiLSAqKuacuuaehOmihOiuoTIwMjblubTmuK/ogqFJUE/li5/otYTpop3mnInmnJvliJvov5HkupTlubTmlrDpq5gqKu+8muS7iuW5tOS4iuWNiuW5tEFJ44CB566X5Yqb44CB5py65Zmo5Lq65p2/5Z2X6LaF6aKd6K6k6LSt54Gr54iG77yM5LiJ5a2j5bqm5Lul5p2l6LWE6YeR6L2s5ZCRXCLog73lhZHnjrDorqLljZXjgIHmnInllYbkuJrljJbpl63njq9cIueahOehrOenkeaKgOmihuWfn+OAgldpbmTmlbDmja7mmL7npLrvvIzku4rlubTku6XmnaXlt7LmnIk0MOWutuWFrOWPuOWunueOsFwiQStIXCLkuIrluILvvIxcIkErSFwi5LiK5biC5YWs5Y+45oC75pWw6L6+MjA15a6244CC5riv5Lqk5omAN+aciDI05pel55Sf5pWI55qEV1ZS6KeE5YiZ5L+u6K6i5bCG57qv5biC5YC85rWL6K+V5qCH5YeG55SxNDAw5Lq/5riv5YWD6ZmN6IezMjAw5Lq/5riv5YWD77yM5bm25YWB6K645Lia5Yqh5qih5byP5Yib5paw57qz5YWlV1ZS6YCa6YGT77ybOOaciDIx5pel6LW35o6o5Ye655Sz6K+35pyJ5pWI5pyf55+t5pyf6LGB5YWN77yM6YCC55So6IezMjAyOeW5tDjmnIgyMOaXpeOAgu+8iOadpea6kO+8mlvkuK3lm73or4HliLjmiqXCt+S4nOaWuei0ouWvjF0oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIxMjM5NTM5NDkxNTkuaHRtbCnvvZzlj5HluIPvvJoxMuaciDEy5pelMDY6MDfvvIkiLApdLAoiIyMg5LiD44CB5YWs5Y+45paw6Ze7IjogWwoiLSAqKuW6lOeUqOadkOaWmTIwMjbotKLlubTokKXmlLYzNDQuNDbkur/nvo7lhYPlkIzmr5Tlop4yMS40Je+8jOWHgOWIqea2pjEwMC44OOS6v+e+juWFg+WinjQ0LjIlKirvvJrlhazlj7jmj5DkuqQxMC1L5bm05oql77yM6LSi5bm05oiq6IezMjAyNuW5tDEw5pyIMjXml6XvvIzmr5vliKnnjoc1MC4wJeWQjOavlOaPkOWNhzEuM+S4queZvuWIhueCue+8jOiQpeS4muWIqea2pjExMC44N+S6v+e+juWFg+OAgeiQpeS4muWIqea2pueOhzMyLjIl44CC5Y2K5a+85L2T57O757uf5Lia5Yqh6JCl5pS2MjYxLjQy5Lq/576O5YWD5aKeMjIl44CB5Y2gNzYl77yM5bqU55So5p2Q5paZ5pyN5Yqh5Lia5Yqh6JCl5pS2NjkuMDHkur/nvo7lhYPlop4yMCXvvJvkuK3lm73ljLrokKXmlLY5My4zMOS6v+e+juWFg+WNoDI3JeOAgua1t+WkluaUtuWFpeWNoOavlOe6pjg4Je+8jEJJU+WSjOino+asvumhuTIuNTPkur/nvo7lhYPlt7Llhajpop3mlK/ku5jjgILvvIjmnaXmupDvvJpb5Y2X5pa56LSi57uP572RwrfkuJzmlrnotKLlr4xdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMTIzOTUzOTU4NzE5Lmh0bWwp772c5Y+R5biD77yaMTLmnIgxMuaXpTA2OjM277yJIiwKXSwKfQoKb3V0ID0gW10KY3VyID0gTm9uZQpmb3IgbG4gaW4gTDoKICAgIGlmIGxuLnN0YXJ0c3dpdGgoIiMjICIpOgogICAgICAgIGN1ciA9IGxuLnN0cmlwKCkKICAgIGlmIGxuLnN0cmlwKCkgPT0gIi0tLSIgYW5kIGN1ciBpbiBORVc6CiAgICAgICAgb3V0LmFwcGVuZCgiIikKICAgICAgICBmb3IgaXRlbSBpbiBORVdbY3VyXToKICAgICAgICAgICAgb3V0LmFwcGVuZChpdGVtKQogICAgICAgICAgICBvdXQuYXBwZW5kKCIiKQogICAgICAgIG91dC5hcHBlbmQoIi0tLSIpCiAgICAgICAgY3VyID0gTm9uZQogICAgICAgIGNvbnRpbnVlCiAgICBvdXQuYXBwZW5kKGxuKQoKaW8ub3BlbihQLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKCJcbiIuam9pbihvdXQpKQpwcmludCgiZG9uZSIpCg==
+# -*- coding: utf-8 -*-
+"""等待期补 6 条硬漏采，按节插入成稿"""
+import io
+
+P = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻早报_2026-12-12.md"
+L = io.open(P, encoding="utf-8").read().split("\n")
+
+NEW = {
+"## 二、国内要闻": [
+"- **C919飞机安全承运旅客突破1000万人次**：中国商飞12月11日披露，截至12月10日C919已安全承运旅客突破1000万人次。该机型是我国首款按国际通行适航标准自行研制、具有自主知识产权的喷气式干线客机，自商业载客首航以来由东航、国航、南航全面参与运营，已开通70余条航线、通航27座城市，其中境外航点1个。（来源：[人民日报·东方财富](https://finance.eastmoney.com/a/202612123953957241.html)｜发布：12月12日06:00）",
+],
+"## 三、宏观政策": [
+"- **九部门印发《智能网联新能源汽车产业发展\"十五五\"规划》，2030年自动驾驶汽车实现规模应用**：工业和信息化部等九部门联合印发，提出到2030年具备自动驾驶功能的汽车实现规模应用。工信部副部长辛国斌表示，我国智能网联新能源汽车产业正处于技术攻坚与商业化落地并行推进的关键窗口期。今年前7月L2级组合驾驶辅助乘用车新车渗透率达72.34%，首批L3级有条件自动驾驶车型已在特定区域上路试点；预计2030年L2级渗透率将超95%、L3级超35%。（来源：[人民日报·东方财富](https://finance.eastmoney.com/a/202612123953951417.html)｜发布：12月12日06:00）",
+"- **中央定调\"国补\"不会停，将制定实施促进居民增收的政策措施**：2026年中央经济工作会议12月9日至10日在北京举行，培育和激发内需潜力再度置于明年经济工作部署首位，会议提出制定实施以高质量发展促进居民增收的政策措施。受访专家解读，会议判断内需\"潜力巨大、关键在破除卡点堵点\"，意味着政策重心从总量刺激转向拆除机制障碍；东方金诚王青认为2027年出口增速或高位下行，内需作用更加凸显。（来源：[21世纪经济报道·东方财富](https://finance.eastmoney.com/a/202612123953962838.html)｜发布：12月12日07:00）",
+],
+"## 四、行业动态": [
+"- **半年内8家金融租赁公司增资，行业注册资本门槛压力显现**：浙银金租、海西金租日前分别获批增资，福建金融监管局12月初批复海西金租注册资本由12亿元增至14.28亿元，厦门银行持股降至61.67%；浙银金租11月下旬获批增资7亿元至47亿元，浙商银行、浙江省创新投资集团、舟山海投分别持股54.04%、24.68%、21.28%。国内金租公司合计65家，其中兰银金租、九银金租、广融达金租尚不满足10亿元最低注册资本监管要求。（来源：[券商中国·东方财富](https://finance.eastmoney.com/a/202612123953965865.html)｜发布：12月12日07:23）",
+],
+"## 六、财经新闻": [
+"- **机构预计2026年港股IPO募资额有望创近五年新高**：今年上半年AI、算力、机器人板块超额认购火爆，三季度以来资金转向\"能兑现订单、有商业化闭环\"的硬科技领域。Wind数据显示，今年以来已有40家公司实现\"A+H\"上市，\"A+H\"上市公司总数达205家。港交所7月24日生效的WVR规则修订将纯市值测试标准由400亿港元降至200亿港元，并允许业务模式创新纳入WVR通道；8月21日起推出申请有效期短期豁免，适用至2029年8月20日。（来源：[中国证券报·东方财富](https://finance.eastmoney.com/a/202612123953949159.html)｜发布：12月12日06:07）",
+],
+"## 七、公司新闻": [
+"- **应用材料2026财年营收344.46亿美元同比增21.4%，净利润100.88亿美元增44.2%**：公司提交10-K年报，财年截至2026年10月25日，毛利率50.0%同比提升1.3个百分点，营业利润110.87亿美元、营业利润率32.2%。半导体系统业务营收261.42亿美元增22%、占76%，应用材料服务业务营收69.01亿美元增20%；中国区营收93.30亿美元占27%。海外收入占比约88%，BIS和解款项2.53亿美元已全额支付。（来源：[南方财经网·东方财富](https://finance.eastmoney.com/a/202612123953958719.html)｜发布：12月12日06:36）",
+],
+}
+
+out = []
+cur = None
+for ln in L:
+    if ln.startswith("## "):
+        cur = ln.strip()
+    if ln.strip() == "---" and cur in NEW:
+        out.append("")
+        for item in NEW[cur]:
+            out.append(item)
+            out.append("")
+        out.append("---")
+        cur = None
+        continue
+    out.append(ln)
+
+io.open(P, "w", encoding="utf-8").write("\n".join(out))
+print("done")

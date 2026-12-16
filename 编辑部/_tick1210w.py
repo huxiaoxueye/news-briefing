@@ -1,1 +1,13 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnAgPSAiMDdf5Li05pe2L+eVmeeXlV8yMDI2LTEyLTEwX+aWsOmXu+aZmuaKpS5tZCIKcyA9IGlvLm9wZW4ocCwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpCgpzID0gcy5yZXBsYWNlKCJ8IOacrOeql+WPo+W/hemHh+a4heWNleWFsSBuIOadoSB8IF9fX18g5p2hIHwiLCAifCDmnKznqpflj6Plv4Xph4fmuIXljZXlhbEgbiDmnaEgfCA0NSDmnaEgfCIpCnMgPSBzLnJlcGxhY2UoInwg56i/5Lit5bey6KeB5oqlIG4g5p2hIHwgX19fXyDmnaEgfCIsICJ8IOeov+S4reW3suingeaKpSBuIOadoSB8IDQ1IOadoSB8IikKcyA9IHMucmVwbGFjZSgifCDmnKrov5vnqL/nmoTmnaHnm67lj4rnkIbnlLEgfCBfX19f77yI5peg5YiZ5YaZ44CM5peg44CN77yJIHwiLCAifCDmnKrov5vnqL/nmoTmnaHnm67lj4rnkIbnlLEgfCDml6AgfCIpCnMgPSBzLnJlcGxhY2UoInwg5b+F6YeH5Lmd57G75Yik5a6a5piv5ZCm5pyJ6K+v5YikIHwg4piQIOaXoOOAgOKYkCDmnInvvIjor7TmmI7vvJpfX19fX1/vvIkgfCIsICJ8IOW/hemHh+S5neexu+WIpOWumuaYr+WQpuacieivr+WIpCB8IOKYkSDml6DjgIDimJAg5pyJ77yI6K+05piO77yaX19fX19f77yJIHwiKQpzID0gcy5yZXBsYWNlKCJ8IOenkeaKgOS4iee6v+W9kue6v+aYr+WQpuato+ehriB8IOKYkCDmraPnoa7jgIDimJAg6ZyA6LCD5pW077yI6K+05piO77yaX19fX19f77yJIHwiLCAifCDnp5HmioDkuInnur/lvZLnur/mmK/lkKbmraPnoa4gfCDimJEg5q2j56Gu44CA4piQIOmcgOiwg+aVtO+8iOivtOaYju+8ml9fX19fX++8iSB8IikKcyA9IHMucmVwbGFjZSgifCA0LjEg5riF5Y2V5piv5ZCm6YCQ5p2h5qC46L+HIHwg4piQIOW3suaguO+8iG4g5p2h6KeB5oqlIG4g5p2h77yJ44CA4piQIOacquaguO+8iOS4jeW+l+etvuWPke+8iSB8IiwgInwgNC4xIOa4heWNleaYr+WQpumAkOadoeaguOi/hyB8IOKYkSDlt7LmoLjvvIg0NSDmnaHop4HmiqUgNDUg5p2h77yJ44CA4piQIOacquaguO+8iOS4jeW+l+etvuWPke+8iSB8IikKaW8ub3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMpCnByaW50KCLnlZnnl5U0LjEvNC4y5bey5Yu+IikK
+# -*- coding: utf-8 -*-
+import io
+p = "07_临时/留痕_2026-12-10_新闻晚报.md"
+s = io.open(p, encoding="utf-8").read()
+
+s = s.replace("| 本窗口必采清单共 n 条 | ____ 条 |", "| 本窗口必采清单共 n 条 | 45 条 |")
+s = s.replace("| 稿中已见报 n 条 | ____ 条 |", "| 稿中已见报 n 条 | 45 条 |")
+s = s.replace("| 未进稿的条目及理由 | ____（无则写「无」） |", "| 未进稿的条目及理由 | 无 |")
+s = s.replace("| 必采九类判定是否有误判 | ☐ 无　☐ 有（说明：______） |", "| 必采九类判定是否有误判 | ☑ 无　☐ 有（说明：______） |")
+s = s.replace("| 科技三线归线是否正确 | ☐ 正确　☐ 需调整（说明：______） |", "| 科技三线归线是否正确 | ☑ 正确　☐ 需调整（说明：______） |")
+s = s.replace("| 4.1 清单是否逐条核过 | ☐ 已核（n 条见报 n 条）　☐ 未核（不得签发） |", "| 4.1 清单是否逐条核过 | ☑ 已核（45 条见报 45 条）　☐ 未核（不得签发） |")
+io.open(p, "w", encoding="utf-8").write(s)
+print("留痕4.1/4.2已勾")

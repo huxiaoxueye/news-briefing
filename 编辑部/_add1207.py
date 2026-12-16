@@ -1,1 +1,33 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBzeXMKcCA9IHIiQzovVXNlcnMvQWRtaW5pc3RyYXRvci9Xb3JrQnVkZHkvc3BhY2VzLzIwMjZfMTFfMTlfMjEtMDktMjEv57yW6L6R6YOoLzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+aXqeaKpV8yMDI2LTEyLTA3Lm1kIgpzID0gaW8ub3BlbihwLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKCiMgMSkg5a6P6KeC5pS/562WIOi/veWKoOa2ieS8geaUtui0ueWKnuazlQphbmNob3IgPSAiLSAqKuWbvemTgembhuWbouWPkeW4g+WKqOi9pue7hOWIl+i9puiuoeS7t+aWsOinhCIKYWRkID0gKCItICoq6aaW6YOo5raJ5LyB5pS26LS56KeE56ug6JC95Zyw77yMMjAyN+W5tDHmnIgx5pel6LW35pa96KGMKiog5biC5Zy655uR566h5oC75bGA44CB6LSi5pS/6YOo6L+R5pel6IGU5ZCI5Y2w5Y+R44CK5raJ5LyB5pS26LS56L+d5rOV6KGM5Li65aSE55CG5Yqe5rOV44CL77yMIgogICAgICAgIuWFqOaWh+WNgeS4g+adoe+8jOaYr+aIkeWbvemmlumDqOezu+e7n+inhOWItua2ieS8geaUtui0uei/neazleihjOS4uueahOmDqOmXqOinhOeroOOAguWKnuazleWwhuaUtui0ueS4u+S9k+WIhuS4uuihjOaUv+acuuWFs+OAgeS6i+S4muWNleS9jeOAgeekvuS8muWbouS9k+OAgeeJueWumumihuWfn+e7j+iQpeiAheWbm+exu++8jCIKICAgICAgICLpgJDmnaHliJfmmI7npoHmraLmg4XlvaLvvIzmmI7noa7npoHmraLlj5jnm7jlvLrliLbmlLbotLnjgIHovazlq4HmlLbotLnjgIHmkK3ovabmlLbotLnvvJvlpITnkIbkuIrlhYjpgIDotLnlkI7lpITnva7vvIzlj6/otKPku6TmlLnmraPjgIHpmZDmnJ/pgIDov5jjgIHorablkYrlubblpITljYHkuIflhYPku6XkuIvnvZrmrL7jgIIiCiAgICAgICAi4oCc5Y2B5Zub5LqU4oCd5pyf6Ze05YWo5Zu95biC5Zy655uR566h6YOo6Zeo5bey6YCA6L+Y5LyB5LiaMTcy5Lq/5YWD44CC77yIW+azleayu+aXpeaKpV0oaHR0cHM6Ly93d3cubGVnYWxkYWlseS5jb20uY24vaW5kZXgvY29udGVudC8yMDI2LTEyLzA3L2NvbnRlbnRfOTUwMzYxOS5odG1sKe+9nDEy5pyIN+aXpeingeaKpe+8iVxuXG4iKQphc3NlcnQgYW5jaG9yIGluIHMKcyA9IHMucmVwbGFjZShhbmNob3IsIGFkZCArIGFuY2hvciwgMSkKCiMgMikg5Zu96ZmF5paw6Ze7IOi/veWKoOeJueacl+aZrgphbmNob3IyID0gIi0gKirml6XmnKzlpK7ooYzmi58xMuaciOS8muiuruWKoOaBr+iHszEuNSUqKiIKYWRkMiA9ICgiLSAqKueJueacl+aZruaVpuS/g+e+juiBlOWCqOWkp+W5hemZjeaBr++8jOensOe+juWbveWIqeeOh+KAnOi/h+mrmOKAnSoqIOW9k+WcsOaXtumXtDEy5pyINuaXpe+8jOe+juWbveaAu+e7n+eJueacl+aZruWcqOekvuS6pOWqkuS9k+WPkeaWh+aJueivhOe+juWbveWIqeeOh+i/h+mrmO+8jCIKICAgICAgICAi5bCG6LSj5Lu75b2S5ZKO5LqO576O6IGU5YKo77yM5bm25pWm5L+D6L+F6YCf5aSn5bmF6ZmN5oGv44CC5LuW56ew576O5Zu955uu5YmN5LiN5a2Y5Zyo55yf5q2j6YCa6IOA44CB55Sa6Iez5Ye6546w6YCa6LSn57Sn57yp77yM576O6IGU5YKo5pS/562W5a+86Ie05L2P5oi/5biC5Zy66Zm35YWl4oCc5YGc5rue4oCd77yMIgogICAgICAgICLlvLrosIPpnIDopoHnmoTkuI3mmK/lsI/luYXpmY3mga/ogIzmmK/lpKfluYXpmY3mga/vvIzlubbnp7DigJzml7bpl7Toh7PlhbPph43opoHigJ3jgILmraTnlarooajmgIHkuI7luILlnLrlr7kxMuaciOWKoOaBrzI15Liq5Z+654K555qE5oq85rOo5pa55ZCR55u45Y+N44CCIgogICAgICAgICLvvIhb5aSu5bm/572RXShodHRwczovL3d3dy5jbnIuY24vbmV3c2NlbnRlci9zcS8yMDI2MTIwNy90MjAyNjEyMDdfNTI3ODk1MTA3LnNodG1sKe+9nDEy5pyIN+aXpe+8iVxuXG4iKQphc3NlcnQgYW5jaG9yMiBpbiBzCnMgPSBzLnJlcGxhY2UoYW5jaG9yMiwgYWRkMiArIGFuY2hvcjIsIDEpCgojIDMpIOmAn+iniOesrDbmnaHmjaLkuLrmtonkvIHmlLbotLnop4Tnq6AKb2xkNiA9ICgiNi4gKirnqbrlrqLlrZDlhazlj7jmrKfoiKroiKrmnZDnrb7nuqblnKjlub/lt57nmb3kupHmnLrlnLrnu7zkv53ljLrmlrDlu7roiKrmnZDku5PlupMqKu+8jOmdouWQkeWNjuWNl+iIque6v+aPkOS+m+iIquadkOS7k+WCqOS4jumFjemAgeOAgiIKICAgICAgICAi77yIW+S4nOaWuei0ouWvjF0oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIwNzM5NDg2NTMxMTMuaHRtbCnvvZwxMuaciDfml6XvvIkiKQpuZXc2ID0gKCI2LiAqKummlumDqOa2ieS8geaUtui0ueinhOeroOiQveWcsO+8jDIwMjflubQx5pyIMeaXpei1t+aWveihjOOAgioqIOW4guWcuuebkeeuoeaAu+WxgOOAgei0ouaUv+mDqOWIl+aYjuWbm+exu+S4u+S9k+emgeatouaDheW9ou+8jCIKICAgICAgICAi4oCc5Y2B5Zub5LqU4oCd5pyf6Ze05bey6YCA6L+Y5LyB5LiaMTcy5Lq/5YWD44CC77yIW+azleayu+aXpeaKpV0oaHR0cHM6Ly93d3cubGVnYWxkYWlseS5jb20uY24vaW5kZXgvY29udGVudC8yMDI2LTEyLzA3L2NvbnRlbnRfOTUwMzYxOS5odG1sKe+9nDEy5pyIN+aXpeingeaKpe+8iSIpCmFzc2VydCBvbGQ2IGluIHMKcyA9IHMucmVwbGFjZShvbGQ2LCBuZXc2KQoKaW8ub3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMpCnByaW50KCJpdGVtcz0iLCBzdW0oMSBmb3IgbCBpbiBzLnNwbGl0KCJcbiIpIGlmIGwuc3RhcnRzd2l0aCgiLSAqKiIpKSk=
+# -*- coding: utf-8 -*-
+import io, sys
+p = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻早报_2026-12-07.md"
+s = io.open(p, encoding="utf-8").read()
+
+# 1) 宏观政策 追加涉企收费办法
+anchor = "- **国铁集团发布动车组列车计价新规"
+add = ("- **首部涉企收费规章落地，2027年1月1日起施行** 市场监管总局、财政部近日联合印发《涉企收费违法行为处理办法》，"
+       "全文十七条，是我国首部系统规制涉企收费违法行为的部门规章。办法将收费主体分为行政机关、事业单位、社会团体、特定领域经营者四类，"
+       "逐条列明禁止情形，明确禁止变相强制收费、转嫁收费、搭车收费；处理上先退费后处置，可责令改正、限期退还、警告并处十万元以下罚款。"
+       "“十四五”期间全国市场监管部门已退还企业172亿元。（[法治日报](https://www.legaldaily.com.cn/index/content/2026-12/07/content_9503619.html)｜12月7日见报）\n\n")
+assert anchor in s
+s = s.replace(anchor, add + anchor, 1)
+
+# 2) 国际新闻 追加特朗普
+anchor2 = "- **日本央行拟12月会议加息至1.5%**"
+add2 = ("- **特朗普敦促美联储大幅降息，称美国利率“过高”** 当地时间12月6日，美国总统特朗普在社交媒体发文批评美国利率过高，"
+        "将责任归咎于美联储，并敦促迅速大幅降息。他称美国目前不存在真正通胀、甚至出现通货紧缩，美联储政策导致住房市场陷入“停滞”，"
+        "强调需要的不是小幅降息而是大幅降息，并称“时间至关重要”。此番表态与市场对12月加息25个基点的押注方向相反。"
+        "（[央广网](https://www.cnr.cn/newscenter/sq/20261207/t20261207_527895107.shtml)｜12月7日）\n\n")
+assert anchor2 in s
+s = s.replace(anchor2, add2 + anchor2, 1)
+
+# 3) 速览第6条换为涉企收费规章
+old6 = ("6. **空客子公司欧航航材签约在广州白云机场综保区新建航材仓库**，面向华南航线提供航材仓储与配送。"
+        "（[东方财富](https://finance.eastmoney.com/a/202612073948653113.html)｜12月7日）")
+new6 = ("6. **首部涉企收费规章落地，2027年1月1日起施行。** 市场监管总局、财政部列明四类主体禁止情形，"
+        "“十四五”期间已退还企业172亿元。（[法治日报](https://www.legaldaily.com.cn/index/content/2026-12/07/content_9503619.html)｜12月7日见报）")
+assert old6 in s
+s = s.replace(old6, new6)
+
+io.open(p, "w", encoding="utf-8").write(s)
+print("items=", sum(1 for l in s.split("\n") if l.startswith("- **")))

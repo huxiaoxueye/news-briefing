@@ -1,1 +1,43 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi5Li65o6q5pa9IDM0IOi/veWKoOWPsOi0puihjO+8iOS4gOasoeaAp+WGmeWFpeiEmuacrO+8jOWGmeWujOWNs+WIoOS4jeW/heimge+8jOS/neeVmeWPr+WkjeeUqO+8ieOAgiIiIgppbXBvcnQgb3MKClAgPSBvcy5wYXRoLmpvaW4ob3MucGF0aC5kaXJuYW1lKG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKSksCiAgICAgICAgICAgICAgICAgIjA0X+aooeadvyIsICIwNF/plJnmg4Xlj7DotKYubWQiKQoKUk9XID0gKAogICAgInwgMzQgfCAqKuacgOS4pemHjeeahOi/n+WIsOiiq+mXuOmXqOmdmem7mOixgeWFje+8jOS4lOOAjOWKoOeyl+eahOihjOOAjeivu+S4jeWIsO+8muWHhuaXtueOh+Wvuei0puWbm+WkhOS/ruatoyoqICIKICAgICJ8IDIwMjYtMTItMDIgfCDotKjmjqfmgLvnm5EgfCAqKuW3suiQveWcsO+8iGBzZWxmY2hlY2sucHlgIHYyLjcg5aKe6YeP77yJKiogfCAiCiAgICAiMTItMDIg5Y2I5oqlIDEyOjAzOjU5IOWPqui3keS6hiBgLS1zdGFnZWDvvIxgLS1maW5pc2hgIOS7juacquaJp+ihjO+8jDE5OjQwOjQ5IOaJjeihpeaOqOKAlOKAlCIKICAgICIqKuivu+iAhei/nyA3IOWwj+aXtiAxMCDliIbmiY3mlLbliLDvvIzmmK8gMTIg5pyI5pyA5Lil6YeN55qE5LiA5qyh6L+f5YiwKirjgIIiCiAgICAi6ICM5aSN55uY5Y2h5oyH5qCH6KGo5YaZ44CMMS8x77yIMTI6MzAg5o6o6YCB77yM5a6I5pe277yJ44CN77yMYC0tb250aW1lYCDkuIDlj6Xor53kuI3or7TjgIIiCiAgICAi5p+l5LiL5Y675piv5Zub5Liq5Y+g5Yqg55qE5rSe77yM5q+P5LiA5Liq6YO96K6p44CM5pyA6K+l6KKr5oqT55qE5Lic6KW/44CN5oGw5aW96JC95Zyo5qOA5p+l5LmL5aSW77yaIgogICAgIioq4pGg5aSn6L+f5Yiw6KKr5Yik44CM5LiN5Yik44CNKirigJTigJTml6fniYggYGlmIGx0IDwgLTE4MCBvciBsdCA+IDE4MDogcmV0dXJuIE5vbmVg77yMIgogICAgIuS4gOS4qumXuOmXqOWQjOaXtuaMoeOAjOi3qOaXpe+8j+W9lemUmeOAjeS4juOAjOi/n+WIsOS4ieWwj+aXtuS7peS4iuOAje+8jDQzMCDliIbpkp/nm7TmjqXokL3liLAgTm9uZSDliIbmlK/vvIznrYnkuo7osYHlhY3jgIIiCiAgICAiKirpl7jpl6jmnKzkuLrpmLLor6/liKTvvIznu5PmnpzmiorlvZPlpKnmnIDkuKXph43nmoTov5/liLDmjKHlnKjkuobpl6jlpJbjgIIqKiAiCiAgICAiKirikaHliqDnspfljZXlhYPmoLzor7vkuI3liLAqKuKAlOKAlGByZS5tYXRjaChyXCIoXFxkKykvXCIsIGNvbHNbMV0pYCDljLnphY3kuI3liLAgYCoqMC8xKipg77yMIgogICAgIuiAjOWNoemHjOaBsOaBsOaKiuOAjOi/n+WIsOW+heabtOato+OAjeeahOihjOWKoOeyl+W8uuiwg++8jOaVtOihjOiiqyBgY29udGludWVgIOmdmem7mOi3s+i/h+OAgiIKICAgICIqKui2iuaYr+aDs+W8leS6uuazqOaEj+eahOihjO+8jOi2iuiiq+agvOW8j+aMoeWcqOajgOafpeS5i+Wklioq4oCU4oCU5LiO55WZ55eV5Y2VIDQuMSDnmoQgYCoqMzkqKmAg6K6p5q2j5YiZ6Kej5p6Q5aSx6LSl5piv5ZCM5LiA5Liq55eF44CCIgogICAgIioq4pGi5omr5YWo5paH5omA5pyJIGB8IDIwMjYtYCDooYwqKuKAlOKAlOaKiuWFreWIl+eahOOAjOS4iemXruiusOW9leOAjeS5n+W9k+aMh+agh+ihqOivu++8jOS4gOWPo+awlOaKpSA0MSDooYzjgIzliJfmlbDiiaA044CN77yM5Zmq5aOw6Laz5Lul5re55rKh55yf6Zeu6aKY44CCIgogICAgIioq4pGj5aSa56yUIGZpbmlzaCDml6Dms5Xlr7nlupTljaHph4zlk6rkuIDooYwqKuKAlOKAlOehrOWPlummlueslOS8muWQnuaOiSAxMS0yNiDmmZrmiqXnmoTnnJ/kuI3kuIDoh7TvvIjljaHorrAgMC8x44CB5pyr56yUIDIwOjU4IOWunuS4uuWHhuaXtu+8ie+8jCIKICAgICLnoazlj5bmnKvnrJTkvJrmioogMTItMDIg5pma5oql55qE5q2j5bi46KGM5ou/5Y675q+U6KGl57yW55qEIDIxOjI077yM5Yet56m66YCg5LiA5aSE5LiN5LiA6Ie044CCIgogICAgIuWPpuihpeOAjOi3s+i/h+eahOihjOW/hemhu+aKpeWHuuadpeOAje+8muaXp+eJiOWPquaKpeOAjOS4jeS4gOiHtOOAjeS4jeaKpeOAjOayoeeci+aIkOOAje+8jDkg6KGM6YeMIDYg6KGM6KKr5qC85byP5oyh5Zyo6Zeo5aSW5pe26L6T5Ye65LuN5piv44CM5YWxIDMg5aSE5LiN5LiA6Ie044CN77yMIgogICAgIioq55yL6LW35p2l5q+U5a6e6ZmF5pu05bmy5YeA4oCU4oCU6Z2Z6buY6Lez6L+H6K6p44CM5rKh5p+l5Yiw44CN5ZKM44CM5rKh6Zeu6aKY44CN6ZW/5b6X5LiA5qC3KirjgIIiCiAgICAi5bey5a6e546w77ya4pGgYF9qdWRnZV9vbnRpbWUoKWAg5aKeIGBzYW1lX2RheWAg5Y+C5pWw77yM6Leo5pel5Yik5a6a5o6S5Zyo566X5pyv6Ze46Zeo5LmL5YmN77yM6ZqU5pel5Y+R5biD5LiA5b6L5Yik6L+f77yMIgogICAgIuato+aWueWQkSA+MTgwIOWIhumSn+aUueWIpCAw77yI6LSf5pa55ZCR5LuN5LiN5Yik77yJ77yb4pGh5q2j5YiZ5YW86K6kIGAqKk4vTSoqYO+8m+KRouWPquaJq+OAjOS4gOOAgeacrOacn+S4ieS4quinguWvn+aMh+agh+OAjeiKgu+8myIKICAgICLikaPlkIzmnJ/lpJrnrJQgZmluaXNoIOaXtu+8jCoq5Lu75LiA56yU5LiO5Y2h6K6w5ZC75ZCI5Y2z6KeG5Li65LiA6Ie077yM5YWo5LiN5ZC75ZCI5omN5oqlKirvvJvikaRgLS1vbnRpbWVgIOaWsOWinuOAjE4g6KGM5pyq6IO95Yik5a6a44CN5q6177yM6YCQ6KGM5YaZ5piO5Y6f5Zug44CCIgogICAgIumqjOivge+8mioq5Lik57uE6L6555WM5qC35pys5YWxIDMzIOe7hOWFqOmAmui/hyoq77yIYHRlc3Rfb250aW1lMzQucHlgIDIyIOe7hO+8i2B0ZXN0X29udGltZTM0X3BhcnNlLnB5YCAxMSDnu4TvvInvvIwiCiAgICAi5ZCrIDEwIOe7hOW6lOS/neeVmeato+WQke+8iOaVtOeCue+8j+aZmiA5IOenku+8j+aXqeWPkSAyIOWIhu+8j+WKoOeyl+S4lOWHhuaXtu+8j+aZrumAmuWGmeazle+8j+ihpee8luihjO+8j2RyeS1ydW4g5LiOIGJsb2NrZWQg5LiN566XIGZpbmlzaO+8j+aXqeWPkeS4jeWIpO+8j+aXoCBmaW5pc2gg5LiN6K+v5oql77yJ77ybIgogICAgIuaOquaWvSAyNiDnmoTml6cgMTgg57uE5qC35pys6Zu257+75qGI77ybYC0tb250aW1lYCDkv67lpI3liY3miqXjgIwzIOWkhOS4jeS4gOiHtOOAje+8jOS/ruWkjeWQjioq5aaC5a6e5oql5Ye6IDEyLTAyIOWNiOaKpei/nyA0MzAg5YiG6ZKfKirvvIzlj6YgMTEg6KGM5piO56Gu5qCH5Li65pyq5Yik5a6a44CCIgogICAgIioq5qC35pys6Ieq6K+B5LiA5qyhKirvvJrpppbniYggMjIg57uE6YeMIDIg57uE5aSx6LSl77yM5YWo5piv5oiR5YaZ6ZSZ4oCU4oCU5LiA57uE5oqK44CM5qyh5pelIDA5OjAwIOihpeWPkeOAjeeahCBgc2FtZV9kYXlgIOWhq+aIkCBUcnVl77yMIgogICAgIuWPpuS4gOe7hOivr+S7peS4uuWQjOaXpSAwMjozMCDlr7kgMjE6MDAg6IO95Yik6L+f77yb6L+Z5Lik57uE5Y+N5YCS6YC85Ye65LqG44CM6Leo5pel5Yik5a6a5b+F6aG75o6S5Zyo566X5pyv6Ze46Zeo5LmL5YmN44CN6L+Z5Liq55yf6aG65bqP6ZSZ6K+v44CCIgogICAgIuS4juaOquaWvSAyNuOAgTMyIOWQjOadoe+8mioq5rWL5L6L5pys6Lqr5Lmf6aG75qC45a+5KiogfCIKKQoKcmF3ID0gb3BlbihQLCBlbmNvZGluZz0idXRmLTgiLCBuZXdsaW5lPSIiKS5yZWFkKCkKbmwgPSAiXHJcbiIgaWYgIlxyXG4iIGluIHJhdyBlbHNlICJcbiIKbGluZXMgPSByYXcuc3BsaXQobmwpCmlkeCA9IG5leHQoaSBmb3IgaSwgbCBpbiBlbnVtZXJhdGUobGluZXMpIGlmIGwuc3RhcnRzd2l0aCgifCAzMyB8IikpCmxpbmVzLmluc2VydChpZHggKyAxLCBST1cpCm9wZW4oUCwgInciLCBlbmNvZGluZz0idXRmLTgiLCBuZXdsaW5lPSIiKS53cml0ZShubC5qb2luKGxpbmVzKSkKcHJpbnQoImluc2VydGVkIGFmdGVyIGxpbmUiLCBpZHggKyAxKQ==
+# -*- coding: utf-8 -*-
+"""为措施 34 追加台账行（一次性写入脚本，写完即删不必要，保留可复用）。"""
+import os
+
+P = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                 "04_模板", "04_错情台账.md")
+
+ROW = (
+    "| 34 | **最严重的迟到被闸门静默豁免，且「加粗的行」读不到：准时率对账四处修正** "
+    "| 2026-12-02 | 质控总监 | **已落地（`selfcheck.py` v2.7 增量）** | "
+    "12-02 午报 12:03:59 只跑了 `--stage`，`--finish` 从未执行，19:40:49 才补推——"
+    "**读者迟 7 小时 10 分才收到，是 12 月最严重的一次迟到**。"
+    "而复盘卡指标表写「1/1（12:30 推送，守时）」，`--ontime` 一句话不说。"
+    "查下去是四个叠加的洞，每一个都让「最该被抓的东西」恰好落在检查之外："
+    "**①大迟到被判「不判」**——旧版 `if lt < -180 or lt > 180: return None`，"
+    "一个闸门同时挡「跨日／录错」与「迟到三小时以上」，430 分钟直接落到 None 分支，等于豁免。"
+    "**闸门本为防误判，结果把当天最严重的迟到挡在了门外。** "
+    "**②加粗单元格读不到**——`re.match(r\"(\\d+)/\", cols[1])` 匹配不到 `**0/1**`，"
+    "而卡里恰恰把「迟到待更正」的行加粗强调，整行被 `continue` 静默跳过。"
+    "**越是想引人注意的行，越被格式挡在检查之外**——与留痕单 4.1 的 `**39**` 让正则解析失败是同一个病。"
+    "**③扫全文所有 `| 2026-` 行**——把六列的「三问记录」也当指标表读，一口气报 41 行「列数≠4」，噪声足以淹没真问题。"
+    "**④多笔 finish 无法对应卡里哪一行**——硬取首笔会吞掉 11-26 晚报的真不一致（卡记 0/1、末笔 20:58 实为准时），"
+    "硬取末笔会把 12-02 晚报的正常行拿去比补编的 21:24，凭空造一处不一致。"
+    "另补「跳过的行必须报出来」：旧版只报「不一致」不报「没看成」，9 行里 6 行被格式挡在门外时输出仍是「共 3 处不一致」，"
+    "**看起来比实际更干净——静默跳过让「没查到」和「没问题」长得一样**。"
+    "已实现：①`_judge_ontime()` 增 `same_day` 参数，跨日判定排在算术闸门之前，隔日发布一律判迟，"
+    "正方向 >180 分钟改判 0（负方向仍不判）；②正则兼认 `**N/M**`；③只扫「一、本期三个观察指标」节；"
+    "④同期多笔 finish 时，**任一笔与卡记吻合即视为一致，全不吻合才报**；⑤`--ontime` 新增「N 行未能判定」段，逐行写明原因。"
+    "验证：**两组边界样本共 33 组全通过**（`test_ontime34.py` 22 组＋`test_ontime34_parse.py` 11 组），"
+    "含 10 组应保留正向（整点／晚 9 秒／早发 2 分／加粗且准时／普通写法／补编行／dry-run 与 blocked 不算 finish／早发不判／无 finish 不误报）；"
+    "措施 26 的旧 18 组样本零翻案；`--ontime` 修复前报「3 处不一致」，修复后**如实报出 12-02 午报迟 430 分钟**，另 11 行明确标为未判定。"
+    "**样本自证一次**：首版 22 组里 2 组失败，全是我写错——一组把「次日 09:00 补发」的 `same_day` 填成 True，"
+    "另一组误以为同日 02:30 对 21:00 能判迟；这两组反倒逼出了「跨日判定必须排在算术闸门之前」这个真顺序错误。"
+    "与措施 26、32 同条：**测例本身也须核对** |"
+)
+
+raw = open(P, encoding="utf-8", newline="").read()
+nl = "\r\n" if "\r\n" in raw else "\n"
+lines = raw.split(nl)
+idx = next(i for i, l in enumerate(lines) if l.startswith("| 33 |"))
+lines.insert(idx + 1, ROW)
+open(P, "w", encoding="utf-8", newline="").write(nl.join(lines))
+print("inserted after line", idx + 1)

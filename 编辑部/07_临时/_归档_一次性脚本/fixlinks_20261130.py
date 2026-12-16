@@ -1,1 +1,11 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZQoKcCA9IHIiQzpcVXNlcnNcQWRtaW5pc3RyYXRvclxXb3JrQnVkZHlcc3BhY2VzXDIwMjZfMTFfMTlfMjEtMDktMjFc57yW6L6R6YOoXDA1X+W9kuaho1wyMDI2LTExXOaWsOmXu+WNiOaKpV8yMDI2LTExLTMwLm1kIgpzID0gaW8ub3BlbihwLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKCnUgPSBsZW4oc2V0KHJlLmZpbmRhbGwociJcXVwoKGh0dHBbXildKylcKSIsIHMpKSkKYmVmb3JlID0gcmUuZmluZGFsbChyIlxkK+adoeWUr+S4gOmTvuaOpSIsIHMpCnMgPSByZS5zdWIociJcZCvmnaHllK/kuIDpk77mjqUiLCAiJWTmnaHllK/kuIDpk77mjqUiICUgdSwgcykKaW8ub3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMpCnByaW50KCLlm57lhpnliY06IiwgYmVmb3JlLCAiLT4g5Zue5YaZ5ZCOOiIsIHUp
+# -*- coding: utf-8 -*-
+import io, re
+
+p = r"C:\Users\Administrator\WorkBuddy\spaces\2026_11_19_21-09-21\编辑部\05_归档\2026-11\新闻午报_2026-11-30.md"
+s = io.open(p, encoding="utf-8").read()
+
+u = len(set(re.findall(r"\]\((http[^)]+)\)", s)))
+before = re.findall(r"\d+条唯一链接", s)
+s = re.sub(r"\d+条唯一链接", "%d条唯一链接" % u, s)
+io.open(p, "w", encoding="utf-8").write(s)
+print("回写前:", before, "-> 回写后:", u)

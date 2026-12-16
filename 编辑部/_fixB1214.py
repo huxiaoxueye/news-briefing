@@ -1,1 +1,18 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnA9JzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+WNiOaKpV8yMDI2LTEyLTE0Lm1kJwpsaW5lcz1pby5vcGVuKHAsZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpLnNwbGl0KCdcbicpCm91dD1bXQpmb3IgbG4gaW4gbGluZXM6CiAgICAjIOmAn+iniDE6IDc1LT48NzAKICAgIGlmIGxuLnN0YXJ0c3dpdGgoJzEuICoqT3BlbkFJ5Y+R5biDR1BULTYuMyBBc3RyYScpOgogICAgICAgIGxuPScxLiAqKk9wZW5BSeWPkeW4g0dQVC02LjMgQXN0cmHvvJrljp/nlJ/pn7Pop4bpopHnkIbop6PjgIHmjIHkuYXmjqjnkIbmnIDplb8yNOWwj+aXtu+8jOS7mOi0uemineW6puaPkOWNhzPlgI3jgIIqKiBBUEnku7fmoLzkuI3lj5jvvIzkuIrkuIvmlofnqpflj6MxMDXkuId0b2tlbuOAgu+8iFtJVOaXtuS7o+e9kcK3572R5piT5Y+3XShodHRwczovL3d3dy4xNjMuY29tL2R5L2FydGljbGUvTEUzQ1NEMTIwNTUyN1BNVS5odG1sKe+9nDEy5pyIMTTml6XvvIknCiAgICAjIOmAn+iniDM6IDczLT48NzAKICAgIGVsaWYgbG4uc3RhcnRzd2l0aCgnMy4gKipB6IKh5Y2I55uY5LiJ5aSn5oyH5pWw6ZuG5L2T5LiK5raoJyk6CiAgICAgICAgbG49JzMuICoqQeiCoeWNiOebmOmbhuS9k+S4iua2qO+8muayquaMh+a2qDAuMDMl5oqlMzYzMC4xMOeCue+8jOa3seaIkOaMh+a2qDAuNzIl44CCKiog5Yib5Lia5p2/5oyH5raoMC4zMiXvvIznp5HliJs1MOi3jDEuMTYl77yM5Y2K5pel5oiQ5LqkOTkxM+S6v+OAgu+8iFvph5Hono3nlYxdKGh0dHBzOi8vc3RvY2suanJqLmNvbS5jbi8yMDI2LzEyLzE0MTEzMzU5NDg5MDk1LnNodG1sKe+9nDEy5pyIMTTml6UxMTozMO+8iScKICAgICMg6YCf6KeINzogNzQtPjw3MAogICAgZWxpZiBsbi5zdGFydHN3aXRoKCc3LiAqKk9wZW5BSeWcqOWNjummluWutuWunuS9k+WFrOWPuCcpOgogICAgICAgIGxuPSc3LiAqKk9wZW5BSeWcqOWNjummluWutuWunuS9k+WFrOWPuOiQveaIt+S4iua1t+iHqui0uOWMuu+8jOazqOWGjOi1hOacrDUw5LiH5YWD44CCKiog5aWl6ZO+5L6b5bqU6ZO+55SxT0FJIEludGVybmF0aW9uYWzlhajotYTmjIHogqHvvIzluIPlsYDova/ku7blvIDlj5HkuI7noazku7bplIDllK7jgILvvIhb5Lic5pa56LSi5a+MXShodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjE0Mzk1NDU1NDE2OS5odG1sKe+9nDEy5pyIMTTml6UxMToyNO+8iScKICAgIG91dC5hcHBlbmQobG4pCmlvLm9wZW4ocCwndycsZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUoJ1xuJy5qb2luKG91dCkpCnByaW50KCdkb25lJykK
+# -*- coding: utf-8 -*-
+import io
+p='05_归档/2026-12/新闻午报_2026-12-14.md'
+lines=io.open(p,encoding='utf-8').read().split('\n')
+out=[]
+for ln in lines:
+    # 速览1: 75-><70
+    if ln.startswith('1. **OpenAI发布GPT-6.3 Astra'):
+        ln='1. **OpenAI发布GPT-6.3 Astra：原生音视频理解、持久推理最长24小时，付费额度提升3倍。** API价格不变，上下文窗口105万token。（[IT时代网·网易号](https://www.163.com/dy/article/LE3CSD1205527PMU.html)｜12月14日）'
+    # 速览3: 73-><70
+    elif ln.startswith('3. **A股午盘三大指数集体上涨'):
+        ln='3. **A股午盘集体上涨：沪指涨0.03%报3630.10点，深成指涨0.72%。** 创业板指涨0.32%，科创50跌1.16%，半日成交9913亿。（[金融界](https://stock.jrj.com.cn/2026/12/14113359489095.shtml)｜12月14日11:30）'
+    # 速览7: 74-><70
+    elif ln.startswith('7. **OpenAI在华首家实体公司'):
+        ln='7. **OpenAI在华首家实体公司落户上海自贸区，注册资本50万元。** 奥链供应链由OAI International全资持股，布局软件开发与硬件销售。（[东方财富](https://finance.eastmoney.com/a/202612143954554169.html)｜12月14日11:24）'
+    out.append(ln)
+io.open(p,'w',encoding='utf-8').write('\n'.join(out))
+print('done')

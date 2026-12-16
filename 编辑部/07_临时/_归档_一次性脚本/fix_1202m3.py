@@ -1,1 +1,13 @@
-aW1wb3J0IHJlCnAgPSAiQzovVXNlcnMvQWRtaW5pc3RyYXRvci9Xb3JrQnVkZHkvc3BhY2VzLzIwMjZfMTFfMTlfMjEtMDktMjEv57yW6L6R6YOoLzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+WNiOaKpV8yMDI2LTEyLTAyLm1kIgpzID0gb3BlbihwLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKCmFuY2hvciA9ICItICoq5LyY5b+F6YCJV2Fsa2VyIFMz5Y+R5biD77yM56uv5L6n566X5YqbMjA3MFRPUFPovoPkuIrku6Pmj5DljYc16IezNuWAjSoq77yaMTHmnIgyOeaXpeWPkeW4g++8jOaQrei9veWFrOWPuOensOS4uuWFqOeQg+mmluS4quS6uuW9ouacuuWZqOS6uue6r+inhuinieepuumXtOaZuuiDveaWueahiOOAguivpeacuuWei+S4u+aJk+W3peWOguWcuuaZr+S7u+WKoeaJp+ihjO+8jOWFt+S9k+S6pOS7mOaVsOmHj+S4juWuouaIt+WQjeWNleacquaKq+mcsuOAgu+8iOadpea6kO+8mlvohb7orq/mlrDpl7tdKGh0dHBzOi8vbmV3cy5xcS5jb20vcmFpbi9hLzIwMjYxMjAyQTA3N0FXMDAp772c5Y+R5biD77yaMTLmnIgy5pel77yJIgphc3NlcnQgYW5jaG9yIGluIHMKYWRkID0gIlxuXG4tICoq6YeR5Yqb5rC456OB5YW36Lqr5py65Zmo5Lq655S15py66L2s5a2Q5qih57uE6I6356eR5oqA5YWs5Y+45a6a54K577yM5bey6L+b5YWl54is5Z2h5LiK6YePKirvvJrlhazlj7jlnKjmipXotYTogIXlhbPns7vmtLvliqjorrDlvZXooajkuK3miqvpnLLvvIzor6Xkuqflk4HliqDlt6Xnsr7luqblt7Lovr7lvq7nsbPnuqfvvIznm67liY3lt7Lojrfpobnnm67lrprngrnlubbmjInlrqLmiLforqLljZXniKzlnaHjgILnjrDmnInno4HkvZPkuqfog7005LiH5ZCo77yP5bm077yMMjAyN+W5tOWwhuWFt+WkhzXkuIflkKjlrp7pmYXkuqfog73vvIwyMDI35bm05pyr5oC75Lqn6IO95pyJ5pyb5o+Q5Y2H6IezNuS4h+WQqO+8j+W5tOOAgu+8iOadpea6kO+8mlvohb7orq/mlrDpl7tdKGh0dHBzOi8vZ3UucXEuY29tL3Jlc291cmNlcy9zaHkvbmV3cy9kZXRhaWwtdjIvaW5kZXguaHRtbD90PTEjL2luZGV4P190ZW50cmVlc190cmFucz0wJmlkPVNOMjAyNjEyMDExNzQ2MjI5OGQzZDdlNCnvvZzlj5HluIPvvJoxMuaciDHml6XvvIkiCnMgPSBzLnJlcGxhY2UoYW5jaG9yLCBhbmNob3IgKyBhZGQpCgp1cmxzID0gc29ydGVkKHNldChyZS5maW5kYWxsKHIiXF1cKChodHRwW14pXSspXCkiLCBzKSkpCnMgPSByZS5zdWIociLvvIhcZCvmnaHllK/kuIDpk77mjqXlnYfov5Tlm54gMjAw77yJIiwgIu+8iCVk5p2h5ZSv5LiA6ZO+5o6l5Z2H6L+U5ZueIDIwMO+8iSIgJSBsZW4odXJscyksIHMpCm9wZW4ocCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzKQpwcmludCgidW5pcXVlIiwgbGVuKHVybHMpLCAi6YeR5YqbIiwgcy5jb3VudCgi6YeR5Yqb5rC456OBIikp
+import re
+p = "C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻午报_2026-12-02.md"
+s = open(p, encoding='utf-8').read()
+
+anchor = "- **优必选Walker S3发布，端侧算力2070TOPS较上代提升5至6倍**：11月29日发布，搭载公司称为全球首个人形机器人纯视觉空间智能方案。该机型主打工厂场景任务执行，具体交付数量与客户名单未披露。（来源：[腾讯新闻](https://news.qq.com/rain/a/20261202A077AW00)｜发布：12月2日）"
+assert anchor in s
+add = "\n\n- **金力永磁具身机器人电机转子模组获科技公司定点，已进入爬坡上量**：公司在投资者关系活动记录表中披露，该产品加工精度已达微米级，目前已获项目定点并按客户订单爬坡。现有磁体产能4万吨／年，2027年将具备5万吨实际产能，2027年末总产能有望提升至6万吨／年。（来源：[腾讯新闻](https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&id=SN2026120117462298d3d7e4)｜发布：12月1日）"
+s = s.replace(anchor, anchor + add)
+
+urls = sorted(set(re.findall(r"\]\((http[^)]+)\)", s)))
+s = re.sub(r"（\d+条唯一链接均返回 200）", "（%d条唯一链接均返回 200）" % len(urls), s)
+open(p, 'w', encoding='utf-8').write(s)
+print("unique", len(urls), "金力", s.count("金力永磁"))

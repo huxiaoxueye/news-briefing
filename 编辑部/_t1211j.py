@@ -1,1 +1,32 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZSwgc3lzCnN5cy5wYXRoLmluc2VydCgwLCAnLicpCmZyb20gdGV4dG1ldHJpYyBpbXBvcnQgcGxhaW5fbGVuCgpwID0gJzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+aXqeaKpV8yMDI2LTEyLTExLm1kJwp0ID0gaW8ub3BlbihwLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKCkQgPSAoJy0gKirkuJbnlYzpppbkuKozNTDlhYbnk6bljovnvKnnqbrmsJTlgqjog73nlLXnq5ki6IO95YKo5LiA5Y+3IuWcqOWxseS4nOazsOWuieW5tue9kSoq77ya5Lit5Zu96IO95bu6MTLmnIgxMOaXpeWuo+W4g++8jCcKICAgICAn6aG555uu5oC75oqV6LWEMjHkur/lhYPjgIHlu7ox5Y+wMzUw5YWG55Om55uQ56m05Z6L6Z2e6KGl54eD5byP5py657uE77yM5YKo6IO9OOWwj+aXtuOAgemHiuiDvTTlsI/ml7bvvIwnCiAgICAgJ+ezu+e7n+e7vOWQiOaViOeOh+i2hTcwJe+8jOW5tOWPkeeUtTQuNjTkur/ljYPnk6bml7bjgIHlj6/mu6HotrMyMOS4h+aIt+WutuW6reeUqOeUte+8jOWFs+mUruiuvuWkhzEwMCXlm73kuqfljJbjgIInCiAgICAgJ++8iOadpea6kO+8mlvnp5HmioDml6XmiqVdKGh0dHBzOi8vd3d3LnN0ZGFpbHkuY29tL3dlYi9nZHh3LzIwMjYtMTIvMTAvY29udGVudF82Mjc5MjQuaHRtbCnvvZwxMuaciDEw5pel77yJJykKCnByaW50KCdEIOadoScsIHBsYWluX2xlbihEKSkKCmxpbmVzID0gdC5zcGxpdCgnXG4nKQppNCA9IG5leHQoaSBmb3IgaSwgbCBpbiBlbnVtZXJhdGUobGluZXMpIGlmIGwuc3RhcnRzd2l0aCgnIyMg5Zub44CB6KGM5Lia5Yqo5oCBJykpCmo0ID0gaTQgKyAxCndoaWxlIG5vdCBsaW5lc1tqNF0uc3RhcnRzd2l0aCgnLS0tJyk6CiAgICBqNCArPSAxCms0ID0gajQgLSAxCndoaWxlIGxpbmVzW2s0XS5zdHJpcCgpID09ICcnOgogICAgazQgLT0gMQpsaW5lcy5pbnNlcnQoazQgKyAxLCAnJykKbGluZXMuaW5zZXJ0KGs0ICsgMiwgRCkKCnQyID0gJ1xuJy5qb2luKGxpbmVzKQp1cmxzID0gcmUuZmluZGFsbChyJ1xdXCgoaHR0cHM/Oi8vW14pXHNdKylcKScsIHQyKQp1bmlxID0gbGVuKHNldCh1cmxzKSkKdDIgPSByZS5zdWIocifvvIhcZCvmnaHllK/kuIDpk77mjqXlnYfov5Tlm54gMjAw77yJJywgJ++8iCVk5p2h5ZSv5LiA6ZO+5o6l5Z2H6L+U5ZueIDIwMO+8iScgJSB1bmlxLCB0MikKaW8ub3BlbihwLCAndycsIGVuY29kaW5nPSd1dGYtOCcsIG5ld2xpbmU9J1xuJykud3JpdGUodDIpCnByaW50KCfmnaHnm64nLCBsZW4ocmUuZmluZGFsbChyJ14tIFwqXConLCB0MiwgZmxhZ3M9cmUuTSkpLCAn6ZO+5o6lJywgbGVuKHVybHMpLCAn5ZSv5LiAJywgdW5pcSk=
+# -*- coding: utf-8 -*-
+import io, re, sys
+sys.path.insert(0, '.')
+from textmetric import plain_len
+
+p = '05_归档/2026-12/新闻早报_2026-12-11.md'
+t = io.open(p, encoding='utf-8').read()
+
+D = ('- **世界首个350兆瓦压缩空气储能电站"能储一号"在山东泰安并网**：中国能建12月10日宣布，'
+     '项目总投资21亿元、建1台350兆瓦盐穴型非补燃式机组，储能8小时、释能4小时，'
+     '系统综合效率超70%，年发电4.64亿千瓦时、可满足20万户家庭用电，关键设备100%国产化。'
+     '（来源：[科技日报](https://www.stdaily.com/web/gdxw/2026-12/10/content_627924.html)｜12月10日）')
+
+print('D 条', plain_len(D))
+
+lines = t.split('\n')
+i4 = next(i for i, l in enumerate(lines) if l.startswith('## 四、行业动态'))
+j4 = i4 + 1
+while not lines[j4].startswith('---'):
+    j4 += 1
+k4 = j4 - 1
+while lines[k4].strip() == '':
+    k4 -= 1
+lines.insert(k4 + 1, '')
+lines.insert(k4 + 2, D)
+
+t2 = '\n'.join(lines)
+urls = re.findall(r'\]\((https?://[^)\s]+)\)', t2)
+uniq = len(set(urls))
+t2 = re.sub(r'（\d+条唯一链接均返回 200）', '（%d条唯一链接均返回 200）' % uniq, t2)
+io.open(p, 'w', encoding='utf-8', newline='\n').write(t2)
+print('条目', len(re.findall(r'^- \*\*', t2, flags=re.M)), '链接', len(urls), '唯一', uniq)

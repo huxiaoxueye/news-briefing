@@ -1,1 +1,49 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi562J5b6F5pyf5beu6ZuGIHYy77ya5oyJ5qCH6aKY5YWz6ZSu6K+N5LiO5oiQ56i/5q2j5paH5q+U5a+577yM6YG/5YWNIFVSTCDliKTph43nmoTlgYfpmLPmgKciIiIKaW1wb3J0IHJlLCBpbwoKRU0gPSByIkM6L1VzZXJzL0FkbWluaXN0cmF0b3IvV29ya0J1ZGR5L3NwYWNlcy8yMDI2XzExXzE5XzIxLTA5LTIxL+e8lui+kemDqC9fZW0xMjEydzgudHh0IgpNRCA9IHIiQzovVXNlcnMvQWRtaW5pc3RyYXRvci9Xb3JrQnVkZHkvc3BhY2VzLzIwMjZfMTFfMTlfMjEtMDktMjEv57yW6L6R6YOoLzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+aXqeaKpV8yMDI2LTEyLTEyLm1kIgoKbWQgPSBpby5vcGVuKE1ELCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKIyDmraPmlofljrvpk77mjqXjgIHljrvmoIfngrnvvIzkvpvlhbPplK7or43lkb3kuK0KcGxhaW4gPSByZS5zdWIociJodHRwcz86Ly9cUysiLCAiIiwgbWQpCnBsYWluID0gcmUuc3ViKHIiW1xz77yM44CC77yb44CB77ya77yI77yJKCnjgIrjgIvigJzigJ1cIid8772cwrdcLeKAlF0iLCAiIiwgcGxhaW4pCgp0eHQgPSBpby5vcGVuKEVNLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKYmxvY2tzID0gcmUuc3BsaXQociJcbig/PVxzKlxkK1wuXHMpIiwgdHh0KQoKZGVmIGtleV90b2tlbnModCk6CiAgICAjIOWPluagh+mimOS4rSAyIOWtl+S7peS4iueahOi/nue7reS4reaWhy/mlbDlrZcv6Iux5paH54mH5q615L2c5Li65ZG95Lit5o6i6ZKICiAgICByZXR1cm4gW3MgZm9yIHMgaW4gcmUuZmluZGFsbChyIltcdTRlMDAtXHU5ZmE1QS1aYS16MC05XXsyLH0iLCB0KSBpZiBsZW4ocykgPj0gMl0KCnJvd3MgPSBbXQpmb3IgYiBpbiBibG9ja3M6CiAgICBtID0gcmUuc2VhcmNoKHIi44CQKFxkezJ9LVxkezJ9KVxzKyhcZHsyfSk6KFxkezJ9KeOAkSIsIGIpCiAgICBpZiBub3QgbToKICAgICAgICBjb250aW51ZQogICAgZCwgaGgsIG1tID0gbS5ncm91cCgxKSwgaW50KG0uZ3JvdXAoMikpLCBpbnQobS5ncm91cCgzKSkKICAgIGlmIGQgIT0gIjEyLTEyIiBvciBoaCA8IDUgb3IgKGhoID09IDUgYW5kIG1tIDwgMzApOgogICAgICAgIGNvbnRpbnVlCiAgICBsaW5rID0gcmUuc2VhcmNoKHIiKGh0dHBzPzovL1xTKykiLCBiKQogICAgdGl0bGUgPSBiLnNwbGl0KCLjgIDjgJAiKVswXQogICAgdGl0bGUgPSByZS5zdWIociJeXHMqXGQrXC5ccyoiLCAiIiwgdGl0bGUpLnN0cmlwKCkKICAgIGlmICLono3otYTlh4AiIGluIHRpdGxlIG9yICLono3otYTkvZnpop0iIGluIHRpdGxlOgogICAgICAgIGNvbnRpbnVlCiAgICBpZiBub3QgbGluazoKICAgICAgICBjb250aW51ZQogICAgdG9rcyA9IGtleV90b2tlbnModGl0bGUpCiAgICBpZiBub3QgdG9rczoKICAgICAgICBjb250aW51ZQogICAgaGl0ID0gc3VtKDEgZm9yIHQgaW4gdG9rcyBpZiB0IGluIHBsYWluKQogICAgcmF0aW8gPSBoaXQgLyBsZW4odG9rcykKICAgIHJvd3MuYXBwZW5kKChyYXRpbywgZiJ7ZH0ge2hoOjAyZH06e21tOjAyZH0iLCB0aXRsZSwgbGluay5ncm91cCgxKS5zdHJpcCgpLCBoaXQsIGxlbih0b2tzKSkpCgpyb3dzLnNvcnQoa2V5PWxhbWJkYSByOiByWzBdKQpwcmludCgi5YCZ6YCJ77yI6KaG55uW546HPDAuNiDop4bkuLrnlpHkvLzmnKrov5vnqL/vvInvvJoiKQpuID0gMApmb3IgcmF0aW8sIHQsIHRpLCB1LCBoaXQsIHRvdCBpbiByb3dzOgogICAgaWYgcmF0aW8gPCAwLjY6CiAgICAgICAgbiArPSAxCiAgICAgICAgcHJpbnQoIiUuMmYgJXMgfCAlcyAgWyVkLyVkXVxuICAgICVzIiAlIChyYXRpbywgdCwgdGksIGhpdCwgdG90LCB1KSkKcHJpbnQoIlxu5ZCI6K6h55aR5Ly85pyq6L+b56i/ICVkIOadoSAvIOWFqOmDqOeql+WPo+WGhSAlZCDmnaEiICUgKG4sIGxlbihyb3dzKSkpCg==
+# -*- coding: utf-8 -*-
+"""等待期差集 v2：按标题关键词与成稿正文比对，避免 URL 判重的假阳性"""
+import re, io
+
+EM = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/_em1212w8.txt"
+MD = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻早报_2026-12-12.md"
+
+md = io.open(MD, encoding="utf-8").read()
+# 正文去链接、去标点，供关键词命中
+plain = re.sub(r"https?://\S+", "", md)
+plain = re.sub(r"[\s，。；、：（）()《》“”\"'|｜·\-—]", "", plain)
+
+txt = io.open(EM, encoding="utf-8").read()
+blocks = re.split(r"\n(?=\s*\d+\.\s)", txt)
+
+def key_tokens(t):
+    # 取标题中 2 字以上的连续中文/数字/英文片段作为命中探针
+    return [s for s in re.findall(r"[\u4e00-\u9fa5A-Za-z0-9]{2,}", t) if len(s) >= 2]
+
+rows = []
+for b in blocks:
+    m = re.search(r"【(\d{2}-\d{2})\s+(\d{2}):(\d{2})】", b)
+    if not m:
+        continue
+    d, hh, mm = m.group(1), int(m.group(2)), int(m.group(3))
+    if d != "12-12" or hh < 5 or (hh == 5 and mm < 30):
+        continue
+    link = re.search(r"(https?://\S+)", b)
+    title = b.split("　【")[0]
+    title = re.sub(r"^\s*\d+\.\s*", "", title).strip()
+    if "融资净" in title or "融资余额" in title:
+        continue
+    if not link:
+        continue
+    toks = key_tokens(title)
+    if not toks:
+        continue
+    hit = sum(1 for t in toks if t in plain)
+    ratio = hit / len(toks)
+    rows.append((ratio, f"{d} {hh:02d}:{mm:02d}", title, link.group(1).strip(), hit, len(toks)))
+
+rows.sort(key=lambda r: r[0])
+print("候选（覆盖率<0.6 视为疑似未进稿）：")
+n = 0
+for ratio, t, ti, u, hit, tot in rows:
+    if ratio < 0.6:
+        n += 1
+        print("%.2f %s | %s  [%d/%d]\n    %s" % (ratio, t, ti, hit, tot, u))
+print("\n合计疑似未进稿 %d 条 / 全部窗口内 %d 条" % (n, len(rows)))

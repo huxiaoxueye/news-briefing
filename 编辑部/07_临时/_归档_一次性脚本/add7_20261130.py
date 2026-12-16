@@ -1,1 +1,16 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gciJDOi9Vc2Vycy9BZG1pbmlzdHJhdG9yL1dvcmtCdWRkeS9zcGFjZXMvMjAyNl8xMV8xOV8yMS0wOS0yMS/nvJbovpHpg6gvMDVf5b2S5qGjLzIwMjYtMTEv5paw6Ze75Y2I5oqlXzIwMjYtMTEtMzAubWQiCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQoKYW5jaG9yID0gIi0gKirkurrmsJHluIHlr7nnvo7lhYPkuK3pl7Tku7cxMeaciDMw5pel5oqlNi43MDgwIgphZGQgPSAiIiItICoq6K+B55uR5LyaMTHmnIgzMOaXpeaKq+mcsu+8jOS7iuW5tOS7peadpeWFrOWLn+WfuumHkeOAgeWIuOWVhuiHquiQpeOAgeWFu+iAgemHkeOAgeS/nemZqei1hOmHkeetieacuuaehOaKlei1hOiAheS4juS4remVv+acn+i1hOmHkeWQiOiuoeWHgOS5sOWFpUHogqHov5E4NTAw5Lq/5YWD77yM5YW25LitMTDmnIjliJ3ku6XmnaXpgIblir/lh4DkubDlhaXnuqYyODAw5Lq/5YWD44CCKiog55uR566h6YOo6Zeo56ew55u45YWz6LWE6YeR5Zyo5biC5Zy65rOi5Yqo5pyf6Ze05oyB57ut5Y+R5oyl56iz5a6a5L2c55So44CC77yI5p2l5rqQ77yaW+i0ouiBlOekvl0oaHR0cHM6Ly93d3cuY2xzLmNuL2RldGFpbC8yNTQ3ODg3Ke+9nOaXtumXtO+8mjEx5pyIMzDml6UxMuaXtu+8iQoKIiIiCmFzc2VydCBhbmNob3IgaW4gcywgImFuY2hvciBtaXNzaW5nIgphc3NlcnQgIui/kTg1MDDkur/lhYMiIG5vdCBpbiBzLCAiYWxyZWFkeSBhZGRlZCIKcyA9IHMucmVwbGFjZShhbmNob3IsIGFkZCArIGFuY2hvciwgMSkKCmlvLm9wZW4ocCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZShzKQpwcmludCgiT0ssIGxlbjoiLCBsZW4ocykp
+# -*- coding: utf-8 -*-
+import io
+
+p = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-11/新闻午报_2026-11-30.md"
+s = io.open(p, encoding="utf-8").read()
+
+anchor = "- **人民币对美元中间价11月30日报6.7080"
+add = """- **证监会11月30日披露，今年以来公募基金、券商自营、养老金、保险资金等机构投资者与中长期资金合计净买入A股近8500亿元，其中10月初以来逆势净买入约2800亿元。** 监管部门称相关资金在市场波动期间持续发挥稳定作用。（来源：[财联社](https://www.cls.cn/detail/2547887)｜时间：11月30日12时）
+
+"""
+assert anchor in s, "anchor missing"
+assert "近8500亿元" not in s, "already added"
+s = s.replace(anchor, add + anchor, 1)
+
+io.open(p, "w", encoding="utf-8").write(s)
+print("OK, len:", len(s))

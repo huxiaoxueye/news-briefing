@@ -1,1 +1,15 @@
-aW1wb3J0IHN5cywganNvbgpzeXMucGF0aC5pbnNlcnQoMCwnLicpCmltcG9ydCBjbmZlZWQgYXMgQwoKZGVmIHEoa2V5LCBuPTgpOgogICAgZCA9IEMuX3Bvc3QoeyJzZURhdGUiOiIyMDI2LTEyLTEwfjIwMjYtMTItMTEiLCJzZWFyY2hrZXkiOmtleSwicGFnZU51bSI6MX0pCiAgICBhbm5zID0gKGQgb3Ige30pLmdldCgiYW5ub3VuY2VtZW50cyIpIG9yIFtdCiAgICBwcmludCgiPT09ICVzICB0b3RhbD0lcyIgJSAoa2V5LCAoZCBvciB7fSkuZ2V0KCJ0b3RhbFJlY29yZE51bSIpKSkKICAgIGZvciBhIGluIGFubnNbOm5dOgogICAgICAgIHQgPSBDLmNsZWFuKGEuZ2V0KCJhbm5vdW5jZW1lbnRUaXRsZSIsIiIpKQogICAgICAgIHByaW50KCIgICIsIGEuZ2V0KCJzZWNDb2RlIiksIGEuZ2V0KCJzZWNOYW1lIiksIGEuZ2V0KCJhbm5vdW5jZW1lbnRUaW1lIikgYW5kIEMuX2ZtdChhLmdldCgiYW5ub3VuY2VtZW50VGltZSIpKSBpZiBoYXNhdHRyKEMsJ19mbXQnKSBlbHNlIGEuZ2V0KCJhbm5vdW5jZW1lbnRUaW1lIiksIHRbOjYwXSkKICAgICAgICBwcmludCgiICAgICAiLCBDLlBERl9CQVNFICsgYS5nZXQoImFkanVuY3RVcmwiLCIiKSkKCmZvciBrIGluIHN5cy5hcmd2WzE6XToKICAgIHEoaykK
+import sys, json
+sys.path.insert(0,'.')
+import cnfeed as C
+
+def q(key, n=8):
+    d = C._post({"seDate":"2026-12-10~2026-12-11","searchkey":key,"pageNum":1})
+    anns = (d or {}).get("announcements") or []
+    print("=== %s  total=%s" % (key, (d or {}).get("totalRecordNum")))
+    for a in anns[:n]:
+        t = C.clean(a.get("announcementTitle",""))
+        print("  ", a.get("secCode"), a.get("secName"), a.get("announcementTime") and C._fmt(a.get("announcementTime")) if hasattr(C,'_fmt') else a.get("announcementTime"), t[:60])
+        print("     ", C.PDF_BASE + a.get("adjunctUrl",""))
+
+for k in sys.argv[1:]:
+    q(k)

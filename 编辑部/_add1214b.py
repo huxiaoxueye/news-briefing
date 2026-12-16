@@ -1,1 +1,17 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KcCA9ICcwNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vml6nmiqVfMjAyNi0xMi0xNC5tZCcKdCA9IG9wZW4ocCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCgppdGVtX2EgPSAnLSAqKuW5v+S4nOWJjTEx5Liq5pyI5aSW6LS46aaW56C0MTDkuIfkur/lhYPvvIzlkIzmr5Tlop7plb8yNS43JSoq77ya5rW35YWz5oC7572y5bm/5Lic5YiG572y5pWw5o2u5pi+56S677yM5LuK5bm05YmNMTHkuKrmnIjlub/kuJzlpJbotLjov5vlh7rlj6MxMC44MeS4h+S6v+WFg++8jOWQjOavlOWinumVvzI1Ljcl77yM5Y2g5YWo5Zu96L+b5Ye65Y+j5oC75YC855qEMjEuNyXjgIHmj5DljYcwLjjkuKrnmb7liIbngrnvvIzmiJDkuLrlhajlm73pppbkuKrlpJbotLjop4TmqKHnqoHnoLQxMOS4h+S6v+WFg+eahOecgeS7veOAguWFtuS4reacuueUteS6p+WTgeWHuuWPozQuNeS4h+S6v+WFg+OAgeWinumVvzE5LjYl77yM5Y2g5Ye65Y+j5oC75YC8NzAuOSXvvJvmnInov5vlh7rlj6Plrp7nu6nkvIHkuJrovr4yMS4x5LiH5a6244CB5aKe5YqgMzAuOSXjgILvvIjmnaXmupDvvJpb5Lq65rCR5pel5oql5rW35aSW54mIXShodHRwczovL3BhcGVyLnBlb3BsZS5jb20uY24vcm1yYmh3Yi9wYy9jb250ZW50LzIwMjYxMi8xNC9jb250ZW50XzMwMTk2MjIwLmh0bWwp772c5Y+R5biD77yaMTLmnIgxNOaXpe+8iScKYW5jaG9yX2EgPSAnLSAqKuWJjTEx5pyI6KW/6YOo6ZmG5rW35paw6YCa6YGT6L+b5Ye65Y+jOTY3NS4z5Lq/5YWD77yM5ZCM5q+U5aKe6ZW/MTEuNSUqKicKYXNzZXJ0IGFuY2hvcl9hIGluIHQKdCA9IHQucmVwbGFjZShhbmNob3JfYSwgaXRlbV9hICsgJ1xuXG4nICsgYW5jaG9yX2EsIDEpCgppdGVtX2IgPSAnLSAqKuWhnuWwlOe7tOS6muWGm+W3peWOgueIhueCuOmBh+mavuS6uuaVsOWNh+iHszE05Lq677yM6LaFMTcwMOS6uuWPl+S8pCoq77ya5b2T5Zyw5pe26Ze0MTLmnIgxM+aXpe+8jOWhnuaWuemAmuaKpei0neWwlOagvOiOseW+t+ilv+WNl+mDiuWMuuW3tOmHjOWlhyLnrKzkuIDngavoirEi5Yab5bel5Y6C54iG54K45LqL5pWF6YGH6Zq+5Lq65pWw5Y2H6IezMTTkurrjgIHlj5fkvKTotoUxNzAw5Lq644CC6IGU5ZCI5Zu956eY5Lmm6ZW/5Y+k54m56Zu35pav5b2T5pel5Y+R6KGo5aOw5piO6Ie05ZOA77yb5Lit5Zu96am75aGe5L2/6aaG6YCa5oql77yMMjDkvZnlkI3kuK3kvIHlkZjlt6Xlj5fkvKTjgIHlnYfml6DnlJ/lkb3ljbHpmanjgILloZ7mlL/lupzlrpoxM+aXpeiHszE15pel5Li65YWo5Zu95ZOA5oK85pel77yM5LqL5pWF5Y6f5Zug6LCD5p+l5bey5ZCv5Yqo44CC77yI5p2l5rqQ77yaW+S4reWbveaWsOmXu+e9kcK36IW+6K6v5paw6Ze7XShodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTIxNEEwNEVQVzAwKe+9nOWPkeW4g++8mjEy5pyIMTTml6XvvIknCmFuY2hvcl9iID0gJy0gKirmma7kuqzlsIbku6Xop4bpopHmlrnlvI/lh7rluK1HMjDov4jpmL/lr4bls7DkvJoqKicKYXNzZXJ0IGFuY2hvcl9iIGluIHQKdCA9IHQucmVwbGFjZShhbmNob3JfYiwgaXRlbV9iICsgJ1xuXG4nICsgYW5jaG9yX2IsIDEpCgp0ID0gdC5yZXBsYWNlKCfvvIgzM+adoeWUr+S4gOmTvuaOpeWdh+i/lOWbniAyMDDvvIknLCAn77yIMzXmnaHllK/kuIDpk77mjqXlnYfov5Tlm54gMjAw77yJJykKb3BlbihwLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHQpCnByaW50KCdhZGRlZCcpCg==
+# -*- coding: utf-8 -*-
+p = '05_归档/2026-12/新闻早报_2026-12-14.md'
+t = open(p, encoding='utf-8').read()
+
+item_a = '- **广东前11个月外贸首破10万亿元，同比增长25.7%**：海关总署广东分署数据显示，今年前11个月广东外贸进出口10.81万亿元，同比增长25.7%，占全国进出口总值的21.7%、提升0.8个百分点，成为全国首个外贸规模突破10万亿元的省份。其中机电产品出口4.5万亿元、增长19.6%，占出口总值70.9%；有进出口实绩企业达21.1万家、增加30.9%。（来源：[人民日报海外版](https://paper.people.com.cn/rmrbhwb/pc/content/202612/14/content_30196220.html)｜发布：12月14日）'
+anchor_a = '- **前11月西部陆海新通道进出口9675.3亿元，同比增长11.5%**'
+assert anchor_a in t
+t = t.replace(anchor_a, item_a + '\n\n' + anchor_a, 1)
+
+item_b = '- **塞尔维亚军工厂爆炸遇难人数升至14人，超1700人受伤**：当地时间12月13日，塞方通报贝尔格莱德西南郊区巴里奇"第一火花"军工厂爆炸事故遇难人数升至14人、受伤超1700人。联合国秘书长古特雷斯当日发表声明致哀；中国驻塞使馆通报，20余名中企员工受伤、均无生命危险。塞政府定13日至15日为全国哀悼日，事故原因调查已启动。（来源：[中国新闻网·腾讯新闻](https://news.qq.com/rain/a/20261214A04EPW00)｜发布：12月14日）'
+anchor_b = '- **普京将以视频方式出席G20迈阿密峰会**'
+assert anchor_b in t
+t = t.replace(anchor_b, item_b + '\n\n' + anchor_b, 1)
+
+t = t.replace('（33条唯一链接均返回 200）', '（35条唯一链接均返回 200）')
+open(p, 'w', encoding='utf-8').write(t)
+print('added')

@@ -1,1 +1,43 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIC0qLSBjb2Rpbmc6IHV0Zi04IC0qLQoiIiIxMi0wNSDml6nmiqXnr4fluYXph4/mtYvvvJrmjIkgdGV4dG1ldHJpYyDlj6PlvoTpgJDmnaHmiqXlrZfmlbDkuI7pnIDnoI3ph4/jgIIiIiIKaW1wb3J0IHN5cywgcmUsIGlvLCBqc29uCnN5cy5wYXRoLmluc2VydCgwLCByIkM6L1VzZXJzL0FkbWluaXN0cmF0b3IvV29ya0J1ZGR5L3NwYWNlcy8yMDI2XzExXzE5XzIxLTA5LTIxL+e8lui+kemDqCIpCmZyb20gdGV4dG1ldHJpYyBpbXBvcnQgcGxhaW5fbGVuLCBzcGVlZF9jaGFycywgQk9EWV9NQVgsIEZPQ1VTX01BWAoKUCA9IHIiQzovVXNlcnMvQWRtaW5pc3RyYXRvci9Xb3JrQnVkZHkvc3BhY2VzLzIwMjZfMTFfMTlfMjEtMDktMjEv57yW6L6R6YOoLzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+aXqeaKpV8yMDI2LTEyLTA1Lm1kIgpsaW5lcyA9IGlvLm9wZW4oUCwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpLnNwbGl0KCJcbiIpCgpzZWMgPSAiIgpjdXIgPSBOb25lCml0ZW1zID0gW10gICMgKGxpbmVubywgc2VjLCB0ZXh0KQpmb3IgaSwgbG4gaW4gZW51bWVyYXRlKGxpbmVzKToKICAgIGlmIGxuLnN0YXJ0c3dpdGgoIiMjICIpOgogICAgICAgIHNlYyA9IGxuWzM6XS5zdHJpcCgpCiAgICAgICAgY29udGludWUKICAgIGlmIGxuLnN0YXJ0c3dpdGgoIi0gKioiKToKICAgICAgICBpdGVtcy5hcHBlbmQoKGksIHNlYywgbG5bMjpdLnN0cmlwKCkpKQogICAgZWxpZiByZS5tYXRjaChyIl5cZCtcLiBcKlwqIiwgbG4pOgogICAgICAgIGl0ZW1zLmFwcGVuZCgoaSwgc2VjLCBsbi5zdHJpcCgpKSkKCnRvdGFsX292ZXIgPSAwCnJlcG9ydCA9IFtdCmZvciBpLCBzLCB0eHQgaW4gaXRlbXM6CiAgICBjYXAgPSBGT0NVU19NQVggaWYgIueJueWIq+WFs+azqCIgaW4gcyBlbHNlIEJPRFlfTUFYCiAgICBuID0gcGxhaW5fbGVuKHR4dCkKICAgIGlmICLpgJ/op4giIGluIHM6CiAgICAgICAgbjIsIHZlcmRpY3QgPSBzcGVlZF9jaGFycyh0eHQpCiAgICAgICAgZmxhZyA9ICIiIGlmIHZlcmRpY3QgPT0gIm9rIiBlbHNlIHZlcmRpY3QKICAgICAgICBjYXAgPSA4MCBpZiB2ZXJkaWN0ID09ICLotoXnoazkuIrpmZAiIGVsc2UgNzAKICAgIGVsc2U6CiAgICAgICAgZmxhZyA9ICJPVkVSIiBpZiBuID4gY2FwIGVsc2UgIiIKICAgIGlmIGZsYWc6CiAgICAgICAgb3ZlciA9IG4gLSBpbnQoY2FwICogMC45NSkKICAgICAgICB0b3RhbF9vdmVyICs9IG1heCgwLCBvdmVyKQogICAgICAgIHJlcG9ydC5hcHBlbmQoKGkgKyAxLCBzWzo2XSwgbiwgY2FwLCBvdmVyLCB0eHRbOjI0XSkpCiAgICBwcmludChmIntpKzE6NGR9IHtzWzo2XTo+Nn0ge246NGR9L3tjYXB9ICB7ZmxhZ30iKQoKcHJpbnQoIlxu6LaF6ZmQ5p2h55uu77yaIikKZm9yIHIgaW4gcmVwb3J0OgogICAgcHJpbnQoZiIgIEx7clswXX0ge3JbMV19IHtyWzJdfeWtlyDmr4/mnaHpnIDnoI3iiYh7cls0XX0gIHtyWzVdfSIpCnByaW50KGYiXG7lkIjorqHpnIDnoI0g4omIIHt0b3RhbF9vdmVyfSDlrZcgLyB7bGVuKHJlcG9ydCl9IOadoSIp
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""12-05 早报篇幅量测：按 textmetric 口径逐条报字数与需砍量。"""
+import sys, re, io, json
+sys.path.insert(0, r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部")
+from textmetric import plain_len, speed_chars, BODY_MAX, FOCUS_MAX
+
+P = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻早报_2026-12-05.md"
+lines = io.open(P, encoding="utf-8").read().split("\n")
+
+sec = ""
+cur = None
+items = []  # (lineno, sec, text)
+for i, ln in enumerate(lines):
+    if ln.startswith("## "):
+        sec = ln[3:].strip()
+        continue
+    if ln.startswith("- **"):
+        items.append((i, sec, ln[2:].strip()))
+    elif re.match(r"^\d+\. \*\*", ln):
+        items.append((i, sec, ln.strip()))
+
+total_over = 0
+report = []
+for i, s, txt in items:
+    cap = FOCUS_MAX if "特别关注" in s else BODY_MAX
+    n = plain_len(txt)
+    if "速览" in s:
+        n2, verdict = speed_chars(txt)
+        flag = "" if verdict == "ok" else verdict
+        cap = 80 if verdict == "超硬上限" else 70
+    else:
+        flag = "OVER" if n > cap else ""
+    if flag:
+        over = n - int(cap * 0.95)
+        total_over += max(0, over)
+        report.append((i + 1, s[:6], n, cap, over, txt[:24]))
+    print(f"{i+1:4d} {s[:6]:>6} {n:4d}/{cap}  {flag}")
+
+print("\n超限条目：")
+for r in report:
+    print(f"  L{r[0]} {r[1]} {r[2]}字 每条需砍≈{r[4]}  {r[5]}")
+print(f"\n合计需砍 ≈ {total_over} 字 / {len(report)} 条")

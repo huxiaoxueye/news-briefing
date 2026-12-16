@@ -1,1 +1,20 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gIi53b3JrYnVkZHkvbWVtb3J5LzIwMjYtMTItMDcubWQiCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQoKYWRkID0gIiIiCiMjIDIxOjAwIOaWsOmXu+aZmuaKpe+8iOiHquWKqOWMlu+8iQoKLSDmiJDnqL8gYOe8lui+kemDqC8wNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vmmZrmiqVfMjAyNi0xMi0wNy5tZGDvvIw1OSDmnaHmraPmlofjgIExNSw3NDIg5a2X44CB5p2l5rqQIDU5IOWkhOOAgemTvuaOpSA2N++8iOWUr+S4gCA1NO+8ie+8jEEwL0Iw44CBNTQvNTQg5YWoIDIwMOOAggotIDIxOjAwOjI4IGAtLWZpbmlzaGAg5b6u5L+h6YCB6L6+IEhUVFAgMjAw77yMYC0tc3RhdHVzYCDov5Tlm54gMO+8jOWuiOaXtu+8iOi/nyAyOCDnp5LvvInvvJsyMTowMDoxMSDpppbot5HooqsgYGZpbmlzaC1CTE9DS0VELVRSQUNFYCDmi6bvvIzooaXli77nlZnnl5XlkI7ph43ot5HmiJDlip/jgIIKLSDmlofnq6DpobXvvJpodHRwczovL2RhaWx5LWJyaWVmLTgyOTk0LmFwcC53b3JrYnVkZHkuaG9zdC9ldmVuaW5nLTIwMjYtMTItMDcuaHRtbD9zaGFyZWNvZGU9NzNFM0hSTzJRTgotIOWFs+mUrue7k+iuuu+8mioq5pma5oql5Li76Ziy57q/5piv44CMMTk6MzIg5YWs5ZGK6YCf6YCS5ZCO5q+PIDEwIOWIhumSn+aJqyA3w5cyNCDlv6vorq/jgI3vvIxkaWZmY2hlY2sg5Y+q5piv6KGl5YWF6Ziy57q/KirigJTigJTmnKzmnJ8gZGlmZmNoZWNrIOaKpSAzNCDmnaEgTUlTUyDlhajkuLrlsI/pop3lm57otK3lop7mjIHvvIzkuIDmnaHmnKrooaXvvJvlrp7ooaUgMTEg5p2h77yI5rGH6Ii4546v5L+d44CB6ZSm5rGf6ZuG5Zui44CB5Lq65L+d5YGl5bq344CB5Lic6Ziz5YWJ44CB6Iux5Lyf6L6+44CB55S1572R5Yqe5rOV44CB6JOd6Imy6LW35rqQ44CB5Lym6ZOc44CB5Zu95pmf44CB5pSv5LuY5py65p6E5YGc5paw44CBKlNU5Lic54+g77yJ5YWo6YOo5p2l6Ieq5b+r6K6v6L2u5omr44CCCi0g5a6a5byP77ya5Yeh44CM6L+R5pyf77yP6L+R5pel44CN5byA5aS055qE5pS/562W5LiO5Lq65LqL5p2h55uu77yM6aG75ZCM5pe25YaZ5piO5YWs5ZGK5pel5LiO5oql6YGT5pel77yM5Li75Y+l6ZSa5a6a5oql6YGT5pe254K577yM5ZCm5YiZ5py65qOA5Yik56qX5Y+j5aSW44CCCi0g55WZ55eV5Y2V6KKrIGAtLXN0YWdlYCDph43nva4gNSDmrKHvvIg1M+KGkjU14oaSNTfihpI1OOKGkjU577yJ77yM5pS255uY5Yqo5L2c5Zu65a6a5Li644CM5pyr6L2uIHN0YWdlIOKGkiDnq4vljbPooaXli74g4oaSIOWGjSBmaW5pc2jjgI3jgIIKIiIiCgpzID0gcy5yc3RyaXAoKSArICJcbiIgKyBhZGQKaW8ub3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMpCnByaW50KCJvayIp
+# -*- coding: utf-8 -*-
+import io
+
+p = ".workbuddy/memory/2026-12-07.md"
+s = io.open(p, encoding="utf-8").read()
+
+add = """
+## 21:00 新闻晚报（自动化）
+
+- 成稿 `编辑部/05_归档/2026-12/新闻晚报_2026-12-07.md`，59 条正文、15,742 字、来源 59 处、链接 67（唯一 54），A0/B0、54/54 全 200。
+- 21:00:28 `--finish` 微信送达 HTTP 200，`--status` 返回 0，守时（迟 28 秒）；21:00:11 首跑被 `finish-BLOCKED-TRACE` 拦，补勾留痕后重跑成功。
+- 文章页：https://daily-brief-82994.app.workbuddy.host/evening-2026-12-07.html?sharecode=73E3HRO2QN
+- 关键结论：**晚报主防线是「19:32 公告速递后每 10 分钟扫 7×24 快讯」，diffcheck 只是补充防线**——本期 diffcheck 报 34 条 MISS 全为小额回购增持，一条未补；实补 11 条（汇舸环保、锦江集团、人保健康、东阳光、英伟达、电网办法、蓝色起源、伦铜、国晟、支付机构停新、*ST东珠）全部来自快讯轮扫。
+- 定式：凡「近期／近日」开头的政策与人事条目，须同时写明公告日与报道日，主句锚定报道时点，否则机检判窗口外。
+- 留痕单被 `--stage` 重置 5 次（53→55→57→58→59），收盘动作固定为「末轮 stage → 立即补勾 → 再 finish」。
+"""
+
+s = s.rstrip() + "\n" + add
+io.open(p, "w", encoding="utf-8").write(s)
+print("ok")

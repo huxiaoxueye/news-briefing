@@ -1,1 +1,98 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi5oqKIDExLTI0IOaZmuaKpeeahOOAjOWkruinhuOAiuaWsOmXu+iBlOaSreOAi8K35b6u5L+h5YWs5LyX5Y+344CN6ZO+5o6l5pS55byVIHR2LmNjdHYuY29tIOmAkOadoeWOn+eJh+OAggoK5Li65LuA5LmI5b+F6aG75oyJ5YaF5a655a6a5L2N6ICM6Z2e5YWo5bGA5pu/5o2i77yaMTEg5p2h5YWx55So5ZCM5LiA5Liq5YWs5LyX5Y+3IFVSTO+8jArkvYblkIToh6rlr7nlupTogZTmkq3nmoTkuI3lkIzmnaHnm67vvIzpobvmmKDlsITliLDkuI3lkIznmoTljp/niYfpobXjgIIKCuaYoOWwhOS+neaNru+8muWkruinhue9keOAiuaWsOmXu+iBlOaSreOAizIwMjYxMTI0IDE5OjAwIOiKguebruWNlSArIOmAkOadoeWOn+eJh+mhteWunua1i+OAggrmr4/mnaHljp/niYcgVVJMIOWdh+W3siBXZWJGZXRjaCDpqozor4Hlj6/orr/pl67jgIIKIiIiCmltcG9ydCByZQppbXBvcnQgc3lzCgpQID0gIjA1X+W9kuahoy8yMDI2LTExL+aWsOmXu+aZmuaKpV8yMDI2LTExLTI0Lm1kIgoKT0xEID0gKCJb5aSu6KeG44CK5paw6Ze76IGU5pKt44CLwrflvq7kv6HlhazkvJflj7ddKGh0dHA6Ly9tcC53ZWl4aW4ucXEuY29tL3M/X19iaXo9IgogICAgICAgIk16Y3dNRFV4TURJd01BPT0mbWlkPTIyNDc0ODQwNjEmaWR4PTEmc249NDBmNjNlMzVkZjRkMjEzYmU3NTA3NWUiCiAgICAgICAiNzBmNDg3OWY2JmNoa3NtPWY1NWIwYjc3YTcxYjg3N2E1NzYwMTE5Zjc4ZjE5MDljMzQ5ZmE0NzkwODA3MWVlIgogICAgICAgIjNlNzQ2MzE2ZjZjOGQ0NGRjYTEyYmIzMGI2MzMxI3JkKSIpCgojICjor4bliKvlhbPplK7or40sIOabv+aNouaIkOeahOadpea6kOihjOWGheWuuSkKTUFQID0gWwogICAgKCLkuIHolpvnpaXorr/mlrDlubbkuLvmjIHkuK3mlrDlj4zovrnlkIjkvZzmnLrliLbkvJrorq7vvIzlj4zmlrnlkIzmhI/mi5PlsZXkurrlt6Xmmbrog70iLAogICAgICJb5aSu6KeG572R44CK5paw6Ze76IGU5pKt44CLXShodHRwczovL3R2LmNjdHYuY29tLzIwMjYvMTEvMjQvIgogICAgICJWSURFUGl4VFM2UThPZnVLcXYyT3oybkkyNjExMjQuc2h0bWwpIiksCiAgICAoIuS5oOi/keW5s+WQkVwi5aOw5o+05be05YuS5pav5Z2m5Lq65rCR5Zu96ZmF5pelXCLnuqrlv7XlpKfkvJroh7TotLrnlLUiLAogICAgICJb5aSu6KeG572R44CK5paw6Ze76IGU5pKt44CLXShodHRwczovL3R2LmNjdHYuY29tLzIwMjYvMTEvMjQvIgogICAgICJWSURFYjIxUFhUM21pYzd5NUFFcmMzWVMyNjExMjQuc2h0bWwpIiksCiAgICAoIuS4geiWm+elpeiuv+aWsOW5tuS4u+aMgeS4reaWsOWPjOi+ueWQiOS9nOacuuWItuS8muiuru+8jOaWsOaWueacn+W+hea3seWMluS6uuW3peaZuuiDvSIsCiAgICAgIlvlpK7op4bnvZHjgIrmlrDpl7vogZTmkq3jgItdKGh0dHBzOi8vdHYuY2N0di5jb20vMjAyNi8xMS8yNC8iCiAgICAgIlZJREVQaXhUUzZROE9mdUtxdjJPejJuSTI2MTEyNC5zaHRtbCkiKSwKICAgICgiXCLmioDog73nhafkuq7liY3nqItcIuihjOWKqOaYjuehriIsCiAgICAgIlvlpK7op4bnvZHjgIrmlrDpl7vogZTmkq3jgItdKGh0dHBzOi8vdHYuY2N0di5jb20vMjAyNi8xMS8yNC8iCiAgICAgIlZJREViV0RwSzJ5QndYSk54TEZoRGhaRTI2MTEyNC5zaHRtbCkiKSwKICAgICgi5Yas5L+u5rC05Yip6L+b5YWl6buE6YeR5pyfIiwKICAgICAiW+Wkruinhue9keOAiuaWsOmXu+iBlOaSreOAi10oaHR0cHM6Ly90di5jY3R2LmNvbS8yMDI2LzExLzI0LyIKICAgICAiVklERUU2RGx1cnozN2VTUTdDSHh1VjZiMjYxMTI0LnNodG1sKSIpLAogICAgKCLlhajlm73mgLvlt6XkvJrlkK/liqgyMDI35bm05YWD5pem5pil6IqC6YCB5rip5pqW5rS75YqoIiwKICAgICAiW+Wkruinhue9keOAiuaWsOmXu+iBlOaSrcK35Zu95YaF6IGU5pKt5b+r6K6v44CLXShodHRwczovL3R2LmNjdHYuY29tLzIwMjYvMTEvMjQvIgogICAgICJWSURFN2hEZWcxRU9OU3hwelpNOHZ4VHkyNjExMjQuc2h0bWwpIiksCiAgICAoIuWbveW8gOihjDIwMjblubTluqblm73lrrbliqnlrabotLfmrL7lj5HmlL7lrozmiJAiLAogICAgICJb5aSu6KeG572R44CK5paw6Ze76IGU5pKtwrflm73lhoXogZTmkq3lv6vorq/jgItdKGh0dHBzOi8vdHYuY2N0di5jb20vMjAyNi8xMS8yNC8iCiAgICAgIlZJREU3aERlZzFFT05TeHB6Wk04dnhUeTI2MTEyNC5zaHRtbCkiKSwKICAgICgi5ZWG5Yqh6YOo5piO56GuXCLljYHkupTkupRcIua3seWMllwi5LiA5bim5LiA6LevXCLnu4/otLjlkIjkvZzkuInmnaHkuLvnur8iLAogICAgICJb5aSu6KeG572R44CK5paw6Ze76IGU5pKt44CLXShodHRwczovL3R2LmNjdHYuY29tLzIwMjYvMTEvMjQvIgogICAgICJWSURFdW1tYm10MFc5V3BCNW96Y0paNWgyNjExMjQuc2h0bWwpIiksCiAgICAoIuesrOWFreaJuem8k+WKseeglOWPkeeUs+aKpeWEv+erpeiNr+WTgea4heWNleWPkeW4gyIsCiAgICAgIlvlpK7op4bnvZHjgIrmlrDpl7vogZTmkq3Ct+WbveWGheiBlOaSreW/q+iur+OAi10oaHR0cHM6Ly90di5jY3R2LmNvbS8yMDI2LzExLzI0LyIKICAgICAiVklERTdoRGVnMUVPTlN4cHpaTTh2eFR5MjYxMTI0LnNodG1sKSIpLAogICAgKCLmrKfmtLLog73mupDku7fmoLzlho3luqbotbDpq5giLAogICAgICJb5aSu6KeG572R44CK5paw6Ze76IGU5pKt44CLXShodHRwczovL3R2LmNjdHYuY29tLzIwMjYvMTEvMjQvIgogICAgICJWSURFRkV4TGZIdU9ZT0MwYzdVdlE1R08yNjExMjQuc2h0bWwpIiksCiAgICAoIuWcsOe8mOS4iee6v+WQjOaXpeaOqOi/myIsCiAgICAgIlvlpK7op4bnvZHjgIrmlrDpl7vogZTmkq3jgItdKGh0dHBzOi8vdHYuY2N0di5jb20vMjAyNi8xMS8yNC8iCiAgICAgIlZJREVRWnhYNmlkS3gycThZZkJmN05yRjI2MTEyNC5zaHRtbCnvvI8iCiAgICAgIlvlpK7op4bnvZHjgIrmlrDpl7vogZTmkq3Ct+WbvemZheiBlOaSreW/q+iur+OAi10oaHR0cHM6Ly90di5jY3R2LmNvbS8yMDI2LzExLzI0LyIKICAgICAiVklERXlhU0lwU1UyZzFDYzJpdWZZNU50MjYxMTI0LnNodG1sKSIpLApdCgp0eHQgPSBvcGVuKFAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQpsaW5lcyA9IHR4dC5zcGxpdCgiXG4iKQoKaGl0ID0gMAp1bm1hdGNoZWQgPSBbXQpmb3IgaSwgbG4gaW4gZW51bWVyYXRlKGxpbmVzKToKICAgIGlmIE9MRCBub3QgaW4gbG46CiAgICAgICAgY29udGludWUKICAgIGZvciBrdywgbmV3IGluIE1BUDoKICAgICAgICBpZiBrdyBpbiBsbjoKICAgICAgICAgICAgbGluZXNbaV0gPSBsbi5yZXBsYWNlKE9MRCwgbmV3KQogICAgICAgICAgICBoaXQgKz0gMQogICAgICAgICAgICBwcmludCgi56ysICVkIOihjCDihpIgJXMiICUgKGkgKyAxLCBuZXdbOjU2XSkpCiAgICAgICAgICAgIGJyZWFrCiAgICBlbHNlOgogICAgICAgIHVubWF0Y2hlZC5hcHBlbmQoKGkgKyAxLCBsbls6NzBdKSkKCm91dCA9ICJcbiIuam9pbihsaW5lcykKb3BlbihQLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKG91dCkKCnByaW50KCkKcHJpbnQoIuabv+aNoiAlZCDlpITvvJvliankvZnlhazkvJflj7fpk77mjqUgJWQg5aSEIgogICAgICAlIChoaXQsIG91dC5jb3VudCgiTXpjd01EVXhNREl3TUEiKSkpCgppZiB1bm1hdGNoZWQ6CiAgICBwcmludCgpCiAgICBwcmludCgiISEg5pyq5Yy56YWN55qE5ZCr5pen6ZO+5o6l6KGM77yaIikKICAgIGZvciBuLCBzIGluIHVubWF0Y2hlZDoKICAgICAgICBwcmludCgiICAg56ysICVkIOihjO+8miVzIiAlIChuLCBzKSkKICAgIHN5cy5leGl0KDEpCgppZiBvdXQuY291bnQoIk16Y3dNRFV4TURJd01BIikgIT0gMDoKICAgIHByaW50KCIhISDku43mnInmnKrmm7/mjaLnmoTlhazkvJflj7fpk77mjqUiKQogICAgc3lzLmV4aXQoMSkKCmlmIGhpdCAhPSAxMToKICAgIHByaW50KCIhISDmm7/mjaLmlbDlupTkuLogMTHvvIzlrp7pmYUgJWQiICUgaGl0KQogICAgc3lzLmV4aXQoMSkKCnByaW50KCLinJMgMTEg5aSE5YWo6YOo5pu/5o2i5a6M5oiQIikK
+# -*- coding: utf-8 -*-
+"""把 11-24 晚报的「央视《新闻联播》·微信公众号」链接改引 tv.cctv.com 逐条原片。
+
+为什么必须按内容定位而非全局替换：11 条共用同一个公众号 URL，
+但各自对应联播的不同条目，须映射到不同的原片页。
+
+映射依据：央视网《新闻联播》20261124 19:00 节目单 + 逐条原片页实测。
+每条原片 URL 均已 WebFetch 验证可访问。
+"""
+import re
+import sys
+
+P = "05_归档/2026-11/新闻晚报_2026-11-24.md"
+
+OLD = ("[央视《新闻联播》·微信公众号](http://mp.weixin.qq.com/s?__biz="
+       "MzcwMDUxMDIwMA==&mid=2247484061&idx=1&sn=40f63e35df4d213be75075e"
+       "70f4879f6&chksm=f55b0b77a71b877a5760119f78f1909c349fa47908071ee"
+       "3e746316f6c8d44dca12bb30b6331#rd)")
+
+# (识别关键词, 替换成的来源行内容)
+MAP = [
+    ("丁薛祥访新并主持中新双边合作机制会议，双方同意拓展人工智能",
+     "[央视网《新闻联播》](https://tv.cctv.com/2026/11/24/"
+     "VIDEPixTS6Q8OfuKqv2Oz2nI261124.shtml)"),
+    ("习近平向\"声援巴勒斯坦人民国际日\"纪念大会致贺电",
+     "[央视网《新闻联播》](https://tv.cctv.com/2026/11/24/"
+     "VIDEb21PXT3mic7y5AErc3YS261124.shtml)"),
+    ("丁薛祥访新并主持中新双边合作机制会议，新方期待深化人工智能",
+     "[央视网《新闻联播》](https://tv.cctv.com/2026/11/24/"
+     "VIDEPixTS6Q8OfuKqv2Oz2nI261124.shtml)"),
+    ("\"技能照亮前程\"行动明确",
+     "[央视网《新闻联播》](https://tv.cctv.com/2026/11/24/"
+     "VIDEbWDpK2yBwXJNxLFhDhZE261124.shtml)"),
+    ("冬修水利进入黄金期",
+     "[央视网《新闻联播》](https://tv.cctv.com/2026/11/24/"
+     "VIDEE6Dlurz37eSQ7CHxuV6b261124.shtml)"),
+    ("全国总工会启动2027年元旦春节送温暖活动",
+     "[央视网《新闻联播·国内联播快讯》](https://tv.cctv.com/2026/11/24/"
+     "VIDE7hDeg1EONSxpzZM8vxTy261124.shtml)"),
+    ("国开行2026年度国家助学贷款发放完成",
+     "[央视网《新闻联播·国内联播快讯》](https://tv.cctv.com/2026/11/24/"
+     "VIDE7hDeg1EONSxpzZM8vxTy261124.shtml)"),
+    ("商务部明确\"十五五\"深化\"一带一路\"经贸合作三条主线",
+     "[央视网《新闻联播》](https://tv.cctv.com/2026/11/24/"
+     "VIDEummbmt0W9WpB5ozcJZ5h261124.shtml)"),
+    ("第六批鼓励研发申报儿童药品清单发布",
+     "[央视网《新闻联播·国内联播快讯》](https://tv.cctv.com/2026/11/24/"
+     "VIDE7hDeg1EONSxpzZM8vxTy261124.shtml)"),
+    ("欧洲能源价格再度走高",
+     "[央视网《新闻联播》](https://tv.cctv.com/2026/11/24/"
+     "VIDEFExLfHuOYOC0c7UvQ5GO261124.shtml)"),
+    ("地缘三线同日推进",
+     "[央视网《新闻联播》](https://tv.cctv.com/2026/11/24/"
+     "VIDEQZxX6idKx2q8YfBf7NrF261124.shtml)／"
+     "[央视网《新闻联播·国际联播快讯》](https://tv.cctv.com/2026/11/24/"
+     "VIDEyaSIpSU2g1Cc2iufY5Nt261124.shtml)"),
+]
+
+txt = open(P, encoding="utf-8").read()
+lines = txt.split("\n")
+
+hit = 0
+unmatched = []
+for i, ln in enumerate(lines):
+    if OLD not in ln:
+        continue
+    for kw, new in MAP:
+        if kw in ln:
+            lines[i] = ln.replace(OLD, new)
+            hit += 1
+            print("第 %d 行 → %s" % (i + 1, new[:56]))
+            break
+    else:
+        unmatched.append((i + 1, ln[:70]))
+
+out = "\n".join(lines)
+open(P, "w", encoding="utf-8").write(out)
+
+print()
+print("替换 %d 处；剩余公众号链接 %d 处"
+      % (hit, out.count("MzcwMDUxMDIwMA")))
+
+if unmatched:
+    print()
+    print("!! 未匹配的含旧链接行：")
+    for n, s in unmatched:
+        print("   第 %d 行：%s" % (n, s))
+    sys.exit(1)
+
+if out.count("MzcwMDUxMDIwMA") != 0:
+    print("!! 仍有未替换的公众号链接")
+    sys.exit(1)
+
+if hit != 11:
+    print("!! 替换数应为 11，实际 %d" % hit)
+    sys.exit(1)
+
+print("✓ 11 处全部替换完成")

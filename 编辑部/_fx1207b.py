@@ -1,1 +1,14 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gIjA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+WNiOaKpV8yMDI2LTEyLTA3Lm1kIgpzID0gaW8ub3BlbihwLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKCm9sZCA9ICItICoq5aSp5ram5bel5Lia5ouf5pS26LSt5aKD5aSW5YWs5Y+46IKh5p2D5Y+K5aKD5YaF6LWE5Lqn77yM5ZCM5pel5Y+R5biD5pu05q2j5YWs5ZGKKirvvJrlhazlj7jmiqvpnLLjgIrlhbPkuo7mi5/mlLbotK3looPlpJblhazlj7jogqHmnYPlj4rlooPlhoXotYTkuqfnmoTlhazlkYrvvIjmm7TmraPlkI7vvInjgIvlubblkIzmraXlj5HluIPmm7TmraPlhazlkYrvvIzlhbfkvZPmoIfnmoTkuI7lr7nku7fku6Xmm7TmraPlkI7mlofmnKzkuLrlh4bjgILvvIjmnaXmupDvvJpb5beo5r2u6LWE6K6vXShodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDcvMTIyNTcxMDQ0MC5QREYp772cMTLmnIg35pel77yJIgpuZXcgPSAiLSAqKuWkqea2puW3peS4muaLn+aUtui0reW+t+WbvUhPRVJCSUdFUuaXl+S4i+eHg+awlOWPkeWKqOacuuWWt+WwhOWZqOWPiumYgOmXqOS4muWKoSoq77ya5YWs5Y+45ouf5Lul6Ieq5pyJ5oiW6Ieq56256LWE6YeR5pS26LStSE9FUkJJR0VSIEhvbGRpbmcgQUfor6XlnZfkuJrliqHvvIzlkKvlooPlpJblhazlj7jogqHmnYPlj4rlooPlhoXotYTkuqfvvIhOT1ZB6aG555uu77yJ77yM5qCH55qE6L+Q6JCl5biB56eN5Li76KaB5Li65qyn5YWD44CC5Lqk5piT5bCa6ZyA5Zu95YaF5aSW5Li7566h5py65p6E5a6h5om55bm25a6M5oiQ5Lqk5Ymy5YWI5Yaz5p2h5Lu277yM5a2Y5Zyo5peg5rOV5Lqk5Ymy6aOO6Zmp77yb5a6M5oiQ5ZCO5bCG56Gu6K6k5LiA5a6a6YeR6aKd5ZWG6KqJ44CC77yI5p2l5rqQ77yaW+W3qOa9rui1hOiur10oaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MTA0NDAuUERGKe+9nDEy5pyIN+aXpe+8iSIKCmlmIG9sZCBub3QgaW4gczoKICAgIHByaW50KCJNSVNTIikKcyA9IHMucmVwbGFjZShvbGQsIG5ldykKaW8ub3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMpCnByaW50KCJvayIp
+# -*- coding: utf-8 -*-
+import io
+
+p = "05_归档/2026-12/新闻午报_2026-12-07.md"
+s = io.open(p, encoding="utf-8").read()
+
+old = "- **天润工业拟收购境外公司股权及境内资产，同日发布更正公告**：公司披露《关于拟收购境外公司股权及境内资产的公告（更正后）》并同步发布更正公告，具体标的与对价以更正后文本为准。（来源：[巨潮资讯](http://static.cninfo.com.cn/finalpage/2026-12-07/1225710440.PDF)｜12月7日）"
+new = "- **天润工业拟收购德国HOERBIGER旗下燃气发动机喷射器及阀门业务**：公司拟以自有或自筹资金收购HOERBIGER Holding AG该块业务，含境外公司股权及境内资产（NOVA项目），标的运营币种主要为欧元。交易尚需国内外主管机构审批并完成交割先决条件，存在无法交割风险；完成后将确认一定金额商誉。（来源：[巨潮资讯](http://static.cninfo.com.cn/finalpage/2026-12-07/1225710440.PDF)｜12月7日）"
+
+if old not in s:
+    print("MISS")
+s = s.replace(old, new)
+io.open(p, "w", encoding="utf-8").write(s)
+print("ok")

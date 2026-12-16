@@ -1,1 +1,30 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KcCA9ICIwNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vmmZrmiqVfMjAyNi0xMi0xMy5tZCIKbGluZXMgPSBvcGVuKHAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKS5zcGxpdCgiXG4iKQoKZGVmIHJlcChsaW5lbm8sIG9sZCwgbmV3KToKICAgIGkgPSBsaW5lbm8gLSAxCiAgICBpZiBvbGQgbm90IGluIGxpbmVzW2ldOgogICAgICAgIHByaW50KCJXQVJOIOacquWRveS4reihjCIsIGxpbmVubywgb2xkWzo1MF0pCiAgICBlbHNlOgogICAgICAgIGxpbmVzW2ldID0gbGluZXNbaV0ucmVwbGFjZShvbGQsIG5ldykKCiMgNjEg5rW35Y2X5bCB5YWz77yaQTBBNzRTMDAgLT4g6K+B5Yi45pe25oql55uY5YmN5LiT5paHIDM1Mzk4NjfvvIjlkKvmtbfljZfoh6rotLjmuK/lsIHlhbPvvIkKcmVwKDYxLCAiW+iFvuiur+aWsOmXu10oaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjEyMTNBMEE3NFMwMCkiLAogICAgICAgIlvor4HliLjml7bmiqVdKGh0dHBzOi8vc3Rjbi5jb20vYXJ0aWNsZS9kZXRhaWwvMzUzOTg2Ny5odG1sKSIpCgojIDExOSDlpKnmma7ogqHku73vvJrmiorlt6jmva5QREborr7kuLrllK/kuIDkuLvmupDvvIzljrvmjonmsYfnvJbpobXpk77mjqUKb2xkMTE5ID0gIu+8iOadpea6kO+8mlvotKLogZTnpL7Ct+iFvuiur+aWsOmXu10oaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjEyMTNBMEE3NFMwMCnvvZzlj5HluIPvvJoxMuaciDEz5pel77yb5YWs5ZGK5Y6f5paH77yaW+W3qOa9rui1hOiur10oaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTEyLzEyMjU3MjE5MjguUERGKe+9nOaKq+mcsu+8mjEy5pyIMTLml6XvvIkiCm5ldzExOSA9ICLvvIjmnaXmupDvvJpb5beo5r2u6LWE6K6vwrflhazlkYrljp/mloddKGh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0xMi8xMjI1NzIxOTI4LlBERinvvZzmiqvpnLLvvJoxMuaciDEy5pel77yJIgpyZXAoMTE5LCBvbGQxMTksIG5ldzExOSkKCiMgMTMxIEFudGhyb3BpY++8mjA1UlpQMDAgLT4gMzbmsKrkuJPmlocKcmVwKDEzMSwgIu+8iOadpea6kO+8mlvohb7orq/mlrDpl7tdKGh0dHBzOi8vbmV3cy5xcS5jb20vcmFpbi9hLzIwMjYxMjEyQTA1UlpQMDAp772c5Y+R5biD77yaMTLmnIgxMuaXpe+8iSIsCiAgICAgICAgIu+8iOadpea6kO+8mlszNuawql0oaHR0cHM6Ly8zNmtyLmNvbS9wLzQxMDY0MTA2ODE2OTgwNDgp772c5Y+R5biD77yaMTLmnIg55pel77yJIikKCiMgMTA5IOaZtuWNjuW+ru+8muWOi+e8qeWIsDE5MOWtl+WGhe+8iOW9k+WJjTIxMeWtl++8ie+8jOWIoOWOu+mDqOWIhuS/rumlsApyZXAoMTA5LCAi6K+B55uR5LyaMTLmnIgxMeaXpeWvueadreW3nuaZtuWNjuW+rueUteWtkOi0ouWKoemAoOWBh+ahiOS9nOWHuuihjOaUv+WkhOe9muS6i+WFiOWRiuefpe+8jOaLn+WvueWFrOWPuOe9muasvjEuMeS6v+WFg+OAgeWvuTXlkI3otKPku7vkurrlkZjlkIjorqHnvZrmrL40MjAw5LiH5YWD5bm26YeH5Y+WM+iHszEw5bm06K+B5Yi45biC5Zy656aB5YWl44CC57uP5p+l77yM5YWs5Y+4MjAyMuW5tOS4gOWto+W6puiZmuWinuiQpeaUtjEyNzEuOTnkuIflhYPjgIHljaDlvZPmnJ/okKXmlLYyMy42NSXvvIzomZrlop7liKnmtqYxMTAyLjgy5LiH5YWD44CB5Y2g5b2T5pyf5Yip5ram5oC76aKdNDEuOTQl77yM5raJ5auM5qy66K+I5Y+R6KGM77yM5LiK5Lqk5omA5bCG5L6d5rOV5ZCv5Yqo6YCA5biC56iL5bqP44CCIiwKICAgICAgICAgIuivgeebkeS8mjEy5pyIMTHml6Xlr7nmmbbljY7lvq7otKLliqHpgKDlgYfmoYjkvZzlh7rooYzmlL/lpITnvZrkuovlhYjlkYrnn6XvvIzmi5/nvZrmrL4xLjHkur/lhYPjgIHlr7k15ZCN6LSj5Lu75Lq65ZCI6K6h572aNDIwMOS4h+WFg+W5tumHh+WPljPoh7MxMOW5tOW4guWcuuemgeWFpeOAgue7j+afpe+8jOWFrOWPuDIwMjLlubTkuIDlraPluqbomZrlop7okKXmlLYxMjcxLjk55LiH5YWD44CB5Y2g5b2T5pyf6JCl5pS2MjMuNjUl77yM6Jma5aKe5Yip5ramMTEwMi44MuS4h+WFg+OAgeWNoOW9k+acn+WIqea2puaAu+minTQxLjk0Je+8jOa2ieWrjOasuuiviOWPkeihjO+8jOS4iuS6pOaJgOWwhuWQr+WKqOmAgOW4gueoi+W6j+OAgiIpCgpvcGVuKHAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUoIlxuIi5qb2luKGxpbmVzKSkKcHJpbnQoImRvbmUiKQo=
+# -*- coding: utf-8 -*-
+p = "05_归档/2026-12/新闻晚报_2026-12-13.md"
+lines = open(p, encoding="utf-8").read().split("\n")
+
+def rep(lineno, old, new):
+    i = lineno - 1
+    if old not in lines[i]:
+        print("WARN 未命中行", lineno, old[:50])
+    else:
+        lines[i] = lines[i].replace(old, new)
+
+# 61 海南封关：A0A74S00 -> 证券时报盘前专文 3539867（含海南自贸港封关）
+rep(61, "[腾讯新闻](https://news.qq.com/rain/a/20261213A0A74S00)",
+       "[证券时报](https://stcn.com/article/detail/3539867.html)")
+
+# 119 天普股份：把巨潮PDF设为唯一主源，去掉汇编页链接
+old119 = "（来源：[财联社·腾讯新闻](https://news.qq.com/rain/a/20261213A0A74S00)｜发布：12月13日；公告原文：[巨潮资讯](http://static.cninfo.com.cn/finalpage/2026-12-12/1225721928.PDF)｜披露：12月12日）"
+new119 = "（来源：[巨潮资讯·公告原文](http://static.cninfo.com.cn/finalpage/2026-12-12/1225721928.PDF)｜披露：12月12日）"
+rep(119, old119, new119)
+
+# 131 Anthropic：05RZP00 -> 36氪专文
+rep(131, "（来源：[腾讯新闻](https://news.qq.com/rain/a/20261212A05RZP00)｜发布：12月12日）",
+        "（来源：[36氪](https://36kr.com/p/4106410681698048)｜发布：12月9日）")
+
+# 109 晶华微：压缩到190字内（当前211字），删去部分修饰
+rep(109, "证监会12月11日对杭州晶华微电子财务造假案作出行政处罚事先告知，拟对公司罚款1.1亿元、对5名责任人员合计罚款4200万元并采取3至10年证券市场禁入。经查，公司2022年一季度虚增营收1271.99万元、占当期营收23.65%，虚增利润1102.82万元、占当期利润总额41.94%，涉嫌欺诈发行，上交所将依法启动退市程序。",
+         "证监会12月11日对晶华微财务造假案作出行政处罚事先告知，拟罚款1.1亿元、对5名责任人合计罚4200万元并采取3至10年市场禁入。经查，公司2022年一季度虚增营收1271.99万元、占当期营收23.65%，虚增利润1102.82万元、占当期利润总额41.94%，涉嫌欺诈发行，上交所将启动退市程序。")
+
+open(p, "w", encoding="utf-8").write("\n".join(lines))
+print("done")

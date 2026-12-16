@@ -1,1 +1,64 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi5o6q5pa9NjEg5Yik5o2u5a6e5rWL77ya5ZCM5LiA6ZO+5o6l6KKrID49NCDmraPmlofmnaHnm67lhbHnlKgg5LiUIOi3qCA+PTMg5Liq56ug6IqCIC0+IELjgIIK57qv57uT5p6E5Yik5o2u77yM5LiN55yL5qCH6aKY6K+N6KGo77yM6KGlIDZmIOWcqOWPluS4jeWIsOagh+mimOaXtueahOebsuWMuuOAggrlhajph4/miavmj4/lvZLmoaPvvIznnIvlkb3kuK3liIbluIPkuI7or6/miqXjgIIiIiIKaW1wb3J0IG9zLCByZSwgZ2xvYgoKQkFTRSA9IG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKQpBUkMgPSBvcy5wYXRoLmpvaW4oQkFTRSwgIjA1X+W9kuahoyIpClNFQyA9IHJlLmNvbXBpbGUociJeIyNccytb5LiA5LqM5LiJ5Zub5LqU5YWt5LiD5YWr5Lmd5Y2BXSvjgIEiLCByZS5NKQoKCmRlZiBjcm9zc19zZWN0aW9uX3NoYXJlKGJvZHksIG1pbl9lbnRyaWVzPTQsIG1pbl9zZWN0aW9ucz0zKToKICAgICIiIui/lOWbniBbKHVybCwg5p2h55uu5pWwLCDoioLmlbAsIOeroOiKguWIl+ihqCwg5qC35L6LKV3jgILpgJ/op4joioLot7Pov4fjgIIiIiIKICAgIHNlY3MgPSBsaXN0KFNFQy5maW5kaXRlcihib2R5KSkKICAgIGlmIGxlbihzZWNzKSA8IDI6CiAgICAgICAgcmV0dXJuIFtdCiAgICBub25za2ltID0gYm9keVtzZWNzWzFdLnN0YXJ0KCk6XQogICAgIyDpgJDooYzluKboioLlj7cKICAgIHVybF9zZWNzID0ge30KICAgIHVybF9zYW1wbGVzID0ge30KICAgIGN1ciA9IHNlY3NbMV0uZ3JvdXAoMCkKICAgIGZvciBsaW5lIGluIG5vbnNraW0uc3BsaXQoIlxuIik6CiAgICAgICAgbSA9IFNFQy5tYXRjaChsaW5lKQogICAgICAgIGlmIG06CiAgICAgICAgICAgIGN1ciA9IG0uZ3JvdXAoMCkKICAgICAgICAgICAgY29udGludWUKICAgICAgICBpZiBub3QgKGxpbmUuc3RhcnRzd2l0aCgiLSAiKSBvciByZS5tYXRjaChyIl5cZCtcLiAiLCBsaW5lKSk6CiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgdXJscyA9IHNldCh1LnJzdHJpcCgi44CC77yM44CB77ybIikgZm9yIHUgaW4KICAgICAgICAgICAgICAgICAgIHJlLmZpbmRhbGwociJcKChodHRwcz86Ly9bXilcc10rKVwpIiwgbGluZSkpCiAgICAgICAgaWYgbm90IHVybHM6CiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgcyA9IHJlLnN1YihyIlwoKGh0dHBzPzovL1teKVxzXSspXCkiLCAiIiwgbGluZSkKICAgICAgICBzID0gcmUuc3ViKHIiXCorIiwgIiIsIHMpLmxzdHJpcCgiLSAiKS5zdHJpcCgpCiAgICAgICAgc2FtcGxlID0gcmUuc3ViKHIiXlxkK1wuXHMqIiwgIiIsIHMpWzozMF0KICAgICAgICBmb3IgdSBpbiB1cmxzOgogICAgICAgICAgICB1cmxfc2Vjcy5zZXRkZWZhdWx0KHUsIHNldCgpKS5hZGQoY3VyKQogICAgICAgICAgICB1cmxfc2FtcGxlcy5zZXRkZWZhdWx0KHUsIFtdKS5hcHBlbmQoc2FtcGxlKQogICAgb3V0ID0gW10KICAgIGZvciB1LCBzcyBpbiB1cmxfc2Vjcy5pdGVtcygpOgogICAgICAgIG4gPSBsZW4odXJsX3NhbXBsZXNbdV0pCiAgICAgICAgaWYgbiA+PSBtaW5fZW50cmllcyBhbmQgbGVuKHNzKSA+PSBtaW5fc2VjdGlvbnM6CiAgICAgICAgICAgIG91dC5hcHBlbmQoKHUsIG4sIGxlbihzcyksIHNvcnRlZChzcyksIHVybF9zYW1wbGVzW3VdWzo1XSkpCiAgICByZXR1cm4gb3V0CgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIGZpbGVzID0gc29ydGVkKGdsb2IuZ2xvYihvcy5wYXRoLmpvaW4oQVJDLCAiKioiLCAi5paw6Ze7KuaKpV8yMDI2LSoubWQiKSwgcmVjdXJzaXZlPVRydWUpKQogICAgcHJpbnQoIuW9kuaho+aWh+S7tuaVsDoiLCBsZW4oZmlsZXMpKQogICAgdG90YWxfaGl0cyA9IDAKICAgIHBlcl9maWxlID0ge30KICAgIGZvciBmIGluIGZpbGVzOgogICAgICAgIGJvZHkgPSBvcGVuKGYsIGVuY29kaW5nPSJ1dGYtOCIsIGVycm9ycz0icmVwbGFjZSIpLnJlYWQoKQogICAgICAgIGhpdHMgPSBjcm9zc19zZWN0aW9uX3NoYXJlKGJvZHkpCiAgICAgICAgaWYgaGl0czoKICAgICAgICAgICAgdG90YWxfaGl0cyArPSBsZW4oaGl0cykKICAgICAgICAgICAgbmFtZSA9IG9zLnBhdGguYmFzZW5hbWUoZikKICAgICAgICAgICAgcGVyX2ZpbGVbbmFtZV0gPSBoaXRzCiAgICBwcmludCgi5ZG95Lit5paH5Lu25pWwOiIsIGxlbihwZXJfZmlsZSksICIg5ZG95Lit6ZO+5o6l5oC75pWwOiIsIHRvdGFsX2hpdHMpCiAgICBmb3IgbmFtZSwgaGl0cyBpbiBzb3J0ZWQocGVyX2ZpbGUuaXRlbXMoKSk6CiAgICAgICAgZm9yIHUsIG4sIG5zLCBzZWNzLCBzYW1wbGVzIGluIGhpdHM6CiAgICAgICAgICAgIHByaW50KGYiXG57bmFtZX0gfCB7bn3mnaEve25zfeiKgiB8IHt1Wzo3MF19IikKICAgICAgICAgICAgcHJpbnQoIiAgIOiKgjoiLCAiICIuam9pbihzZWNzKSkKICAgICAgICAgICAgcHJpbnQoIiAgIOagtzoiLCAiIC8gIi5qb2luKHNhbXBsZXMpKQo=
+# -*- coding: utf-8 -*-
+"""措施61 判据实测：同一链接被 >=4 正文条目共用 且 跨 >=3 个章节 -> B。
+纯结构判据，不看标题词表，补 6f 在取不到标题时的盲区。
+全量扫描归档，看命中分布与误报。"""
+import os, re, glob
+
+BASE = os.path.dirname(os.path.abspath(__file__))
+ARC = os.path.join(BASE, "05_归档")
+SEC = re.compile(r"^##\s+[一二三四五六七八九十]+、", re.M)
+
+
+def cross_section_share(body, min_entries=4, min_sections=3):
+    """返回 [(url, 条目数, 节数, 章节列表, 样例)]。速览节跳过。"""
+    secs = list(SEC.finditer(body))
+    if len(secs) < 2:
+        return []
+    nonskim = body[secs[1].start():]
+    # 逐行带节号
+    url_secs = {}
+    url_samples = {}
+    cur = secs[1].group(0)
+    for line in nonskim.split("\n"):
+        m = SEC.match(line)
+        if m:
+            cur = m.group(0)
+            continue
+        if not (line.startswith("- ") or re.match(r"^\d+\. ", line)):
+            continue
+        urls = set(u.rstrip("。，、；") for u in
+                   re.findall(r"\((https?://[^)\s]+)\)", line))
+        if not urls:
+            continue
+        s = re.sub(r"\((https?://[^)\s]+)\)", "", line)
+        s = re.sub(r"\*+", "", s).lstrip("- ").strip()
+        sample = re.sub(r"^\d+\.\s*", "", s)[:30]
+        for u in urls:
+            url_secs.setdefault(u, set()).add(cur)
+            url_samples.setdefault(u, []).append(sample)
+    out = []
+    for u, ss in url_secs.items():
+        n = len(url_samples[u])
+        if n >= min_entries and len(ss) >= min_sections:
+            out.append((u, n, len(ss), sorted(ss), url_samples[u][:5]))
+    return out
+
+
+if __name__ == "__main__":
+    files = sorted(glob.glob(os.path.join(ARC, "**", "新闻*报_2026-*.md"), recursive=True))
+    print("归档文件数:", len(files))
+    total_hits = 0
+    per_file = {}
+    for f in files:
+        body = open(f, encoding="utf-8", errors="replace").read()
+        hits = cross_section_share(body)
+        if hits:
+            total_hits += len(hits)
+            name = os.path.basename(f)
+            per_file[name] = hits
+    print("命中文件数:", len(per_file), " 命中链接总数:", total_hits)
+    for name, hits in sorted(per_file.items()):
+        for u, n, ns, secs, samples in hits:
+            print(f"\n{name} | {n}条/{ns}节 | {u[:70]}")
+            print("   节:", " ".join(secs))
+            print("   样:", " / ".join(samples))

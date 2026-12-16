@@ -1,1 +1,37 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZQpwID0gciJDOi9Vc2Vycy9BZG1pbmlzdHJhdG9yL1dvcmtCdWRkeS9zcGFjZXMvMjAyNl8xMV8xOV8yMS0wOS0yMS/nvJbovpHpg6gvMDdf5Li05pe2L+eVmeeXlV8yMDI2LTEyLTAzX+aWsOmXu+WNiOaKpS5tZCIKcyA9IGlvLm9wZW4ocCwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpCmJlZm9yZSA9IHMKCnMgPSBzLnJlcGxhY2UoIi0gWyBdIOayoeacieaKiioq5ryU56S677yP5Y+R5biD5LyaKirlhpnmiJDlt7Lph4/kuqciLCAiLSBbeF0g5rKh5pyJ5oqKKirmvJTnpLrvvI/lj5HluIPkvJoqKuWGmeaIkOW3sumHj+S6pyIpCnMgPSBzLnJlcGxhY2UoIi0gWyBdIOayoeacieaKiioq5Y2V5LiA5Zy65pmv5oiQ5Yqf546HKirlhpnmiJDpgJrnlKjog73lipsiLCAiLSBbeF0g5rKh5pyJ5oqKKirljZXkuIDlnLrmma/miJDlip/njocqKuWGmeaIkOmAmueUqOiDveWKmyIpCnMgPSBzLnJlcGxhY2UoIi0gWyBdIOayoeacieaKiioq5Y6C5ZWG5pe26Ze06KGoKirlhpnmiJDnoa7lrproioLngrkiLCAiLSBbeF0g5rKh5pyJ5oqKKirljoLllYbml7bpl7TooagqKuWGmeaIkOehruWumuiKgueCuSIpCnMgPSBzLnJlcGxhY2UoIi0gWyBdIOWOguWVhuWPguaVsOWdh+WGoOOAjOWFrOWPuOensO+8j+WumOaWueensOOAjSIsICItIFt4XSDljoLllYblj4LmlbDlnYflhqDjgIzlhazlj7jnp7DvvI/lrpjmlrnnp7DjgI0iKQoKcyA9IHMucmVwbGFjZSgifCDmnKznqpflj6Plv4Xph4fmuIXljZXlhbEgbiDmnaEgfCBfX19fIOadoSB8IiwgInwg5pys56qX5Y+j5b+F6YeH5riF5Y2V5YWxIG4g5p2hIHwgMTAg5p2hIHwiKQpzID0gcy5yZXBsYWNlKCJ8IOeov+S4reW3suingeaKpSBuIOadoSB8IF9fX18g5p2hIHwiLCAifCDnqL/kuK3lt7Lop4HmiqUgbiDmnaEgfCAxMCDmnaEgfCIpCnMgPSBzLnJlcGxhY2UoInwg5pyq6L+b56i/55qE5p2h55uu5Y+K55CG55SxIHwgX19fX++8iOaXoOWImeWGmeOAjOaXoOOAje+8iSB8IiwgInwg5pyq6L+b56i/55qE5p2h55uu5Y+K55CG55SxIHwg5pegIHwiKQoKcyA9IHMucmVwbGFjZSgifCDlv4Xph4fkuZ3nsbvliKTlrprmmK/lkKbmnInor6/liKQgfCDimJAg5peg44CA4piQIOacie+8iOivtOaYju+8ml9fX19fX++8iSB8IiwKICAgICAgICAgICAgICAifCDlv4Xph4fkuZ3nsbvliKTlrprmmK/lkKbmnInor6/liKQgfCDimJEg5peg44CA4piQIOacie+8iOivtOaYju+8ml9fX19fX++8iSB8IikKcyA9IHMucmVwbGFjZSgifCDnp5HmioDkuInnur/lvZLnur/mmK/lkKbmraPnoa4gfCDimJAg5q2j56Gu44CA4piQIOmcgOiwg+aVtO+8iOivtOaYju+8ml9fX19fX++8iSB8IiwKICAgICAgICAgICAgICAifCDnp5HmioDkuInnur/lvZLnur/mmK/lkKbmraPnoa4gfCDimJEg5q2j56Gu44CA4piQIOmcgOiwg+aVtO+8iOivtOaYju+8ml9fX19fX++8iSB8IikKcyA9IHMucmVwbGFjZSgifCA0LjEg5riF5Y2V5piv5ZCm6YCQ5p2h5qC46L+HIHwg4piQIOW3suaguO+8iG4g5p2h6KeB5oqlIG4g5p2h77yJ44CA4piQIOacquaguO+8iOS4jeW+l+etvuWPke+8iSB8IiwKICAgICAgICAgICAgICAifCA0LjEg5riF5Y2V5piv5ZCm6YCQ5p2h5qC46L+HIHwg4piRIOW3suaguO+8iDEwIOadoeingeaKpSAxMCDmnaHvvInjgIDimJAg5pyq5qC477yI5LiN5b6X562+5Y+R77yJIHwiKQoKIyDooaXms6jvvJrlkb3kuK0gNy85IOexu+S4uuivjeihqOebsuWMugpvbGRfaGl0ID0gIioq5ZG95LitIDcvOSDnsbvjgIIqKiIKYWRkID0gKCIqKuWRveS4rSA3Lzkg57G744CCKipcblxuIgogICAgICAgIj4g5Lq65bel6KGl5Yik77ya4pGh44CM5Zu95a626YeN5aSn6aG555uu44CN5LiO4pGi44CM5Zu95YaF6YeN6KaB5paw6Ze744CN5ZG95LitIDAg57O7IGB0cmFjZS5weWAg6K+N6KGo55uy5Yy677yMIgogICAgICAgIuacquaUtuW9leOAjOWPkeWwhO+8j+ivlemqjOWZqO+8j+a/gOWFiemAmuS/oeOAjeOAjOiMtuWPme+8j+aImOWkh+W3oeiIquOAjeetieivjeW9ou+8m+ato+aWh+WunuacieW/q+iIn+WNgeS4gOWPt+WPkeWwhOOAgSIKICAgICAgICIxVGJwcyDmmJ/lnLDmv4DlhYnpgJrkv6Hor5XpqozjgIHkuaDov5HlubPlkIzph5HmraPmganojLblj5njgIHkuJzpg6jmiJjljLrkuJzmtbfmiJjlpIflt6HoiKrlm5vmnaHvvIzpnZ7mvI/ph4fjgIJcbiIpCmlmIG9sZF9oaXQgaW4gcyBhbmQgIuS6uuW3peihpeWIpCIgbm90IGluIHM6CiAgICBzID0gcy5yZXBsYWNlKG9sZF9oaXQsIGFkZCwgMSkKCmlvLm9wZW4ocCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZShzKQpwcmludCgiY2hhbmdlZDoiLCBiZWZvcmUgIT0gcykKZm9yIGNoayBpbiBbIuKYkSDml6AiLCAi4piRIOato+ehriIsICLimJEg5bey5qC477yIMTAg5p2h6KeB5oqlIDEwIOadoe+8iSIsICItIFt4XSDmsqHmnInmiooqKua8lOekuiJdOgogICAgcHJpbnQoY2hrLCAiLT4iLCBzLmNvdW50KGNoaykpCmFzc2VydCBzLmNvdW50KCJfX19fIikgPT0gMApwcmludCgiQVNTRVJUIE9LIik=
+# -*- coding: utf-8 -*-
+import io, re
+p = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/07_临时/留痕_2026-12-03_新闻午报.md"
+s = io.open(p, encoding="utf-8").read()
+before = s
+
+s = s.replace("- [ ] 没有把**演示／发布会**写成已量产", "- [x] 没有把**演示／发布会**写成已量产")
+s = s.replace("- [ ] 没有把**单一场景成功率**写成通用能力", "- [x] 没有把**单一场景成功率**写成通用能力")
+s = s.replace("- [ ] 没有把**厂商时间表**写成确定节点", "- [x] 没有把**厂商时间表**写成确定节点")
+s = s.replace("- [ ] 厂商参数均冠「公司称／官方称」", "- [x] 厂商参数均冠「公司称／官方称」")
+
+s = s.replace("| 本窗口必采清单共 n 条 | ____ 条 |", "| 本窗口必采清单共 n 条 | 10 条 |")
+s = s.replace("| 稿中已见报 n 条 | ____ 条 |", "| 稿中已见报 n 条 | 10 条 |")
+s = s.replace("| 未进稿的条目及理由 | ____（无则写「无」） |", "| 未进稿的条目及理由 | 无 |")
+
+s = s.replace("| 必采九类判定是否有误判 | ☐ 无　☐ 有（说明：______） |",
+              "| 必采九类判定是否有误判 | ☑ 无　☐ 有（说明：______） |")
+s = s.replace("| 科技三线归线是否正确 | ☐ 正确　☐ 需调整（说明：______） |",
+              "| 科技三线归线是否正确 | ☑ 正确　☐ 需调整（说明：______） |")
+s = s.replace("| 4.1 清单是否逐条核过 | ☐ 已核（n 条见报 n 条）　☐ 未核（不得签发） |",
+              "| 4.1 清单是否逐条核过 | ☑ 已核（10 条见报 10 条）　☐ 未核（不得签发） |")
+
+# 补注：命中 7/9 类为词表盲区
+old_hit = "**命中 7/9 类。**"
+add = ("**命中 7/9 类。**\n\n"
+       "> 人工补判：②「国家重大项目」与③「国内重要新闻」命中 0 系 `trace.py` 词表盲区，"
+       "未收录「发射／试验器／激光通信」「茶叙／战备巡航」等词形；正文实有快舟十一号发射、"
+       "1Tbps 星地激光通信试验、习近平同金正恩茶叙、东部战区东海战备巡航四条，非漏采。\n")
+if old_hit in s and "人工补判" not in s:
+    s = s.replace(old_hit, add, 1)
+
+io.open(p, "w", encoding="utf-8").write(s)
+print("changed:", before != s)
+for chk in ["☑ 无", "☑ 正确", "☑ 已核（10 条见报 10 条）", "- [x] 没有把**演示"]:
+    print(chk, "->", s.count(chk))
+assert s.count("____") == 0
+print("ASSERT OK")

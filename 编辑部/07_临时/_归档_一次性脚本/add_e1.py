@@ -1,1 +1,20 @@
-aW1wb3J0IGlvCnAgPSAnMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75pma5oqlXzIwMjYtMTItMDIubWQnCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQoKZWR1ID0gIi0gKirkuK3lip7jgIHlm73lip7ljbDlj5HjgIrlhbPkuo7mt7HlhaXmjqjov5vln7rnoYDmlZnogrLpq5jotKjph4/lj5HlsZXnmoTmhI/op4HjgIvvvIzpg6jnvbI15pa56Z2iMTfpobnph43ngrnku7vliqEqKu+8mjEy5pyIMuaXpeWPkeW4g+OAguebruagh+S4uuWIsDIwMzDlubTkuZ3lubTkuYnliqHmlZnogrLkvJjotKjlnYfooaHmsLTlubPmmL7okZfmj5DljYfjgIHlhY3otLnmlZnogrLojIPlm7TnqLPmraXmianlpKfjgIHmma7pgJrpq5jkuK3lrabkvY3kvpvnu5nmjIHnu63lop7liqDvvIzliLAyMDM15bm06auY6LSo6YeP5Z+656GA5pWZ6IKy5L2T57O75YWo6Z2i5bu65oiQ44CC5paH5Lu25o+Q5Ye65o6i57Si5bu26ZW/5LmJ5Yqh5pWZ6IKy5bm06ZmQ44CB5o+Q6auY5YWs5Yqe5bm85YS/5Zut5Y2g5q+U44CB5pyJ5bqP5o6o6L+b5Lit6ICD5pS56Z2p44CB56iz5oWO5o6o6L+b5Lq65bel5pm66IO95bqU55So77yM5bm25bCG5oqA5bel5a2m5qCh57qz5YWl6auY5Lit6Zi25q615pWZ6IKy44CC77yI5p2l5rqQ77yaW+S4reWbveaUv+W6nOe9kV0oaHR0cHM6Ly93d3cuZ292LmNuL3poZW5nY2UvMjAyNjEyL2NvbnRlbnRfNzA4NzgzNy5odG0p772c5Y+R5biD77yaMTLmnIgy5pel77yJXG5cbiIKCmFuY2hvciA9ICItICoq5L2P5bu66YOo562J5Lmd6YOo6Zeo5Y2w5Y+R4oCc5Lq65bel5pm66IO9K+WfjuW4guayu+eQhuKAneihjOWKqOaEj+ingSIKaWYgYW5jaG9yIG5vdCBpbiBzOgogICAgcHJpbnQoJ01JU1MgZWR1IGFuY2hvcicpCnMgPSBzLnJlcGxhY2UoYW5jaG9yLCBlZHUgKyBhbmNob3IsIDEpCgp1cyA9ICJcbi0gKirnvo7ogqHnm5jliY1BSeWNiuWvvOS9k+adv+Wdl+aZrui3jO+8jOe6s+aMh+acn+i0p+i3jDAuOTUl44CBQU1E6LeMOC40MCUqKu+8mjEy5pyIMuaXpeebmOWJje+8jOiLseS8n+i+vui3jDIuNzAl44CB5Y+w56ev55S16LeMMy41NCXjgIHljZrpgJrot4w1LjQxJeOAgee+juWFieenkeaKgOi3jDUuOTYl44CB6Iux54m55bCU6LeMNS42NCXjgIHov4jlqIHlsJTnp5HmioDot4w2LjAzJe+8jOS4ieWAjeWBmuWkmuWNiuWvvOS9k0VURui3jDE1LjMzJe+8m+WFiemAmuS/oeiCoUx1bWVudHVt6LeMNS4zOCXjgIFDb2hlcmVudOi3jDkuNTcl44CC6Iu55p6c6YCG5Yq/5raoMC41MSXvvIzlvq7ova/mtqgwLjI1JeOAgldUSeWOn+ayuea2qDEuMTMl5oqlODcuMznnvo7lhYPjgIHluIPkvKbnibnmtqgxLjA5JeaKpTk1Ljgy576O5YWD44CC77yI5p2l5rqQ77yaW+avj+aXpee7j+a1juaWsOmXu10oaHR0cHM6Ly93d3cubmJkLmNvbS5jbi9hcnRpY2xlcy8yMDI2LTEyLTAyLzQ2NjU4MTYuaHRtbCnvvZzlj5HluIPvvJoxMuaciDLml6XvvIlcbiIKCmFuY2hvcjIgPSAiXG4tLS1cblxuIyMg5LiD44CB5YWs5Y+45paw6Ze7IgppZiBhbmNob3IyIG5vdCBpbiBzOgogICAgcHJpbnQoJ01JU1MgdXMgYW5jaG9yJykKcyA9IHMucmVwbGFjZShhbmNob3IyLCB1cyArIGFuY2hvcjIsIDEpCgppby5vcGVuKHAsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKcHJpbnQoJ2RvbmUnKQ==
+import io
+p = '05_归档/2026-12/新闻晚报_2026-12-02.md'
+s = io.open(p, encoding='utf-8').read()
+
+edu = "- **中办、国办印发《关于深入推进基础教育高质量发展的意见》，部署5方面17项重点任务**：12月2日发布。目标为到2030年九年义务教育优质均衡水平显著提升、免费教育范围稳步扩大、普通高中学位供给持续增加，到2035年高质量基础教育体系全面建成。文件提出探索延长义务教育年限、提高公办幼儿园占比、有序推进中考改革、稳慎推进人工智能应用，并将技工学校纳入高中阶段教育。（来源：[中国政府网](https://www.gov.cn/zhengce/202612/content_7087837.htm)｜发布：12月2日）\n\n"
+
+anchor = "- **住建部等九部门印发“人工智能+城市治理”行动意见"
+if anchor not in s:
+    print('MISS edu anchor')
+s = s.replace(anchor, edu + anchor, 1)
+
+us = "\n- **美股盘前AI半导体板块普跌，纳指期货跌0.95%、AMD跌8.40%**：12月2日盘前，英伟达跌2.70%、台积电跌3.54%、博通跌5.41%、美光科技跌5.96%、英特尔跌5.64%、迈威尔科技跌6.03%，三倍做多半导体ETF跌15.33%；光通信股Lumentum跌5.38%、Coherent跌9.57%。苹果逆势涨0.51%，微软涨0.25%。WTI原油涨1.13%报87.39美元、布伦特涨1.09%报95.82美元。（来源：[每日经济新闻](https://www.nbd.com.cn/articles/2026-12-02/4665816.html)｜发布：12月2日）\n"
+
+anchor2 = "\n---\n\n## 七、公司新闻"
+if anchor2 not in s:
+    print('MISS us anchor')
+s = s.replace(anchor2, us + anchor2, 1)
+
+io.open(p, 'w', encoding='utf-8').write(s)
+print('done')

@@ -1,1 +1,33 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KcCA9ICIwNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vmmZrmiqVfMjAyNi0xMi0xMy5tZCIKbGluZXMgPSBvcGVuKHAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKS5zcGxpdCgiXG4iKQpyZXBsID0gewogICAgMTE6IFsoInN0Y24uY29tL2FydGljbGUvZGV0YWlsLzM1Mzk1MjguaHRtbCIsICJ3d3cuc3Rjbi5jb20vYXJ0aWNsZS9kZXRhaWwvNDM3ODI3Ni5odG1sIildLAogICAgNDE6IFsoImh0dHBzOi8vbmV3cy5xcS5jb20vcmFpbi9hLzIwMjYxMjEzQTA0TEM4MDAiLCAiaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjEyMTNBMDZNRVEwMCIpLAogICAgICAgICAoIlvohb7orq/mlrDpl7vCt+mZhuWutuWYtOi0oue7j+aXqemkkF0iLCAiW+S4reaWsOe7j+e6rMK36IW+6K6v5paw6Ze7XSIpXSwKICAgIDU1OiBbKCJodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTIxM0EwNExDODAwIiwgImh0dHBzOi8vd3d3LmNuci5jbi9qaW5namkvZ3VuZG9uZy8yMDI2MTIxMy90MjAyNjEyMTNfNTI3OTAyMjE1LnNodG1sIiksCiAgICAgICAgICgiW+iFvuiur+aWsOmXu8K36ZmG5a625Zi06LSi57uP5pep6aSQXSIsICJb5aSu5bm/572RXSIpXSwKICAgIDU5OiBbKCJodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTIxM0EwNExDODAwIiwgImh0dHBzOi8vd3d3LnRoZXBhcGVyLmNuL25ld3NEZXRhaWxfZm9yd2FyZF8zNDY2OTc1MiIpLAogICAgICAgICAoIlvohb7orq/mlrDpl7vCt+mZhuWutuWYtOi0oue7j+aXqemkkF0iLCAiW+a+jua5g+aWsOmXu10iKV0sCiAgICA5OTogWygiaHR0cHM6Ly93d3cuY2xzLmNuL2RldGFpbC8yNTYwNzIyIiwgImh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMTMzOTU0MzQ0MDYzLmh0bWwiKSwKICAgICAgICAgKCJb6LSi6IGU56S+XSIsICJb6LSi6IGU56S+wrfkuJzmlrnotKLlr4xdIildLAogICAgMTAzOiBbKCJodHRwczovL3d3dy5jbHMuY24vZGV0YWlsLzI1NjA3MjIiLCAiaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIxMzM5NTQzNDYyMjMuaHRtbCIpLAogICAgICAgICAgKCJb6LSi6IGU56S+XSIsICJb6LSi6IGU56S+wrfkuJzmlrnotKLlr4xdIildLAogICAgMTA1OiBbKCJodHRwczovL3d3dy5jbHMuY24vZGV0YWlsLzI1NjA3MjIiLCAiaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIxMzM5NTQzNDYzNDguaHRtbCIpLAogICAgICAgICAgKCJb6LSi6IGU56S+XSIsICJb6LSi6IGU56S+wrfkuJzmlrnotKLlr4xdIildLAp9CmZvciBsbiwgc3VicyBpbiByZXBsLml0ZW1zKCk6CiAgICBpID0gbG4gLSAxCiAgICBmb3IgYSwgYiBpbiBzdWJzOgogICAgICAgIGlmIGEgbm90IGluIGxpbmVzW2ldOgogICAgICAgICAgICBwcmludCgiV0FSTiDmnKrlkb3kuK0g6KGMIiwgbG4sIGEpCiAgICAgICAgbGluZXNbaV0gPSBsaW5lc1tpXS5yZXBsYWNlKGEsIGIpCnRleHQgPSAiXG4iLmpvaW4obGluZXMpCnRleHQgPSB0ZXh0LnJlcGxhY2UoIlvohb7orq/mlrDpl7tdKGh0dHBzOi8vbmV3cy5xcS5jb20vcmFpbi9hLzIwMjYxMjEzQTBBNzRTMDApIiwKICAgICAgICAgICAgICAgICAgICAiW+i0ouiBlOekvsK36IW+6K6v5paw6Ze7XShodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTIxM0EwQTc0UzAwKSIpCnRleHQgPSB0ZXh0LnJlcGxhY2UoIlvlpK7op4bmlrDpl7vCt+iFvuiur+aWsOmXu10oaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjEyMTNBMDE3QUswMCkiLAogICAgICAgICAgICAgICAgICAgICJb6LSi6IGU56S+wrfohb7orq/mlrDpl7tdKGh0dHBzOi8vbmV3cy5xcS5jb20vcmFpbi9hLzIwMjYxMjEzQTAxN0FLMDApIikKdGV4dCA9IHRleHQucmVwbGFjZSgiW+iFvuiur+aWsOmXu8K36ZmG5a625Zi06LSi57uP5pep6aSQXShodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTIxM0EwNExDODAwKSIsCiAgICAgICAgICAgICAgICAgICAgIltXaW5k5LiH5b6Xwrfohb7orq/mlrDpl7tdKGh0dHBzOi8vbmV3cy5xcS5jb20vcmFpbi9hLzIwMjYxMjEzQTA0TEM4MDApIikKb3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHRleHQpCnByaW50KCLmm7/mjaLlrozmiJAiKQo=
+# -*- coding: utf-8 -*-
+p = "05_归档/2026-12/新闻晚报_2026-12-13.md"
+lines = open(p, encoding="utf-8").read().split("\n")
+repl = {
+    11: [("stcn.com/article/detail/3539528.html", "www.stcn.com/article/detail/4378276.html")],
+    41: [("https://news.qq.com/rain/a/20261213A04LC800", "https://news.qq.com/rain/a/20261213A06MEQ00"),
+         ("[腾讯新闻·陆家嘴财经早餐]", "[中新经纬·腾讯新闻]")],
+    55: [("https://news.qq.com/rain/a/20261213A04LC800", "https://www.cnr.cn/jingji/gundong/20261213/t20261213_527902215.shtml"),
+         ("[腾讯新闻·陆家嘴财经早餐]", "[央广网]")],
+    59: [("https://news.qq.com/rain/a/20261213A04LC800", "https://www.thepaper.cn/newsDetail_forward_34669752"),
+         ("[腾讯新闻·陆家嘴财经早餐]", "[澎湃新闻]")],
+    99: [("https://www.cls.cn/detail/2560722", "https://finance.eastmoney.com/a/202612133954344063.html"),
+         ("[财联社]", "[财联社·东方财富]")],
+    103: [("https://www.cls.cn/detail/2560722", "https://finance.eastmoney.com/a/202612133954346223.html"),
+          ("[财联社]", "[财联社·东方财富]")],
+    105: [("https://www.cls.cn/detail/2560722", "https://finance.eastmoney.com/a/202612133954346348.html"),
+          ("[财联社]", "[财联社·东方财富]")],
+}
+for ln, subs in repl.items():
+    i = ln - 1
+    for a, b in subs:
+        if a not in lines[i]:
+            print("WARN 未命中 行", ln, a)
+        lines[i] = lines[i].replace(a, b)
+text = "\n".join(lines)
+text = text.replace("[腾讯新闻](https://news.qq.com/rain/a/20261213A0A74S00)",
+                    "[财联社·腾讯新闻](https://news.qq.com/rain/a/20261213A0A74S00)")
+text = text.replace("[央视新闻·腾讯新闻](https://news.qq.com/rain/a/20261213A017AK00)",
+                    "[财联社·腾讯新闻](https://news.qq.com/rain/a/20261213A017AK00)")
+text = text.replace("[腾讯新闻·陆家嘴财经早餐](https://news.qq.com/rain/a/20261213A04LC800)",
+                    "[Wind万得·腾讯新闻](https://news.qq.com/rain/a/20261213A04LC800)")
+open(p, "w", encoding="utf-8").write(text)
+print("替换完成")

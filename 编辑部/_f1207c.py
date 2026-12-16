@@ -1,1 +1,25 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IHJlLHVybGxpYi5yZXF1ZXN0CnVybHM9WwoiaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIwNzM5NDg3Nzc0MTcuaHRtbCIsCiJodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjA3Mzk0ODc0MzQyNS5odG1sIiwKImh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMDczOTQ4NzQxNzk2Lmh0bWwiLAoiaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIwNzM5NDg3NzcyNzkuaHRtbCIsCiJodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjA3Mzk0ODc1MjQ4NS5odG1sIiwKImh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMDczOTQ4Nzc2Njg4Lmh0bWwiLAoiaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIwNzM5NDg3MzQwMzEuaHRtbCIsCiJodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjA3Mzk0ODc1NTUxNS5odG1sIiwKXQpmb3IgdSBpbiB1cmxzOgogICAgdHJ5OgogICAgICAgIHJlcT11cmxsaWIucmVxdWVzdC5SZXF1ZXN0KHUsaGVhZGVycz17J1VzZXItQWdlbnQnOidNb3ppbGxhLzUuMCd9KQogICAgICAgIGg9dXJsbGliLnJlcXVlc3QudXJsb3BlbihyZXEsdGltZW91dD0yMCkucmVhZCgpLmRlY29kZSgndXRmLTgnLCdpZ25vcmUnKQogICAgICAgIHQ9cmUuc2VhcmNoKHInPHRpdGxlPiguKj8pPC90aXRsZT4nLGgpCiAgICAgICAgYm9keT1yZS5zdWIocic8c2NyaXB0Lio/PC9zY3JpcHQ+JywnJyxoLGZsYWdzPXJlLlMpCiAgICAgICAgcHM9cmUuZmluZGFsbChyJzxwW14+XSo+KC4qPyk8L3A+Jyxib2R5LGZsYWdzPXJlLlMpCiAgICAgICAgdHh0PScgJy5qb2luKHJlLnN1YihyJzxbXj5dKz4nLCcnLHApLnN0cmlwKCkgZm9yIHAgaW4gcHMpCiAgICAgICAgdHh0PXJlLnN1YihyJ1xzKycsJyAnLHR4dCkKICAgICAgICBwcmludCgnPT0nLHUsJ1xuVDonLHQuZ3JvdXAoMSkgaWYgdCBlbHNlICdOQScpCiAgICAgICAgcHJpbnQodHh0WzoxMTAwXSwnXG4nKQogICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOgogICAgICAgIHByaW50KCdFUlInLHUsZSkK
+# -*- coding: utf-8 -*-
+import re,urllib.request
+urls=[
+"https://finance.eastmoney.com/a/202612073948777417.html",
+"https://finance.eastmoney.com/a/202612073948743425.html",
+"https://finance.eastmoney.com/a/202612073948741796.html",
+"https://finance.eastmoney.com/a/202612073948777279.html",
+"https://finance.eastmoney.com/a/202612073948752485.html",
+"https://finance.eastmoney.com/a/202612073948776688.html",
+"https://finance.eastmoney.com/a/202612073948734031.html",
+"https://finance.eastmoney.com/a/202612073948755515.html",
+]
+for u in urls:
+    try:
+        req=urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0'})
+        h=urllib.request.urlopen(req,timeout=20).read().decode('utf-8','ignore')
+        t=re.search(r'<title>(.*?)</title>',h)
+        body=re.sub(r'<script.*?</script>','',h,flags=re.S)
+        ps=re.findall(r'<p[^>]*>(.*?)</p>',body,flags=re.S)
+        txt=' '.join(re.sub(r'<[^>]+>','',p).strip() for p in ps)
+        txt=re.sub(r'\s+',' ',txt)
+        print('==',u,'\nT:',t.group(1) if t else 'NA')
+        print(txt[:1100],'\n')
+    except Exception as e:
+        print('ERR',u,e)

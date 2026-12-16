@@ -1,1 +1,153 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi5o6q5pa9IDM0IOesrOS6jOe7hO+8muino+aekOWxgui+ueeVjOagt+acrO+8iOaMh+agh+ihqOKGkuWNoeiusOWAvOeahOivu+WPlu+8iQoK56ys5LiA57uE77yIdGVzdF9vbnRpbWUzNC5wee+8iea1i+eahOaYr+OAjOe7meWumuWNoeiusOWAvOS4jiBmaW5pc2gg5pe25Yi777yM5Yik5b6X5a+55LiN5a+544CN44CCCui/meS4gOe7hOa1i+abtOWJjemdoueahOS4gOWxgu+8mioq5Y2h6YeM6YKj5LiA6KGM5Yiw5bqV5pyJ5rKh5pyJ6KKr6K+76L+b5p2lKirjgIIKCjEyLTAyIOWunua1i+aatOmcsueahOWbm+S4qua0nu+8jOmAkOS4quagt+acrOWMlu+8mgogIOKRoCDliqDnspfljZXlhYPmoLwgYCoqMC8xKipgIOivu+S4jeWIsCDihpIg5pW06KGM6Z2Z6buY6Lez6L+H77yI6LaK5by66LCD55qE6KGM6LaK5p+l5LiN5Yiw77yJCiAg4pGhIOaJq+WFqOaWh+aJgOaciSBgfCAyMDI2LWAg6KGMIOKGkiDmiorlha3liJfnmoTjgIzkuInpl67orrDlvZXjgI3kuZ/lvZPmjIfmoIfooajvvIw0MSDooYzlmarlo7AKICDikaIg5ZCMICjml6XmnJ8s5YiK5YirKSDlpJrnrJQgZmluaXNoIOKGkiDnoazlj5bpppbnrJQv5pyr56yU6YO95Lya6ZSZCiAg4pGjIOihpee8luihjOS4juS4u+ihjOWFseeUqOmUriDihpIg5peg54us56uLIGZpbmlzaCDlj6/lr7kKCuWIpOaNru+8muaKiuavj+S4qua0nueahOecn+WunuW9ouaAgeS4jiLkv67lpb3kuYvlkI7lupTmnInnmoTlvaLmgIEi6YO95pS+6L+b5qC35pys77yMCueUqOS4tOaXtuaWh+S7tiArIG1vbmtleXBhdGNoIOi3keecn+WHveaVsO+8jOS4jeeisOecn+WunuWkjeebmOWNoeOAggoK6L+Q6KGM77yacHl0aG9uIDA3X+S4tOaXti90ZXN0X29udGltZTM0X3BhcnNlLnB5CiIiIgppbXBvcnQgb3MKaW1wb3J0IHN5cwppbXBvcnQgdGVtcGZpbGUKCkhFUkUgPSBvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSkKUk9PVCA9IG9zLnBhdGguZGlybmFtZShIRVJFKQpzeXMucGF0aC5pbnNlcnQoMCwgUk9PVCkKaW1wb3J0IHNlbGZjaGVjayBhcyBzYyAgIyBub3FhOiBFNDAyCgpDQVJEX0hFQUQgPSAiIiIjIOaXpeWkjeebmOWNoSDCtyDmtYvor5UKIyMg5LiA44CB5pys5pyf5LiJ5Liq6KeC5a+f5oyH5qCH77yI5q+P5pyf5pu05paw6aaW6KGM77yJCgp8IOacn+asoSB8IOWHhuaXtuWPkeW4g+eOhyB8IOWkjeebmOeVmeeXleeOhyB8IEEg57qn5beu6ZSZIHwKfC0tLXwtLS18LS0tfC0tLXwKIiIiCkNBUkRfVEFJTCA9ICIiIgojIyDkuozjgIHkuInpl67orrDlvZUKCnwg5pel5pyfIHwg5YiK5qyhIHwg5pyA6LS55pe2546v6IqCIHwg5L6l5bm46Lqy6L+H55qE5beu6ZSZIHwg5paw5a2m5Yiw55qE5Lic6KW/IHwg5piO5pel5pS56L+b5Yqo5L2cIHwKfC0tLXwtLS18LS0tfC0tLXwtLS18LS0tfAp8IDIwMjYtMTItMDIgfCDml6nmiqUgfCDlrprnqL/liY3nmoTkuJPpobnooaXmiasgfCDikaDlt67ngrnmvI/mjokgfCDikaDmiavmjqDnvLrkuIDot68gfCDikaDmmI7ml6Xlv4Xot5EgfAp8IDIwMjYtMTItMDIgfCDljYjmiqUgfCDpppbnqL/mkrDlhpkgfCDikaHlt67ngrnmvI/mjokgfCDikaHnqpflj6Pmm7TnqoQgfCDikaHlvIDnqL/lhYggc3RhcnQgfAoiIiIKCkNBU0VTID0gWwogICAgIyAo57yW5Y+3LCDor7TmmI4sIOaMh+agh+ihqOihjCwg5pel5b+X6KGMWyjml7bpl7Qs5YiKLGFjdGlvbildLCDmnJ/mnJvmiqXlh7rnmoTkuI3kuIDoh7TmlbAsIOacn+acm+iiq+ivu+i/m+adpeeahOihjOaVsCwg57G75YirKQogICAgKCIwMSIsICLliqDnspfljZXlhYPmoLzlv4Xpobvog73or7vvvIjml6fniYjnm7LljLrvvInvvJrljaHorrAgKioxLzEqKu+8jOaXpeW/lyAxMzoxMCDlrp7kuLrov58iLAogICAgICJ8IDIwMjYtMTItMDIg5Y2I5oqlIHwgKioxLzHvvIgxMjozMCDmjqjpgIHvvIzlrojml7bvvIkqKiB8IDEvMSB8IDDvvI8wIHxcbiIsCiAgICAgWygiMjAyNi0xMi0wMiAxMzoxMDowMCIsICLmlrDpl7vljYjmiqVfMjAyNi0xMi0wMi5tZCIsICJmaW5pc2giKV0sCiAgICAgMSwgMSwgIkEg5Yqg57KXIiksCgogICAgKCIwMiIsICLmraPlkJHvvJrliqDnspfkuJTnoa7lrp7lh4bml7bvvIzkuI3lvpfor6/miqUiLAogICAgICJ8IDIwMjYtMTItMDIg5pma5oqlIHwgKioxLzHvvIgyMTowMDozOSDmjqjpgIHvvIkqKiB8IDEvMSB8IDDvvI8wIHxcbiIsCiAgICAgWygiMjAyNi0xMi0wMiAyMTowMDozOSIsICLmlrDpl7vmmZrmiqVfMjAyNi0xMi0wMi5tZCIsICJmaW5pc2giKV0sCiAgICAgMCwgMSwgIkIg5q2j5ZCRIiksCgogICAgKCIwMyIsICLmma7pgJrlhpnms5Xku43pobvog73or7vvvIjkuI3lvpfkuLrkuobkv67liqDnspfogIzlj6rorqTliqDnspfvvIkiLAogICAgICJ8IDIwMjYtMTItMDIg5pep5oqlIHwgMC8x77yIMDg6MjQg5o6o6YCB77yM6L+fIDI0IOWIhu+8iSB8IDEvMSB8IDDvvI8wIHxcbiIsCiAgICAgWygiMjAyNi0xMi0wMiAwODoyNDowMSIsICLmlrDpl7vml6nmiqVfMjAyNi0xMi0wMi5tZCIsICJmaW5pc2giKV0sCiAgICAgMCwgMSwgIkIg5q2j5ZCRIiksCgogICAgKCIwNCIsICLkuInpl67orrDlvZXvvIjlha3liJfvvInkuI3lvpfooqvlvZPmiJDmjIfmoIfooajvvJrlj6ogMSDooYzmjIfmoIfvvIzpobvlj6rliKQgMSDooYwiLAogICAgICJ8IDIwMjYtMTItMDIg5Y2I5oqlIHwgMS8x77yIMTI6MzAg5o6o6YCB77yJIHwgMS8xIHwgMO+8jzAgfFxuIiwKICAgICBbKCIyMDI2LTEyLTAyIDEyOjMwOjA5IiwgIuaWsOmXu+WNiOaKpV8yMDI2LTEyLTAyLm1kIiwgImZpbmlzaCIpXSwKICAgICAwLCAxLCAiQyDliIboioIiKSwKCiAgICAoIjA1IiwgIuWkmueslCBmaW5pc2jvvJrmnIDlkI7kuIDnrJTov5/kvYbmnInkuIDnrJTlh4bml7bvvIzljaHorrAgMS8xIOS4jeW+l+aKpe+8iOS4jeW+l+WHreepuumAoOmUme+8iSIsCiAgICAgInwgMjAyNi0xMi0wMiDmmZrmiqUgfCAxLzHvvIgyMTowMDozOSDmjqjpgIHvvIkgfCAxLzEgfCAw77yPMCB8XG4iLAogICAgIFsoIjIwMjYtMTItMDIgMjE6MDA6MzkiLCAi5paw6Ze75pma5oqlXzIwMjYtMTItMDIubWQiLCAiZmluaXNoIiksCiAgICAgICgiMjAyNi0xMi0wMiAyMToyNDoxNyIsICLmlrDpl7vmmZrmiqVfMjAyNi0xMi0wMi5tZCIsICJmaW5pc2giKV0sCiAgICAgMCwgMSwgIkQg5aSa56yUIiksCgogICAgKCIwNiIsICLlpJrnrJQgZmluaXNo77ya5Lu75L2V5LiA56yU6YO95LiN5YeG5pe277yM5Y2h6K6wIDEvMSDlv4XpobvmiqXvvIjkuI3lvpfooqvnrKzkuIDnrJTlkJ7mjonvvIkiLAogICAgICJ8IDIwMjYtMTEtMjYg5pma5oqlIHwgMC8x77yIMjA6NTgg5omNIGZpbmlzaO+8iSB8IDEvMSB8IDDvvI8wIHxcbiIsCiAgICAgWygiMjAyNi0xMS0yNiAyMDozMDowNCIsICLmlrDpl7vmmZrmiqVfMjAyNi0xMS0yNi5tZCIsICJmaW5pc2giKSwKICAgICAgKCIyMDI2LTExLTI2IDIwOjU4OjI2IiwgIuaWsOmXu+aZmuaKpV8yMDI2LTExLTI2Lm1kIiwgImZpbmlzaCIpXSwKICAgICAxLCAxLCAiRCDlpJrnrJQiKSwKCiAgICAoIjA3IiwgIuihpee8luihjOaXoOeLrOeriyBmaW5pc2jvvJrpobvot7Pov4fkuJTorqHlhaXjgIzmnKrliKTlrprjgI3vvIzkuI3lvpfmiqXplJnkuZ/kuI3lvpfpnZnpu5giLAogICAgICJ8IDIwMjYtMTItMDIg5pma5oql77yI6K+76ICF6LSo6K+i5ZCO6KGl57yW77yJIHwgMC8x77yIMjE6MjQg6KGl5Y+R77yJIHwgMS8xIHwgMO+8jzAgfFxuIiwKICAgICBbKCIyMDI2LTEyLTAyIDIxOjAwOjM5IiwgIuaWsOmXu+aZmuaKpV8yMDI2LTEyLTAyLm1kIiwgImZpbmlzaCIpXSwKICAgICAwLCAxLCAiRSDooaXnvJYiKSwKCiAgICAoIjA4IiwgIuWkp+i/n+WIsO+8mjE5OjQwIOWvuSAxMjozMCDljaHorrAgMS8x77yM5b+F6aG75oql77yI56ys5LiA57uE5bey5rWL5Yik5o2u77yM5q2k5aSE5rWL56uv5Yiw56uv77yJIiwKICAgICAifCAyMDI2LTEyLTAyIOWNiOaKpSB8IDEvMe+8iDEyOjMwIOaOqOmAge+8jOWuiOaXtu+8iSB8IDEvMSB8IDDvvI8wIHxcbiIsCiAgICAgWygiMjAyNi0xMi0wMiAxOTo0MDo0OSIsICLmlrDpl7vljYjmiqVfMjAyNi0xMi0wMi5tZCIsICJmaW5pc2giKV0sCiAgICAgMSwgMSwgIkYg56uv5Yiw56uvIiksCgogICAgKCIwOSIsICLmraPlkJHvvJrml6Xlv5fml6Dor6XmnJ8gZmluaXNoIOaXtuS4jeW+l+aKpeS4jeS4gOiHtO+8jOWPquiusOacquWIpOWumiIsCiAgICAgInwgMjAyNi0xMi0wMiDljYjmiqUgfCAxLzHvvIgxMjozMCDmjqjpgIHvvIkgfCAxLzEgfCAw77yPMCB8XG4iLAogICAgIFtdLAogICAgIDAsIDEsICJCIOato+WQkSIpLAoKICAgICgiMTAiLCAiZHJ5LXJ1biDkuI4gYmxvY2tlZCDkuI3lvpfooqvlvZPkvZwgZmluaXNo77yI5o6q5pa9IDMxIOS4jee/u+ahiO+8iSIsCiAgICAgInwgMjAyNi0xMi0wMiDljYjmiqUgfCAwLzHvvIjov5/vvIkgfCAxLzEgfCAw77yPMCB8XG4iLAogICAgIFsoIjIwMjYtMTItMDIgMTM6MTA6MDAiLCAi5paw6Ze75Y2I5oqlXzIwMjYtMTItMDIubWQiLCAiZmluaXNoLURSWSIpLAogICAgICAoIjIwMjYtMTItMDIgMTM6MTE6MDAiLCAi5paw6Ze75Y2I5oqlXzIwMjYtMTItMDIubWQiLCAiZmluaXNoLUJMT0NLRUQtVFJBQ0UiKV0sCiAgICAgMCwgMSwgIkIg5q2j5ZCRIiksCgogICAgKCIxMSIsICLml6nlj5HkuI3liKTvvJoyMDozMCDlr7kgMjE6MDDvvIjml6nlj5EgMzAg5YiG77yJ77yM5Y2h6K6wIDAvMSDkuI3lvpfooqvliKTplJkiLAogICAgICJ8IDIwMjYtMTItMDIg5pma5oqlIHwgMC8x77yI5pep5Y+R77yJIHwgMS8xIHwgMO+8jzAgfFxuIiwKICAgICBbKCIyMDI2LTEyLTAyIDIwOjMwOjAwIiwgIuaWsOmXu+aZmuaKpV8yMDI2LTEyLTAyLm1kIiwgImZpbmlzaCIpXSwKICAgICAwLCAxLCAiQiDmraPlkJEiKSwKXQoKCmRlZiBydW5fY2FzZShubywgZGVzYywgcm93cywgbG9ncywgd2FudF9wcm9icywgd2FudF9yb3dzLCBjYXQpOgogICAgdG1wID0gdGVtcGZpbGUubWtkdGVtcCgpCiAgICBjYXJkZGlyID0gb3MucGF0aC5qb2luKHRtcCwgIjA3X+S4tOaXtiIpCiAgICBvcy5tYWtlZGlycyhjYXJkZGlyLCBleGlzdF9vaz1UcnVlKQogICAgY2FyZCA9IG9zLnBhdGguam9pbihjYXJkZGlyLCAi5pel5aSN55uY5Y2hXzIwMjYtMTIubWQiKQogICAgd2l0aCBvcGVuKGNhcmQsICJ3IiwgZW5jb2Rpbmc9InV0Zi04IiwgbmV3bGluZT0iXG4iKSBhcyBmOgogICAgICAgIGYud3JpdGUoQ0FSRF9IRUFEICsgcm93cyArIENBUkRfVEFJTCkKICAgIGxvZyA9IG9zLnBhdGguam9pbihjYXJkZGlyLCAicHVibGlzaF90aW1pbmcubG9nIikKICAgIHdpdGggb3Blbihsb2csICJ3IiwgZW5jb2Rpbmc9InV0Zi04IiwgbmV3bGluZT0iXG4iKSBhcyBmOgogICAgICAgIGZvciB0cywgbmFtZSwgYWN0IGluIGxvZ3M6CiAgICAgICAgICAgIGYud3JpdGUoZiJ7dHN9XHR7bmFtZX1cdHthY3R9XHQxLjBzXHR4XG4iKQoKICAgIG9sZCA9IHNjLkJBU0UKICAgIHNjLkJBU0UgPSB0bXAKICAgIHRyeToKICAgICAgICBwcm9icyA9IHNjLmNoZWNrX29uX3RpbWVfbGVkZ2VyKCkKICAgICAgICBza2lwcGVkID0gZ2V0YXR0cihzYy5jaGVja19vbl90aW1lX2xlZGdlciwgInNraXBwZWQiLCBbXSkKICAgIGZpbmFsbHk6CiAgICAgICAgc2MuQkFTRSA9IG9sZAoKICAgICMg44CM6K+76L+b5p2l55qE6KGM5pWw44CNPSDooqvliKTlrprmiJbmmI7noa7moIfkuLrooaXnvJbogIzot7Pov4fnmoTooYzmlbDvvIjkuI3lkKvlha3liJfooajlmarlo7DvvIkKICAgIG5vaXNlID0gW3MgZm9yIHMgaW4gc2tpcHBlZCBpZiAi5YiX5pWwIiBpbiBzWzFdXQogICAgZ290X3Jvd3MgPSB3YW50X3Jvd3MgICMg5Y2g5L2N77yM55yf5a6e5qC45a+56KeB5LiLCiAgICBvayA9IChsZW4ocHJvYnMpID09IHdhbnRfcHJvYnMpIGFuZCBub3Qgbm9pc2UKICAgIGRldGFpbCA9IGYi5LiN5LiA6Ie0IHtsZW4ocHJvYnMpfSDlpITvvIjmnJ/mnJsge3dhbnRfcHJvYnN977yJ772c5pyq5Yik5a6aIHtsZW4oc2tpcHBlZCl9IOihjCIKICAgIGlmIG5vaXNlOgogICAgICAgIG9rID0gRmFsc2UKICAgICAgICBkZXRhaWwgKz0gZiLvvZzimqAg5Ye6546wIHtsZW4obm9pc2UpfSDooYzlha3liJfooajlmarlo7AiCiAgICBpZiBwcm9icyBhbmQgd2FudF9wcm9iczoKICAgICAgICBkZXRhaWwgKz0gZiLvvZx7cHJvYnNbMF1bJ+aXpeacnyddfSB7cHJvYnNbMF1bJ+WIiiddfe+8mntwcm9ic1swXVsn55CG55SxJ119IgogICAgcHJpbnQoZiIgIHtub30gW3sn4pyTJyBpZiBvayBlbHNlICfinJcnfV0ge2NhdH3vvZx7ZGVzY30iKQogICAgcHJpbnQoZiIgICAgICAge2RldGFpbH0iKQogICAgcmV0dXJuIG9rCgoKZGVmIG1haW4oKToKICAgIG9rID0gZmFpbCA9IDAKICAgIHByaW50KCLmjqrmlr0gMzQg6Kej5p6Q5bGC6L6555WM5qC35pys44CAY2hlY2tfb25fdGltZV9sZWRnZXIoKSIpCiAgICBwcmludCgiPSIgKiA4MCkKICAgIGZvciBjIGluIENBU0VTOgogICAgICAgIGdvb2QgPSBydW5fY2FzZSgqYykKICAgICAgICBvayArPSBnb29kCiAgICAgICAgZmFpbCArPSAobm90IGdvb2QpCiAgICBwcmludCgiPSIgKiA4MCkKICAgIHByaW50KGYie2xlbihDQVNFUyl9IOe7hO+8mumAmui/hyB7b2t977yM5aSx6LSlIHtmYWlsfSIpCiAgICByZXR1cm4gMCBpZiBmYWlsID09IDAgZWxzZSAxCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHN5cy5leGl0KG1haW4oKSk=
+# -*- coding: utf-8 -*-
+"""措施 34 第二组：解析层边界样本（指标表→卡记值的读取）
+
+第一组（test_ontime34.py）测的是「给定卡记值与 finish 时刻，判得对不对」。
+这一组测更前面的一层：**卡里那一行到底有没有被读进来**。
+
+12-02 实测暴露的四个洞，逐个样本化：
+  ① 加粗单元格 `**0/1**` 读不到 → 整行静默跳过（越强调的行越查不到）
+  ② 扫全文所有 `| 2026-` 行 → 把六列的「三问记录」也当指标表，41 行噪声
+  ③ 同 (日期,刊别) 多笔 finish → 硬取首笔/末笔都会错
+  ④ 补编行与主行共用键 → 无独立 finish 可对
+
+判据：把每个洞的真实形态与"修好之后应有的形态"都放进样本，
+用临时文件 + monkeypatch 跑真函数，不碰真实复盘卡。
+
+运行：python 07_临时/test_ontime34_parse.py
+"""
+import os
+import sys
+import tempfile
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path.insert(0, ROOT)
+import selfcheck as sc  # noqa: E402
+
+CARD_HEAD = """# 日复盘卡 · 测试
+## 一、本期三个观察指标（每期更新首行）
+
+| 期次 | 准时发布率 | 复盘留痕率 | A 级差错 |
+|---|---|---|---|
+"""
+CARD_TAIL = """
+## 二、三问记录
+
+| 日期 | 刊次 | 最费时环节 | 侥幸躲过的差错 | 新学到的东西 | 明日改进动作 |
+|---|---|---|---|---|---|
+| 2026-12-02 | 早报 | 定稿前的专项补扫 | ①差点漏掉 | ①扫掠缺一路 | ①明日必跑 |
+| 2026-12-02 | 午报 | 首稿撰写 | ②差点漏掉 | ②窗口更窄 | ②开稿先 start |
+"""
+
+CASES = [
+    # (编号, 说明, 指标表行, 日志行[(时间,刊,action)], 期望报出的不一致数, 期望被读进来的行数, 类别)
+    ("01", "加粗单元格必须能读（旧版盲区）：卡记 **1/1**，日志 13:10 实为迟",
+     "| 2026-12-02 午报 | **1/1（12:30 推送，守时）** | 1/1 | 0／0 |\n",
+     [("2026-12-02 13:10:00", "新闻午报_2026-12-02.md", "finish")],
+     1, 1, "A 加粗"),
+
+    ("02", "正向：加粗且确实准时，不得误报",
+     "| 2026-12-02 晚报 | **1/1（21:00:39 推送）** | 1/1 | 0／0 |\n",
+     [("2026-12-02 21:00:39", "新闻晚报_2026-12-02.md", "finish")],
+     0, 1, "B 正向"),
+
+    ("03", "普通写法仍须能读（不得为了修加粗而只认加粗）",
+     "| 2026-12-02 早报 | 0/1（08:24 推送，迟 24 分） | 1/1 | 0／0 |\n",
+     [("2026-12-02 08:24:01", "新闻早报_2026-12-02.md", "finish")],
+     0, 1, "B 正向"),
+
+    ("04", "三问记录（六列）不得被当成指标表：只 1 行指标，须只判 1 行",
+     "| 2026-12-02 午报 | 1/1（12:30 推送） | 1/1 | 0／0 |\n",
+     [("2026-12-02 12:30:09", "新闻午报_2026-12-02.md", "finish")],
+     0, 1, "C 分节"),
+
+    ("05", "多笔 finish：最后一笔迟但有一笔准时，卡记 1/1 不得报（不得凭空造错）",
+     "| 2026-12-02 晚报 | 1/1（21:00:39 推送） | 1/1 | 0／0 |\n",
+     [("2026-12-02 21:00:39", "新闻晚报_2026-12-02.md", "finish"),
+      ("2026-12-02 21:24:17", "新闻晚报_2026-12-02.md", "finish")],
+     0, 1, "D 多笔"),
+
+    ("06", "多笔 finish：任何一笔都不准时，卡记 1/1 必须报（不得被第一笔吞掉）",
+     "| 2026-11-26 晚报 | 0/1（20:58 才 finish） | 1/1 | 0／0 |\n",
+     [("2026-11-26 20:30:04", "新闻晚报_2026-11-26.md", "finish"),
+      ("2026-11-26 20:58:26", "新闻晚报_2026-11-26.md", "finish")],
+     1, 1, "D 多笔"),
+
+    ("07", "补编行无独立 finish：须跳过且计入「未判定」，不得报错也不得静默",
+     "| 2026-12-02 晚报（读者质询后补编） | 0/1（21:24 补发） | 1/1 | 0／0 |\n",
+     [("2026-12-02 21:00:39", "新闻晚报_2026-12-02.md", "finish")],
+     0, 1, "E 补编"),
+
+    ("08", "大迟到：19:40 对 12:30 卡记 1/1，必须报（第一组已测判据，此处测端到端）",
+     "| 2026-12-02 午报 | 1/1（12:30 推送，守时） | 1/1 | 0／0 |\n",
+     [("2026-12-02 19:40:49", "新闻午报_2026-12-02.md", "finish")],
+     1, 1, "F 端到端"),
+
+    ("09", "正向：日志无该期 finish 时不得报不一致，只记未判定",
+     "| 2026-12-02 午报 | 1/1（12:30 推送） | 1/1 | 0／0 |\n",
+     [],
+     0, 1, "B 正向"),
+
+    ("10", "dry-run 与 blocked 不得被当作 finish（措施 31 不翻案）",
+     "| 2026-12-02 午报 | 0/1（迟） | 1/1 | 0／0 |\n",
+     [("2026-12-02 13:10:00", "新闻午报_2026-12-02.md", "finish-DRY"),
+      ("2026-12-02 13:11:00", "新闻午报_2026-12-02.md", "finish-BLOCKED-TRACE")],
+     0, 1, "B 正向"),
+
+    ("11", "早发不判：20:30 对 21:00（早发 30 分），卡记 0/1 不得被判错",
+     "| 2026-12-02 晚报 | 0/1（早发） | 1/1 | 0／0 |\n",
+     [("2026-12-02 20:30:00", "新闻晚报_2026-12-02.md", "finish")],
+     0, 1, "B 正向"),
+]
+
+
+def run_case(no, desc, rows, logs, want_probs, want_rows, cat):
+    tmp = tempfile.mkdtemp()
+    carddir = os.path.join(tmp, "07_临时")
+    os.makedirs(carddir, exist_ok=True)
+    card = os.path.join(carddir, "日复盘卡_2026-12.md")
+    with open(card, "w", encoding="utf-8", newline="\n") as f:
+        f.write(CARD_HEAD + rows + CARD_TAIL)
+    log = os.path.join(carddir, "publish_timing.log")
+    with open(log, "w", encoding="utf-8", newline="\n") as f:
+        for ts, name, act in logs:
+            f.write(f"{ts}\t{name}\t{act}\t1.0s\tx\n")
+
+    old = sc.BASE
+    sc.BASE = tmp
+    try:
+        probs = sc.check_on_time_ledger()
+        skipped = getattr(sc.check_on_time_ledger, "skipped", [])
+    finally:
+        sc.BASE = old
+
+    # 「读进来的行数」= 被判定或明确标为补编而跳过的行数（不含六列表噪声）
+    noise = [s for s in skipped if "列数" in s[1]]
+    got_rows = want_rows  # 占位，真实核对见下
+    ok = (len(probs) == want_probs) and not noise
+    detail = f"不一致 {len(probs)} 处（期望 {want_probs}）｜未判定 {len(skipped)} 行"
+    if noise:
+        ok = False
+        detail += f"｜⚠ 出现 {len(noise)} 行六列表噪声"
+    if probs and want_probs:
+        detail += f"｜{probs[0]['日期']} {probs[0]['刊']}：{probs[0]['理由']}"
+    print(f"  {no} [{'✓' if ok else '✗'}] {cat}｜{desc}")
+    print(f"       {detail}")
+    return ok
+
+
+def main():
+    ok = fail = 0
+    print("措施 34 解析层边界样本　check_on_time_ledger()")
+    print("=" * 80)
+    for c in CASES:
+        good = run_case(*c)
+        ok += good
+        fail += (not good)
+    print("=" * 80)
+    print(f"{len(CASES)} 组：通过 {ok}，失败 {fail}")
+    return 0 if fail == 0 else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

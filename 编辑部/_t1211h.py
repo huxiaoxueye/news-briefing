@@ -1,1 +1,50 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZSwgc3lzCnN5cy5wYXRoLmluc2VydCgwLCAnLicpCmZyb20gdGV4dG1ldHJpYyBpbXBvcnQgcGxhaW5fbGVuCgpwID0gJzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+aXqeaKpV8yMDI2LTEyLTExLm1kJwp0ID0gaW8ub3BlbihwLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKCkEgPSAoJy0gKirmlrDliqDlnaHmqJ/lrpzmnLrlnLrpm4blm6Lpga3nvZHnu5zmlLvlh7vvvIznuqYxNzDkuIflkI3kuZjlrqLmiqTnhafkv6Hmga/lpJbms4QqKu+8mumbhuWbojEy5pyIMTDml6Xlo7DmmI7vvIwnCiAgICAgJ+S4gOS4quS6keerr+iuoeeul+eOr+WigzEy5pyINuaXpemBreacque7j+aOiOadg+iuv+mXru+8jOivpeeOr+Wig+eUqOS6jui/kOihjOi+heWKqeezu+e7n++8jOacuuWcuuWFs+mUruezu+e7n+acquWPl+W9seWTje+8mycKICAgICAn5Yid5q2l6LCD5p+l5pyq5raJ5Y+K5L+h55So5Y2h5oiW6ZO26KGM6LSm5oi36LWE5paZ77yM5bey6ZqU56a75Y+X5b2x5ZON57O757uf5bm26YCa5oql5pyJ5YWz5b2T5bGA44CC6Iiq54+t6L+Q5L2c5q2j5bi477yMJwogICAgICfpo57ooYzlronlhajkuI7ml4XlrqLlh7rooYzmnKrlj5flvbHlk43jgILvvIjmnaXmupDvvJpb5aSu6KeG5paw6Ze7wrfohb7orq/mlrDpl7tdKGh0dHBzOi8vbmV3cy5xcS5jb20vcmFpbi9hLzIwMjYxMjEwQTBEWFVCMDAp772cMTLmnIgxMOaXpe+8iScpCgpCID0gKCctICoq5a6d5Yip5Zu96ZmF5oufMy4xNOS6v+WFg+WPluW+l+WIm+WHr+aZuuiDvTYwLjQyJeiCoeadg++8jOWIh+WFpeWFiemAmuS/oeijheWkhyoq77ya5YWs5Y+4MTLmnIgxMOaXpeWFrOWRiu+8jCcKICAgICAn5Lul546w6YeRMi4xNOS6v+WFg+WPl+iuqeW8oOa1t+WGm+OAgeaXoOmUoeWIm+W/heaZn+aJgOaMgeWIm+WHr+aZuuiDvTUxJeiCoeadg++8jOWPpuS7pTHkur/lhYPlop7otYTvvIwnCiAgICAgJ+WQiOiuoTMuMTQy5Lq/5YWD5Y+W5b6X5Lqk5piT5a6M5oiQ5ZCONjAuNDIzMSXogqHmnYPvvIzmoIfnmoTnurPlhaXlkIjlubbmiqXooajjgIInCiAgICAgJ+WIm+WHr+aZuuiDveS4u+S6p+i0tOeJh+acuuOAgea1i+mHj+iuvuWkh+OAgeWIhumAieacuu+8jOWuouaIt+imhuebluS4remZheaXreWIm+OAgeWFiei/heenkeaKgOetieOAgu+8iOadpea6kO+8micKICAgICAnW+S4iua1t+ivgeWIuOaKpcK35Lit5Zu96K+B5Yi4572RXShodHRwczovL3d3dy5jbnN0b2NrLmNvbS9jb21tb25EZXRhaWwvODQxMTY2Ke+9nDEy5pyIMTDml6XvvIknKQoKZm9yIG5hbWUsIHMgaW4gKCgn5qif5a6cJywgQSksICgn5a6d5YipJywgQikpOgogICAgcHJpbnQobmFtZSwgcGxhaW5fbGVuKHMpKQoKbGluZXMgPSB0LnNwbGl0KCdcbicpCgojIOWbvemZheaWsOmXu++8muaPkuWcqCAiIyMg5Lmd44CB5Zu96ZmF5paw6Ze7IiDmrrXnmoTmnIDlkI7kuIDmnaHkuYvlkI7vvIjljbMgLS0tIOS5i+WJje+8iQppOSA9IG5leHQoaSBmb3IgaSwgbCBpbiBlbnVtZXJhdGUobGluZXMpIGlmIGwuc3RhcnRzd2l0aCgnIyMg5Lmd44CB5Zu96ZmF5paw6Ze7JykpCmogPSBpOSArIDEKd2hpbGUgbm90IGxpbmVzW2pdLnN0YXJ0c3dpdGgoJy0tLScpOgogICAgaiArPSAxCiMg5Zue6YCA5Yiw6K+l5q615pyA5ZCO5LiA5Liq6Z2e56m66KGMCmsgPSBqIC0gMQp3aGlsZSBsaW5lc1trXS5zdHJpcCgpID09ICcnOgogICAgayAtPSAxCmxpbmVzLmluc2VydChrICsgMSwgJycpCmxpbmVzLmluc2VydChrICsgMiwgQSkKCiMg5YWs5Y+45paw6Ze777ya5o+S5ZyoICIjIyDkuIPjgIHlhazlj7jmlrDpl7siIOauteacgOWQjuS4gOadoeS5i+WQjgppNyA9IG5leHQoaSBmb3IgaSwgbCBpbiBlbnVtZXJhdGUobGluZXMpIGlmIGwuc3RhcnRzd2l0aCgnIyMg5LiD44CB5YWs5Y+45paw6Ze7JykpCmo3ID0gaTcgKyAxCndoaWxlIG5vdCBsaW5lc1tqN10uc3RhcnRzd2l0aCgnLS0tJyk6CiAgICBqNyArPSAxCms3ID0gajcgLSAxCndoaWxlIGxpbmVzW2s3XS5zdHJpcCgpID09ICcnOgogICAgazcgLT0gMQpsaW5lcy5pbnNlcnQoazcgKyAxLCAnJykKbGluZXMuaW5zZXJ0KGs3ICsgMiwgQikKCnQyID0gJ1xuJy5qb2luKGxpbmVzKQppby5vcGVuKHAsICd3JywgZW5jb2Rpbmc9J3V0Zi04JywgbmV3bGluZT0nXG4nKS53cml0ZSh0MikKcHJpbnQoJ+adoeebruaVsCcsIGxlbihyZS5maW5kYWxsKHInXi0gXCpcKicsIHQyLCBmbGFncz1yZS5NKSkp
+# -*- coding: utf-8 -*-
+import io, re, sys
+sys.path.insert(0, '.')
+from textmetric import plain_len
+
+p = '05_归档/2026-12/新闻早报_2026-12-11.md'
+t = io.open(p, encoding='utf-8').read()
+
+A = ('- **新加坡樟宜机场集团遭网络攻击，约170万名乘客护照信息外泄**：集团12月10日声明，'
+     '一个云端计算环境12月6日遭未经授权访问，该环境用于运行辅助系统，机场关键系统未受影响；'
+     '初步调查未涉及信用卡或银行账户资料，已隔离受影响系统并通报有关当局。航班运作正常，'
+     '飞行安全与旅客出行未受影响。（来源：[央视新闻·腾讯新闻](https://news.qq.com/rain/a/20261210A0DXUB00)｜12月10日）')
+
+B = ('- **宝利国际拟3.14亿元取得创凯智能60.42%股权，切入光通信装备**：公司12月10日公告，'
+     '以现金2.14亿元受让张海军、无锡创必晟所持创凯智能51%股权，另以1亿元增资，'
+     '合计3.142亿元取得交易完成后60.4231%股权，标的纳入合并报表。'
+     '创凯智能主产贴片机、测量设备、分选机，客户覆盖中际旭创、光迅科技等。（来源：'
+     '[上海证券报·中国证券网](https://www.cnstock.com/commonDetail/841166)｜12月10日）')
+
+for name, s in (('樟宜', A), ('宝利', B)):
+    print(name, plain_len(s))
+
+lines = t.split('\n')
+
+# 国际新闻：插在 "## 九、国际新闻" 段的最后一条之后（即 --- 之前）
+i9 = next(i for i, l in enumerate(lines) if l.startswith('## 九、国际新闻'))
+j = i9 + 1
+while not lines[j].startswith('---'):
+    j += 1
+# 回退到该段最后一个非空行
+k = j - 1
+while lines[k].strip() == '':
+    k -= 1
+lines.insert(k + 1, '')
+lines.insert(k + 2, A)
+
+# 公司新闻：插在 "## 七、公司新闻" 段最后一条之后
+i7 = next(i for i, l in enumerate(lines) if l.startswith('## 七、公司新闻'))
+j7 = i7 + 1
+while not lines[j7].startswith('---'):
+    j7 += 1
+k7 = j7 - 1
+while lines[k7].strip() == '':
+    k7 -= 1
+lines.insert(k7 + 1, '')
+lines.insert(k7 + 2, B)
+
+t2 = '\n'.join(lines)
+io.open(p, 'w', encoding='utf-8', newline='\n').write(t2)
+print('条目数', len(re.findall(r'^- \*\*', t2, flags=re.M)))

@@ -1,1 +1,36 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gIjA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+aZmuaKpV8yMDI2LTEyLTA3Lm1kIgpzID0gaW8ub3BlbihwLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKCmFuY2hvciA9ICLvvIjmnaXmupDvvJpb5Lic5pa56LSi5a+MXShodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjA3Mzk0OTEyNzIxNC5odG1sKe+9nDEy5pyIN+aXpTE5OjU377yJIgppZHggPSBzLmZpbmQoYW5jaG9yKQphc3NlcnQgaWR4ID4gMCwgImFuY2hvcijmsYfoiLgpIG5vdCBmb3VuZCIKCmFkZCA9ICgKICAgICJcblxuLSAqKuW+t+WKm+iCoeS7veOAgeeEpuS9nOS4h+aWueiCoeS4nOmUpuaxn+mbhuWbouiiq+ivgeebkeS8mueri+ahiO+8jOS6i+eUseS4uua2ieWrjOacquaMieinhOWumuaaguWBnOivgeWIuOS6pOaYkyoq77yaIgogICAgIuS4pOWutuWFrOWPuDEy5pyIM+aXpeWFrOWRiu+8jOaMgeiCoTUl5Lul5LiK6IKh5Lic5p2t5bee6ZSm5rGf6ZuG5Zui77yI5b635Yqb6IKh5Lu956ys5LqM5aSn6IKh5Lic44CB5oyB6IKhOC4wMSXvvIkiCiAgICAi5Y+K54Sm5L2c5LiH5pa556ys5LiA5aSn6IKh5Lic5a6B5rOi5Lit5pu855qE6Ze05o6l5o6n6IKh6IKh5Lic6ZSm5rGf6ZuG5Zui5pS25Yiw44CK56uL5qGI5ZGK55+l5Lmm44CL44CCIgogICAgIuS4pOWutuWdh+ensOiwg+afpeWvueixoemdnuS4iuW4guWFrOWPuOOAgeS4jeW9seWTjeato+W4uOe7j+iQpe+8jOeEpuS9nOS4h+aWueaYjuehruezu+mUpuaxn+mbhuWbouWcqOWFtuS7luS4iuW4guWFrOWPuOeahOivgeWIuOS6pOaYk+S6i+mhueOAgiIKICAgICLvvIjmnaXmupDvvJpb5beo5r2u6LWE6K6vXShodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDMvMTIyNTcwMzA5My5QREYp772cMTLmnIgz5pel77yJIgopCgplbmQgPSBpZHggKyBsZW4oYW5jaG9yKQpzID0gc1s6ZW5kXSArIGFkZCArIHNbZW5kOl0KCiMg5Lq65L+d5YGl5bq35o2i5biF77ya5o+S5YWl5YWs5Y+45paw6Ze76IqC5pyr5bC+77yI4oCc5Lit6Ii55rGJ5YWJ4oCm55u05o6l5o6n6IKh6IKh5Lic5pyq5Y+Y44CC4oCd5LmL5ZCO5bey5pyJ5rGH6Ii45p2h77yM5pWF5o6l5Zyo5rGH6Ii45p2h5LmL5ZCO77yJCmFuY2hvcjIgPSAi77yI5p2l5rqQ77yaW+S4nOaWuei0ouWvjF0oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIwNzM5NDkxMjcyMTQuaHRtbCnvvZwxMuaciDfml6UxOTo1N++8iSIKaWR4MiA9IHMuZmluZChhbmNob3IyKQphZGQyID0gKAogICAgIlxuXG4tICoq5Lq65L+d5YGl5bq35pu05o2i5YWa5aeU5Lmm6K6w77yM5be06Z+z5o6l5Lu744CBNjDlsoHpgrXliKnpk47ljbjku7sqKu+8miIKICAgICLkuK3lm73kurrkv53pm4blm6Lml5fkuIvkuJPkuJrlgaXlurfpmanlhazlj7jkurrkv53lgaXlurfov5HmnJ/lrpjlrqPvvIzlt7Tpn7Pku7vlhZrlp5TkuaborrDvvIzpgrXliKnpk47kuI3lho3mi4Xku7vlhZrlp5TkuaborrDjgIHmgLvoo4HjgIIiCiAgICAi5be06Z+zMTk3MeW5tDEw5pyI55Sf77yM5pu+5Lu75Lq65L+d5a+/6Zmp5Ymv5oC76KOB77yb5YmN5LiJ5a2j5bqm5L+d6Zmp5Lia5Yqh5pS25YWlNTYwLjI15Lq/5YWD44CB5YeA5Yip5ramMzMuNDfkur/lhYPvvIwiCiAgICAi5ZCM5q+U5bCR6LWa57qmNDXkur/lhYPvvIwxMeaciDIw5pel5Yia5a6j5biD5L+d6LS56L+I5LiKNjAw5Lq/5YWD5Y+w6Zi277yM5bm05YaF5bey5pS25Lik5byg55uR566h572a5Y2V44CCIgogICAgIu+8iOadpea6kO+8mlvotJ3lo7PotKLnu4/Ct+S4nOaWuei0ouWvjF0oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIwNzM5NDkxMzI3NjIuaHRtbCnvvZwxMuaciDfml6UyMDoyOO+8iSIKKQplbmQyID0gaWR4MiArIGxlbihhbmNob3IyKQpzID0gc1s6ZW5kMl0gKyBhZGQyICsgc1tlbmQyOl0KCmlvLm9wZW4ocCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZShzKQpwcmludCgib2sgbGVuPSIsIGxlbihzKSk=
+# -*- coding: utf-8 -*-
+import io
+
+p = "05_归档/2026-12/新闻晚报_2026-12-07.md"
+s = io.open(p, encoding="utf-8").read()
+
+anchor = "（来源：[东方财富](https://finance.eastmoney.com/a/202612073949127214.html)｜12月7日19:57）"
+idx = s.find(anchor)
+assert idx > 0, "anchor(汇舸) not found"
+
+add = (
+    "\n\n- **德力股份、焦作万方股东锦江集团被证监会立案，事由为涉嫌未按规定暂停证券交易**："
+    "两家公司12月3日公告，持股5%以上股东杭州锦江集团（德力股份第二大股东、持股8.01%）"
+    "及焦作万方第一大股东宁波中曼的间接控股股东锦江集团收到《立案告知书》。"
+    "两家均称调查对象非上市公司、不影响正常经营，焦作万方明确系锦江集团在其他上市公司的证券交易事项。"
+    "（来源：[巨潮资讯](http://static.cninfo.com.cn/finalpage/2026-12-03/1225703093.PDF)｜12月3日）"
+)
+
+end = idx + len(anchor)
+s = s[:end] + add + s[end:]
+
+# 人保健康换帅：插入公司新闻节末尾（“中船汉光…直接控股股东未变。”之后已有汇舸条，故接在汇舸条之后）
+anchor2 = "（来源：[东方财富](https://finance.eastmoney.com/a/202612073949127214.html)｜12月7日19:57）"
+idx2 = s.find(anchor2)
+add2 = (
+    "\n\n- **人保健康更换党委书记，巴音接任、60岁邵利铎卸任**："
+    "中国人保集团旗下专业健康险公司人保健康近期官宣，巴音任党委书记，邵利铎不再担任党委书记、总裁。"
+    "巴音1971年10月生，曾任人保寿险副总裁；前三季度保险业务收入560.25亿元、净利润33.47亿元，"
+    "同比少赚约45亿元，11月20日刚宣布保费迈上600亿元台阶，年内已收两张监管罚单。"
+    "（来源：[贝壳财经·东方财富](https://finance.eastmoney.com/a/202612073949132762.html)｜12月7日20:28）"
+)
+end2 = idx2 + len(anchor2)
+s = s[:end2] + add2 + s[end2:]
+
+io.open(p, "w", encoding="utf-8").write(s)
+print("ok len=", len(s))

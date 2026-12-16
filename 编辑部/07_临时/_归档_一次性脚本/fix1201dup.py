@@ -1,1 +1,8 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KcCA9IHIiMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75pep5oqlXzIwMjYtMTItMDEubWQiCmxpbmVzID0gb3BlbihwLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkuc3BsaXQoIlxuIikKYXNzZXJ0IGxpbmVzWzk4XS5zdGFydHN3aXRoKCItICoqTVNDSeS4reWbveaMh+aVsOiwg+aVtOeUn+aViCIpLCBsaW5lc1s5OF1bOjQwXQphc3NlcnQgbGluZXNbOTldLnN0YXJ0c3dpdGgoIi0gKipNU0NJ5Lit5Zu95oyH5pWw6LCD5pW055Sf5pWIIiksIGxpbmVzWzk5XVs6NDBdCmRlbCBsaW5lc1s5OF0Kb3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKCJcbiIuam9pbihsaW5lcykpCnByaW50KCJvayIp
+# -*- coding: utf-8 -*-
+p = r"05_归档/2026-12/新闻早报_2026-12-01.md"
+lines = open(p, encoding="utf-8").read().split("\n")
+assert lines[98].startswith("- **MSCI中国指数调整生效"), lines[98][:40]
+assert lines[99].startswith("- **MSCI中国指数调整生效"), lines[99][:40]
+del lines[98]
+open(p, "w", encoding="utf-8").write("\n".join(lines))
+print("ok")

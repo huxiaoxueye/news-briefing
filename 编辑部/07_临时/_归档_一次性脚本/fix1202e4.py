@@ -1,1 +1,11 @@
-aW1wb3J0IGlvCnAgPSAnMDdf5Li05pe2L2RyYWZ0XzEyMDJlLm1kJwpzID0gaW8ub3BlbihwLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKcyA9IHMucmVwbGFjZSgn77yIMzXmnaHllK/kuIDpk77mjqXlnYfov5Tlm54gMjAw77yJJywgJ++8iDM25p2h5ZSv5LiA6ZO+5o6l5Z2H6L+U5ZueIDIwMO+8iScpCm9sZCA9ICLlkIzml6XlpK7ooYzlvIDlsZU3MDYw5Lq/5YWD6ZqU5aSc6YCG5Zue6LSt44CB5a+55YayMS44OTfkuIfkur/lhYPliLDmnJ/vvIzljZXml6Xlh4Dlm57nrLwxMTkxMOS6v+WFg++8m+malOWknFNoaWJvcuS4i+ihjDEuM+S4quWfuueCueaKpTEuMjcyJe+8jDflpKnmnJ/pmY3oh7MxLjI5NyXjgIHliJsyMDA55bm0OOaciOS7peadpeaWsOS9juOAguWQjOS4mua0u+acn+mZjeaBr+W9seWTjeS7jeWcqOWPkemFteOAgiIKbmV3ID0gIuWQjOaXpeWkruihjOW8gOWxlTcwNjDkur/lhYPpmpTlpJzpgIblm57otK3jgIHlr7nlhrIxLjg5N+S4h+S6v+WFg+WIsOacn++8jOWNleaXpeWHgOWbnuesvDExOTEw5Lq/5YWD77ybN+Wkqeacn1NoaWJvcumZjeiHszEuMjk3JeOAgeWImzIwMDnlubQ45pyI5Lul5p2l5paw5L2O44CC5ZCM5Lia5rS75pyf6ZmN5oGv5b2x5ZON5LuN5Zyo5Y+R6YW144CCIgppZiBvbGQgbm90IGluIHM6CiAgICBwcmludCgnTUlTUycpCnMgPSBzLnJlcGxhY2Uob2xkLCBuZXcpCmlvLm9wZW4ocCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzKQpwcmludCgnZG9uZScp
+import io
+p = '07_临时/draft_1202e.md'
+s = io.open(p, encoding='utf-8').read()
+s = s.replace('（35条唯一链接均返回 200）', '（36条唯一链接均返回 200）')
+old = "同日央行开展7060亿元隔夜逆回购、对冲1.897万亿元到期，单日净回笼11910亿元；隔夜Shibor下行1.3个基点报1.272%，7天期降至1.297%、创2009年8月以来新低。同业活期降息影响仍在发酵。"
+new = "同日央行开展7060亿元隔夜逆回购、对冲1.897万亿元到期，单日净回笼11910亿元；7天期Shibor降至1.297%、创2009年8月以来新低。同业活期降息影响仍在发酵。"
+if old not in s:
+    print('MISS')
+s = s.replace(old, new)
+io.open(p, 'w', encoding='utf-8').write(s)
+print('done')

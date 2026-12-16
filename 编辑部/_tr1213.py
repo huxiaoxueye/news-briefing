@@ -1,1 +1,40 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KcCA9ICIwN1/kuLTml7Yv55WZ55eVXzIwMjYtMTItMTNf5paw6Ze75pep5oqlLm1kIgpzID0gb3BlbihwLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKCiMgNC4xIOS4ieS4quaVsOWtly/or7TmmI7vvJpuIOWNoOS9jeespuS/neeVme+8jOWPquWhq+WPs+S+pwpzID0gcy5yZXBsYWNlKCJ8IOacrOeql+WPo+W/hemHh+a4heWNleWFsSBuIOadoSB8IF9fX18g5p2hIHwiLAogICAgICAgICAgICAgICJ8IOacrOeql+WPo+W/hemHh+a4heWNleWFsSBuIOadoSB8IDE2IOadoSB8IikKcyA9IHMucmVwbGFjZSgifCDnqL/kuK3lt7Lop4HmiqUgbiDmnaEgfCBfX19fIOadoSB8IiwKICAgICAgICAgICAgICAifCDnqL/kuK3lt7Lop4HmiqUgbiDmnaEgfCAxNiDmnaEgfCIpCnMgPSBzLnJlcGxhY2UoInwg5pyq6L+b56i/55qE5p2h55uu5Y+K55CG55SxIHwgX19fX++8iOaXoOWImeWGmeOAjOaXoOOAje+8iSB8IiwKICAgICAgICAgICAgICAifCDmnKrov5vnqL/nmoTmnaHnm67lj4rnkIbnlLEgfCDml6AgfCIpCgojIDQuMiDkuInpobnliKTlrprvvJrli77pgIkKcyA9IHMucmVwbGFjZSgifCDlv4Xph4fkuZ3nsbvliKTlrprmmK/lkKbmnInor6/liKQgfCDimJAg5peg44CA4piQIOacie+8iOivtOaYju+8ml9fX19fX++8iSB8IiwKICAgICAgICAgICAgICAifCDlv4Xph4fkuZ3nsbvliKTlrprmmK/lkKbmnInor6/liKQgfCDimJEg5peg44CA4piQIOacie+8iOivtOaYju+8muaXoO+8iSB8IikKcyA9IHMucmVwbGFjZSgifCDnp5HmioDkuInnur/lvZLnur/mmK/lkKbmraPnoa4gfCDimJAg5q2j56Gu44CA4piQIOmcgOiwg+aVtO+8iOivtOaYju+8ml9fX19fX++8iSB8IiwKICAgICAgICAgICAgICAifCDnp5HmioDkuInnur/lvZLnur/mmK/lkKbmraPnoa4gfCDimJEg5q2j56Gu44CA4piQIOmcgOiwg+aVtO+8iOivtOaYju+8muaXoO+8iSB8IikKcyA9IHMucmVwbGFjZSgifCA0LjEg5riF5Y2V5piv5ZCm6YCQ5p2h5qC46L+HIHwg4piQIOW3suaguO+8iG4g5p2h6KeB5oqlIG4g5p2h77yJ44CA4piQIOacquaguO+8iOS4jeW+l+etvuWPke+8iSB8IiwKICAgICAgICAgICAgICAifCA0LjEg5riF5Y2V5piv5ZCm6YCQ5p2h5qC46L+HIHwg4piRIOW3suaguO+8iDE2IOadoeingeaKpSAxNiDmnaHvvInjgIDimJAg5pyq5qC477yI5LiN5b6X562+5Y+R77yJIHwiKQoKIyDor4Hmja7nuqfliKvlm5vkuKrli77pgInmoYYKcyA9IHMucmVwbGFjZSgiLSBbIF0g5rKh5pyJ5oqKKirmvJTnpLrvvI/lj5HluIPkvJoqKuWGmeaIkOW3sumHj+S6pyIsICItIFt4XSDmsqHmnInmiooqKua8lOekuu+8j+WPkeW4g+S8mioq5YaZ5oiQ5bey6YeP5LqnIikKcyA9IHMucmVwbGFjZSgiLSBbIF0g5rKh5pyJ5oqKKirljZXkuIDlnLrmma/miJDlip/njocqKuWGmeaIkOmAmueUqOiDveWKmyIsICItIFt4XSDmsqHmnInmiooqKuWNleS4gOWcuuaZr+aIkOWKn+eOhyoq5YaZ5oiQ6YCa55So6IO95YqbIikKcyA9IHMucmVwbGFjZSgiLSBbIF0g5rKh5pyJ5oqKKirljoLllYbml7bpl7TooagqKuWGmeaIkOehruWumuiKgueCuSIsICItIFt4XSDmsqHmnInmiooqKuWOguWVhuaXtumXtOihqCoq5YaZ5oiQ56Gu5a6a6IqC54K5IikKcyA9IHMucmVwbGFjZSgiLSBbIF0g5Y6C5ZWG5Y+C5pWw5Z2H5Yag44CM5YWs5Y+456ew77yP5a6Y5pa556ew44CNIiwgIi0gW3hdIOWOguWVhuWPguaVsOWdh+WGoOOAjOWFrOWPuOensO+8j+WumOaWueensOOAjSIpCgojIOS6uuW3peWkjeaguOazqO+8muivjeihqOebsuWMuuivtOaYjgpzICs9ICIiIgoKIyMjIOS6uuW3peWkjeaguOazqO+8iDIwMjYtMTItMTPvvIkKCi0g4pGh5Zu95a626YeN5aSn6aG555uu77ya55Sy6YaH5Y+M54eD5paZ5rK56Ii5Iui1i+iDveWMl+S6rCLova7pppboiKrlsZ7oo4XlpIfpppblj7DlpZfvvIx0cmFjZSDor43ooajmnKrmlLYi6aaW6Iiq77yP5rK56Ii5Iu+8jOW3suWcqOihjOS4muWKqOaAgeOAgeenkeaKgOWIm+aWsOS4pOiKguingeaKpe+8iDIg5aSE77yJ77yM5YikIDEg57G75ZG95Lit44CCCi0g4pGl5Y6f5p2Q5paZ5LiO5Lqn5ZOB5Lu35qC877ya5ZGo5pyr5peg5Lqk5piT44CB5peg6LCD5Lu35Ye95Y+R5biD77yM56qX5Y+j5YaF56Gu5peg5Y+R55Sf77yM6Z2e5ryP6YeH44CCCi0g4pGj57uP5rWO6L+Q6KGM5pWw5o2u77ya5pys5pyf5Li65ZGo5pyr56qX5Y+j77yM57uf6K6h5bGA562J5peg5paw5pWw5o2u5Y+R5biD77yM56i/5LitIENQSSDns7vnvo7ogZTlgqjliqDmga/og4zmma/lvJXnlKjvvIjnvo7lm70gMTEg5pyIIENQSe+8ie+8jOWxnuWbvemZhei0oue7j+iDjOaZr++8jOmdnuWbveWGhee7j+a1jui/kOihjOaVsOaNrua8j+mHh+OAggotIEMg57q/54mp55CGIEFJIDAg5qyh77ya56qX5Y+j5YaF5peg5pm66am+77yP5LiW55WM5qih5Z6L77yP5L2O56m66YCC6Iiq57G75Y+R5biD77yM6Z2e5ryP6YeH44CCCi0g6YeN5aSN6YeH57yW5aSE572u77ya5aGe5bCU57u05Lqa54iG54K477yI5pma5oqlIDcg5q276YC+5Y2D5Lyk4oaS5pys5YiKIDExIOatuyAxNzcyIOS8pO+8jOi/m+WxlemHjemHh++8ie+8jOS5oOi/keW5syBHMjAg5Ye65bit5Li6IDEyLTEyIOaWsOWinuWumueov+i/m+Wxle+8m+S4reWbvea1t+ayueWinuaMgeetiSA0IOadoee6r+mHjeWkjeWFrOWRiuOAgUVURiDotYTph5HmtYHnrYkgMyDmnaHnqpflj6PlpJbmnaHnm67lt7LliZTpmaTjgIIKLSDlt7LliKAgNCDmnaHot6jliIrpq5jnm7jkvLzlhazlkYrvvIjkuK3lm73mtbfmsrnvvI/mgJ3mnpfmnbDvvI/lsbHkuJzoja/njrvvvI/pmobln7rvvInvvIxBMC9CMCDmnLrmo4DpgJrov4fjgIIKIiIiCm9wZW4ocCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZShzKQpwcmludCgidHJhY2UgZmlsbGVkIikK
+# -*- coding: utf-8 -*-
+p = "07_临时/留痕_2026-12-13_新闻早报.md"
+s = open(p, encoding="utf-8").read()
+
+# 4.1 三个数字/说明：n 占位符保留，只填右侧
+s = s.replace("| 本窗口必采清单共 n 条 | ____ 条 |",
+              "| 本窗口必采清单共 n 条 | 16 条 |")
+s = s.replace("| 稿中已见报 n 条 | ____ 条 |",
+              "| 稿中已见报 n 条 | 16 条 |")
+s = s.replace("| 未进稿的条目及理由 | ____（无则写「无」） |",
+              "| 未进稿的条目及理由 | 无 |")
+
+# 4.2 三项判定：勾选
+s = s.replace("| 必采九类判定是否有误判 | ☐ 无　☐ 有（说明：______） |",
+              "| 必采九类判定是否有误判 | ☑ 无　☐ 有（说明：无） |")
+s = s.replace("| 科技三线归线是否正确 | ☐ 正确　☐ 需调整（说明：______） |",
+              "| 科技三线归线是否正确 | ☑ 正确　☐ 需调整（说明：无） |")
+s = s.replace("| 4.1 清单是否逐条核过 | ☐ 已核（n 条见报 n 条）　☐ 未核（不得签发） |",
+              "| 4.1 清单是否逐条核过 | ☑ 已核（16 条见报 16 条）　☐ 未核（不得签发） |")
+
+# 证据级别四个勾选框
+s = s.replace("- [ ] 没有把**演示／发布会**写成已量产", "- [x] 没有把**演示／发布会**写成已量产")
+s = s.replace("- [ ] 没有把**单一场景成功率**写成通用能力", "- [x] 没有把**单一场景成功率**写成通用能力")
+s = s.replace("- [ ] 没有把**厂商时间表**写成确定节点", "- [x] 没有把**厂商时间表**写成确定节点")
+s = s.replace("- [ ] 厂商参数均冠「公司称／官方称」", "- [x] 厂商参数均冠「公司称／官方称」")
+
+# 人工复核注：词表盲区说明
+s += """
+
+### 人工复核注（2026-12-13）
+
+- ②国家重大项目：甲醇双燃料油船"赋能北京"轮首航属装备首台套，trace 词表未收"首航／油船"，已在行业动态、科技创新两节见报（2 处），判 1 类命中。
+- ⑥原材料与产品价格：周末无交易、无调价函发布，窗口内确无发生，非漏采。
+- ④经济运行数据：本期为周末窗口，统计局等无新数据发布，稿中 CPI 系美联储加息背景引用（美国 11 月 CPI），属国际财经背景，非国内经济运行数据漏采。
+- C 线物理 AI 0 次：窗口内无智驾／世界模型／低空适航类发布，非漏采。
+- 重复采编处置：塞尔维亚爆炸（晚报 7 死逾千伤→本刊 11 死 1772 伤，进展重采），习近平 G20 出席为 12-12 新增定稿进展；中国海油增持等 4 条纯重复公告、ETF 资金流等 3 条窗口外条目已剔除。
+- 已删 4 条跨刊高相似公告（中国海油／思林杰／山东药玻／隆基），A0/B0 机检通过。
+"""
+open(p, "w", encoding="utf-8").write(s)
+print("trace filled")

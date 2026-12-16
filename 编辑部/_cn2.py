@@ -1,1 +1,26 @@
-aW1wb3J0IGpzb24sIHVybGxpYi5yZXF1ZXN0LCB1cmxsaWIucGFyc2UsIHN5cywgdGltZQoKZGVmIHEoa3csIGRheT0nMjAyNi0xMi0wNn4yMDI2LTEyLTA2Jywgbj0zMCk6CiAgICBkYXRhID0gdXJsbGliLnBhcnNlLnVybGVuY29kZSh7CiAgICAgICAgJ3BhZ2VOdW0nOiAnMScsICdwYWdlU2l6ZSc6IHN0cihuKSwgJ2NvbHVtbic6ICdzenNlJywgJ3RhYk5hbWUnOiAnZnVsbHRleHQnLAogICAgICAgICdwbGF0ZSc6ICcnLCAnc3RvY2snOiAnJywgJ3NlYXJjaGtleSc6IGt3LCAnc2VjRGF0ZSc6IGRheSwKICAgICAgICAnY2F0ZWdvcnknOiAnJywgJ3RyYWRlJzogJycsICdzZURhdGUnOiAnJywgJ3NvcnROYW1lJzogJycsICdzb3J0VHlwZSc6ICcnLAogICAgICAgICdpc0hMdGl0bGUnOiAndHJ1ZSd9KS5lbmNvZGUoKQogICAgcmVxID0gdXJsbGliLnJlcXVlc3QuUmVxdWVzdCgnaHR0cDovL3d3dy5jbmluZm8uY29tLmNuL25ldy9oaXNBbm5vdW5jZW1lbnQvcXVlcnknLCBkYXRhPWRhdGEsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGhlYWRlcnM9eydVc2VyLUFnZW50JzogJ01vemlsbGEvNS4wJywKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgJ1JlZmVyZXInOiAnaHR0cDovL3d3dy5jbmluZm8uY29tLmNuL25ldy9jb21tb25Vcmw/dXJsPWRpc2Nsb3N1cmUvbGlzdC9ub3RpY2UnLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAnQ29udGVudC1UeXBlJzogJ2FwcGxpY2F0aW9uL3gtd3d3LWZvcm0tdXJsZW5jb2RlZDsgY2hhcnNldD1VVEYtOCcsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICdYLVJlcXVlc3RlZC1XaXRoJzogJ1hNTEh0dHBSZXF1ZXN0J30pCiAgICByZXR1cm4ganNvbi5sb2Fkcyh1cmxsaWIucmVxdWVzdC51cmxvcGVuKHJlcSwgdGltZW91dD0yMCkucmVhZCgpLmRlY29kZSgpKQoKZm9yIGt3IGluIHN5cy5hcmd2WzE6XToKICAgIHRyeToKICAgICAgICByID0gcShrdykKICAgICAgICBhbm5zID0gci5nZXQoJ2Fubm91bmNlbWVudHMnKSBvciBbXQogICAgICAgIHByaW50KCcjIycsIGt3LCAndG90YWwnLCByLmdldCgndG90YWxBbm5vdW5jZW1lbnQnKSkKICAgICAgICBmb3IgYSBpbiBhbm5zWzo4XToKICAgICAgICAgICAgdCA9IChhLmdldCgnYW5ub3VuY2VtZW50VGl0bGUnKSBvciAnJykucmVwbGFjZSgnPGVtPicsICcnKS5yZXBsYWNlKCc8L2VtPicsICcnKQogICAgICAgICAgICBwcmludCgnICAgJywgdCwgJ3wgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuLycgKyAoYS5nZXQoJ2FkanVuY3RVcmwnKSBvciAnJykpCiAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6CiAgICAgICAgcHJpbnQoJyMjJywga3csICdFUlInLCBlKQogICAgdGltZS5zbGVlcCgwLjQp
+import json, urllib.request, urllib.parse, sys, time
+
+def q(kw, day='2026-12-06~2026-12-06', n=30):
+    data = urllib.parse.urlencode({
+        'pageNum': '1', 'pageSize': str(n), 'column': 'szse', 'tabName': 'fulltext',
+        'plate': '', 'stock': '', 'searchkey': kw, 'secDate': day,
+        'category': '', 'trade': '', 'seDate': '', 'sortName': '', 'sortType': '',
+        'isHLtitle': 'true'}).encode()
+    req = urllib.request.Request('http://www.cninfo.com.cn/new/hisAnnouncement/query', data=data,
+                                 headers={'User-Agent': 'Mozilla/5.0',
+                                          'Referer': 'http://www.cninfo.com.cn/new/commonUrl?url=disclosure/list/notice',
+                                          'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8',
+                                          'X-Requested-With': 'XMLHttpRequest'})
+    return json.loads(urllib.request.urlopen(req, timeout=20).read().decode())
+
+for kw in sys.argv[1:]:
+    try:
+        r = q(kw)
+        anns = r.get('announcements') or []
+        print('##', kw, 'total', r.get('totalAnnouncement'))
+        for a in anns[:8]:
+            t = (a.get('announcementTitle') or '').replace('<em>', '').replace('</em>', '')
+            print('   ', t, '| http://static.cninfo.com.cn/' + (a.get('adjunctUrl') or ''))
+    except Exception as e:
+        print('##', kw, 'ERR', e)
+    time.sleep(0.4)

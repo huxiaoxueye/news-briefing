@@ -1,1 +1,27 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnAgPSAnMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMTAubWQnCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQoKTFEgPSAnXHUyMDFjJwpSUSA9ICdcdTIwMWQnCgphbmNob3IxID0gIi0gKirmnKzlkajlm73lhoXnuq/norHkuqfph483MS42OeS4h+WQqOeOr+avlOWinjQuOTclIgphc3NlcnQgYW5jaG9yMSBpbiBzCm5ldzEgPSAoIi0gKirliY0xMeS4quaciOiBjOW3peWMu+S/neS4quS6uui0puaIt+ecgeWGheWFsea1jjU3NC43OOS6v+WFg++8jOWMu+S/nemSseWMhTIuMOi3qOecgeWFsea1jui2hTQzNC4yOOS4h+S6uuasoSoq77yaIgogICAgICAgICIxMuaciDEw5pel5Zu95a625Yy75L+d5bGA5oqr6Zyy77yM5LuK5bm0MeiHszEx5pyI6IGM5bel5Yy75L+d5Liq5Lq66LSm5oi36LWE6YeR55yB5YaF5YWx5rWO6YeR6aKdNTc0Ljc45Lq/5YWD44CCIgogICAgICAgICIxMeaciDI45pel5Yy75L+d6ZKx5YyFMi4w54mI5LiK57q/77yM5YWo6Z2i5a6e546w6IGM5bel5Yy75L+d5Liq5Lq66LSm5oi35YWo5Zu96Leo55yB5YWx5rWO77yM5oiq6IezMTLmnIg35pel6Leo55yB5YWx5rWO6LaFNDM0LjI45LiH5Lq65qyh44CCIgogICAgICAgICLljLvkv53kuKrotKbnlLEiICsgTFEgKyAi5Liq5Lq65LiT55SoIiArIFJRICsgIui9rOWQkSIgKyBMUSArICLlrrbluq3lhbHmtY4iICsgUlEgKyAi77yM5a6e6ZmF5omp5aSn5LqG6Zeo6K+K5LiO6LSt6I2v55qE5pSv5LuY6IO95Yqb44CCIgogICAgICAgICLvvIjmnaXmupDvvJpb5paw5Y2O56S+wrfkuJzmlrnotKLlr4xdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMTAzOTUyMTE5MzIxLmh0bWwp772cMTLmnIgxMOaXpTEwOjEw77yJXG5cbiIpCnMgPSBzLnJlcGxhY2UoYW5jaG9yMSwgbmV3MSArIGFuY2hvcjEpCgphbmNob3IyID0gIi0gKirlrofmoJHnp5HmioDnjovlhbTlhbTvvJoiCmFzc2VydCBhbmNob3IyIGluIHMKbmV3MiA9ICgiLSAqKueZvuabnOenkeaKgOS4juWNjuWkp+aZuumAoOWFseW7uue7huiDnuWkp+aooeWei+Wkmue7hOWtpuaJsOWKqOaVsOaNrueUn+S6p+W5s+WPsCoq77yaMTLmnIg55pel77yM55m+5puc77yI5YyX5Lqs77yJ56eR5oqA5LiO5Y2O5aSn5pm66YCg5Li+6KGM5oiY55Wl5ZCI5L2c562+57qm5Luq5byP44CCIgogICAgICAgICLlj4zmlrnlsIbkvp3miZjlkIToh6rmioDmnK/kuI7lubPlj7Dog73lipvvvIzlhbHlu7rnu4bog57lpKfmqKHlnovlpJrnu4TlrabmibDliqjmlbDmja7nlJ/kuqflubPlj7DvvIwiCiAgICAgICAgIuS4uue7huiDnuWfuuehgOaooeWei+iuree7g+aPkOS+m+agh+WHhuWMluOAgeinhOaooeWMlueahOaJsOWKqOaVsOaNruS+m+e7meOAguWxnuaImOeVpeWQiOS9nOetvue6pumYtuaute+8jOWwmuacquaKq+mcsuaKlei1hOmHkemineS4juaVsOaNruinhOaooeOAgiIKICAgICAgICAi77yI5p2l5rqQ77yaW+S4nOaWuei0ouWvjF0oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIxMDM5NTIxNjMyNzAuaHRtbCnvvZwxMuaciDEw5pelMTE6NDfvvIlcblxuIikKcyA9IHMucmVwbGFjZShhbmNob3IyLCBuZXcyICsgYW5jaG9yMiwgMSkKCmlvLm9wZW4ocCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzKQpwcmludCgnb2snKQ==
+# -*- coding: utf-8 -*-
+import io
+p = '05_归档/2026-12/新闻午报_2026-12-10.md'
+s = io.open(p, encoding='utf-8').read()
+
+LQ = '\u201c'
+RQ = '\u201d'
+
+anchor1 = "- **本周国内纯碱产量71.69万吨环比增4.97%"
+assert anchor1 in s
+new1 = ("- **前11个月职工医保个人账户省内共济574.78亿元，医保钱包2.0跨省共济超434.28万人次**："
+        "12月10日国家医保局披露，今年1至11月职工医保个人账户资金省内共济金额574.78亿元。"
+        "11月28日医保钱包2.0版上线，全面实现职工医保个人账户全国跨省共济，截至12月7日跨省共济超434.28万人次。"
+        "医保个账由" + LQ + "个人专用" + RQ + "转向" + LQ + "家庭共济" + RQ + "，实际扩大了门诊与购药的支付能力。"
+        "（来源：[新华社·东方财富](https://finance.eastmoney.com/a/202612103952119321.html)｜12月10日10:10）\n\n")
+s = s.replace(anchor1, new1 + anchor1)
+
+anchor2 = "- **宇树科技王兴兴："
+assert anchor2 in s
+new2 = ("- **百曜科技与华大智造共建细胞大模型多组学扰动数据生产平台**：12月9日，百曜（北京）科技与华大智造举行战略合作签约仪式。"
+        "双方将依托各自技术与平台能力，共建细胞大模型多组学扰动数据生产平台，"
+        "为细胞基础模型训练提供标准化、规模化的扰动数据供给。属战略合作签约阶段，尚未披露投资金额与数据规模。"
+        "（来源：[东方财富](https://finance.eastmoney.com/a/202612103952163270.html)｜12月10日11:47）\n\n")
+s = s.replace(anchor2, new2 + anchor2, 1)
+
+io.open(p, 'w', encoding='utf-8').write(s)
+print('ok')

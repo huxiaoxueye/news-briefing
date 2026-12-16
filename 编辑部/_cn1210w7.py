@@ -1,1 +1,17 @@
-aW1wb3J0IGpzb24sIHVybGxpYi5yZXF1ZXN0LCB1cmxsaWIucGFyc2UsIHRpbWUKZGVmIHEoa2V5KToKICAgIHVybCA9ICJodHRwOi8vd3d3LmNuaW5mby5jb20uY24vbmV3L2Z1bGx0ZXh0U2VhcmNoL2Z1bGw/IiArIHVybGxpYi5wYXJzZS51cmxlbmNvZGUoewogICAgICAgICJzZWFyY2hrZXkiOiBrZXksICJzZGF0ZSI6ICIiLCAiZWRhdGUiOiAiIiwgImlzZnVsbHRleHQiOiAiZmFsc2UiLAogICAgICAgICJzb3J0TmFtZSI6ICJwdWJkYXRlIiwgInNvcnRUeXBlIjogImRlc2MiLCAicGFnZU51bSI6IDEsICJwYWdlU2l6ZSI6IDEwLAogICAgICAgICJfIjogaW50KHRpbWUudGltZSgpKjEwMDApfSkKICAgIHJlcSA9IHVybGxpYi5yZXF1ZXN0LlJlcXVlc3QodXJsLCBoZWFkZXJzPXsKICAgICAgICAiVXNlci1BZ2VudCI6ICJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSIsCiAgICAgICAgIlJlZmVyZXIiOiAiaHR0cDovL3d3dy5jbmluZm8uY29tLmNuL25ldy9jb21tb25Vcmw/dXJsPWRpc2Nsb3N1cmUvbGlzdC9ub3RpY2UiLAogICAgICAgICJBY2NlcHQiOiAiYXBwbGljYXRpb24vanNvbiwgdGV4dC9qYXZhc2NyaXB0LCAqLyo7IHE9MC4wMSJ9KQogICAgZCA9IGpzb24ubG9hZHModXJsbGliLnJlcXVlc3QudXJsb3BlbihyZXEsIHRpbWVvdXQ9MjUpLnJlYWQoKS5kZWNvZGUoInV0Zi04IiwiaWdub3JlIikpCiAgICBmb3IgaXQgaW4gKGQuZ2V0KCJhbm5vdW5jZW1lbnRzIikgb3IgW10pOgogICAgICAgIHByaW50KGl0LmdldCgic2VjQ29kZSIpLCBpdC5nZXQoInNlY05hbWUiKSwgInwiLCBzdHIoaXQuZ2V0KCJhbm5vdW5jZW1lbnRUaXRsZSIpKS5yZXBsYWNlKCI8ZW0+IiwiIikucmVwbGFjZSgiPC9lbT4iLCIiKSwgInwiLCBpdC5nZXQoImFkanVuY3RVcmwiKSwgInwiLCBpdC5nZXQoImFubm91bmNlbWVudFRpbWUiKSkKZm9yIGsgaW4gWyIwMDA4MzgiLCLph5Hnp5HogqHku70iLCIwMDA2NTYiXToKICAgIHByaW50KCI9PT0gc2VhcmNoa2V5OiIsIGspCiAgICB0cnk6IHEoaykKICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZTogcHJpbnQoIkVSUiIsIGUpCg==
+import json, urllib.request, urllib.parse, time
+def q(key):
+    url = "http://www.cninfo.com.cn/new/fulltextSearch/full?" + urllib.parse.urlencode({
+        "searchkey": key, "sdate": "", "edate": "", "isfulltext": "false",
+        "sortName": "pubdate", "sortType": "desc", "pageNum": 1, "pageSize": 10,
+        "_": int(time.time()*1000)})
+    req = urllib.request.Request(url, headers={
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+        "Referer": "http://www.cninfo.com.cn/new/commonUrl?url=disclosure/list/notice",
+        "Accept": "application/json, text/javascript, */*; q=0.01"})
+    d = json.loads(urllib.request.urlopen(req, timeout=25).read().decode("utf-8","ignore"))
+    for it in (d.get("announcements") or []):
+        print(it.get("secCode"), it.get("secName"), "|", str(it.get("announcementTitle")).replace("<em>","").replace("</em>",""), "|", it.get("adjunctUrl"), "|", it.get("announcementTime"))
+for k in ["000838","金科股份","000656"]:
+    print("=== searchkey:", k)
+    try: q(k)
+    except Exception as e: print("ERR", e)

@@ -1,1 +1,32 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBzeXMsIHJlCnN5cy5zdGRvdXQucmVjb25maWd1cmUoZW5jb2Rpbmc9J3V0Zi04JykKUCA9ICcwN1/kuLTml7YvZHJhZnRfMTIwM2UubWQnCkwgPSBpby5vcGVuKFAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKS5zcGxpdCgnXG4nKQoKUiA9IHt9ClJbODldID0gJy0gKipBbnRocm9waWPorrrmlofmjIflkI7ph4/lrZDlr4bnoIHmlbDlrabln7rnoYDlrZjmvI/mtJ7vvIznvo7kuInpg6jpl6jkuI7lhavlrrbnp5HmioDlt6jlpLTlkIzml6XooajmgIEqKu+8mjEx5pyIMzDml6VBbnRocm9waWPlhazlvIDlm5vnr4flkIjorqE1NDHpobXnkIborrrlr4bnoIHlraborrrmloflj4pMZWFuIDTlvaLlvI/ljJbor4HmmI7lupPvvIzmlbDlrabmiJDmnpznlLHlhbblhoXpg6jmnKrlhazlvIDnmoRDbGF1ZGXmqKHlnovlj5HnjrDjgIIxMuaciDLml6XvvIznvo7lm73lm73lrrbnvZHnu5zmgLvnm5Hlip7lhazlrqTjgIHlm73lronlsYDjgIHnvZHkv6HlronlsYDogZTlkIjlo7DmmI7np7DotoXnuqfmmbrog73mqKHlnovlt7LlsZXnjrDop6PlhrPlpI3mnYLmnKrop6PmlbDlrabpl67popjnmoTog73lipvvvIzor4TkvLDorqTkuLrlsJrmnKrmnoTmiJDov6vlnKjnnInnnavnmoTlqIHog4HkvYbpnIDliqDlv6vljYfnuqfvvJvlhavlrrblt6jlpLTogZTnvbLlkbzlkIHov4Hnp7vjgILvvIjmnaXmupDvvJpb5paw5rWq6LSi57uPXShodHRwczovL2ZpbmFuY2Uuc2luYS5jbi8yMDI2LTEyLTAzL2RldGFpbC1pbmthd2ZhaTAxNDIyNTguZC5odG1sKe+9nOWPkeW4g++8mjEy5pyIM+aXpe+8iScKClJbOTldID0gJy0gKipBV1Plj5HluINFcmdv5byA5rqQ5p2D6YeN5qih5Z6L5LiOVHJhaW5pdW0zU1LmjqjnkIboiq/niYfvvIxFcmdv5Li6MS4x5LiH5Lq/5Y+C5pWwTW9FKirvvJpyZTpJbnZlbnTlpKfkvJrmiqvpnLLvvIxFcmdv5q+P5qyh5o6o55CG5LuF5r+A5rS7NTUw5Lq/5Y+C5pWw77yM5LiK5LiL5paHMTAw5LiHdG9rZW7vvIzlnKhUcmFpbml1bTPkuIrovpPlh7rotoU0MDAgdG9rZW4v56eS77yM6L6T5YWl5a6a5Lu3Mee+juWFgy/nmb7kuId0b2tlbuOAgei+k+WHujPnvo7lhYPjgILmnYPph43lt7LlnKhIdWdnaW5nIEZhY2XlvIDmlL7jgILvvIjmnaXmupDvvJpbU2VnbWVudEZhdWx0XShodHRwczovL3NlZ21lbnRmYXVsdC5jb20vYS8xMTkwMDAwMDQ4NDQxNDc2Ke+9nOWPkeW4g++8mjEy5pyIM+aXpe+8iScKCmZvciBsbiwgdHh0IGluIFIuaXRlbXMoKToKICAgIGFzc2VydCBMW2xuLTFdLnN0YXJ0c3dpdGgoJy0gKionKSwgKGxuLCBMW2xuLTFdWzozMF0pCiAgICBMW2xuLTFdID0gdHh0CmlvLm9wZW4oUCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZSgnXG4nLmpvaW4oTCkpCgpzZWMgPSBOb25lCmZvciBpLCBsIGluIGVudW1lcmF0ZShMKToKICAgIGlmIGwuc3RhcnRzd2l0aCgnIyMgJyk6CiAgICAgICAgc2VjID0gcmUuc3ViKHInXiMjXHMqW+S4gOS6jOS4ieWbm+S6lOWFreS4g+WFq+S5neWNgV0rW+OAgS5dXHMqJywgJycsIGwpLnN0cmlwKCkKICAgIG0gPSByZS5tYXRjaChyJ15ccypbLSpdXHMrKC4rKSQnLCBsKQogICAgaWYgbToKICAgICAgICBpdCA9IG0uZ3JvdXAoMSkKICAgICAgICBwID0gcmUuc3ViKHInW++8iChdXHMqXFtbXlxdXSpcXVwoW14pXSpcKVte77yJKV0qW++8iSldJywgJycsIGl0KQogICAgICAgIHAgPSByZS5zdWIocidb77yIKF1ccypcW1teXF1dKlxdXChbXildKlwpXHMqW++8iSldJywgJycsIHApCiAgICAgICAgcCA9IHJlLnN1YihyJ1xbKFteXF1dKilcXVwoW14pXSpcKScsIHInXDEnLCBwKQogICAgICAgIHAgPSByZS5zdWIocidcKlwqfF9ffFsqYD5dJywgJycsIHApCiAgICAgICAgYyA9IGxlbihyZS5zdWIocidccycsICcnLCBwKSkKICAgICAgICBjYXAgPSAyNTAgaWYgc2VjID09ICfnibnliKvlhbPms6gnIGVsc2UgMjAwCiAgICAgICAgaWYgYyA+IGNhcDoKICAgICAgICAgICAgcHJpbnQoJ09WRVInLCBpKzEsIHNlYywgYykKcHJpbnQoJ2RvbmUnKQ==
+# -*- coding: utf-8 -*-
+import io, sys, re
+sys.stdout.reconfigure(encoding='utf-8')
+P = '07_临时/draft_1203e.md'
+L = io.open(P, encoding='utf-8').read().split('\n')
+
+R = {}
+R[89] = '- **Anthropic论文指后量子密码数学基础存漏洞，美三部门与八家科技巨头同日表态**：11月30日Anthropic公开四篇合计541页理论密码学论文及Lean 4形式化证明库，数学成果由其内部未公开的Claude模型发现。12月2日，美国国家网络总监办公室、国安局、网信安局联合声明称超级智能模型已展现解决复杂未解数学问题的能力，评估认为尚未构成迫在眉睫的威胁但需加快升级；八家巨头联署呼吁迁移。（来源：[新浪财经](https://finance.sina.cn/2026-12-03/detail-inkawfai0142258.d.html)｜发布：12月3日）'
+
+R[99] = '- **AWS发布Ergo开源权重模型与Trainium3SR推理芯片，Ergo为1.1万亿参数MoE**：re:Invent大会披露，Ergo每次推理仅激活550亿参数，上下文100万token，在Trainium3上输出超400 token/秒，输入定价1美元/百万token、输出3美元。权重已在Hugging Face开放。（来源：[SegmentFault](https://segmentfault.com/a/1190000048441476)｜发布：12月3日）'
+
+for ln, txt in R.items():
+    assert L[ln-1].startswith('- **'), (ln, L[ln-1][:30])
+    L[ln-1] = txt
+io.open(P, 'w', encoding='utf-8').write('\n'.join(L))
+
+sec = None
+for i, l in enumerate(L):
+    if l.startswith('## '):
+        sec = re.sub(r'^##\s*[一二三四五六七八九十]+[、.]\s*', '', l).strip()
+    m = re.match(r'^\s*[-*]\s+(.+)$', l)
+    if m:
+        it = m.group(1)
+        p = re.sub(r'[（(]\s*\[[^\]]*\]\([^)]*\)[^）)]*[）)]', '', it)
+        p = re.sub(r'[（(]\s*\[[^\]]*\]\([^)]*\)\s*[）)]', '', p)
+        p = re.sub(r'\[([^\]]*)\]\([^)]*\)', r'\1', p)
+        p = re.sub(r'\*\*|__|[*`>]', '', p)
+        c = len(re.sub(r'\s', '', p))
+        cap = 250 if sec == '特别关注' else 200
+        if c > cap:
+            print('OVER', i+1, sec, c)
+print('done')

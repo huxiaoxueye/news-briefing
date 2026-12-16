@@ -1,1 +1,254 @@
-5beo5r2u5YWs5ZGKICBjbmZlZWQucHkgdjEuMA0K5Yy66Ze077yaMjAyNi0xMi0wNn4yMDI2LTEyLTA344CA772c44CA6K+N6KGo77ya6YeN5aSn6LWE5Lqn6YeN57uE44CB6YeN57uE44CB5a6e6ZmF5o6n5Yi25Lq644CB5pS26LSt44CB5a6a5aKe44CB6Z2e5YWs5byA5Y+R6KGM44CB5Y+v6L2s5YC644CB5Zue6LSt44CB5aKe5oyB44CB5YiG57qi44CB5Lia57up6aKE5ZGK44CB6IKh5p2D5r+A5Yqx44CB5Lit5qCH44CB6aKE5Lit5qCH44CB6YeN5aSn5ZCI5ZCM44CB6K+J6K6844CB5aSE572a44CB56uL5qGI44CB6YCA5biC44CB5YGc54mM44CB5YeP5oyBDQrlkb3kuK0gNTkg5p2hDQoNCuKWoCDph43nu4TlubbotK3vvIgxNSDmnaHvvIkNCiAgIDEuIFszMDAwNDRdICpTVOi1m+S4uuOAgDIwMjYtMTItMDcgMjA6MjANCiAgICAgIOWFs+S6juaOp+iCoeiCoeS4nOOAgeWunumZheaOp+WItuS6uuaJgOaMgemDqOWIhuWFrOWPuOiCoeS7veiiq+WPuOazleW8uuWItuaJp+ihjOeahOaPkOekuuaAp+WFrOWRig0KICAgICAgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MTI2NDYuUERGDQogICAgICDlkb3kuK3or43vvJrlrp7pmYXmjqfliLbkuroNCiAgIDIuIFszMDExNTNdIOS4reenkeaxn+WNl+OAgDIwMjYtMTItMDcgMjA6MTINCiAgICAgIOWFs+S6juetvue9suiCoeS7veaUtui0reaEj+WQkeWNj+iurueahOWFrOWRig0KICAgICAgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MTI2MTguUERGDQogICAgICDlkb3kuK3or43vvJrmlLbotK0NCiAgIDMuIFszMDA4MTJdIOaYk+WkqeiCoeS7veOAgDIwMjYtMTItMDcgMTk6MjgNCiAgICAgIOWFs+S6juaUtui0rea3seWcs+W4guiJvuaZqOaVsOWtl+iDvea6kOaciemZkOWFrOWPuDM3JeeahOiCoeadg+aaqOWPluW+l+aOp+WItuadg+eahOWFrOWRig0KICAgICAgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MTI0NDcuUERGDQogICAgICDlkb3kuK3or43vvJrmlLbotK0NCiAgIDQuIFszMDA4MTJdIOaYk+WkqeiCoeS7veOAgDIwMjYtMTItMDcgMTk6MjYNCiAgICAgIOa3seWcs+W4guaYk+WkqeiHquWKqOWMluiuvuWkh+iCoeS7veaciemZkOWFrOWPuOaLn+aUtui0reiCoeadg+aJgOa2ieWPiueahOa3seWcs+W4guiJvuaZqOaVsOWtl+iDvea6kOaciemZkOWFrOWPuOiCoeS4nOWFqOmDqOadg+ebiui1hOS6p+ivhOS8sOaKpeWRig0KICAgICAgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MTI0NDkuUERGDQogICAgICDlkb3kuK3or43vvJrmlLbotK0NCiAgIDUuIFszMDAwMzBdIOmYs+aZruWMu+eWl+OAgDIwMjYtMTItMDcgMTk6MTYNCiAgICAgIOWFs+S6juWFrOWPuOaMgeiCoTUl5Lul5LiK6IKh5Lic6KGo5Yaz5p2D5oGi5aSN5pqo5YWs5Y+45Y+Y5pu05Li65peg5o6n6IKh6IKh5Lic44CB5peg5a6e6ZmF5o6n5Yi25Lq65Y+K6IKh5Lic5p2D55uK5Y+Y5Yqo55qE5o+Q56S65oCn5YWs5ZGKDQogICAgICBodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDcvMTIyNTcxMjM3NS5QREYNCiAgICAgIOWRveS4reivje+8muWunumZheaOp+WItuS6ug0KICAgNi4gWzMwMTIwNV0g6IGU54m556eR5oqA44CAMjAyNi0xMi0wNyAxODo0OA0KICAgICAg5YWz5LqO5o6n6IKh6IKh5Lic44CB5a6e6ZmF5o6n5Yi25Lq66YOo5YiG6IKh5Lu96LSo5oq855qE5YWs5ZGKDQogICAgICBodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDcvMTIyNTcxMjE1Mi5QREYNCiAgICAgIOWRveS4reivje+8muWunumZheaOp+WItuS6ug0KICAgNy4gWzMwMDczN10g56eR6aG66IKh5Lu944CAMjAyNi0xMi0wNyAxNzo0OA0KICAgICAg5YWz5LqO5o6n6IKh6IKh5Lic44CB5a6e6ZmF5o6n5Yi25Lq65Y+K5YW25LiA6Ie06KGM5Yqo5Lq66YOo5YiG6IKh5Lu96LSo5oq855qE5YWs5ZGKDQogICAgICBodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDcvMTIyNTcxMTEwNi5QREYNCiAgICAgIOWRveS4reivje+8muWunumZheaOp+WItuS6ug0KICAgOC4gWzMwMDEyMl0g5pm66aOe55Sf54mp44CAMjAyNi0xMi0wNyAxNjowOA0KICAgICAg5YWz5LqO6YeN57uE5bim54q255ax55a5WkZBMDHkvZDliYLnlqvoi5fvvIhDSE/nu4bog57vvInov5vlhaXihaDjgIHihaHmnJ/kuLTluoror5XpqoznmoTlhazlkYoNCiAgICAgIGh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0wNy8xMjI1NzEwNzE0LlBERg0KICAgICAg5ZG95Lit6K+N77ya6YeN57uEDQogICA5LiBbNjg4MTk5XSDkuYXml6XmlrDmnZDjgIAyMDI2LTEyLTA377yI5LuF5pel5pyf77yJDQogICAgICDlpKnmtKXkuYXml6XmlrDmnZDmlpnogqHku73mnInpmZDlhazlj7jlhbPkuo7ogZTlkIjmipXotYTkurrlhbHlkIzlr7nlpJbmipXotYTmmqjmlLbotK1JZ25pdGlvbiBOZXcgTWlkY28gQi5WLjEwMCXogqHmnYPnmoTov5vlsZXlhazlkYoNCiAgICAgIGh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0wNy8xMjI1NzEwNDQ3LlBERg0KICAgICAg5ZG95Lit6K+N77ya5pS26LStDQogIDEwLiBbMzAxMjY2XSDlrofpgqbmlrDmnZDjgIAyMDI2LTEyLTA377yI5LuF5pel5pyf77yJDQogICAgICDoi4/lt57lvrfnv47kvIHkuJrnrqHnkIblkqjor6LmnInpmZDlhazlj7jlhbPkuo7opoHnuqbmlLbotK3mj5DnpLrmgKflhazlkYrmnJ/mu6E5MOaXpeeahOivtOaYjg0KICAgICAgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MDkyODkuUERGDQogICAgICDlkb3kuK3or43vvJrmlLbotK0NCiAgMTEuIFswMDI3NzRdIOW/q+aEj+eUteair+OAgDIwMjYtMTItMDfvvIjku4Xml6XmnJ/vvIkNCiAgICAgIOW/q+aEj+eUteair+iCoeS7veaciemZkOWFrOWPuOaLn+i/m+ihjOiCoeadg+aUtui0reaJgOa2ieWPiueahOS4iua1t+axn+acqOaZuuiDveenkeaKgOaciemZkOWFrOWPuOiCoeS4nOWFqOmDqOadg+ebiuS7t+WAvOi1hOS6p+ivhOS8sOaKpeWRig0KICAgICAgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MDk3NDIuUERGDQogICAgICDlkb3kuK3or43vvJrmlLbotK0NCiAgMTIuIFswMDI3NzRdIOW/q+aEj+eUteair+OAgDIwMjYtMTItMDfvvIjku4Xml6XmnJ/vvIkNCiAgICAgIOWFs+S6juWvueS4iua1t+axn+acqOaZuuiDveenkeaKgOaciemZkOWFrOWPuOi/m+ihjOWinui1hOWPiuiCoeadg+aUtui0reeahOWFrOWRig0KICAgICAgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MDk3NDAuUERGDQogICAgICDlkb3kuK3or43vvJrmlLbotK0NCiAgMTMuIFswMDI1MDFdICpTVOWIqea6kOOAgDIwMjYtMTItMDfvvIjku4Xml6XmnJ/vvIkNCiAgICAgIOWFs+S6juWunumZheaOp+WItuS6uuWinuaMgeWFrOWPuOiCoeS7veiuoeWIkueahOWFrOWRig0KICAgICAgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MDg5MzIuUERGDQogICAgICDlkb3kuK3or43vvJrlrp7pmYXmjqfliLbkurrjgIHlop7mjIENCiAgMTQuIFswMDIyODNdIOWkqea2puW3peS4muOAgDIwMjYtMTItMDfvvIjku4Xml6XmnJ/vvIkNCiAgICAgIOWFs+S6juaLn+aUtui0reWig+WkluWFrOWPuOiCoeadg+WPiuWig+WGhei1hOS6p+eahOWFrOWRiu+8iOabtOato+WQju+8iQ0KICAgICAgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MTA0NDAuUERGDQogICAgICDlkb3kuK3or43vvJrmlLbotK0NCiAgMTUuIFswMDIyODNdIOWkqea2puW3peS4muOAgDIwMjYtMTItMDfvvIjku4Xml6XmnJ/vvIkNCiAgICAgIOWFs+S6juaLn+aUtui0reWig+WkluWFrOWPuOiCoeadg+WPiuWig+WGhei1hOS6p+WFrOWRiueahOabtOato+WFrOWRig0KICAgICAgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MTA0MzkuUERGDQogICAgICDlkb3kuK3or43vvJrmlLbotK0NCg0K4pagIOWGjeiejei1hO+8iDQg5p2h77yJDQogICAxLiBbMzAxMTI3XSDmrabmsYnlpKnmupDjgIAyMDI2LTEyLTA3IDE5OjE4DQogICAgICDlhbPkuo7pg6jliIbpmZDliLbmgKfogqHnpajlm57otK3ms6jplIDlrozmiJDmmqjkuI3osIPmlbTlj6/ovazlgLrovazogqHku7fmoLznmoTlhazlkYoNCiAgICAgIGh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0wNy8xMjI1NzEyNDI4LlBERg0KICAgICAg5ZG95Lit6K+N77ya5Y+v6L2s5YC644CB5Zue6LStDQogICAyLiBbMzAwNzA3XSDlqIHllJDlt6XkuJrjgIAyMDI2LTEyLTA3IDE3OjU4DQogICAgICDlhbPkuo7lgLrliLjmjIHmnInkurrlj6/ovazlgLrmjIHmnInmr5Tkvovlj5jliqjovr4xMCXnmoTlhazlkYoNCiAgICAgIGh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0wNy8xMjI1NzExNjM4LlBERg0KICAgICAg5ZG95Lit6K+N77ya5Y+v6L2s5YC6DQogICAzLiBbMzAwNjIyXSDljZrlo6vnnLzplZzjgIAyMDI2LTEyLTA3IDE3OjIyDQogICAgICDlhbPkuo7lgLrliLjmjIHmnInkurrlj6/ovazlgLrmjIHmnInmr5Tkvovlj5jliqjovr4xMCXnmoTlhazlkYoNCiAgICAgIGh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0wNy8xMjI1NzExMzI1LlBERg0KICAgICAg5ZG95Lit6K+N77ya5Y+v6L2s5YC6DQogICA0LiBbNjg4MjAwXSDljY7ls7DmtYvmjqfjgIAyMDI2LTEyLTA377yI5LuF5pel5pyf77yJDQogICAgICDljY7ls7DmtYvmjqflhbPkuo7lj6/ovazlgLrmipXotYTogIXpgILlvZPmgKfopoHmsYLnmoTpo47pmanmj5DnpLrmgKflhazlkYoNCiAgICAgIGh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0wNy8xMjI1NzEwNDM0LlBERg0KICAgICAg5ZG95Lit6K+N77ya5Y+v6L2s5YC6DQoNCuKWoCDlm57otK3lop7mjIHvvIgzMiDmnaHvvIkNCiAgIDEuIFszMDAzMDhdIOS4remZheaXreWIm+OAgDIwMjYtMTItMDcgMTk6MjYNCiAgICAgIOWFs+S6juWbnui0reiCoeS7veazqOmUgOWujOaIkOaaqOiCoeS7veWPmOWKqOWFrOWRig0KICAgICAgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MTI0OTQuUERGDQogICAgICDlkb3kuK3or43vvJrlm57otK0NCiAgIDIuIFszMDAzODldIOiJvuavlOajruOAgDIwMjYtMTItMDcgMTk6MjQNCiAgICAgIOWbnui0reiCoeS7veaKpeWRiuS5pg0KICAgICAgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MTI0NDYuUERGDQogICAgICDlkb3kuK3or43vvJrlm57otK0NCiAgIDMuIFszMDA5MjJdIOWkqeenpuijheWkh+OAgDIwMjYtMTItMDcgMTg6NDYNCiAgICAgIOWFs+S6juWbnui0reWFrOWPuOiCoeS7veavlOS+i+i+vuWIsDEl55qE6L+b5bGV5YWs5ZGKDQogICAgICBodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDcvMTIyNTcxMjA4My5QREYNCiAgICAgIOWRveS4reivje+8muWbnui0rQ0KICAgNC4gWzMwMDkwNl0g5pel5pyI5piO44CAMjAyNi0xMi0wNyAxODozOA0KICAgICAg5YWz5LqO6aaW5qyh5Zue6LSt6IKh5Lu95pqo5Zue6LSt6IKh5Lu95q+U5L6L6L6+5YiwMyXnmoTov5vlsZXlhazlkYoNCiAgICAgIGh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0wNy8xMjI1NzEyMDAxLlBERg0KICAgICAg5ZG95Lit6K+N77ya5Zue6LStDQogICA1LiBbMzAwMTcwXSDmsYnlvpfkv6Hmga/jgIAyMDI2LTEyLTA3IDE4OjM4DQogICAgICDlhbPkuo7lm57otK3ogqHku73ms6jplIDlrozmiJDmmqjogqHku73lj5jliqjnmoTlhazlkYoNCiAgICAgIGh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0wNy8xMjI1NzEyMDM5LlBERg0KICAgICAg5ZG95Lit6K+N77ya5Zue6LStDQogICA2LiBbMzAwNzUyXSDpmobliKnnp5HmioDjgIAyMDI2LTEyLTA3IDE4OjM1DQogICAgICDlm57otK3ogqHku73mlrnmoYgNCiAgICAgIGh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0wNy8xMjI1NzExOTU4LlBERg0KICAgICAg5ZG95Lit6K+N77ya5Zue6LStDQogICA3LiBbMzAwNzEyXSDmsLjnpo/ogqHku73jgIAyMDI2LTEyLTA3IDE4OjM0DQogICAgICDlm57otK3ogqHku73miqXlkYrkuaYNCiAgICAgIGh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0wNy8xMjI1NzExODQ5LlBERg0KICAgICAg5ZG95Lit6K+N77ya5Zue6LStDQogICA4LiBbMzAwMTU4XSDmjK/kuJzliLboja/jgIAyMDI2LTEyLTA3IDE4OjM0DQogICAgICDlhbPkuo7lm57otK3ogqHku73kuovpobnliY3ljYHlkI3ogqHkuJzlj4rliY3ljYHlkI3ml6DpmZDllK7mnaHku7bogqHkuJzmjIHogqHmg4XlhrXnmoTlhazlkYoNCiAgICAgIGh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0wNy8xMjI1NzExNjkwLlBERg0KICAgICAg5ZG95Lit6K+N77ya5Zue6LStDQogICA5LiBbMzAwOTgwXSDnpaXmupDmlrDmnZDjgIAyMDI2LTEyLTA3IDE4OjMwDQogICAgICDlhbPkuo7lj5blvpfph5Hono3mnLrmnoTogqHnpajlm57otK3kuJPpobnotLfmrL7mib/or7rlh73nmoTlhazlkYoNCiAgICAgIGh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0wNy8xMjI1NzExOTc5LlBERg0KICAgICAg5ZG95Lit6K+N77ya5Zue6LStDQogIDEwLiBbMzAwODg5XSDniLHlhYvogqHku73jgIAyMDI2LTEyLTA3IDE3OjU2DQogICAgICDlhbPkuo7mjqfogqHogqHkuJzjgIHmjIHogqE1JeS7peS4iuiCoeS4nOOAgemDqOWIhuiRo+S6i+WPiuWFrOWPuOWRmOW3peWinuaMgeWFrOWPuOiCoeS7veiuoeWIkueahOWFrOWRig0KICAgICAgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MTE2MDUuUERGDQogICAgICDlkb3kuK3or43vvJrlop7mjIENCiAgMTEuIFszMDA4NzBdIOasp+mZhumAmuOAgDIwMjYtMTItMDcgMTc6NTYNCiAgICAgIOa3seWcs+asp+mZhumAmueUteWtkOiCoeS7veaciemZkOWFrOWPuOWbnui0reiCoeS7veaKpeWRiuS5pg0KICAgICAgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MTE2MjUuUERGDQogICAgICDlkb3kuK3or43vvJrlm57otK0NCiAgMTIuIFszMDA4NzBdIOasp+mZhumAmuOAgDIwMjYtMTItMDcgMTc6NTYNCiAgICAgIOWFs+S6juaWsOWinuWbnui0reS4k+eUqOivgeWIuOi0puaIt+eahOWFrOWRig0KICAgICAgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MTE2MjYuUERGDQogICAgICDlkb3kuK3or43vvJrlm57otK0NCiAgMTMuIFszMDA4NDhdIOe+jueRnuaWsOadkOOAgDIwMjYtMTItMDcgMTc6NTYNCiAgICAgIOWbnui0reiCoeS7veaKpeWRiuS5pg0KICAgICAgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MTE2MjguUERGDQogICAgICDlkb3kuK3or43vvJrlm57otK0NCiAgMTQuIFszMDAxMTldIOeRnuaZrueUn+eJqeOAgDIwMjYtMTItMDcgMTc6MjYNCiAgICAgIOWFs+S6juazqOmUgOmDqOWIhuWbnui0reiCoeS7veWHj+WwkeazqOWGjOi1hOacrOaaqOmAmuefpeWAuuadg+S6uueahOWFrOWRig0KICAgICAgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MTEzODIuUERGDQogICAgICDlkb3kuK3or43vvJrlm57otK0NCiAgMTUuIFszMDA3MzhdIOWlpemjnuaVsOaNruOAgDIwMjYtMTItMDcgMTc6MTgNCiAgICAgIOWFs+S6juWbnui0reiCoeS7veazqOmUgOWujOaIkOaaqOiCoeS7veWPmOWKqOWFrOWRig0KICAgICAgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MTEyNjEuUERGDQogICAgICDlkb3kuK3or43vvJrlm57otK0NCiAgMTYuIFszMDExODZdIOi2hei+vuijheWkh+OAgDIwMjYtMTItMDcgMTc6MDYNCiAgICAgIOWFs+S6juWFrOWPuOmDqOWIhuiRo+S6i+WPiumrmOe6p+euoeeQhuS6uuWRmOWinuaMgeiCoeS7veiuoeWIkueahOWFrOWRig0KICAgICAgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MTEwMjEuUERGDQogICAgICDlkb3kuK3or43vvJrlop7mjIENCiAgMTcuIFszMDAzNDNdIOiBlOWIm+iCoeS7veOAgDIwMjYtMTItMDcgMTc6MDQNCiAgICAgIOWbnui0reiCoeS7veaKpeWRiuS5pg0KICAgICAgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MTEwMjAuUERGDQogICAgICDlkb3kuK3or43vvJrlm57otK0NCiAgMTguIFszMDEyMDZdIOS4ieWFg+eUn+eJqeOAgDIwMjYtMTItMDcgMTY6NTQNCiAgICAgIOWFs+S6juWbnui0reiCoeS7veS6i+mhueWJjeWNgeWkp+iCoeS4nOWPiuWJjeWNgeWkp+aXoOmZkOWUruadoeS7tuiCoeS4nOaMgeiCoeaDheWGteeahOWFrOWRig0KICAgICAgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MTA5NjYuUERGDQogICAgICDlkb3kuK3or43vvJrlm57otK0NCiAgMTkuIFszMDAwMDVdIOaOoui3r+iAheOAgDIwMjYtMTItMDcgMTY6MjYNCiAgICAgIOWFs+S6juWbnui0reiCoeS7veS6i+mhueWJjeWNgeWQjeiCoeS4nOWPiuWJjeWNgeWQjeaXoOmZkOWUruadoeS7tuiCoeS4nOaMgeiCoeaDheWGteeahOWFrOWRig0KICAgICAgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MTA3ODcuUERGDQogICAgICDlkb3kuK3or43vvJrlm57otK0NCiAgMjAuIFszMDE1MTFdIOW+t+emj+enkeaKgOOAgDIwMjYtMTItMDcgMTY6MjINCiAgICAgIOWFs+S6juWPluW+l+mHkeiejeacuuaehOiCoeelqOWbnui0rei0t+asvuaJv+ivuuWHveeahOWFrOWRig0KICAgICAgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MTA3NzEuUERGDQogICAgICDlkb3kuK3or43vvJrlm57otK0NCiAgMjEuIFszMDEwNjVdIOacrOeri+enkeaKgOOAgDIwMjYtMTItMDcgMTY6MTQNCiAgICAgIOWFs+S6jummluasoeWbnui0reWFrOWPuOiCoeS7veeahOWFrOWRig0KICAgICAgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MTA3MTcuUERGDQogICAgICDlkb3kuK3or43vvJrlm57otK0NCiAgMjIuIFszMDEwMzVdIOa2puS4sOiCoeS7veOAgDIwMjYtMTItMDcgMTY6MDYNCiAgICAgIOWFs+S6juWbnui0reiCoeS7veS6i+mhueWJjeWNgeWkp+iCoeS4nOWPiuWJjeWNgeWkp+aXoOmZkOWUruadoeS7tuiCoeS4nOaMgeiCoeaDheWGteeahOWFrOWRig0KICAgICAgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MTA2OTAuUERGDQogICAgICDlkb3kuK3or43vvJrlm57otK0NCiAgMjMuIFs5MjA5NzhdIOW8gOeJueiCoeS7veOAgDIwMjYtMTItMDfvvIjku4Xml6XmnJ/vvIkNCiAgICAgIOWbnui0reiCoeS7veazqOmUgOWujOaIkOaaqOiCoeS7veWPmOWKqOWFrOWRig0KICAgICAgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MTE0MDEuUERGDQogICAgICDlkb3kuK3or43vvJrlm57otK0NCiAgMjQuIFs5MjA4OTZdIOaXuuaIkOenkeaKgOOAgDIwMjYtMTItMDfvvIjku4Xml6XmnJ/vvIkNCiAgICAgIOeLrOeri+iRo+S6i+S4k+mXqOS8muiuruWFs+S6jjIwMjblubTogqHmnYPmv4DlirHorqHliJLmjojkuojmv4DlirHlr7nosaHlkI3ljZXnmoTmoLjmn6XmhI/op4Hlj4rlhaznpLrmg4XlhrXor7TmmI4NCiAgICAgIGh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0wNy8xMjI1NzExNDIyLlBERg0KICAgICAg5ZG95Lit6K+N77ya6IKh5p2D5r+A5YqxDQogIDI1LiBbOTIwMzM5XSDmgZLlpKrnhafmmI7jgIAyMDI2LTEyLTA377yI5LuF5pel5pyf77yJDQogICAgICDlm57otK3ogqHku73ms6jplIDlrozmiJDmmqjogqHku73lj5jliqjlhazlkYoNCiAgICAgIGh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0wNy8xMjI1NzExMzk3LlBERg0KICAgICAg5ZG95Lit6K+N77ya5Zue6LStDQogIDI2LiBbOTIwMDY5XSDmma7mmILljLvnlpfjgIAyMDI2LTEyLTA377yI5LuF5pel5pyf77yJDQogICAgICDlhbPkuo4yMDI05bm06IKh5p2D5r+A5Yqx6K6h5YiS6IKh56Wo5pyf5p2D5rOo6ZSA5a6M5oiQ55qE5YWs5ZGKDQogICAgICBodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDcvMTIyNTcxMTc0Mi5QREYNCiAgICAgIOWRveS4reivje+8muiCoeadg+a/gOWKsQ0KICAyNy4gWzkyMDAxOV0g6ZOc5Yag55+/5bu644CAMjAyNi0xMi0wN++8iOS7heaXpeacn++8iQ0KICAgICAg6aaW5qyh5Zue6LSt5pqo5Zue6LSt6L+b5bGV5oOF5Ya15YWs5ZGKDQogICAgICBodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDcvMTIyNTcxMjU0Ni5QREYNCiAgICAgIOWRveS4reivje+8muWbnui0rQ0KICAyOC4gWzYwMzg1OV0g6IO956eR56eR5oqA44CAMjAyNi0xMi0wN++8iOS7heaXpeacn++8iQ0KICAgICAg5YWz5LqO5pS25Yiw5Zue6LSt5LiT6aG56LS35qy+5om/6K+65Ye955qE5YWs5ZGKDQogICAgICBodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDcvMTIyNTcxMDQzMy5QREYNCiAgICAgIOWRveS4reivje+8muWbnui0rQ0KICAyOS4gWzYwMzIxM10g6ZWH5rSL5Y+R5bGV44CAMjAyNi0xMi0wN++8iOS7heaXpeacn++8iQ0KICAgICAg5rWZ5rGf6ZWH5rSL5Y+R5bGV6IKh5Lu95pyJ6ZmQ5YWs5Y+45YWz5LqO5rWZ5rGf5rKq5p2t55Ss6auY6YCf5YWs6Lev6IKh5Lu95pyJ6ZmQ5YWs5Y+45o2i6IKh5ZC45pS25ZCI5bm25rWZ5rGf6ZWH5rSL5Y+R5bGV6IKh5Lu95pyJ6ZmQ5YWs5Y+45pqo5YWz6IGU5Lqk5piT5LqL6aG56ZWH5rSL6L2s5YC655Sz5oql5Zue6LSt6K+35rGC5p2D55qE56ys5LqM5qyh5o+QDQogICAgICBodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDcvMTIyNTcxMDQzMi5QREYNCiAgICAgIOWRveS4reivje+8muWbnui0rQ0KICAzMC4gWzMwMDc3OV0g5oOg5Z+O546v5L+d44CAMjAyNi0xMi0wN++8iOS7heaXpeacn++8iQ0KICAgICAg5YWz5LqO5Zue6LSt6IKh5Lu95LqL6aG55YmN5Y2B5aSn6IKh5Lic5Y+K5YmN5Y2B5aSn5peg6ZmQ5ZSu5p2h5Lu26IKh5Lic5oyB6IKh5oOF5Ya155qE5YWs5ZGKDQogICAgICBodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDcvMTIyNTcwODQ5MC5QREYNCiAgICAgIOWRveS4reivje+8muWbnui0rQ0KICAzMS4gWzAwMjE0Nl0g6I2j55ub5Y+R5bGV44CAMjAyNi0xMi0wN++8iOS7heaXpeacn++8iQ0KICAgICAg5YWz5LqO5YWs5Y+45qC45b+D6aqo5bmy5Lq65ZGY5aKe5oyB5YWs5Y+46IKh5Lu96K6h5YiS5a6e5pa95a6M5oiQ55qE5YWs5ZGKDQogICAgICBodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDcvMTIyNTcwOTY5My5QREYNCiAgICAgIOWRveS4reivje+8muWinuaMgQ0KICAzMi4gWzAwMTM2NV0g5aSp5rW355S15a2Q44CAMjAyNi0xMi0wN++8iOS7heaXpeacn++8iQ0KICAgICAg5YWz5LqO6YOo5YiG6JGj5LqL5Y+K6auY57qn566h55CG5Lq65ZGY5aKe5oyB5YWs5Y+46IKh5Lu96K6h5YiS55qE5YWs5ZGKDQogICAgICBodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDcvMTIyNTcwNzkyMi5QREYNCiAgICAgIOWRveS4reivje+8muWinuaMgQ0KDQrilqAg5YiG57qi77yIMiDmnaHvvIkNCiAgIDEuIFs2MDE5ODhdIOS4reWbvemTtuihjOOAgDIwMjYtMTItMDfvvIjku4Xml6XmnJ/vvIkNCiAgICAgIOS4reWbvemTtuihjOiCoeS7veaciemZkOWFrOWPuDIwMjblubTljYrlubTluqZB6IKh5YiG57qi5rS+5oGv5a6e5pa95YWs5ZGKDQogICAgICBodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDcvMTIyNTcxMDQyOC5QREYNCiAgICAgIOWRveS4reivje+8muWIhue6og0KICAgMi4gWzYwMTMyOF0g5Lqk6YCa6ZO26KGM44CAMjAyNi0xMi0wN++8iOS7heaXpeacn++8iQ0KICAgICAg5Lqk6YCa6ZO26KGMMjAyNuW5tOWNiuW5tOW6pkHogqHliIbnuqLmtL7mga/lrp7mlr3lhazlkYoNCiAgICAgIGh0dHA6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMi0wNy8xMjI1NzEwNDMxLlBERg0KICAgICAg5ZG95Lit6K+N77ya5YiG57qiDQoNCuKWoCDph43lpKflkIjlkIzvvIgyIOadoe+8iQ0KICAgMS4gWzMwMDAwMV0g54m56ZSQ5b6344CAMjAyNi0xMi0wNyAxODozNg0KICAgICAg5YWz5LqO5YWs5Y+46aKE5Lit5qCH5Zu9572R6aG555uu55qE5o+Q56S65oCn5YWs5ZGKDQogICAgICBodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDcvMTIyNTcxMTc2NS5QREYNCiAgICAgIOWRveS4reivje+8muS4reagh+OAgemihOS4reaghw0KICAgMi4gWzMwMTIzNV0g5Y2O5bq35rSB5YeA44CAMjAyNi0xMi0wNyAxNzowNg0KICAgICAg5YWz5LqO6aG555uu6aKE5Lit5qCH55qE5o+Q56S65oCn5YWs5ZGKDQogICAgICBodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDcvMTIyNTcxMTAyMi5QREYNCiAgICAgIOWRveS4reivje+8muS4reagh+OAgemihOS4reaghw0KDQrilqAg6K+J6K685aSE572a77yINCDmnaHvvIkNCiAgIDEuIFszMDA0MjVdIOS4reW7uueOr+iDveOAgDIwMjYtMTItMDcgMTk6MzINCiAgICAgIOWFs+S6juacgOi/keS6lOW5tOacquiiq+ivgeWIuOebkeeuoemDqOmXqOWSjOivgeWIuOS6pOaYk+aJgOmHh+WPluebkeeuoeaOquaWveaIluWkhOe9mueahOWFrOWRig0KICAgICAgaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA3LzEyMjU3MTI1MDEuUERGDQogICAgICDlkb3kuK3or43vvJrlpITnvZoNCiAgIDIuIFszMDA0NzddIFNU5ZCI57q144CAMjAyNi0xMi0wNyAxNjo1OA0KICAgICAg5YWz5LqO5pS25Yiw5rCR5LqL5Yik5Yaz5Lmm5pqo6K+J6K685LqL6aG555qE6L+b5bGV5YWs5ZGKDQogICAgICBodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDcvMTIyNTcxMDk5Ni5QREYNCiAgICAgIOWRveS4reivje+8muivieiuvA0KICAgMy4gWzMwMDUxMF0g6YeR5Yag6IKh5Lu944CAMjAyNi0xMi0wNyAxNjo0OA0KICAgICAg5YWz5LqO5YWs5Y+46K+J6K685LqL6aG56L+b5bGV5pqo5pS25Yiw5rCR5LqL5Yik5Yaz5Lmm55qE5YWs5ZGKDQogICAgICBodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDcvMTIyNTcxMDkwOC5QREYNCiAgICAgIOWRveS4reivje+8muivieiuvA0KICAgNC4gWzkyMDU3NV0gKlNU5bq35LmQ44CAMjAyNi0xMi0wN++8iOS7heaXpeacn++8iQ0KICAgICAg5YWz5LqO57Sv6K6h6K+J6K6844CB5Luy6KOB55qE5YWs5ZGKDQogICAgICBodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTItMDcvMTIyNTcxMjQ0MC5QREYNCiAgICAgIOWRveS4reivje+8muivieiuvA0KDQrml7bpl7Tnsr7luqbvvJoyMS81OSDmnaHku4Xml6XmnJ/nsr7luqbvvIjlt6jmva7mnKrmj5Dkvpvlj5HluIPml7bliLvvvIzlt7LmjInml6XmnJ/moIfms6jvvIzmnKrooaXpm7bml7bpm7bliIbvvIkNCuWFrOWRiuexu+adoeebruivt+S7pSBQREYg5Y6f5paH5Li65YeG77yb6YeR6aKd5LiO6IKh5pWw6YCQ5a2X5q+U5a+544CCDQo=
+巨潮公告  cnfeed.py v1.0
+区间：2026-12-06~2026-12-07　｜　词表：重大资产重组、重组、实际控制人、收购、定增、非公开发行、可转债、回购、增持、分红、业绩预告、股权激励、中标、预中标、重大合同、诉讼、处罚、立案、退市、停牌、减持
+命中 59 条
+
+■ 重组并购（15 条）
+   1. [300044] *ST赛为　2026-12-07 20:20
+      关于控股股东、实际控制人所持部分公司股份被司法强制执行的提示性公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225712646.PDF
+      命中词：实际控制人
+   2. [301153] 中科江南　2026-12-07 20:12
+      关于签署股份收购意向协议的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225712618.PDF
+      命中词：收购
+   3. [300812] 易天股份　2026-12-07 19:28
+      关于收购深圳市艾晨数字能源有限公司37%的股权暨取得控制权的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225712447.PDF
+      命中词：收购
+   4. [300812] 易天股份　2026-12-07 19:26
+      深圳市易天自动化设备股份有限公司拟收购股权所涉及的深圳市艾晨数字能源有限公司股东全部权益资产评估报告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225712449.PDF
+      命中词：收购
+   5. [300030] 阳普医疗　2026-12-07 19:16
+      关于公司持股5%以上股东表决权恢复暨公司变更为无控股股东、无实际控制人及股东权益变动的提示性公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225712375.PDF
+      命中词：实际控制人
+   6. [301205] 联特科技　2026-12-07 18:48
+      关于控股股东、实际控制人部分股份质押的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225712152.PDF
+      命中词：实际控制人
+   7. [300737] 科顺股份　2026-12-07 17:48
+      关于控股股东、实际控制人及其一致行动人部分股份质押的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225711106.PDF
+      命中词：实际控制人
+   8. [300122] 智飞生物　2026-12-07 16:08
+      关于重组带状疱疹ZFA01佐剂疫苗（CHO细胞）进入Ⅰ、Ⅱ期临床试验的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225710714.PDF
+      命中词：重组
+   9. [688199] 久日新材　2026-12-07（仅日期）
+      天津久日新材料股份有限公司关于联合投资人共同对外投资暨收购Ignition New Midco B.V.100%股权的进展公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225710447.PDF
+      命中词：收购
+  10. [301266] 宇邦新材　2026-12-07（仅日期）
+      苏州德翎企业管理咨询有限公司关于要约收购提示性公告期满90日的说明
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225709289.PDF
+      命中词：收购
+  11. [002774] 快意电梯　2026-12-07（仅日期）
+      快意电梯股份有限公司拟进行股权收购所涉及的上海江木智能科技有限公司股东全部权益价值资产评估报告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225709742.PDF
+      命中词：收购
+  12. [002774] 快意电梯　2026-12-07（仅日期）
+      关于对上海江木智能科技有限公司进行增资及股权收购的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225709740.PDF
+      命中词：收购
+  13. [002501] *ST利源　2026-12-07（仅日期）
+      关于实际控制人增持公司股份计划的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225708932.PDF
+      命中词：实际控制人、增持
+  14. [002283] 天润工业　2026-12-07（仅日期）
+      关于拟收购境外公司股权及境内资产的公告（更正后）
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225710440.PDF
+      命中词：收购
+  15. [002283] 天润工业　2026-12-07（仅日期）
+      关于拟收购境外公司股权及境内资产公告的更正公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225710439.PDF
+      命中词：收购
+
+■ 再融资（4 条）
+   1. [301127] 武汉天源　2026-12-07 19:18
+      关于部分限制性股票回购注销完成暨不调整可转债转股价格的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225712428.PDF
+      命中词：可转债、回购
+   2. [300707] 威唐工业　2026-12-07 17:58
+      关于债券持有人可转债持有比例变动达10%的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225711638.PDF
+      命中词：可转债
+   3. [300622] 博士眼镜　2026-12-07 17:22
+      关于债券持有人可转债持有比例变动达10%的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225711325.PDF
+      命中词：可转债
+   4. [688200] 华峰测控　2026-12-07（仅日期）
+      华峰测控关于可转债投资者适当性要求的风险提示性公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225710434.PDF
+      命中词：可转债
+
+■ 回购增持（32 条）
+   1. [300308] 中际旭创　2026-12-07 19:26
+      关于回购股份注销完成暨股份变动公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225712494.PDF
+      命中词：回购
+   2. [300389] 艾比森　2026-12-07 19:24
+      回购股份报告书
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225712446.PDF
+      命中词：回购
+   3. [300922] 天秦装备　2026-12-07 18:46
+      关于回购公司股份比例达到1%的进展公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225712083.PDF
+      命中词：回购
+   4. [300906] 日月明　2026-12-07 18:38
+      关于首次回购股份暨回购股份比例达到3%的进展公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225712001.PDF
+      命中词：回购
+   5. [300170] 汉得信息　2026-12-07 18:38
+      关于回购股份注销完成暨股份变动的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225712039.PDF
+      命中词：回购
+   6. [300752] 隆利科技　2026-12-07 18:35
+      回购股份方案
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225711958.PDF
+      命中词：回购
+   7. [300712] 永福股份　2026-12-07 18:34
+      回购股份报告书
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225711849.PDF
+      命中词：回购
+   8. [300158] 振东制药　2026-12-07 18:34
+      关于回购股份事项前十名股东及前十名无限售条件股东持股情况的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225711690.PDF
+      命中词：回购
+   9. [300980] 祥源新材　2026-12-07 18:30
+      关于取得金融机构股票回购专项贷款承诺函的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225711979.PDF
+      命中词：回购
+  10. [300889] 爱克股份　2026-12-07 17:56
+      关于控股股东、持股5%以上股东、部分董事及公司员工增持公司股份计划的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225711605.PDF
+      命中词：增持
+  11. [300870] 欧陆通　2026-12-07 17:56
+      深圳欧陆通电子股份有限公司回购股份报告书
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225711625.PDF
+      命中词：回购
+  12. [300870] 欧陆通　2026-12-07 17:56
+      关于新增回购专用证券账户的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225711626.PDF
+      命中词：回购
+  13. [300848] 美瑞新材　2026-12-07 17:56
+      回购股份报告书
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225711628.PDF
+      命中词：回购
+  14. [300119] 瑞普生物　2026-12-07 17:26
+      关于注销部分回购股份减少注册资本暨通知债权人的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225711382.PDF
+      命中词：回购
+  15. [300738] 奥飞数据　2026-12-07 17:18
+      关于回购股份注销完成暨股份变动公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225711261.PDF
+      命中词：回购
+  16. [301186] 超达装备　2026-12-07 17:06
+      关于公司部分董事及高级管理人员增持股份计划的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225711021.PDF
+      命中词：增持
+  17. [300343] 联创股份　2026-12-07 17:04
+      回购股份报告书
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225711020.PDF
+      命中词：回购
+  18. [301206] 三元生物　2026-12-07 16:54
+      关于回购股份事项前十大股东及前十大无限售条件股东持股情况的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225710966.PDF
+      命中词：回购
+  19. [300005] 探路者　2026-12-07 16:26
+      关于回购股份事项前十名股东及前十名无限售条件股东持股情况的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225710787.PDF
+      命中词：回购
+  20. [301511] 德福科技　2026-12-07 16:22
+      关于取得金融机构股票回购贷款承诺函的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225710771.PDF
+      命中词：回购
+  21. [301065] 本立科技　2026-12-07 16:14
+      关于首次回购公司股份的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225710717.PDF
+      命中词：回购
+  22. [301035] 润丰股份　2026-12-07 16:06
+      关于回购股份事项前十大股东及前十大无限售条件股东持股情况的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225710690.PDF
+      命中词：回购
+  23. [920978] 开特股份　2026-12-07（仅日期）
+      回购股份注销完成暨股份变动公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225711401.PDF
+      命中词：回购
+  24. [920896] 旺成科技　2026-12-07（仅日期）
+      独立董事专门会议关于2026年股权激励计划授予激励对象名单的核查意见及公示情况说明
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225711422.PDF
+      命中词：股权激励
+  25. [920339] 恒太照明　2026-12-07（仅日期）
+      回购股份注销完成暨股份变动公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225711397.PDF
+      命中词：回购
+  26. [920069] 普昂医疗　2026-12-07（仅日期）
+      关于2024年股权激励计划股票期权注销完成的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225711742.PDF
+      命中词：股权激励
+  27. [920019] 铜冠矿建　2026-12-07（仅日期）
+      首次回购暨回购进展情况公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225712546.PDF
+      命中词：回购
+  28. [603859] 能科科技　2026-12-07（仅日期）
+      关于收到回购专项贷款承诺函的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225710433.PDF
+      命中词：回购
+  29. [603213] 镇洋发展　2026-12-07（仅日期）
+      浙江镇洋发展股份有限公司关于浙江沪杭甬高速公路股份有限公司换股吸收合并浙江镇洋发展股份有限公司暨关联交易事项镇洋转债申报回购请求权的第二次提
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225710432.PDF
+      命中词：回购
+  30. [300779] 惠城环保　2026-12-07（仅日期）
+      关于回购股份事项前十大股东及前十大无限售条件股东持股情况的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225708490.PDF
+      命中词：回购
+  31. [002146] 荣盛发展　2026-12-07（仅日期）
+      关于公司核心骨干人员增持公司股份计划实施完成的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225709693.PDF
+      命中词：增持
+  32. [001365] 天海电子　2026-12-07（仅日期）
+      关于部分董事及高级管理人员增持公司股份计划的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225707922.PDF
+      命中词：增持
+
+■ 分红（2 条）
+   1. [601988] 中国银行　2026-12-07（仅日期）
+      中国银行股份有限公司2026年半年度A股分红派息实施公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225710428.PDF
+      命中词：分红
+   2. [601328] 交通银行　2026-12-07（仅日期）
+      交通银行2026年半年度A股分红派息实施公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225710431.PDF
+      命中词：分红
+
+■ 重大合同（2 条）
+   1. [300001] 特锐德　2026-12-07 18:36
+      关于公司预中标国网项目的提示性公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225711765.PDF
+      命中词：中标、预中标
+   2. [301235] 华康洁净　2026-12-07 17:06
+      关于项目预中标的提示性公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225711022.PDF
+      命中词：中标、预中标
+
+■ 诉讼处罚（4 条）
+   1. [300425] 中建环能　2026-12-07 19:32
+      关于最近五年未被证券监管部门和证券交易所采取监管措施或处罚的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225712501.PDF
+      命中词：处罚
+   2. [300477] ST合纵　2026-12-07 16:58
+      关于收到民事判决书暨诉讼事项的进展公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225710996.PDF
+      命中词：诉讼
+   3. [300510] 金冠股份　2026-12-07 16:48
+      关于公司诉讼事项进展暨收到民事判决书的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225710908.PDF
+      命中词：诉讼
+   4. [920575] *ST康乐　2026-12-07（仅日期）
+      关于累计诉讼、仲裁的公告
+      http://static.cninfo.com.cn/finalpage/2026-12-07/1225712440.PDF
+      命中词：诉讼
+
+时间精度：21/59 条仅日期精度（巨潮未提供发布时刻，已按日期标注，未补零时零分）
+公告类条目请以 PDF 原文为准；金额与股数逐字比对。

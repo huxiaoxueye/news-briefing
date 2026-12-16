@@ -1,1 +1,31 @@
-aW1wb3J0IHJlCnAgPSAiQzovVXNlcnMvQWRtaW5pc3RyYXRvci9Xb3JrQnVkZHkvc3BhY2VzLzIwMjZfMTFfMTlfMjEtMDktMjEv57yW6L6R6YOoLzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+WNiOaKpV8yMDI2LTEyLTAyLm1kIgpzID0gb3BlbihwLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKbyA9IHMKCiMgMSkg5Lq65rCR572RIFNTTCDlpLHmlYgg4oaSIOS4reWbveaUv+W6nOe9kQpzID0gcy5yZXBsYWNlKCLvvIjmnaXmupDvvJpb5Lq65rCR572RXShodHRwczovL3BvbGl0aWNzLnBlb3BsZS5jb20uY24vbjEvMjAyNi8xMjAyL2MxMDAxLTQwODQ0NDM1Lmh0bWwp772c5Y+R5biD77yaMTLmnIgy5pel77yJIiwKICAgICAgICAgICAgICAi77yI5p2l5rqQ77yaW+S4reWbveaUv+W6nOe9kV0oaHR0cHM6Ly93d3cuZ292LmNuL3lhb3dlbi9saWViaWFvLzIwMjYxMi9jb250ZW50XzcwODc3ODguaHRtKe+9nOWPkeW4g++8mjEy5pyIMuaXpe+8iSIpCgojIDIpIOi9rOi9veW5s+WPsOWQjue8gApzID0gcy5yZXBsYWNlKCLvvIhb5q+P5pel57uP5rWO5paw6Ze7XShodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTIwMkEwNUk2NjAwKe+9nDEy5pyIMuaXpe+8iSIsCiAgICAgICAgICAgICAgIu+8iFvmr4/ml6Xnu4/mtY7mlrDpl7vCt+iFvuiur+aWsOmXu10oaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjEyMDJBMDVJNjYwMCnvvZwxMuaciDLml6XvvIkiKQoKIyAzKSDnrKzljYHoioLjgIzml6Xpn6nlkIzmtqjjgI3mjaLpnZ7msYfnvJbmupAKcyA9IHMucmVwbGFjZSgi5LiA5pem5a2Y5YKo5ZCI57qm5Lu36L2s5ZCR77yM5Zue5pKk5Lya5q+U5rao5bmF5b+r44CC5bGe5pys5oql6KeC5a+f44CC77yI5p2l5rqQ77yaW+e9keaYk+i0oue7j10oaHR0cHM6Ly93d3cuMTYzLmNvbS9keS9hcnRpY2xlL0xENEoyU0JTMDUxOThOTVIuaHRtbCnvvZzlj5HluIPvvJoxMuaciDLml6XvvIkiLAogICAgICAgICAgICAgICLkuIDml6blrZjlgqjlkIjnuqbku7fovazlkJHvvIzlm57mkqTkvJrmr5TmtqjluYXlv6vjgILlsZ7mnKzmiqXop4Llr5/jgILvvIjmnaXmupDvvJpb6K+B5Yi45pe25oql572RXShodHRwczovL3d3dy5zdGNuLmNvbS9hcnRpY2xlL2RldGFpbC80MzYyNjEyLmh0bWwp772c5Y+R5biD77yaMTLmnIgy5pel77yJIikKCiMgNCkg56ys5LiD6IqC56ysNOadoeaUueWGmeS4uuWNleS4u+S9kwpvbGQ0ID0gIi0gKirlsbHkuJzlqIHovr7nrbnliJLmlLbotK3oiKrlrofkuZ3lpKnkuI3kvY7kuo41MSXogqHmnYPvvIzmgZLnlJ/nlLXlrZDmi58z5Lq/5YWD5oqV5aWl5pif6LSd5pavKirvvJrlsbHkuJzlqIHovr7mi5/ku6Xoh6rmnInotYTph5HmlLbotK3oi4/lt57oiKrlrofkuZ3lpKnliqjlipvmioDmnK/nrKzkuIDnrJTkuI3kvY7kuo41MSXogqHmnYPvvIzlrozmiJDlkI7nurPlhaXlkIjlubbmiqXooajjgILmgZLnlJ/nlLXlrZDmi5/lh7rotYQz5Lq/5YWD5Y+C5LiO5aWl5pif6LSd5pavQS0x6L2u6J6N6LWE77yM5a6M5oiQ5ZCO6aKE6K6h5oyB6IKhMS41NyXjgILvvIjmnaXmupDvvJpb6IW+6K6v5paw6Ze7XShodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTIwMkEwNU45VTAwKe+9nOWPkeW4g++8mjEy5pyIMuaXpe+8iSIKbmV3NCA9ICItICoq5oGS55Sf55S15a2Q5oufM+S6v+WFg+WPguS4juWlpeaYn+i0neaWr0EtMei9ruiejei1hO+8jOmihOiuoeaMgeiCoTEuNTclKirvvJrlhazlj7jmi5/kvZzkuLpBLTHova7mipXotYTkurrvvIzkuI7mna3lt57omoLomoHkupHluIbnp5HmioDnrYnlhbHlkIzmipXotYTlpaXmmJ/otJ3mlq/vvIzku6XnjrDph5Hlh7rotYQz5Lq/5YWD44CC5aWl5pif6LSd5pav5qC45b+D5Lqn5ZOBT2NlYW5CYXNl5Li65a6M5YWo6Ieq5Li756CU5Y+R55qE5pWw5o2u5bqT566h55CG57O757uf77yM5bey6KaG55uW6YeR6J6N44CB6L+Q6JCl5ZWG44CB5Lqk6YCa44CB5Yi26YCg44CB6Zu25ZSu562J6KGM5Lia5qC45b+D5Lia5Yqh5Zy65pmv44CC77yI5p2l5rqQ77yaW+S4reWbveivgeWIuOe9kV0oaHR0cHM6Ly93d3cuY25zdG9jay5jb20vY29tbW9uRGV0YWlsLzgzNzAxNSnvvZzlj5HluIPvvJoxMuaciDLml6XvvIkiCmFzc2VydCBvbGQ0IGluIHMKcyA9IHMucmVwbGFjZShvbGQ0LCBuZXc0KQoKb3BlbihwLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMpCnByaW50KCJjaGFuZ2VkIiwgbyAhPSBzKQoKIyDlm57lhpnllK/kuIDpk77mjqXmlbAKdXJscyA9IHNvcnRlZChzZXQocmUuZmluZGFsbChyIlxdXCgoaHR0cFteKV0rKVwpIiwgcykpKQpzMiA9IHJlLnN1YihyIu+8iFxkK+adoeWUr+S4gOmTvuaOpeWdh+i/lOWbniAyMDDvvIkiLCAi77yIJWTmnaHllK/kuIDpk77mjqXlnYfov5Tlm54gMjAw77yJIiAlIGxlbih1cmxzKSwgcykKb3BlbihwLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMyKQpwcmludCgidW5pcXVlIGxpbmtzIiwgbGVuKHVybHMpKQ==
+import re
+p = "C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻午报_2026-12-02.md"
+s = open(p, encoding='utf-8').read()
+o = s
+
+# 1) 人民网 SSL 失效 → 中国政府网
+s = s.replace("（来源：[人民网](https://politics.people.com.cn/n1/2026/1202/c1001-40844435.html)｜发布：12月2日）",
+              "（来源：[中国政府网](https://www.gov.cn/yaowen/liebiao/202612/content_7087788.htm)｜发布：12月2日）")
+
+# 2) 转载平台后缀
+s = s.replace("（[每日经济新闻](https://news.qq.com/rain/a/20261202A05I6600)｜12月2日）",
+              "（[每日经济新闻·腾讯新闻](https://news.qq.com/rain/a/20261202A05I6600)｜12月2日）")
+
+# 3) 第十节「日韩同涨」换非汇编源
+s = s.replace("一旦存储合约价转向，回撤会比涨幅快。属本报观察。（来源：[网易财经](https://www.163.com/dy/article/LD4J2SBS05198NMR.html)｜发布：12月2日）",
+              "一旦存储合约价转向，回撤会比涨幅快。属本报观察。（来源：[证券时报网](https://www.stcn.com/article/detail/4362612.html)｜发布：12月2日）")
+
+# 4) 第七节第4条改写为单主体
+old4 = "- **山东威达筹划收购航宇九天不低于51%股权，恒生电子拟3亿元投奥星贝斯**：山东威达拟以自有资金收购苏州航宇九天动力技术第一笔不低于51%股权，完成后纳入合并报表。恒生电子拟出资3亿元参与奥星贝斯A-1轮融资，完成后预计持股1.57%。（来源：[腾讯新闻](https://news.qq.com/rain/a/20261202A05N9U00)｜发布：12月2日）"
+new4 = "- **恒生电子拟3亿元参与奥星贝斯A-1轮融资，预计持股1.57%**：公司拟作为A-1轮投资人，与杭州蚂蚁云帆科技等共同投资奥星贝斯，以现金出资3亿元。奥星贝斯核心产品OceanBase为完全自主研发的数据库管理系统，已覆盖金融、运营商、交通、制造、零售等行业核心业务场景。（来源：[中国证券网](https://www.cnstock.com/commonDetail/837015)｜发布：12月2日）"
+assert old4 in s
+s = s.replace(old4, new4)
+
+open(p, 'w', encoding='utf-8').write(s)
+print("changed", o != s)
+
+# 回写唯一链接数
+urls = sorted(set(re.findall(r"\]\((http[^)]+)\)", s)))
+s2 = re.sub(r"（\d+条唯一链接均返回 200）", "（%d条唯一链接均返回 200）" % len(urls), s)
+open(p, 'w', encoding='utf-8').write(s2)
+print("unique links", len(urls))

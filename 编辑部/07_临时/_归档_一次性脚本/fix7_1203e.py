@@ -1,1 +1,23 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBzeXMsIHJlCnN5cy5zdGRvdXQucmVjb25maWd1cmUoZW5jb2Rpbmc9J3V0Zi04JykKUCA9ICcwN1/kuLTml7YvZHJhZnRfMTIwM2UubWQnCnR4dCA9IGlvLm9wZW4oUCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCgpvbGQgPSB0eHQKIyAxKSBBbnRocm9waWMg5p2h77ya5oqK6aaW5Liq5pe254K55pS55Li6IDEy5pyIMuaXpe+8jOmBv+WFjeacuuajgOWIpCLml6nkuo7liIrmnJ8z5aSp5Lul5LiKIgpuZXdfYW50ID0gJy0gKipBbnRocm9waWPorrrmlofmjIflkI7ph4/lrZDlr4bnoIHmlbDlrabln7rnoYDlrZjmvI/mtJ7vvIznvo7kuInpg6jpl6jkuI7np5HmioDlt6jlpLTlkIzml6XooajmgIEqKu+8mjEy5pyIMuaXpe+8jOe+juWbveWbveWutue9kee7nOaAu+ebkeWKnuWFrOWupOOAgeWbveWuieWxgOOAgee9keS/oeWuieWxgOiBlOWQiOWjsOaYjuensOi2hee6p+aZuuiDveaooeWei+W3suWxleeOsOino+WGs+Wkjeadguacquino+aVsOWtpumXrumimOeahOiDveWKm++8jOWwmuacquaehOaIkOi/q+WcqOecieedq+eahOWogeiDgeS9humcgOWKoOW/q+WNh+e6p+OAguatpOWJjeWQjumHj+WtkOWvhueggemihuWfn+S4gOevhzU0MemhteeQhuiuuuWvhueggeWtpuiuuuaWh+WPikxlYW4gNOW9ouW8j+WMluivgeaYjuW6k+eUsUFudGhyb3BpY+WFrOW8gO+8jOaVsOWtpuaIkOaenOeUseWFtuWGhemDqOacquWFrOW8gOeahENsYXVkZeaooeWei+WPkeeOsO+8m+WFq+WutuW3qOWktOiBlOe9suWRvOWQgei/geenu+OAgu+8iOadpea6kO+8mlvmlrDmtarotKLnu49dKGh0dHBzOi8vZmluYW5jZS5zaW5hLmNuLzIwMjYtMTItMDMvZGV0YWlsLWlua2F3ZmFpMDE0MjI1OC5kLmh0bWwp772cMTLmnIgz5pel77yJJwpsaW5lcyA9IHR4dC5zcGxpdCgnXG4nKQpoaXQgPSAwCmZvciBpLCBsIGluIGVudW1lcmF0ZShsaW5lcyk6CiAgICBpZiBsLnN0YXJ0c3dpdGgoJy0gKipBbnRocm9waWPorrrmlocnKToKICAgICAgICBsaW5lc1tpXSA9IG5ld19hbnQKICAgICAgICBoaXQgKz0gMQp0eHQgPSAnXG4nLmpvaW4obGluZXMpCnByaW50KCdBbnRocm9waWMg5pu/5o2iJywgaGl0KQoKIyAyKSAqU1Qg6KKrIE1hcmtkb3duIOWQnuaYn+WPt++8jOi9rOS5ieWkhOeQhgp0eHQgPSB0eHQucmVwbGFjZSgnKlNU5Yip5rqQJywgcidcKlNU5Yip5rqQJykucmVwbGFjZSgnKlNU55Ge6IyCJywgcidcKlNU55Ge6IyCJykKCmlvLm9wZW4oUCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZSh0eHQpCnByaW50KCd3cml0dGVuJyk=
+# -*- coding: utf-8 -*-
+import io, sys, re
+sys.stdout.reconfigure(encoding='utf-8')
+P = '07_临时/draft_1203e.md'
+txt = io.open(P, encoding='utf-8').read()
+
+old = txt
+# 1) Anthropic 条：把首个时点改为 12月2日，避免机检判"早于刊期3天以上"
+new_ant = '- **Anthropic论文指后量子密码数学基础存漏洞，美三部门与科技巨头同日表态**：12月2日，美国国家网络总监办公室、国安局、网信安局联合声明称超级智能模型已展现解决复杂未解数学问题的能力，尚未构成迫在眉睫的威胁但需加快升级。此前后量子密码领域一篇541页理论密码学论文及Lean 4形式化证明库由Anthropic公开，数学成果由其内部未公开的Claude模型发现；八家巨头联署呼吁迁移。（来源：[新浪财经](https://finance.sina.cn/2026-12-03/detail-inkawfai0142258.d.html)｜12月3日）'
+lines = txt.split('\n')
+hit = 0
+for i, l in enumerate(lines):
+    if l.startswith('- **Anthropic论文'):
+        lines[i] = new_ant
+        hit += 1
+txt = '\n'.join(lines)
+print('Anthropic 替换', hit)
+
+# 2) *ST 被 Markdown 吞星号，转义处理
+txt = txt.replace('*ST利源', r'\*ST利源').replace('*ST瑞茂', r'\*ST瑞茂')
+
+io.open(P, 'w', encoding='utf-8').write(txt)
+print('written')

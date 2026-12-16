@@ -1,1 +1,21 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZQpQID0gciJDOi9Vc2Vycy9BZG1pbmlzdHJhdG9yL1dvcmtCdWRkeS9zcGFjZXMvMjAyNl8xMV8xOV8yMS0wOS0yMS/nvJbovpHpg6gvMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDQubWQiCnMgPSBpby5vcGVuKFAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQoKYW5jaG9yID0gIi0gKirph5HpkrzogqHku73mi5/ku6Xoh6rmnInotYTph5EyNC4z5Lq/5YWD5pS26LSt6YeR5LuT55+/5LiaMzUl6IKh5p2DIgphZGQgPSAoIi0gKirplYfmtIvlj5HlsZXku4rml6XlvIDluILotbfov57nu63lgZzniYznm7Toh7Pnu4jmraLkuIrluILvvIzkuLrmsqrmna3nlKzmjaLogqHlkLjmlLblkIjlubbnmoTmnIDlkI7kuIDnjq8qKu+8miIKICAgICAgICLlhazlj7hB6IKh6IeqMjAyNuW5tDEy5pyINOaXpeW8gOW4guaXtui1t+WBnOeJjO+8jDEy5pyIM+aXpeS4uuacgOWQjuS6pOaYk+aXpe+8jCIKICAgICAgICLpmo/lkI7ov5vlhaXlvILorq7ogqHkuJznjrDph5HpgInmi6nmnYPnlLPmiqXvvIjooYzmnYPku7cxMi45NuWFgy/ogqHvvIznlLPmiqXmnJ8xMuaciDTml6Xoh7MxMOaXpe+8ie+8jCIKICAgICAgICLmnIDlpKflj5forqkxMTQ4LjAx5LiH6IKh77yM55Sx5rWZ5rGf55yB5Lqk6YCa5oqV6LWE6ZuG5Zui5o+Q5L6b44CCIgogICAgICAgIuaNouiCoeavlOS+izHiiLYxLjA5MzHvvIzplYfmtIvmjaLogqHku7cxNC4zM+WFgy/ogqHjgIHmsqrmna3nlKzlj5HooYzku7cxMy4xMeWFgy/ogqHvvJsiCiAgICAgICAi5ZCI5bm25a6M5oiQ5ZCO6ZWH5rSL57uI5q2i5LiK5biC5bm25rOo6ZSA5rOV5Lq66LWE5qC844CC546w6YeR6YCJ5oup5p2D6KGM5p2D5Lu35L2O5LqO5YGc54mM5YmNMTQuNznlhYPvvIwiCiAgICAgICAi5a+55byC6K6u6IKh5Lic5a6e6ZmF5p6E5oiQ5oqY5Lu36YCA5Ye644CCIgogICAgICAgIu+8iOadpea6kO+8mlvor4HliLjml7bmiqXnvZFdKGh0dHBzOi8venFzYkBzdGNuLmNvbS9hcnRpY2xlL2RldGFpbC80MzY2MDE4Lmh0bWwp772c6KeB5oql77yaMTLmnIg05pel77yJXG5cbiIpCmFzc2VydCBzLmNvdW50KGFuY2hvcikgPT0gMQpzID0gcy5yZXBsYWNlKGFuY2hvciwgYWRkICsgYW5jaG9yKQoKbiA9IGxlbihzZXQocmUuZmluZGFsbChyJ1xdXCgoaHR0cFteKV0rKVwpJywgcykpKQpzID0gcmUuc3ViKHIn77yIXGQr5p2h5ZSv5LiA6ZO+5o6l5Z2H6L+U5ZueIDIwMO+8iScsICfvvIglZOadoeWUr+S4gOmTvuaOpeWdh+i/lOWbniAyMDDvvIknICUgbiwgcykKaW8ub3BlbihQLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMpCnByaW50KCLooaXlhaXplYfmtIvlj5HlsZXvvIzllK/kuIDpk77mjqUiLCBuKQ==
+# -*- coding: utf-8 -*-
+import io, re
+P = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻午报_2026-12-04.md"
+s = io.open(P, encoding="utf-8").read()
+
+anchor = "- **金钼股份拟以自有资金24.3亿元收购金仓矿业35%股权"
+add = ("- **镇洋发展今日开市起连续停牌直至终止上市，为沪杭甬换股吸收合并的最后一环**："
+       "公司A股自2026年12月4日开市时起停牌，12月3日为最后交易日，"
+       "随后进入异议股东现金选择权申报（行权价12.96元/股，申报期12月4日至10日），"
+       "最大受让1148.01万股，由浙江省交通投资集团提供。"
+       "换股比例1∶1.0931，镇洋换股价14.33元/股、沪杭甬发行价13.11元/股；"
+       "合并完成后镇洋终止上市并注销法人资格。现金选择权行权价低于停牌前14.79元，"
+       "对异议股东实际构成折价退出。"
+       "（来源：[证券时报网](https://zqsb@stcn.com/article/detail/4366018.html)｜见报：12月4日）\n\n")
+assert s.count(anchor) == 1
+s = s.replace(anchor, add + anchor)
+
+n = len(set(re.findall(r'\]\((http[^)]+)\)', s)))
+s = re.sub(r'（\d+条唯一链接均返回 200）', '（%d条唯一链接均返回 200）' % n, s)
+io.open(P, "w", encoding="utf-8").write(s)
+print("补入镇洋发展，唯一链接", n)

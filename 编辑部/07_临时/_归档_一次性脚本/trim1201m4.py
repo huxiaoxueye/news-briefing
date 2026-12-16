@@ -1,1 +1,33 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZQpwID0gcidDOi9Vc2Vycy9BZG1pbmlzdHJhdG9yL1dvcmtCdWRkeS9zcGFjZXMvMjAyNl8xMV8xOV8yMS0wOS0yMS/nvJbovpHpg6gvMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDEubWQnCmxpbmVzID0gaW8ub3BlbihwLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkuc3BsaXQoJ1xuJykKCm5ld19ib2RpZXMgPSB7CiAnMTLmnIgx5pel5Li06L+R5LiK5Y2I5pS255uYJzoKICAnMTLmnIgx5pel5Li06L+R5LiK5Y2I5pS255uY77yM5oi/5Zyw5Lqn5p2/5Z2X55u057q/5ouJ5Y2H77yM5LiH56eRQea2qOWBnOaKpTMuMTXlhYPjgIHmiJDkuqTpop0xMC40MeS6v+WFg+OAgeaNouaJi+eOhzMuNTQl77yMSOiCoeS4h+enkeS8geS4muWQjOatpea2qDEzLjMwJeOAguWNjui/nOaOp+iCoeOAgea3seeJqeS4mkHjgIHmlrDlpKfmraPmtqjlgZzvvIzmu6jmsZ/pm4blm6Lmtqg1LjI0JeOAgeaWsOWfjuaOp+iCoea2qDQuNzIl44CC5Lit6K+B5YaF5Zyw5Zyw5Lqn5Li76aKY5oyH5pWw5Y2K5pel5raoMy45MiXjgILlm73ms7DmtbfpgJrorqTkuLrph43ngrnln47luILplIDllK7ljrvljJbpnaLnp6/pppbotoXlnJ/lnLDotK3nva7pnaLnp6/vvIzooYzkuJrmiqXooajlh7rmuIXlt7LlhZHnjrDvvJvkuK3or4E4MDDlnLDkuqfmjIfmlbBQQuS7hTAuNeWAje+8jOS9juS6jui/kTEw5bm057qmOTgl5pe26Ze05Yy66Ze044CCJywKICfkuIfnp5FB5rao5YGc55qE6Kem5Y+R54K56KGo6Z2iJzoKICAn5LiH56eRQea2qOWBnOeahOinpuWPkeeCueihqOmdouaYr+WJjTEx5pyI55m+5by65oi/5LyB6ZSA5ZSu44CB5ou/5Zyw6ZmN5bmF5Y+M5Y+M5pS256qE77yM5L2G6LWE6YeR55yf5q2j5Lqk5piT55qE5piv6KGM5Lia5qC85bGA6YeN5p6E4oCU4oCU6auY5p2g5p2G5oi/5LyB6YCA5Ye65ZCO77yM5a2Y5rS76b6Z5aS055qE5Zyf5YKo6LSo6YeP44CB6J6N6LWE5rig6YGT5LiO5Lqk5LuY6IO95Yqb6KKr6YeN5paw5a6a5Lu377yM5Lit6K+BODAw5Zyw5Lqn5oyH5pWwUELku4UwLjXlgI3jgIHkvY7kuo7ov5HljYHlubQ5OCXml7bpl7TljLrpl7TvvIzmj5DkvpvkuobkvLDlgLzplJrjgILlj6/mk43kvZzliKTmlq3lnKjkuo7mlL/nrZblkJHkuInlm5vnur/lu7bkvLjlkI7vvIjpg5Hlt57jgIHpnZLlspvlt7Llh7rnu4bliJnvvIzotoUzMOWfjui3n+i/m++8ieeahOaJp+ihjOWKm+W6pu+8jOS7peWPiuaIv+S8geeOsOmHkea1geiDveWQpuaOpeS9j+eOsOaIv+mUgOWUrueahOWbnuasvuiKguWlj+OAguaLv+WcsOaAu+mineS7jeWQjOavlOmZjTE2Ljgl77yM5oqV6LWE56uv5bm25pyq6L2s5ZCR44CC5bGe5pys5oql6KeC5a+f44CCJywKfQpoaXQgPSAwCm91dCA9IFtdCmZvciBsaW5lIGluIGxpbmVzOgogICAgaWYgbGluZS5zdGFydHN3aXRoKCctICoqJykgYW5kICfvvIjmnaXmupAnIGluIGxpbmU6CiAgICAgICAgaWR4ID0gbGluZS5maW5kKCcqKicsIDMpCiAgICAgICAgaGVhZCwgcmVzdCA9IGxpbmVbOmlkeCsyXSwgbGluZVtpZHgrMjpdCiAgICAgICAgYm9keV9ub3cgPSByZS5zdWIocideW++8mjpdJywgJycsIHJlc3Quc3BsaXQoJ++8iOadpea6kCcpWzBdKQogICAgICAgIHRhaWwgPSAn77yI5p2l5rqQJyArIHJlc3Quc3BsaXQoJ++8iOadpea6kCcsIDEpWzFdCiAgICAgICAgZm9yIGFuYywgbmIgaW4gbmV3X2JvZGllcy5pdGVtcygpOgogICAgICAgICAgICBpZiBhbmMgaW4gYm9keV9ub3c6CiAgICAgICAgICAgICAgICBvdXQuYXBwZW5kKGhlYWQgKyAn77yaJyArIG5iICsgdGFpbCk7IGhpdCArPSAxOyBicmVhawogICAgICAgIGVsc2U6CiAgICAgICAgICAgIG91dC5hcHBlbmQobGluZSkKICAgIGVsc2U6CiAgICAgICAgb3V0LmFwcGVuZChsaW5lKQppby5vcGVuKHAsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUoJ1xuJy5qb2luKG91dCkpCnByaW50KCdoaXQnLCBoaXQpCmZvciBsaW5lIGluICdcbicuam9pbihvdXQpLnNwbGl0KCdcbicpOgogICAgaWYgbGluZS5zdGFydHN3aXRoKCctICoqJykgYW5kICfvvIjmnaXmupAnIGluIGxpbmU6CiAgICAgICAgYiA9IHJlLnN1YihyJ14tIFwqXCpbXipdKlwqXCpb77yaOl0nLCAnJywgbGluZS5zcGxpdCgn77yI5p2l5rqQJylbMF0pCiAgICAgICAgaWYgbGVuKGIpID4gMjAwOgogICAgICAgICAgICBwcmludCgnU1RJTEwnLCBsZW4oYiksIGJbOjQwXSk=
+# -*- coding: utf-8 -*-
+import io, re
+p = r'C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻午报_2026-12-01.md'
+lines = io.open(p, encoding='utf-8').read().split('\n')
+
+new_bodies = {
+ '12月1日临近上午收盘':
+  '12月1日临近上午收盘，房地产板块直线拉升，万科A涨停报3.15元、成交额10.41亿元、换手率3.54%，H股万科企业同步涨13.30%。华远控股、深物业A、新大正涨停，滨江集团涨5.24%、新城控股涨4.72%。中证内地地产主题指数半日涨3.92%。国泰海通认为重点城市销售去化面积首超土地购置面积，行业报表出清已兑现；中证800地产指数PB仅0.5倍，低于近10年约98%时间区间。',
+ '万科A涨停的触发点表面':
+  '万科A涨停的触发点表面是前11月百强房企销售、拿地降幅双双收窄，但资金真正交易的是行业格局重构——高杠杆房企退出后，存活龙头的土储质量、融资渠道与交付能力被重新定价，中证800地产指数PB仅0.5倍、低于近十年98%时间区间，提供了估值锚。可操作判断在于政策向三四线延伸后（郑州、青岛已出细则，超30城跟进）的执行力度，以及房企现金流能否接住现房销售的回款节奏。拿地总额仍同比降16.8%，投资端并未转向。属本报观察。',
+}
+hit = 0
+out = []
+for line in lines:
+    if line.startswith('- **') and '（来源' in line:
+        idx = line.find('**', 3)
+        head, rest = line[:idx+2], line[idx+2:]
+        body_now = re.sub(r'^[：:]', '', rest.split('（来源')[0])
+        tail = '（来源' + rest.split('（来源', 1)[1]
+        for anc, nb in new_bodies.items():
+            if anc in body_now:
+                out.append(head + '：' + nb + tail); hit += 1; break
+        else:
+            out.append(line)
+    else:
+        out.append(line)
+io.open(p, 'w', encoding='utf-8').write('\n'.join(out))
+print('hit', hit)
+for line in '\n'.join(out).split('\n'):
+    if line.startswith('- **') and '（来源' in line:
+        b = re.sub(r'^- \*\*[^*]*\*\*[：:]', '', line.split('（来源')[0])
+        if len(b) > 200:
+            print('STILL', len(b), b[:40])

@@ -1,1 +1,83 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IHJlCgp0eHQgPSBvcGVuKCdfZW0xMjEydzgudHh0JywgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCmJsb2NrcyA9IHJlLnNwbGl0KHInXG5ccytcZCtcLiAnLCB0eHQpCndhbnQgPSBbJ0dQVC02LjPkuq7nm7gnLCAn6Iux5Lyf6L6+5ouf6LCD5pW0566X5Yqb5L6b6LSn5qih5byPJywgJ+WFqOWbveWPkeWxleWSjOaUuemdqeW3peS9nOS8muiuruWPrOW8gCcsICcyMDI25bm057Ku6aOf5a6e546w5aKe5Lqn5Liw5pS2JywKICAgICAgICAn5LiK5rW35Y+R5biD5Zu96ZmF6YeR6J6N5Lit5b+D5bu66K6+JywgJ+S/neS7o+aJp+S4muihjOS4uuinhOiMg+WHuueCiScsICdBSemcgOaxguWklua6ouW8leWPkeaWsOS4gOi9ruiKr+eJh+WFg+WZqOS7tua2qOS7tycsCiAgICAgICAgJ+ayqua3sTMwMOetieWkmuS4qumHjeimgeaMh+aVsOagt+acrOiwg+aVtOeUn+aViCcsICfnvo7lm73llYbliqHpg6jlt6XkuJrlronlhajlsYDlsLHph4/lrZDmioDmnK8nLCAn5Lit5Zu94oCU5Y2w5bC85Lq65bel5pm66IO95bqU55So5ZCI5L2c5Lit5b+DJywKICAgICAgICAnU0FCSeW8gOWPkeeUqOS6juiEkeacuuaOpeWPoycsICflt6XkuJrmnLrmorDoh4Lmi5/otbTkuprovajpgZMnLCAn5rex5Zyz5Y+I5Ye65YW36Lqr6buR6amsJywgJ+WJjTEw5pyI6KeE5LiK6L275bel5LyB5LiaJywKICAgICAgICAn5bm06L275Lq66Z2S552Q5pm66IO956m/5oi0JywgJ+mSm+eZveeyieS8geS4mumbhuS4reaMuuS7tycsICfpg6jliIbkuK3lsI/pk7booYzkuIvosIPlrZjmrL7liKnnjocnLCAn5YyX5Lqk5omA5bm05YaFNzPlj6rmlrDogqEnLAogICAgICAgICdSMeOAgVIy55CG6LSi5aSn6Z2i56ev56C05YeAJywgJ+WFqOeQg+iIqui/kOacieaViOi/kOWKm+i2i+e0pycsICfnibnmnJfmma7nrb7nvbLlm73lrrblronlhajmgLvnu5/lpIflv5jlvZUnLAogICAgICAgICflvrflm73lpKfkvJfmsb3ovablsIboh6rkuLvnoJTlj5Hoiq/niYcnLCAnT0VDROiwg+afpScsICflpKfkvJfmsb3ovabpm4blm6Lmi5/ogZTlkIjlvIDlj5EnLCAnTWV0YemmluaJueiLseS8n+i+vlZlcmEgUnViaW4nLAogICAgICAgICfnp5HmioDpg6jvvJrliqDlvLrph4/lrZDnp5HmioAnLCAn44CK5YyX5Lqs5biC6auY57K+5bCW5Lqn5Lia562R5Z+65bel56iL5a6e5pa95pa55qGIJywgJ+W5v+S4nOaWsOiDvea6kOijheacuuWuuemHj+eqgeegtDHkur/ljYPnk6YnLAogICAgICAgICfpm4TlronmlrDljLrlpJbotLjov5vlh7rlj6PmgLvlgLwnLCAn5rW35YWz5oC7572y77ya5o6o5Yqo5Lqn5Lia5o+Q6LSo5Y2H57qnJywgJ09wZW5BSeWcqOWNjummluWutuWunuS9k+WFrOWPuOW3suazqOWGjCcsCiAgICAgICAgJ09wZW5BSeS4reWbvemmluWutuWunuS9k+WFrOWPuOadpeS6hicsICfoi7HkvJ/ovr7ogqHku7fot4zlm57pu4Tku4Hli4vlpI3ogYzliY0nLCAn576O5Zu95Zyw5Yy66ZO26KGM6IKh5oyH5pWw5Yq/5bCG6L+I5YWl54aK5biCJywKICAgICAgICAn6auY6YCU5oqr6Zyy572R57uc5a6J5YWo5LqL5Lu2JywgJ+WYieWunuS6rOS4nOS7k+WCqOWfuuehgOiuvuaWvVJFSVQnLCAn5aSa5Y+q5qaC5b+16IKh5rao5YGcIOiEkeacuuaOpeWPoycsICdTS+a1t+WKm+Wjq+iiq+S8oOWBnOS6pycsCiAgICAgICAgJ+S4reWbveiIquWxlemmluiuvuWVhuS4muiIquWkqeWxleWMuicsICfpm7bph43lipvpo57mnLrlt6XkuJonLCAn5LuO5Y2D5p626K6i5Y2V5Yiw5bi45oCB5YyW6L+Q6JClJywgJ+S6uumAoOWkqumYs+i1m+mBk+iejei1hOWNh+a4qScsCiAgICAgICAgJ+ays+WNl+WHuuWPsOaWsOS4gOS7o+aZuuiDveWItumAoOS4ieW5tOihjOWKqOiuoeWIkicsICfljJfkuqzor5Xngrnmmbrog73nvZHogZTmlrDog73mupDmsb3ovabllYbkuJrkv53pmaknLCAn56ug5rqQ6ZKo5Lia5ouf5pS55omp5bu6JywKICAgICAgICAn5Lit5Zu95rW35rK577ya5a6e5o6n5Lq65aKe5oyB6K6h5YiS5a6e5pa95a6M5q+VJywgJ+WugeW+t+aXtuS7o++8muaOp+iCoeiCoeS4nOaLn+aXoOWBv+aNkOi1oDPkur/lhYPogqHku70nLCAn5aSp6b2Q6ZSC5Lia77ya5a2Q5YWs5Y+45ouf5LulNjAwMOS4h+WFgycsCiAgICAgICAgJ+WNouaUvui+nuS7u+WymuWbvuaxvei9puiRo+S6i+mVvycsICfmnbDliJvmmbrog73vvJrmmbrnrpfkupHmnI3liqHkuK3lv4MnLCAn5b6u6L2v5Y+R5biD6ZKI5a+55Lik5Liq5Lil6YeN5ryP5rSe55qE6KGl5LiBJywKICAgICAgICAn5pS/5bqc5py65p6E6YGt572R57uc5pS75Ye7JywgJ+eIseWwlOWFsOeRnuWuieiIquepuumDqOWIhuaVsOaNruazhOmcsicsICflpYjpo57mja7miqXmiqzku7cnLCAn57Si6ams6YeM5LiA5p6255u05Y2H5py65Z2g5q+BJywKICAgICAgICAn5pel5pys5Yaz5a6a5bCG5Li05pe25Zu95Lya5Lya5pyf5bu26ZW/JywgJ+aXpeacrOaLn+Wkp+W5heWinuWKoOacquadpTXlubTpmLLljavpooTnrpcnLCAn5qyn55uf5oiQ5ZGY5Zu95Luj6KGo5bCx56ysMjLova4nLAogICAgICAgICflhq/lvrfojrHmgaknLCAn5qyn55uf5ZCE5oiQ5ZGY5Zu954m55L2/5o2u5oKJ5bey5ZCM5oSPJywgJ+S/hOe9l+aWr+esrOS4ieWto+W6pkdEUCcsICfoi7Hlm70xMOaciOe7j+a1juWinumVv+WBnOa7nicsCiAgICAgICAgJ+W+t+WbveWJjeS4ieWto+W6puS8geS4muegtOS6pycsICfkuJbotLjnu4Tnu4fvvJrku4rlubTnrKzlm5vlraPluqYnLCAn5rOV5Zu95Zu95rCR6K6u5Lya5ZCm5YazJywgJ+W8uuihjOmAmui/h+WbveWutumihOeul+ahiCcsCiAgICAgICAgJ+eJueacl+aZru+8muaZruS6rOWQjOaEj+WcqOiKguaXpeacn+mXtOWunuaWveWBnOeBqycsICfms73ov57mlq/ln7rooajnpLog5LmM5YWL5YWw5pSv5oyBJywgJ+S7peWGm+iireWHu+WKoOaymeWcsOW4puWkmuWcsCcsCiAgICAgICAgJ+S7peiJsuWIl+aWsOaUv+W6nOS4vuihjOmmluasoeWGhemYgeS8muiuricsICfog6HloZ7mraboo4Xnp7DmspnnibnkuLvlr7zogZTlhpvnqbrooq0nLCAn5rKZ54m55Li75a+855qE5aSa5Zu96IGU5Yab56ew5oum5oiqJywKICAgICAgICAn5Lmf6Zeo6IOh5aGe5q2m6KOF5a+55rKZ54m55ZCJ6L6+5rivJywgJ+aNruaKpemBkyDnmb3lrqvluIzmnJvmjqjliqjph43lkK/kuI7kvIrmnJcnLCAn576O5Zu96IezMTLmnIgxMeaXpeW9k+WRqOefs+ayuemSu+S6lScsCiAgICAgICAgJ+WbvemZheayueS7t+Wkp+W5heaUtui3jCcsICflm73pmYXph5Hpk7bku7fmoLzpm4bkvZPkuIrmtqgnLCAn5Lym5pWm5Z+65pys6YeR5bGe5rao6LeM5Y+C5Y2KJywgJ+e+juWFg+aMh+aVsOi3jDAuMTclJywKICAgICAgICAn576O5YC65pS255uK546H5rao6LeM5LiN5LiAJywgJ+asp+WAuuaUtuebiueOh+mbhuS9k+S4i+i3jCcsICfnvo7ogqHmlLbnm5jvvJrmsrnku7fph43mjKvliqnlipvnurPmjIflj43lvLknLCAn576O6IKh5oiQ5Lqk6aKd5YmNMjAnLAogICAgICAgICfnurPmlq/ovr7lhYvkuK3lm73ph5HpvpnmjIfmlbDmlLbmtqgyLjg5JScsICflr4zml7ZBNTDmnJ/mjIfov57nu63lpJznm5jmlLbmtqgnLCAn576O6IGU5YKo55CG5LqL5bqT5YWL77ya576O6IGU5YKo5Yqg5oGv5bmF5bqm5LuN5LiN5aSfJywKICAgICAgICAn576O6IGU5YKo55CG5LqL5rKD5YuS77yaMTLmnIjliqDmga8yNeS4quWfuueCuScsICfkuqTmmJPlkZjln7rmnKzmkqTplIAnLCAn576O6IGU5YKo5be05bCU6YeR77ya5YC+5ZCR5LqOJywgJ+WPpOWwlOaWr+avlOaLheW/gycsCiAgICAgICAgJ+mTtuihjOS4muW5tOacq+WKoOmAn+WHuua4heS4jeiJr+i1hOS6pycsICfmtojotLnotLfotLTmga/mlL/nrZbljbPlsIbliLDmnJ8nLCAn5raI6YeR5YWs5Y+45a+G6ZuG5aSE572uJywgJ+WwlOW6t+WItuiNr+aLn+WGjeiejei1hCcsCiAgICAgICAgJ+W/q+aEj+eUteairzQuNjjkur/lhYMnLCAn6LGq5aiB6ZuG5Zui57yY5L2VODTkur/lhYMnLCAn6b6Z55S15Y2O6ZGrJywgJ+WJkeahpeenkeaKgOS4gOWNluS4gOS5sCcsICfniLHlj7jlh6/lrprlop7kuovpobknLAogICAgICAgICfmiJDpg73ljY7lvq7kuKTlpKfli5/mipXpobnnm64nLCAnU1Tlm73mmZ/vvJrlhYnkvI/kuJrliqHmnb/lnZcnLCAnRGVlcFNlZWvmpoLlv7XmjoDmtqjlgZzmva4nLCAn5LmQ5Yib5oqA5pyvJywKICAgICAgICAn5Lit6LSi5pyf6LSn5rex5Zyz6JCl5Lia6YOoJywgJ+mTtuays+ivgeWIuOmdkuWymycsICflronms7Dnp5HmioDmi5/mjILniYwnLCAn5YWx6L+b6IKh5Lu977ya5ouf5ZCR5o6n6IKh6IKh5Lic5a6a5aKeJywKICAgICAgICAn5LqU5rSL6Ieq5o6n5oqr6Zyy5Lik6aG56LWE5pys5Yqo5L2cJywgJ+WPjOaso+adkOaWme+8muaLnzEuMuS6v+iHszLkur/lhYMnLCAn6LWb5b6u5b6u55S177ya5oufMC425Lq/6IezMeS6v+WFgycsCiAgICAgICAgJ+S6rOaWsOiNr+S4muaLn+Wbnui0rScsICfmnpfmtIvog73mupDkuK3moIfliqDnurMnLCAnKlNU5Y2X572u77yaMTLmnIgxNeaXpei1tycsICflm73ms7DmtbfpgJror4HliLjvvJrlhazlj7jlj4LkuI7orr7nq4vmmbbljY7lvq7moYgnLAogICAgICAgICfloqjpsbzml4XooYzliJvlp4vkurrlpLHogZQnLCAn5rKz5YyX5YmN6aaW5a+MJywgJ+aKl+mHj+WtkOWvhueggei/geenu+aPkOmAnycsICfmoLjmioDmnK/kuqfkuJrliqDpgJ/nqoHlm7QnLCAnUENC6K6+5aSH5Lqn5Lia6LCD56CUJywKICAgICAgICAn5Zu96ZmF6IO95rqQ572y54m55Yir56CU56m25oql5ZGKJywgJ+aKgOacr+aUu+WdmuS4juWVhuS4muWMluiQveWcsOW5tuihjOaOqOi/mycsICfmiormmbrog73mkKzov5DlgZrliLDmnoHoh7QnLCAnMjAyNuiFvuWGsuenkeWtpuWutuiuuuWdmycsCiAgICAgICAgJ+emj+W7uuWugeWkj+eri+azlScsICflnLDmlrnigJzmiqLmu6nigJ3or43lhYPkuqTmmJPmnI3liqHlubPlj7AnLCAn5aSn5qih5Z6L5q+U5ou85oCn5Lu35q+UJywgJ+mAj+inhuWKqei0t+S4ieWto+aKpScsCiAgICAgICAgJ+e+juWbveWPguiurumZouaLqOasvuWnlOWRmOS8muWwhuS6jjEy5pyIMTfml6UnLCAnQUnln7rlu7rng63mva7pga3pgYfnjrDlrp7ogIPpqownLCAnQW50aHJvcGlj5om/6ZSA6KGMJywgJ+W6lOeUqOadkOaWmScsCiAgICAgICAgJ+WvjOWbvemTtuihjOmmluasoeimhueblueJueaWr+aLiScsICfmja7mgonoi7HkvJ/ovr7mraPlkJHmlrDlhaXogYzlkZjlt6UnLCAn5o2u5oql6YGT77yM6LC35q2M5pqC5YGcJywgJ09wZW5BSeaNruaCieiuoeWIkuacgOaXqeS6jjIwMjflubTliJ1JUE8nLAogICAgICAgICfnvo7ogqHnp5HmioDogqHlpKflj43lvLknLCAn5Zu96ZmF6YeR6J6N6KaB5oOFJywgJ+WkmuasvuWbveaooScsICfoiq/niYfmjaLpgZPliY3lpJwnLCAn5ZGo5YWt5L2g6ZyA6KaB55+l6YGT55qE6ZqU5aSc5YWo55CD6KaB6Ze7JywKICAgICAgICAn56iz5biC6LS15Zyo5bi45aSHJywgJ+Wuj+inguaUv+etlumHjeW/g+i9rOWQkScsICfkuK3lpK7lrprosIPvvJrliLblrprlsYXmsJHlop7mlLbmjqrmlr0nLCAnMjHnpL7orronLCAn546L5pmT5LicJywKICAgICAgICAn56S85p2l5YWs5Y+4JywgJ+e+juWbveS7iuW5tOm6u+eWuScsICflsI/mnpfliLboja8nLCAn57q15qiq6IKh5Lu9JywgJ+mrmOWfn+enkeaKgCcsICfogZTlkIjpo57mnLrpm4blm6InLCAn5Y2O57695YWI57+UJywKICAgICAgICAn5Lqn5Lia6JC95Zyw5o+Q6YCfJywgJ+WGsOW3nee9kee7nCcsICfluLjog5zln7rph5HmuqLku7flhaXlsYAnLCAn6LWw5Ye64oCc6Z2g5qC45ZCD5qC44oCdJywgJ+S7juKAnOWutuW6reS9nOWdiuKAnScsICflvq7lr7znurPnsbMnLAogICAgICAgICflooPlhoXlpJbmnLrlmajkurrkuLvpophFVEYnLCAn5LuO4oCc6YCg5b6X5Ye64oCd5Yiw4oCc55So5b6X5LiK4oCdJywgJ+eUs+S4h+Wuj+a6kOivgeWIuOi1teS8nycsICfnlLPkuIflro/mupDop6Por7snLAogICAgICAgICfljYHlpKfliLjllYbpppbluK3op6Por7snLCAn5aSW6LWE5py65p6E77ya56iz5a6a6LWE5pys5biC5Zy6JywgJ+WkruihjO+8muS/neaMgeekvuS8mue7vOWQiOiejei1hOaIkOacrCcsICfkuIrmtbfkuozjgIfkuInjgIflubQnLAogICAgICAgICfmuK/ogqHkuIrluILmnrbmnoTlsIbov47ph43lpKfosIPmlbQnLCAn5rKq5rex5YyX5Lqk5piT5omA5a6M5ZaE5oi/5LyB5YC65Yi46J6N6LWE5Yi25bqmJywgJ+S4reWbveS6uuawkemTtuihjOaYjuehrjIwMjflubQnLAogICAgICAgICfph43opoHkvJrorq7ph4rmlL7np6/mnoHkv6Hlj7cnLCAn5Lit5Zu96LWE5Lqn6YWN572u5Lu35YC85pi+546wJywgJ+S4u+WKqOadg+ebiuWfuumHkeaUtuebiuWIhuWMlicsICfmnrbotbflj4zlkJHlvIDmlL7nmoQnLAogICAgICAgICfku6XigJzkuInlpKfmipXooYzigJ0nLCAn4oCc5YWt5byg572R4oCdJywgJ+i0ouaUv+S4jui0p+W4geaUv+etlumFjeWQiCcsICflhoXpnIDmvZzlipvlt6jlpKcnLCAn5rW35bq35aiB6KeG57uI5q2i5YiG5ouGJywKICAgICAgICAn6K+B55uR5Lya5Lil6IKD5p+l5aSE5pm25Y2O5b6u6LSi5Yqh6YCg5YGH5qGI5Lu2IOebuOWFs+aWuScsICfliqDlvLrlhajpk77mnaHmsrvnkIYnLCAn5LiJ57u05bqm562R54mi5rGH546H6aOO6Zmp6Ziy54Gr5aKZJywKICAgICAgICAn6ZO26KGM5L+h5oGv5oqr6Zyy5bqU5Lyg6YCS5Lu35YC8JywgJ+S7peiWqumFrOi/vee0ouWItuW6picsICfkuIrluILlhazlj7jlvZPkuLvliqjkvJjljJbni6zokaPphY3nva4nLCAn5q2j5rOw55S15Zmo5Y+M5Li75LiaJywKICAgICAgICAn556E5YeG55Sf5oCB6Zet546vJywgJ+eVhemAmuenkeaKgOS6p+iejeW+queOrycsICfkvbPnlLXogqHku70nLCAn5Yib5paw5by65byV5pOOJywgJ+S4u+WKqEVURicsICfkuK3mjIfnoJTnqbbpmaLlj5HluIPmpbzluILlsZXmnJsnLAogICAgICAgICflhazli59SRUlUc+W5tOWGhei3jOi2hTklJywgJ+Wbm+aIkOWbuuaUtivmnYPnm4rkuqflk4Hmta7kuo8nLCAn5ZCM5rqQ5bq35Yy76I2v5pS25YiwM+S6v+WFgycsICflj43lr7nkvY7ku7fnq57kuoknLAogICAgICAgICfmgqblurfoja/kuJonLCAn5LyX5YW06I+M5LiaJywgJ+iJvuavlOajricsICflipvli6TotYTmupDvvJrliY3kuInlraPluqbmi58xMOa0vjUuOOWFgycsICfnlLPkuIflro/mupDvvJrlsIblrp7mlr3kuK3mnJ8xMOa0vjAuNeWFgycsCiAgICAgICAgJ+enkeS8puWNmuazsOeUn+eJqScsICfljJfkuqTmiYDvvJrmnKzlkajlsIbpgIDluILpo47pmanorabnpLonLCAn5Zub5bed6buE6YeRJywgJ+WNjuiEieazsOenkeWMl+S6pOaJgElQT+i/h+S8micsCiAgICAgICAgJ+a0peS4iuacuuW6iuS4reWbvScsICfmkanmoLnlpKfpgJrlsIZTS+a1t+WKm+WjqycsICfotLnln47ljYrlr7zkvZPmjIfmlbDml6XlhoXmtqjluYXmianlpKcnLCAn5qyn5rSy5Li76KaB6IKh5oyH6ZuG5L2T5pS26LeMJywKICAgICAgICAn5aWl5Zyw5Yip5omT566X5ZyoMjAyN+W5tCcsICfpgb/lhY3mlL/lupzlgZzmkYbnmoTms5XmoYgnLCAn5ZOl5Lym5q+U5Lqa5oC757ufJywgJ+S6keWNl+almumbhOW3nicsICflt6XkuJrmsb3ogZQnLCAn5Zu96ZmF5rG96IGU5Li75bitJ10Kc2VlbiA9IHNldCgpCm91dCA9IFtdCmZvciBiIGluIGJsb2NrczoKICAgIG0gPSByZS5tYXRjaChyJyguKz8pXHUzMDAwXHUzMDEwKDEyLTFbMTJdIFxkXGQ6XGRcZClcdTMwMTEnLCBiKQogICAgaWYgbm90IG06CiAgICAgICAgY29udGludWUKICAgIHRpID0gbS5ncm91cCgxKS5zdHJpcCgpCiAgICBpZiBub3QgYW55KHcgaW4gdGkgZm9yIHcgaW4gd2FudCk6CiAgICAgICAgY29udGludWUKICAgIGlmIHRpIGluIHNlZW46CiAgICAgICAgY29udGludWUKICAgIHNlZW4uYWRkKHRpKQogICAgdSA9IHJlLnNlYXJjaChyJyhodHRwcz86Ly9cUyspJywgYikKICAgIGxpbmVzID0gYi5zcGxpdCgnXG4nKQogICAgZGVzYyA9ICcnCiAgICBmb3IgbG4gaW4gbGluZXNbMTpdOgogICAgICAgIHMgPSBsbi5zdHJpcCgpCiAgICAgICAgaWYgcy5zdGFydHN3aXRoKCdodHRwJyk6CiAgICAgICAgICAgIGJyZWFrCiAgICAgICAgZGVzYyArPSBzCiAgICBvdXQuYXBwZW5kKCcjIyMgJyArIHRpICsgJyB8ICcgKyBtLmdyb3VwKDIpICsgJyB8ICcgKyAodS5ncm91cCgxKSBpZiB1IGVsc2UgJycpICsgJ1xuICAgICcgKyBkZXNjWzo0MjBdKQp3aXRoIG9wZW4oJ19kZXQxMjEyLnR4dCcsICd3JywgZW5jb2Rpbmc9J3V0Zi04JykgYXMgZjoKICAgIGYud3JpdGUoJ1xuJy5qb2luKG91dCkpCnByaW50KGxlbihvdXQpKQo=
+# -*- coding: utf-8 -*-
+import re
+
+txt = open('_em1212w8.txt', encoding='utf-8').read()
+blocks = re.split(r'\n\s+\d+\. ', txt)
+want = ['GPT-6.3亮相', '英伟达拟调整算力供货模式', '全国发展和改革工作会议召开', '2026年粮食实现增产丰收',
+        '上海发布国际金融中心建设', '保代执业行为规范出炉', 'AI需求外溢引发新一轮芯片元器件涨价',
+        '沪深300等多个重要指数样本调整生效', '美国商务部工业安全局就量子技术', '中国—印尼人工智能应用合作中心',
+        'SABI开发用于脑机接口', '工业机械臂拟赴亚轨道', '深圳又出具身黑马', '前10月规上轻工企业',
+        '年轻人青睐智能穿戴', '钛白粉企业集中挺价', '部分中小银行下调存款利率', '北交所年内73只新股',
+        'R1、R2理财大面积破净', '全球航运有效运力趋紧', '特朗普签署国家安全总统备忘录',
+        '德国大众汽车将自主研发芯片', 'OECD调查', '大众汽车集团拟联合开发', 'Meta首批英伟达Vera Rubin',
+        '科技部：加强量子科技', '《北京市高精尖产业筑基工程实施方案', '广东新能源装机容量突破1亿千瓦',
+        '雄安新区外贸进出口总值', '海关总署：推动产业提质升级', 'OpenAI在华首家实体公司已注册',
+        'OpenAI中国首家实体公司来了', '英伟达股价跌回黄仁勋复职前', '美国地区银行股指数势将迈入熊市',
+        '高途披露网络安全事件', '嘉实京东仓储基础设施REIT', '多只概念股涨停 脑机接口', 'SK海力士被传停产',
+        '中国航展首设商业航天展区', '零重力飞机工业', '从千架订单到常态化运营', '人造太阳赛道融资升温',
+        '河南出台新一代智能制造三年行动计划', '北京试点智能网联新能源汽车商业保险', '章源钨业拟改扩建',
+        '中国海油：实控人增持计划实施完毕', '宁德时代：控股股东拟无偿捐赠3亿元股份', '天齐锂业：子公司拟以6000万元',
+        '卢放辞任岚图汽车董事长', '杰创智能：智算云服务中心', '微软发布针对两个严重漏洞的补丁',
+        '政府机构遭网络攻击', '爱尔兰瑞安航空部分数据泄露', '奈飞据报抬价', '索马里一架直升机坠毁',
+        '日本决定将临时国会会期延长', '日本拟大幅增加未来5年防卫预算', '欧盟成员国代表就第22轮',
+        '冯德莱恩', '欧盟各成员国特使据悉已同意', '俄罗斯第三季度GDP', '英国10月经济增长停滞',
+        '德国前三季度企业破产', '世贸组织：今年第四季度', '法国国民议会否决', '强行通过国家预算案',
+        '特朗普：普京同意在节日期间实施停火', '泽连斯基表示 乌克兰支持', '以军袭击加沙地带多地',
+        '以色列新政府举行首次内阁会议', '胡塞武装称沙特主导联军空袭', '沙特主导的多国联军称拦截',
+        '也门胡塞武装对沙特吉达港', '据报道 白宫希望推动重启与伊朗', '美国至12月11日当周石油钻井',
+        '国际油价大幅收跌', '国际金银价格集体上涨', '伦敦基本金属涨跌参半', '美元指数跌0.17%',
+        '美债收益率涨跌不一', '欧债收益率集体下跌', '美股收盘：油价重挫助力纳指反弹', '美股成交额前20',
+        '纳斯达克中国金龙指数收涨2.89%', '富时A50期指连续夜盘收涨', '美联储理事库克：美联储加息幅度仍不够',
+        '美联储理事沃勒：12月加息25个基点', '交易员基本撤销', '美联储巴尔金：倾向于', '古尔斯比担心',
+        '银行业年末加速出清不良资产', '消费贷贴息政策即将到期', '消金公司密集处置', '尔康制药拟再融资',
+        '快意电梯4.68亿元', '豪威集团缘何84亿元', '龙电华鑫', '剑桥科技一卖一买', '爱司凯定增事项',
+        '成都华微两大募投项目', 'ST国晟：光伏业务板块', 'DeepSeek概念掀涨停潮', '乐创技术',
+        '中财期货深圳营业部', '银河证券青岛', '安泰科技拟挂牌', '共进股份：拟向控股股东定增',
+        '五洋自控披露两项资本动作', '双欣材料：拟1.2亿至2亿元', '赛微微电：拟0.6亿至1亿元',
+        '京新药业拟回购', '林洋能源中标加纳', '*ST南置：12月15日起', '国泰海通证券：公司参与设立晶华微案',
+        '墨鱼旅行创始人失联', '河北前首富', '抗量子密码迁移提速', '核技术产业加速突围', 'PCB设备产业调研',
+        '国际能源署特别研究报告', '技术攻坚与商业化落地并行推进', '把智能搬运做到极致', '2026腾冲科学家论坛',
+        '福建宁夏立法', '地方“抢滩”词元交易服务平台', '大模型比拼性价比', '透视助贷三季报',
+        '美国参议院拨款委员会将于12月17日', 'AI基建热潮遭遇现实考验', 'Anthropic承销行', '应用材料',
+        '富国银行首次覆盖特斯拉', '据悉英伟达正向新入职员工', '据报道，谷歌暂停', 'OpenAI据悉计划最早于2027年初IPO',
+        '美股科技股大反弹', '国际金融要情', '多款国模', '芯片换道前夜', '周六你需要知道的隔夜全球要闻',
+        '稳市贵在常备', '宏观政策重心转向', '中央定调：制定居民增收措施', '21社论', '王晓东',
+        '礼来公司', '美国今年麻疹', '小林制药', '纵横股份', '高域科技', '联合飞机集团', '华羽先翔',
+        '产业落地提速', '冰川网络', '常胜基金溢价入局', '走出“靠核吃核”', '从“家庭作坊”', '微导纳米',
+        '境内外机器人主题ETF', '从“造得出”到“用得上”', '申万宏源证券赵伟', '申万宏源解读',
+        '十大券商首席解读', '外资机构：稳定资本市场', '央行：保持社会综合融资成本', '上海二〇三〇年',
+        '港股上市架构将迎重大调整', '沪深北交易所完善房企债券融资制度', '中国人民银行明确2027年',
+        '重要会议释放积极信号', '中国资产配置价值显现', '主动权益基金收益分化', '架起双向开放的',
+        '以“三大投行”', '“六张网”', '财政与货币政策配合', '内需潜力巨大', '海康威视终止分拆',
+        '证监会严肃查处晶华微财务造假案件 相关方', '加强全链条治理', '三维度筑牢汇率风险防火墙',
+        '银行信息披露应传递价值', '以薪酬追索制度', '上市公司当主动优化独董配置', '正泰电器双主业',
+        '瞄准生态闭环', '畅通科技产融循环', '佳电股份', '创新强引擎', '主动ETF', '中指研究院发布楼市展望',
+        '公募REITs年内跌超9%', '四成固收+权益产品浮亏', '同源康医药收到3亿元', '反对低价竞争',
+        '悦康药业', '众兴菌业', '艾比森', '力勤资源：前三季度拟10派5.8元', '申万宏源：将实施中期10派0.5元',
+        '科伦博泰生物', '北交所：本周将退市风险警示', '四川黄金', '华脉泰科北交所IPO过会',
+        '津上机床中国', '摩根大通将SK海力士', '费城半导体指数日内涨幅扩大', '欧洲主要股指集体收跌',
+        '奥地利打算在2027年', '避免政府停摆的法案', '哥伦比亚总统', '云南楚雄州', '工业汽联', '国际汽联主席']
+seen = set()
+out = []
+for b in blocks:
+    m = re.match(r'(.+?)\u3000\u3010(12-1[12] \d\d:\d\d)\u3011', b)
+    if not m:
+        continue
+    ti = m.group(1).strip()
+    if not any(w in ti for w in want):
+        continue
+    if ti in seen:
+        continue
+    seen.add(ti)
+    u = re.search(r'(https?://\S+)', b)
+    lines = b.split('\n')
+    desc = ''
+    for ln in lines[1:]:
+        s = ln.strip()
+        if s.startswith('http'):
+            break
+        desc += s
+    out.append('### ' + ti + ' | ' + m.group(2) + ' | ' + (u.group(1) if u else '') + '\n    ' + desc[:420])
+with open('_det1212.txt', 'w', encoding='utf-8') as f:
+    f.write('\n'.join(out))
+print(len(out))

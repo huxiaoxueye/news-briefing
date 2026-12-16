@@ -1,1 +1,13 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnAgPSAnMDdf5Li05pe2L+aXpeWkjeebmOWNoV8yMDI2LTEyLm1kJwpzID0gaW8ub3BlbihwLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKCm9sZF9mcmFnID0gJ+WIpOS4uuS4jeWuiOaXtuKAlOKAlOS4jiAxMi0wNiDmmZrmiqXlkIzkuIDlrprorrrvvJrph43mjqjmiJDlip/kuI3nrYnkuo7lh4bml7bvvIzpgJrpgZPlpLHotKXkuZ/nrpfov5/liLDvvIkqKicKbmV3X2ZyYWcgPSAoJyoq55So5oi3IDIxOjEyIOWPkeadpea2iOaBr+a/gOa0u+S8muivneWQjiBgLS1maW5pc2ggLS1mb3JjZS1kdXBsaWNhdGVgIOS4gOasoemHjeaOqOaIkOWKn++8iEhUVFAgMjAw77yMMy4xc++8ie+8jCcKICAgICAgICAgICAgJ2AtLXN0YXR1c2Ag6L+U5Zue56CBIDDvvIzlj7DotKbjgIxmaW5pc2ggMjE6MTI6MjPvvIjlhbEgMSDmrKHvvInvvIzmraTliY3lpLHotKUgMiDmrKHvvIzov58gMTIg5YiGIDIzIOenkuOAjeOAgicKICAgICAgICAgICAgJ+WIpOS4uuS4jeWuiOaXtuKAlOKAlOS4jiAxMi0wNiDmmZrmiqXlkIzkuIDlrprorrrvvJrph43mjqjmiJDlip/kuI3nrYnkuo7lh4bml7bvvIzpgJrpgZPlpLHotKXkuZ/nrpfov5/liLDvvIkqKicpCmFzc2VydCBvbGRfZnJhZyBpbiBzCnMgPSBzLnJlcGxhY2Uob2xkX2ZyYWcsIG5ld19mcmFnKQppby5vcGVuKHAsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKcHJpbnQoW2xbOjI2MF0gZm9yIGwgaW4gcy5zcGxpdCgnXG4nKSBpZiAnMjAyNi0xMi0wOCDmmZrmiqUnIGluIGxdKQ==
+# -*- coding: utf-8 -*-
+import io
+p = '07_临时/日复盘卡_2026-12.md'
+s = io.open(p, encoding='utf-8').read()
+
+old_frag = '判为不守时——与 12-06 晚报同一定论：重推成功不等于准时，通道失败也算迟到）**'
+new_frag = ('**用户 21:12 发来消息激活会话后 `--finish --force-duplicate` 一次重推成功（HTTP 200，3.1s），'
+            '`--status` 返回码 0，台账「finish 21:12:23（共 1 次），此前失败 2 次，迟 12 分 23 秒」。'
+            '判为不守时——与 12-06 晚报同一定论：重推成功不等于准时，通道失败也算迟到）**')
+assert old_frag in s
+s = s.replace(old_frag, new_frag)
+io.open(p, 'w', encoding='utf-8').write(s)
+print([l[:260] for l in s.split('\n') if '2026-12-08 晚报' in l])

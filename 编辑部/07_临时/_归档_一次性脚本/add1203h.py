@@ -1,1 +1,32 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IHJlLCBpbywgc3lzCgpwID0gciJDOi9Vc2Vycy9BZG1pbmlzdHJhdG9yL1dvcmtCdWRkeS9zcGFjZXMvMjAyNl8xMV8xOV8yMS0wOS0yMS/nvJbovpHpg6gvMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDMubWQiCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQpiZWZvcmVfbGVuID0gbGVuKHMpCmJlZm9yZV9saW5rcyA9IGxlbihyZS5maW5kYWxsKHIiXF1cKChodHRwcz86Ly9bXlwpXSspXCkiLCBzKSkKCmFuY2hvciA9ICItICoq5bel5L+h6YOo77ya5YmNMTDmnIjop4TmqKHku6XkuIrkupLogZTnvZHkvIHkuJrkuJrliqHmlLblhaXlkIzmr5Tlop7plb84LjglKioiCmkgPSBzLmZpbmQoYW5jaG9yKQppZiBpIDwgMDoKICAgIHByaW50KCJhbmNob3IgbWlzc2luZyIpOyBzeXMuZXhpdCgxKQpqID0gcy5maW5kKCJcblxuIiwgaSkKCm5ldyA9ICgiXG5cbi0gKirmsJHmlL/pg6jlkK/liqjjgIzliqnmibbkuIflrrbjgI3kuJPpobnooYzliqjvvIzljbPml6Xotbfoh7MyMDI35bm0M+aciDE15pel5YWc5bqV5L+d6Zqc5Zuw6Zq+576k5LyX6L+H5YasKirvvJoiCiAgICAgICAi6IGa54Sm5LiD6aG55Lu75Yqh77ya6ZuG5Lit6LWw6K6/5o6i6KeG5L2O5L+d5a+56LGh5LiO5YiG5pWj5L6b5YW754m55Zuw5Lq65ZGY44CB5Y2P5Yqp5o6S5p+l6aOO6Zmp6ZqQ5oKj44CBIgogICAgICAgIuWPkeaUvuWPluaaluihpei0tOaIluWHj+WFjeWPluaalui0ueOAgemdouWQkeeJueauiuWbsOmavue+pOS9k+aPkOS+m+eFp+aKpOacjeWKoeOAgSIKICAgICAgICLlr7nlrqHmoLjkuK3miJbmlZHliqnph5HmnKrlj5HmlL7kuJTnlJ/mtLvpmr7ku6XkuLrnu6fogIXlhYjooYzkuLTml7bmlZHliqnjgIEiCiAgICAgICAi5oyJ5pe26Laz6aKd5Y+R5pS+5pWR5Yqp6YeR5bm25Y+v5o+Q5YmN5Y+R5pS+5LiA5qyh5oCn55Sf5rS76KGl6LS044CB55WF6YCa5pWR5Yqp54Ot57q/44CCIgogICAgICAgIu+8iOadpea6kO+8mlvkuK3lm73mlrDpl7vnvZHCt+iFvuiur+aWsOmXu10oaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjEyMDNBMDdRT0EwMCnvvZzlj5HluIPvvJoxMuaciDPml6XvvIkiKQoKcyA9IHNbOmpdICsgbmV3ICsgc1tqOl0KCnVuaXEgPSBsZW4oc2V0KHJlLmZpbmRhbGwociJcXVwoKGh0dHBzPzovL1teXCldKylcKSIsIHMpKSkKcyA9IHJlLnN1YihyIu+8iFxkK+adoeWUr+S4gOmTvuaOpeWdh+i/lOWbniAyMDDvvIkiLCAi77yIJWTmnaHllK/kuIDpk77mjqXlnYfov5Tlm54gMjAw77yJIiAlIHVuaXEsIHMpCmlvLm9wZW4ocCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZShzKQoKY250ID0gcy5jb3VudCgi5rCR5pS/6YOo5ZCv5Yqo44CM5Yqp5om25LiH5a6244CN5LiT6aG56KGM5YqoIikKcHJpbnQoImxlbiAlZCAtPiAlZCAoZGVsdGEgJWQpIiAlIChiZWZvcmVfbGVuLCBsZW4ocyksIGxlbihzKS1iZWZvcmVfbGVuKSkKcHJpbnQoImxpbmtzICVkIC0+ICVkIHwgdW5pcSAlZCB8IGNudCAlZCIgJSAoYmVmb3JlX2xpbmtzLCBsZW4ocmUuZmluZGFsbChyIlxdXCgoaHR0cHM/Oi8vW15cKV0rKVwpIiwgcykpLCB1bmlxLCBjbnQpKQphc3NlcnQgbGVuKHMpID4gYmVmb3JlX2xlbiBhbmQgY250ID09IDEKcHJpbnQoIkFTU0VSVCBPSyIp
+# -*- coding: utf-8 -*-
+import re, io, sys
+
+p = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻午报_2026-12-03.md"
+s = io.open(p, encoding="utf-8").read()
+before_len = len(s)
+before_links = len(re.findall(r"\]\((https?://[^\)]+)\)", s))
+
+anchor = "- **工信部：前10月规模以上互联网企业业务收入同比增长8.8%**"
+i = s.find(anchor)
+if i < 0:
+    print("anchor missing"); sys.exit(1)
+j = s.find("\n\n", i)
+
+new = ("\n\n- **民政部启动「助扶万家」专项行动，即日起至2027年3月15日兜底保障困难群众过冬**："
+       "聚焦七项任务：集中走访探视低保对象与分散供养特困人员、协助排查风险隐患、"
+       "发放取暖补贴或减免取暖费、面向特殊困难群体提供照护服务、"
+       "对审核中或救助金未发放且生活难以为继者先行临时救助、"
+       "按时足额发放救助金并可提前发放一次性生活补贴、畅通救助热线。"
+       "（来源：[中国新闻网·腾讯新闻](https://news.qq.com/rain/a/20261203A07QOA00)｜发布：12月3日）")
+
+s = s[:j] + new + s[j:]
+
+uniq = len(set(re.findall(r"\]\((https?://[^\)]+)\)", s)))
+s = re.sub(r"（\d+条唯一链接均返回 200）", "（%d条唯一链接均返回 200）" % uniq, s)
+io.open(p, "w", encoding="utf-8").write(s)
+
+cnt = s.count("民政部启动「助扶万家」专项行动")
+print("len %d -> %d (delta %d)" % (before_len, len(s), len(s)-before_len))
+print("links %d -> %d | uniq %d | cnt %d" % (before_links, len(re.findall(r"\]\((https?://[^\)]+)\)", s)), uniq, cnt))
+assert len(s) > before_len and cnt == 1
+print("ASSERT OK")

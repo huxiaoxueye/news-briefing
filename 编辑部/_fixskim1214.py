@@ -1,1 +1,11 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnA9JzA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+WNiOaKpV8yMDI2LTEyLTE0Lm1kJwpsaW5lcz1pby5vcGVuKHAsZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpLnNwbGl0KCdcbicpCm91dD1bXQpmb3IgbG4gaW4gbGluZXM6CiAgICBpZiBsbi5zdGFydHN3aXRoKCcxLiAqKk9wZW5BSeWPkeW4g0dQVC02LjMgQXN0cmEnKToKICAgICAgICBsbj0nMS4gKipPcGVuQUnlj5HluINHUFQtNi4zIEFzdHJh77ya5Y6f55Sf6Z+z6KeG6aKR55CG6Kej44CB5oyB5LmF5o6o55CG5pyA6ZW/MjTlsI/ml7bvvIzku5jotLnpop3luqbmj5DljYcz5YCN44CCKiogQVBJ5Lu35qC85LiN5Y+Y44CC77yIW0lU5pe25Luj572RwrfnvZHmmJPlj7ddKGh0dHBzOi8vd3d3LjE2My5jb20vZHkvYXJ0aWNsZS9MRTNDU0QxMjA1NTI3UE1VLmh0bWwp772cMTLmnIgxNOaXpe+8iScKICAgIG91dC5hcHBlbmQobG4pCmlvLm9wZW4ocCwndycsZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUoJ1xuJy5qb2luKG91dCkpCnByaW50KCdkb25lJykK
+# -*- coding: utf-8 -*-
+import io
+p='05_归档/2026-12/新闻午报_2026-12-14.md'
+lines=io.open(p,encoding='utf-8').read().split('\n')
+out=[]
+for ln in lines:
+    if ln.startswith('1. **OpenAI发布GPT-6.3 Astra'):
+        ln='1. **OpenAI发布GPT-6.3 Astra：原生音视频理解、持久推理最长24小时，付费额度提升3倍。** API价格不变。（[IT时代网·网易号](https://www.163.com/dy/article/LE3CSD1205527PMU.html)｜12月14日）'
+    out.append(ln)
+io.open(p,'w',encoding='utf-8').write('\n'.join(out))
+print('done')

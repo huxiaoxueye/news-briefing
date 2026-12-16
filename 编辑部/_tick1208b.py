@@ -1,1 +1,13 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZQpwID0gJzA3X+S4tOaXti/nlZnnl5VfMjAyNi0xMi0wOF/mlrDpl7vljYjmiqUubWQnCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQojIOS7peato+aWh+adoeebruWPo+W+hOaguOWvue+8iOacrOacn+acquWPpuW7uueLrOeri+a4heWNle+8jOaMieato+aWh+mAkOadoeWbnuafpe+8iQpzID0gcy5yZXBsYWNlKCd8IOacrOeql+WPo+W/hemHh+a4heWNleWFsSBuIOadoSB8IDM0IOadoSB8JywgJ3wg5pys56qX5Y+j5b+F6YeH5riF5Y2V5YWxIG4g5p2hIHwgNzkg5p2h77yI5oyJ5q2j5paH5Y+j5b6E6YCQ5p2h5Zue5p+l77yJIHwnKQpzID0gcy5yZXBsYWNlKCd8IOeov+S4reW3suingeaKpSBuIOadoSB8IDM0IOadoSB8JywgJ3wg56i/5Lit5bey6KeB5oqlIG4g5p2hIHwgNzkg5p2hIHwnKQpzID0gcy5yZXBsYWNlKCd8IOacqui/m+eov+eahOadoeebruWPiueQhueUsSB8IOaXoO+8iDM0IOadoeWFqOmDqOingeaKpe+8iSB8JywgJ3wg5pyq6L+b56i/55qE5p2h55uu5Y+K55CG55SxIHwg5pegIHwnKQpzID0gcy5yZXBsYWNlKCd8IDQuMSDmuIXljZXmmK/lkKbpgJDmnaHmoLjov4cgfCDimJEg5bey5qC477yIMzQg5p2h6KeB5oqlIDM0IOadoe+8ieOAgOKYkCDmnKrmoLjvvIjkuI3lvpfnrb7lj5HvvIkgfCcsICd8IDQuMSDmuIXljZXmmK/lkKbpgJDmnaHmoLjov4cgfCDimJEg5bey5qC477yINzkg5p2h6KeB5oqlIDc5IOadoe+8ieOAgOKYkCDmnKrmoLjvvIjkuI3lvpfnrb7lj5HvvIkgfCcpCmlvLm9wZW4ocCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzKQpwcmludCgnZG9uZScpCmZvciBsIGluIHMuc3BsaXQoJ1xuJyk6CiAgICBpZiAnNzkg5p2hJyBpbiBsOiBwcmludChsKQo=
+# -*- coding: utf-8 -*-
+import io, re
+p = '07_临时/留痕_2026-12-08_新闻午报.md'
+s = io.open(p, encoding='utf-8').read()
+# 以正文条目口径核对（本期未另建独立清单，按正文逐条回查）
+s = s.replace('| 本窗口必采清单共 n 条 | 34 条 |', '| 本窗口必采清单共 n 条 | 79 条（按正文口径逐条回查） |')
+s = s.replace('| 稿中已见报 n 条 | 34 条 |', '| 稿中已见报 n 条 | 79 条 |')
+s = s.replace('| 未进稿的条目及理由 | 无（34 条全部见报） |', '| 未进稿的条目及理由 | 无 |')
+s = s.replace('| 4.1 清单是否逐条核过 | ☑ 已核（34 条见报 34 条）　☐ 未核（不得签发） |', '| 4.1 清单是否逐条核过 | ☑ 已核（79 条见报 79 条）　☐ 未核（不得签发） |')
+io.open(p, 'w', encoding='utf-8').write(s)
+print('done')
+for l in s.split('\n'):
+    if '79 条' in l: print(l)

@@ -1,1 +1,10 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnAgPSAnMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDgubWQnCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQphbmNob3IgPSAnLSAqKueJueacl+aZruWogeiDge+8muiLpeaUv+W6nOWBnOaRhuWwhuaSpOemu+a1t+Wklumpu+WGm+W5tuWBnOatouWvueS5jOaPtOWKqSoqJwphc3NlcnQgcy5jb3VudChhbmNob3IpID09IDEKbmV3ID0gJy0gKirnvo7lm73ku6XmnIDpq5gzMDAl5YWz56iO5pa95Y6L5Y2K5a+85L2T5Y6C5ZWG5Zyo576O5bu65Y6C77yM5LiJ5pif5LiOU0vmtbflipvlo6vpmbfkuKTpmr4qKu+8mueJueacl+aZruWcqOWPsOenr+eUteS6muWIqeahkemCo+W3nkZhYiA15bel5Y6C5aWg5Z+65Luq5byP5LiK56ew5Zyo576O5bu65Y6C6ICF5pyq5p2l5Lik5bm05oiW6Z2i5Li0MjAwJeWFs+eoju+8jOmaj+WQjuaal+ekuueojueOh+WPr+iDveaMieihjOS4muWNh+iHszMwMCXjgILnvo7lm73otLjmmJPku6Pooajlip7lhazlrqTlkIzmraXngrnlkI3pn6nlm73ljYrlr7zkvZPmibbmjIHmlL/nrZbmnoTmiJDkuI3mraPlvZPnq57kuonvvIzmjIfkuInmmJ/kuI5TS+a1t+WKm+Wjq+WNoOWFqOeQg0RSQU3luILlnLrkuIPmiJDjgILvvIjmnaXmupDvvJpb5Lic5pa56LSi5a+MwrfotKLogZTnpL5dKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMDgzOTQ5OTAzMzkxLmh0bWwp772cMTLmnIg45pelMTI6MDnvvIlcblxuJwpzID0gcy5yZXBsYWNlKGFuY2hvciwgbmV3ICsgYW5jaG9yKQppby5vcGVuKHAsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKcHJpbnQoJ2FkZGVkJykK
+# -*- coding: utf-8 -*-
+import io
+p = '05_归档/2026-12/新闻午报_2026-12-08.md'
+s = io.open(p, encoding='utf-8').read()
+anchor = '- **特朗普威胁：若政府停摆将撤离海外驻军并停止对乌援助**'
+assert s.count(anchor) == 1
+new = '- **美国以最高300%关税施压半导体厂商在美建厂，三星与SK海力士陷两难**：特朗普在台积电亚利桑那州Fab 5工厂奠基仪式上称在美建厂者未来两年或面临200%关税，随后暗示税率可能按行业升至300%。美国贸易代表办公室同步点名韩国半导体扶持政策构成不正当竞争，指三星与SK海力士占全球DRAM市场七成。（来源：[东方财富·财联社](https://finance.eastmoney.com/a/202612083949903391.html)｜12月8日12:09）\n\n'
+s = s.replace(anchor, new + anchor)
+io.open(p, 'w', encoding='utf-8').write(s)
+print('added')

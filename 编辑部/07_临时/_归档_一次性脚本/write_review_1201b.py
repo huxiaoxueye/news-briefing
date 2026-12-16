@@ -1,1 +1,68 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi57uZ5pel5aSN55uY5Y2hIDIwMjYtMTIg6L+95Yqg5Lik6KGM77yIMjAyNi0xMi0wMe+8ieOAggoK6KGl5Lik5aSE57y65Y+j77yaCiAg4pGgIOaMh+agh+ihqOe8uuOAjDIwMjYtMTItMDEg5Y2I5oql44CN5LiA6KGM4oCU4oCU5b2T5pel5pma5oql6KGM5bey6K6w44CB5Y2I5oql5rKh6K6w77yMCiAgICAg57Sv6K6hIDAvMyDlrp7pmYXlj6ropobnm5bml6nmiqXkuKTooYzvvIvmmZrmiqXkuIDooYzvvIzljYjmiqXov5nkuIDmnJ/lnKjmjIfmoIfooajph4zkuI3lrZjlnKjjgIIKICDikaEg5LiJ6Zeu6KGo57y65Y2I5oql5LiA6KGM4oCU4oCU5LiJ5YiK5Lit5ZSv5LiA5YeG5pe255qE5LiA5pyf5Y+N6ICM5rKh5pyJ5LiJ6Zeu6K6w5b2V44CCCgrnuqbmnZ/vvIjkuIrkuIDova7mlZnorq3vvInvvJrov73liqDooYznpoHnlKjmlbTooYwgb2xkX3N0cmluZyDmm7/mjaLvvIzmjInooYzntKLlvJXmj5LlhaXvvIvlm57or7vmoKHpqozliJfmlbDjgIIK5Y+q5YaZ6IO95LuO55WZ55eV5Y2V77yP5pel5b+X5qC45a6e55qE5LqL5a6e77yM5LiN6IeG6YCg44CCCiIiIgpQID0gciJDOi9Vc2Vycy9BZG1pbmlzdHJhdG9yL1dvcmtCdWRkeS9zcGFjZXMvMjAyNl8xMV8xOV8yMS0wOS0yMS/nvJbovpHpg6gvMDdf5Li05pe2L+aXpeWkjeebmOWNoV8yMDI2LTEyLm1kIgoKTUVUUklDX01JRCA9ICgKICAgICJ8IDIwMjYtMTItMDEg5Y2I5oqlIHwgMS8x77yIMTI6MzA6MDkg5o6o6YCB77yM5pmaIDkg56eS77yM5ZyoIDEwIOWIhumSn+ehrOe6v+WGhe+8iSAiCiAgICAifCAxLzEgfCAw77yPMO+8iOacuuajgCBBMO+8m+W/hemHh+a4heWNlSAxNe+8jzE1IOingeaKpe+8jOaXoOa8j+mHh++8iSB8IgopCgpRQV9NSUQgPSAoCiAgICAifCAyMDI2LTEyLTAxIHwg5Y2I5oqlIHwgMTI6MDM6NDgg6aaWIHN0YWdlIOKGkiAxMjowNTozNyDph40gc3RhZ2Ug4oaSIDEyOjMwOjA5IGZpbmlzaO+8jCIKICAgICLkuK3pl7QgMjQg5YiGIDMyIOenkuWFqOWcqOetieWHhueCue+8m+ayoeacieWIhuauteiuoeaXtu+8jOWGmeS9nO+8j+WOi+e8qe+8j+aguOafpeS4ieauteecn+WunuiAl+aXtuS4jeWPr+efpSAiCiAgICAifCDikaDliJ3niYjmiorljYjlkI7lvIDnm5jliY3lhazlkYrkuI7nm5jlkI7moaPmt7fmjpLlnKjlkIzkuIDoioLvvIxgc2VsZmNoZWNrYCDmiqXjgIznqpflj6Pnu4jngrnjgI3kuI3nrKbvvIwiCiAgICAi5pS55oyJIDEyOjMwIOetvuWPkeaXtuWIu+mHjeaOku+8m+KRoeS6jOWNgeS9meadoeevh+W5heiQveWcqCAxODLigJQxOTcg5a2X77yM5Y6L5ZyoIDIwMCDlrZfkuIrpmZDlhoXkvYbku43lgY/plb/vvIwiCiAgICAi5bGe44CM5o6l6L+R5LiK6ZmQ44CN5pyq6LaF77yM5pyq5by65Y6L77yb4pGi5pyA6Zmp55qE5LiN5piv5beu6ZSZ6ICM5piv5rKh6K6w5YiG5q614oCU4oCU5LiJ5YiK6YeM5ZSv5LiA5YeG5pe255qE5LiA5pyf77yMIgogICAgIuaBsOaBsOaYr+WUr+S4gOacieiuoeaXtui1t+eCueeahOS4gOacn++8jOWNtOWPquaciei1t+eCueayoeacieWQjue7rSAiCiAgICAifCDikaDlh4bml7bpnaDnmoTkuI3mmK/lv6vvvIzmmK/mjpDkvY/kuoYgc3RhZ2Ug5LiOIGZpbmlzaCDnmoTpl7TpmpTvvJoxMjowNSDnqL/lt7LmiJDlnovvvIwiCiAgICAi5L2Z5LiLIDI1IOWIhumSn+aYr+e6r+etieW+he+8jOivtOaYjuWNiOaKpeeTtumiiOS4jeWcqOWGmeS9nOiAjOWcqOOAjOS7gOS5iOaXtuWAmeW8gOWni+OAje+8myIKICAgICLikaFgc3RhZ2VjbG9ja2Ag5Y+q5pyJ44CM6YeH6ZuGIDExOjUwOjM144CN5LiA5Liq54K577yM562J5LqO5Y+q55+l6YGT5Yeg54K55byA5aeL5om+5paZ77yMIgogICAgIuS4jeefpemBk+WGmeS6huWkmuS5heOAgeWOi+S6huWHoOi9ruKAlOKAlOWug+aYr+W9k+aXpSAxLzE1IOmHjOmCo+WUr+S4gOeahCAx77yM5Y2V54us5a2Y5Zyo5pe25Yeg5LmO5LiN5o+Q5L6b5L+h5oGvICIKICAgICJ8IOKRoOasoeaXpeWNiOaKpSAxMTo1MCDot5EgYHN0YWdlY2xvY2sucHkgc3RhcnQg5Y2I5oqlYCDlkI7vvIwxMTo1Ne+8jzEyOjA177yPMTI6MTXvvI8xMjoyNSDlkIQgYG1hcmtgIOS4gOasoe+8jCIKICAgICLkuI3lho3lj6rorrDotbfngrnvvJvikaHlh6HjgIzlt7Igc3RhZ2Ug5a6M44CB562J5YeG54K544CN55qE5pe25q6177yM55u05o6l55So5pel5b+XIHN0YWdl4oaSZmluaXNoIOmXtOmalOaguOeul++8jCIKICAgICLkuI3lv4XnrYnliIbmrrXpvZDlhaggfCIKKQoKbGluZXMgPSBvcGVuKFAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKS5zcGxpdCgiXG4iKQoKCmRlZiBmaW5kX2xhc3QocHJlZml4KToKICAgIGlkeCA9IFtpIGZvciBpLCBsIGluIGVudW1lcmF0ZShsaW5lcykgaWYgbC5zdGFydHN3aXRoKHByZWZpeCldCiAgICBpZiBub3QgaWR4OgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoZiLmnKrmib7liLDjgIx7cHJlZml4feOAjeihjO+8jOWBnOatou+8iOS4jeWBmueMnOa1i+aAp+aPkuWFpe+8iSIpCiAgICByZXR1cm4gaWR4Wy0xXQoKCmlfY3VtID0gZmluZF9sYXN0KCJ8ICoq57Sv6K6h77yIMTLmnIjvvIkqKiIpCmxpbmVzLmluc2VydChpX2N1bSwgTUVUUklDX01JRCkKcHJpbnQoZiLmjIfmoIfooajmj5LlhaXkuo7nrKwge2lfY3VtICsgMX0g6KGM5YmNIikKCmlfcWEgPSBmaW5kX2xhc3QoInwgMjAyNi0xMi0wMSB8IOaZmuaKpe+8iOaUtuWPo+S4jui/n+WIsO+8iSIpCmxpbmVzLmluc2VydChpX3FhICsgMSwgUUFfTUlEKQpwcmludChmIuS4iemXruihqOaPkuWFpeS6juesrCB7aV9xYSArIDJ9IOihjOWQjiIpCgpvcGVuKFAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUoIlxuIi5qb2luKGxpbmVzKSkKCnMyID0gb3BlbihQLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKcm93cyA9IFtsIGZvciBsIGluIHMyLnNwbGl0KCJcbiIpIGlmIGwuc3RhcnRzd2l0aCgifCAyMDI2LTEyLTAxIildCmJhZCA9IFtdCmZvciByIGluIHJvd3M6CiAgICBuID0gbGVuKHIuc3RyaXAoKS5zdHJpcCgifCIpLnNwbGl0KCJ8IikpCiAgICBpZiBuIG5vdCBpbiAoNCwgNik6CiAgICAgICAgYmFkLmFwcGVuZCgobiwgcls6NDBdKSkKcHJpbnQoZiJcbjEyLTAxIOebuOWFs+ihjOWFsSB7bGVuKHJvd3MpfSDooYwiKQpwcmludChmIuWIl+aVsOW8guW4uO+8mntsZW4oYmFkKX0g5aSEIiArIChmIiAtPiB7YmFkfSIgaWYgYmFkIGVsc2UgIiDinIUg5pegIikpCm00ID0gW3IgZm9yIHIgaW4gcm93cyBpZiBsZW4oci5zdHJpcCgpLnN0cmlwKCJ8Iikuc3BsaXQoInwiKSkgPT0gNF0KbTYgPSBbciBmb3IgciBpbiByb3dzIGlmIGxlbihyLnN0cmlwKCkuc3RyaXAoInwiKS5zcGxpdCgifCIpKSA9PSA2XQpwcmludChmIuaMh+agh+ihqOihjO+8iDQg5YiX77yJ77yae2xlbihtNCl944CA5LiJ6Zeu6KGo6KGM77yINiDliJfvvInvvJp7bGVuKG02KX0iKQpwcmludCgi5Y2I5oql5oyH5qCH6KGM5Zyo6KGo5YaF77yaIiwgYW55KCLljYjmiqUiIGluIHIgZm9yIHIgaW4gbTQpKQpwcmludCgi5Y2I5oql5LiJ6Zeu6KGM5Zyo6KGo5YaF77yaIiwgYW55KCJ8IOWNiOaKpSB8IiBpbiByIGZvciByIGluIG02KSk=
+# -*- coding: utf-8 -*-
+"""给日复盘卡 2026-12 追加两行（2026-12-01）。
+
+补两处缺口：
+  ① 指标表缺「2026-12-01 午报」一行——当日晚报行已记、午报没记，
+     累计 0/3 实际只覆盖早报两行＋晚报一行，午报这一期在指标表里不存在。
+  ② 三问表缺午报一行——三刊中唯一准时的一期反而没有三问记录。
+
+约束（上一轮教训）：追加行禁用整行 old_string 替换，按行索引插入＋回读校验列数。
+只写能从留痕单／日志核实的事实，不臆造。
+"""
+P = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/07_临时/日复盘卡_2026-12.md"
+
+METRIC_MID = (
+    "| 2026-12-01 午报 | 1/1（12:30:09 推送，晚 9 秒，在 10 分钟硬线内） "
+    "| 1/1 | 0／0（机检 A0；必采清单 15／15 见报，无漏采） |"
+)
+
+QA_MID = (
+    "| 2026-12-01 | 午报 | 12:03:48 首 stage → 12:05:37 重 stage → 12:30:09 finish，"
+    "中间 24 分 32 秒全在等准点；没有分段计时，写作／压缩／核查三段真实耗时不可知 "
+    "| ①初版把午后开盘前公告与盘后档混排在同一节，`selfcheck` 报「窗口终点」不符，"
+    "改按 12:30 签发时刻重排；②二十余条篇幅落在 182—197 字，压在 200 字上限内但仍偏长，"
+    "属「接近上限」未超，未强压；③最险的不是差错而是没记分段——三刊里唯一准时的一期，"
+    "恰恰是唯一有计时起点的一期，却只有起点没有后续 "
+    "| ①准时靠的不是快，是掐住了 stage 与 finish 的间隔：12:05 稿已成型，"
+    "余下 25 分钟是纯等待，说明午报瓶颈不在写作而在「什么时候开始」；"
+    "②`stageclock` 只有「采集 11:50:35」一个点，等于只知道几点开始找料，"
+    "不知道写了多久、压了几轮——它是当日 1/15 里那唯一的 1，单独存在时几乎不提供信息 "
+    "| ①次日午报 11:50 跑 `stageclock.py start 午报` 后，11:55／12:05／12:15／12:25 各 `mark` 一次，"
+    "不再只记起点；②凡「已 stage 完、等准点」的时段，直接用日志 stage→finish 间隔核算，"
+    "不必等分段齐全 |"
+)
+
+lines = open(P, encoding="utf-8").read().split("\n")
+
+
+def find_last(prefix):
+    idx = [i for i, l in enumerate(lines) if l.startswith(prefix)]
+    if not idx:
+        raise SystemExit(f"未找到「{prefix}」行，停止（不做猜测性插入）")
+    return idx[-1]
+
+
+i_cum = find_last("| **累计（12月）**")
+lines.insert(i_cum, METRIC_MID)
+print(f"指标表插入于第 {i_cum + 1} 行前")
+
+i_qa = find_last("| 2026-12-01 | 晚报（收口与迟到）")
+lines.insert(i_qa + 1, QA_MID)
+print(f"三问表插入于第 {i_qa + 2} 行后")
+
+open(P, "w", encoding="utf-8").write("\n".join(lines))
+
+s2 = open(P, encoding="utf-8").read()
+rows = [l for l in s2.split("\n") if l.startswith("| 2026-12-01")]
+bad = []
+for r in rows:
+    n = len(r.strip().strip("|").split("|"))
+    if n not in (4, 6):
+        bad.append((n, r[:40]))
+print(f"\n12-01 相关行共 {len(rows)} 行")
+print(f"列数异常：{len(bad)} 处" + (f" -> {bad}" if bad else " ✅ 无"))
+m4 = [r for r in rows if len(r.strip().strip("|").split("|")) == 4]
+m6 = [r for r in rows if len(r.strip().strip("|").split("|")) == 6]
+print(f"指标表行（4 列）：{len(m4)}　三问表行（6 列）：{len(m6)}")
+print("午报指标行在表内：", any("午报" in r for r in m4))
+print("午报三问行在表内：", any("| 午报 |" in r for r in m6))

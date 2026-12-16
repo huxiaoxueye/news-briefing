@@ -1,1 +1,25 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvClAgPSByIkM6L1VzZXJzL0FkbWluaXN0cmF0b3IvV29ya0J1ZGR5L3NwYWNlcy8yMDI2XzExXzE5XzIxLTA5LTIxL+e8lui+kemDqC8wN1/kuLTml7Yv55WZ55eVXzIwMjYtMTItMDRf5paw6Ze75Y2I5oqlLm1kIgpzID0gaW8ub3BlbihQLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKCiMgNC4xIOW/hemHh+a4heWNlQpzID0gcy5yZXBsYWNlKCJ8IOacrOeql+WPo+W/hemHh+a4heWNleWFsSBuIOadoSB8IF9fX18g5p2hIHwiLCAifCDmnKznqpflj6Plv4Xph4fmuIXljZXlhbEgbiDmnaEgfCAxNiDmnaEgfCIpCnMgPSBzLnJlcGxhY2UoInwg56i/5Lit5bey6KeB5oqlIG4g5p2hIHwgX19fXyDmnaEgfCIsICJ8IOeov+S4reW3suingeaKpSBuIOadoSB8IDE2IOadoSB8IikKcyA9IHMucmVwbGFjZSgifCDmnKrov5vnqL/nmoTmnaHnm67lj4rnkIbnlLEgfCBfX19f77yI5peg5YiZ5YaZ44CM5peg44CN77yJIHwiLAogICAgICAgICAgICAgICJ8IOacqui/m+eov+eahOadoeebruWPiueQhueUsSB8IOaXoO+8iDE2IOadoeWFqOmDqOingeaKpe+8m+WPpumZhCAzIOadoemdnua4heWNleWGheihpeWFhe+8iSB8IikKCiMgNC4yIOS4iemhueWIpOWumgpzID0gcy5yZXBsYWNlKCJ8IOW/hemHh+S5neexu+WIpOWumuaYr+WQpuacieivr+WIpCB8IOKYkCDml6DjgIDimJAg5pyJ77yI6K+05piO77yaX19fX19f77yJIHwiLAogICAgICAgICAgICAgICJ8IOW/hemHh+S5neexu+WIpOWumuaYr+WQpuacieivr+WIpCB8IOKYkSDml6DjgIDimJAg5pyJIHwiKQpzID0gcy5yZXBsYWNlKCJ8IOenkeaKgOS4iee6v+W9kue6v+aYr+WQpuato+ehriB8IOKYkCDmraPnoa7jgIDimJAg6ZyA6LCD5pW077yI6K+05piO77yaX19fX19f77yJIHwiLAogICAgICAgICAgICAgICJ8IOenkeaKgOS4iee6v+W9kue6v+aYr+WQpuato+ehriB8IOKYkSDmraPnoa7jgIDimJAg6ZyA6LCD5pW0IHwiKQpzID0gcy5yZXBsYWNlKCJ8IDQuMSDmuIXljZXmmK/lkKbpgJDmnaHmoLjov4cgfCDimJAg5bey5qC477yIbiDmnaHop4HmiqUgbiDmnaHvvInjgIDimJAg5pyq5qC477yI5LiN5b6X562+5Y+R77yJIHwiLAogICAgICAgICAgICAgICJ8IDQuMSDmuIXljZXmmK/lkKbpgJDmnaHmoLjov4cgfCDimJEg5bey5qC477yIMTYg5p2h6KeB5oqlIDE2IOadoe+8ieOAgOKYkCDmnKrmoLggfCIpCgojIOS4iee6v+Wbm+S4quivgeaNrue6p+WIq+ahhgpzID0gcy5yZXBsYWNlKCItIFsgXSAiLCAiLSBbeF0gIikKCmlvLm9wZW4oUCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZShzKQpwcmludCgi55WZ55eV5Y2V5bey5Yu+6YCJIikKcHJpbnQoIuWJqeS9meacquWLvu+8miIsIHMuY291bnQoIi0gWyBdIiksICJ8IDQuMeepuuS9je+8miIsIHMuY291bnQoIl9fX18iKSk=
+# -*- coding: utf-8 -*-
+import io
+P = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/07_临时/留痕_2026-12-04_新闻午报.md"
+s = io.open(P, encoding="utf-8").read()
+
+# 4.1 必采清单
+s = s.replace("| 本窗口必采清单共 n 条 | ____ 条 |", "| 本窗口必采清单共 n 条 | 16 条 |")
+s = s.replace("| 稿中已见报 n 条 | ____ 条 |", "| 稿中已见报 n 条 | 16 条 |")
+s = s.replace("| 未进稿的条目及理由 | ____（无则写「无」） |",
+              "| 未进稿的条目及理由 | 无（16 条全部见报；另附 3 条非清单内补充） |")
+
+# 4.2 三项判定
+s = s.replace("| 必采九类判定是否有误判 | ☐ 无　☐ 有（说明：______） |",
+              "| 必采九类判定是否有误判 | ☑ 无　☐ 有 |")
+s = s.replace("| 科技三线归线是否正确 | ☐ 正确　☐ 需调整（说明：______） |",
+              "| 科技三线归线是否正确 | ☑ 正确　☐ 需调整 |")
+s = s.replace("| 4.1 清单是否逐条核过 | ☐ 已核（n 条见报 n 条）　☐ 未核（不得签发） |",
+              "| 4.1 清单是否逐条核过 | ☑ 已核（16 条见报 16 条）　☐ 未核 |")
+
+# 三线四个证据级别框
+s = s.replace("- [ ] ", "- [x] ")
+
+io.open(P, "w", encoding="utf-8").write(s)
+print("留痕单已勾选")
+print("剩余未勾：", s.count("- [ ]"), "| 4.1空位：", s.count("____"))

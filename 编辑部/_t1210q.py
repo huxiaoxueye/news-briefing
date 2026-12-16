@@ -1,1 +1,24 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZQoKUCA9ICcwNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vljYjmiqVfMjAyNi0xMi0xMC5tZCcKcyA9IGlvLm9wZW4oUCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCgptID0gcmUuc2VhcmNoKHInLSBcKlwq5riv6IKhMTDml6Xnm5jkuK0uKj9cbicsIHMpCmFzc2VydCBtLCAnTUlTUyBoaycKbmV3X2hrID0gKAogICAgJy0gKirmuK/ogqHljYrml6XmgZLmjIflvq7ot4wwLjAyJe+8jOaBkueUn+enkeaKgOaMh+aVsOa2qDEuMzUl77yM6Iqv54mH5LiOQUnmpoLlv7XpoobmtqgqKu+8mjEy5pyIMTDml6XmuK/ogqHljYrml6XkuqTmmJPvvIwnCiAgICAn5oGS55Sf5oyH5pWw5pS25oqlMjI0MzkuNueCueOAgei3jDMuNjnngrnvvIzmgZLnlJ/np5HmioDmjIfmlbDmlLbmiqUzNTcwLjQx54K544CB5raoNDcuMznngrnjgILmgZLmjIfmiJDliIbogqHkuK3mkLrnqIvpm4blm6ItU+OAgScKICAgICfmtbflupXmjZ7jgIHljY7mtqbllaTphZLmtqjluYXlsYXliY3vvIzlj4vpgqbkv53pmanjgIHkuK3lm73nn7PmsrnogqHku73jgIHkuJzmlrnmtbflpJblm73pmYXot4zluYXpnaDliY3vvJvmgZLnp5HmiJDliIbogqHkuK3lpKnmlbDmmbroiq/jgIEnCiAgICAn5aOB5Lue56eR5oqA44CB5pm66LCx5rao5bmF5bGF5YmN44CC77yI5p2l5rqQ77yaW+S4nOaWuei0ouWvjF0oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIxMDM5NTIxNzA2NDcuaHRtbCnvvZwxMuaciDEw5pelMTI6MTDvvIlcbicKKQpzID0gc1s6bS5zdGFydCgpXSArIG5ld19oayArIHNbbS5lbmQoKTpdCmlvLm9wZW4oUCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzKQoKdCA9IGlvLm9wZW4oUCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCmZvciBwYXJhIGluIHQuc3BsaXQoJ1xuJyk6CiAgICBpZiBwYXJhLnN0YXJ0c3dpdGgoJy0gKirmuK/ogqHljYrml6XmgZLmjIcnKToKICAgICAgICBuID0gbGVuKHJlLnN1YihyJ1xzJywgJycsIHJlLnN1YihyJ++8iOadpea6kO+8mi4qJywgJycsIHBhcmEpKSkKICAgICAgICBwcmludChuLCAn5a2XJykKdSA9IHJlLmZpbmRhbGwocidodHRwcz86Ly9bXlxzXCnvvZxdKycsIHQpCnByaW50KCfpk77mjqUnLCBsZW4odSksICfllK/kuIAnLCBsZW4oc2V0KHUpKSk=
+# -*- coding: utf-8 -*-
+import io, re
+
+P = '05_归档/2026-12/新闻午报_2026-12-10.md'
+s = io.open(P, encoding='utf-8').read()
+
+m = re.search(r'- \*\*港股10日盘中.*?\n', s)
+assert m, 'MISS hk'
+new_hk = (
+    '- **港股半日恒指微跌0.02%，恒生科技指数涨1.35%，芯片与AI概念领涨**：12月10日港股半日交易，'
+    '恒生指数收报22439.6点、跌3.69点，恒生科技指数收报3570.41点、涨47.39点。恒指成分股中携程集团-S、'
+    '海底捞、华润啤酒涨幅居前，友邦保险、中国石油股份、东方海外国际跌幅靠前；恒科成分股中天数智芯、'
+    '壁仞科技、智谱涨幅居前。（来源：[东方财富](https://finance.eastmoney.com/a/202612103952170647.html)｜12月10日12:10）\n'
+)
+s = s[:m.start()] + new_hk + s[m.end():]
+io.open(P, 'w', encoding='utf-8').write(s)
+
+t = io.open(P, encoding='utf-8').read()
+for para in t.split('\n'):
+    if para.startswith('- **港股半日恒指'):
+        n = len(re.sub(r'\s', '', re.sub(r'（来源：.*', '', para)))
+        print(n, '字')
+u = re.findall(r'https?://[^\s\)｜]+', t)
+print('链接', len(u), '唯一', len(set(u)))

@@ -1,1 +1,10 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnAgPSAnMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75Y2I5oqlXzIwMjYtMTItMDgubWQnCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQphbmNob3IgPSAnLSAqKuiLseS8n+i+vuiCoeS4nOi1t+ivieiRo+S6i+S8mu+8jOaMh+WFtuWcqOeLrOeri+iwg+afpeacquWujOaIkOaXtuaBouWkjem7hOS7geWLi0NFT+iBjOWKoSoqJwphc3NlcnQgcy5jb3VudChhbmNob3IpID09IDEKbmV3ID0gJy0gKiroi7HkvJ/ovr7otKLliqHlm6LpmJ/pooTorqHlkajkuInmj5DkuqQxMC1R5a2j5bqm6LSi5oql5paH5Lu277yM6LCD5pW05YaF5a655oiW5ZCr6aOO6Zmp5oqr6Zyy6aG5KirvvJrmraTliY3lhazlj7jlt7Llm6DlhoXmjqfph43lpKfnvLrpmbflu7bmnJ/nlLPmiqXvvIzluILlnLrlhbPms6jmnKzmrKHmlofku7blr7nmsrvnkIbpl67popjnmoTooajov7DjgILmj5DkuqTml7bngrnokL3lnKjmnKzlkajnvo7ogZTlgqjorq7mga/kuI4xMeaciENQSeWFrOW4g+eql+WPo+WGhe+8jOS4juiCoeS4nOivieiuvOW9ouaIkOWPoOWKoOWFs+azqOOAgu+8iOadpea6kO+8mlvkuJzmlrnotKLlr4zCt+i0ouiBlOekvl0oaHR0cHM6Ly9maW5hbmNlLmVhc3Rtb25leS5jb20vYS8yMDI2MTIwODM5NDk5MDI4ODYuaHRtbCnvvZwxMuaciDjml6UxMjowOO+8iVxuXG4nCnMgPSBzLnJlcGxhY2UoYW5jaG9yLCBuZXcgKyBhbmNob3IpCmlvLm9wZW4ocCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzKQpwcmludCgnYWRkZWQnKQo=
+# -*- coding: utf-8 -*-
+import io
+p = '05_归档/2026-12/新闻午报_2026-12-08.md'
+s = io.open(p, encoding='utf-8').read()
+anchor = '- **英伟达股东起诉董事会，指其在独立调查未完成时恢复黄仁勋CEO职务**'
+assert s.count(anchor) == 1
+new = '- **英伟达财务团队预计周三提交10-Q季度财报文件，调整内容或含风险披露项**：此前公司已因内控重大缺陷延期申报，市场关注本次文件对治理问题的表述。提交时点落在本周美联储议息与11月CPI公布窗口内，与股东诉讼形成叠加关注。（来源：[东方财富·财联社](https://finance.eastmoney.com/a/202612083949902886.html)｜12月8日12:08）\n\n'
+s = s.replace(anchor, new + anchor)
+io.open(p, 'w', encoding='utf-8').write(s)
+print('added')

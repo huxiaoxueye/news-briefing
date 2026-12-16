@@ -1,1 +1,22 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gIjA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+aZmuaKpV8yMDI2LTEyLTA3Lm1kIgpzID0gaW8ub3BlbihwLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKCmFuY2hvciA9ICIjIyDkuZ3jgIHlm73pmYXmlrDpl7tcblxuIgppID0gcy5maW5kKGFuY2hvcikKYXNzZXJ0IGkgPiAwCgppdGVtID0gKAogICAgIi0gKiroi7HkvJ/ovr7nm5jliY3ot4zluYXmianlpKfoh7M1Je+8jOiKseaXl+Wwhuebruagh+S7t+eUsTI0MOe+juWFg+S4i+iwg+iHszE5MOe+juWFgyoq77yaIgogICAgIjEy5pyIN+aXpee+juiCoeebmOWJjeiLseS8n+i+vui3jDUl44CB5oqlMTMxLjfnvo7lhYPjgILoirHml5fliIbmnpDluIjpqazliKnlhYvnp7Dlhazlj7jmsrvnkIbpl67popjmr5Tln7rmnKzpnaLmm7Tph43opoHvvIwiCiAgICAi5bCG55uu5qCH5Lu355SxMjQw576O5YWD6ZmN6IezMTkw576O5YWD44CB5a+55bqUMjAyN+W5tOmihOacn+W4guebiOeOh+eUsTE15YCN6ZmN6IezMTLlgI3vvIwiCiAgICAi5bm25Zug5Lic5Y2X5LqaQUnoiq/niYfnrqHliLbotovkuKXkuIvosIMyMDI45bm06JCl5pS25LiO5q+P6IKh55uI5Yip6aKE5rWL77yM57u05oyB5Lmw5YWl6K+E57qn44CCIgogICAgIuWFrOWPuOacquiDveWcqDEy5pyINOaXpeWJjeaPkOS6pDEwLVHlraPmiqXjgILlvZPml6XkuLrnvo7ogqEyM+Wwj+aXtuS6pOaYk+mmluaXpeOAgiIKICAgICLvvIjmnaXmupDvvJpb5qC86ZqG5rGHwrfmlrDmtarotKLnu49dKGh0dHBzOi8vY2ouc2luYS5jb20uY24vYXJ0aWNsZXMvdmlldy81MTE1MzI2MDcxLzEzMGU1YWU3NzAyMDAzNWVzMinvvZwxMuaciDfml6XvvIlcblxuIgopCgpzID0gc1s6IGkgKyBsZW4oYW5jaG9yKV0gKyBpdGVtICsgc1tpICsgbGVuKGFuY2hvcik6XQppby5vcGVuKHAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUocykKcHJpbnQoIm9rIiwgbGVuKHMpKQ==
+# -*- coding: utf-8 -*-
+import io
+
+p = "05_归档/2026-12/新闻晚报_2026-12-07.md"
+s = io.open(p, encoding="utf-8").read()
+
+anchor = "## 九、国际新闻\n\n"
+i = s.find(anchor)
+assert i > 0
+
+item = (
+    "- **英伟达盘前跌幅扩大至5%，花旗将目标价由240美元下调至190美元**："
+    "12月7日美股盘前英伟达跌5%、报131.7美元。花旗分析师马利克称公司治理问题比基本面更重要，"
+    "将目标价由240美元降至190美元、对应2027年预期市盈率由15倍降至12倍，"
+    "并因东南亚AI芯片管制趋严下调2028年营收与每股盈利预测，维持买入评级。"
+    "公司未能在12月4日前提交10-Q季报。当日为美股23小时交易首日。"
+    "（来源：[格隆汇·新浪财经](https://cj.sina.com.cn/articles/view/5115326071/130e5ae77020035es2)｜12月7日）\n\n"
+)
+
+s = s[: i + len(anchor)] + item + s[i + len(anchor):]
+io.open(p, "w", encoding="utf-8").write(s)
+print("ok", len(s))

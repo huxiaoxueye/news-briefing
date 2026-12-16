@@ -1,1 +1,39 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi6K+76ICF6KGl6YeH77ya5oqK5YWr5p2h57q/57Si6YeM5pyq6KaG55uW55qE6KGl5YWlIDEyLTAzIOaZmuaKpeOAgiIiIgppbXBvcnQgaW8sIHN5cwpzeXMuc3Rkb3V0LnJlY29uZmlndXJlKGVuY29kaW5nPSd1dGYtOCcpClAgPSAnMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75pma5oqlXzIwMjYtMTItMDMubWQnCkwgPSBpby5vcGVuKFAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKS5zcGxpdCgnXG4nKQoKIyAtLS0tLS0tLS0tIDEuIOi0oue7j+aWsOmXu++8mua4r+S6pOaJgOiuqOiuuuW7tumVv+S6pOaYk+aXtuaute+8iOecn+ato+a8j+mHh++8iSAtLS0tLS0tLS0tCmhrID0gKCctICoq5riv5Lqk5omA5bCx5aKe6K6+5pep6Ze05LiO5pma6Ze05Lqk5piT5pe25q615b6B6K+i5oSP6KeB77yM5pepNuaXtuiHsznml7bjgIHmmZo25pe26Iez57+M5pel5YeM5pmoMeaXtioq77yaMTLmnIgz5pel5YiK5Y+RJwogICAgICAn44CK6aaZ5riv6K+B5Yi45biC5Zy655qE5bu26ZW/5Lqk5piT5pe25q6144CL6K6o6K665paH5Lu277yM6K6o6K665pyf6IezMjAyN+W5tDHmnIgyOeaXpeOAguihjOaUv+aAu+ijgemZiOe/iuW6reensO+8jOaXqemXtOOAgeaZmumXtOOAgScKICAgICAgJ+S4pOiAheWQjOaXtuWinuiuvuOAgee7tOaMgeeOsOeKtuWbm+S4quaWueWQkeWdh+W8gOaUvuiuqOiuuu+8m+WIneacn+aLn+S7hea2teebluaBkuaMh+aIkOWIhuiCoeetiemrmOa1geWKqOaAp+ivgeWIuO+8jOS4reS7i+acuuaehOWPr+iHquihjOWGs+WumuaYr+WQpuWPguS4juOAgicKICAgICAgJ+eOsOihjOW8gOW4guWJjeOAgeaMgee7reS6pOaYk++8iOWQq+WNiOS8ke+8ieS4juaUtuW4guernuS7t+aXtuautemihOiuoee7tOaMgeS4jeWPmOOAgu+8iOadpea6kO+8mlvkuK3lm73nu4/mtY7nvZFdJwogICAgICAnKGh0dHBzOi8vd3d3LmNlLmNuL3h3engvZ25zei9nZHh3LzIwMjYxMi90MjAyNjEyMDNfMzMxOTI1My5zaHRtbCnvvZwxMuaciDPml6XvvIknKQoKaWR4ID0gTm9uZQpmb3IgaSwgbCBpbiBlbnVtZXJhdGUoTCk6CiAgICBpZiBsLnN0YXJ0c3dpdGgoJy0gKiozMOW5tOacn+WbveWAuuaUtuebiueOh+ebmOS4reS4i+aOojIlJyk6CiAgICAgICAgaWR4ID0gaQogICAgICAgIGJyZWFrCmFzc2VydCBpZHgsICfplJrngrnmnKrmib7liLAnCkwuaW5zZXJ0KGlkeCwgaGspCgojIC0tLS0tLS0tLS0gMi4g56eR5oqA5Yib5paw77yaRGVlcFNlZWsg5byA5rqQ5piH6IW+55Sf5Lqn57qn5o6o55CG5Luj56CB77yI5Y2I5oql5Y+q5oql5pWw5o2u77yM5pys5p2h5Li65byA5rqQ5LiO5Y+v5aSN55So6L6555WM77yJIC0tLS0tLS0tLS0KZHMgPSAoJy0gKipEZWVwU2Vla+W8gOa6kERlZXBJbmZlcuaYh+iFvueJiOeUn+S6p+e6p+aOqOeQhuS7o+egge+8jOWPquaUr+aMgeaYh+iFvjk1MOS4jlY0LjEtRmxhc2jljZXkuIDmqKHlnosqKu+8mjEy5pyIMeaXpeaZmuW8gOa6kO+8jCcKICAgICAgJ+imhuebluaguOW/g+eul+WtkOOAgemAmuS/oeS4juWGheWtmOeuoeeQhuOAgeaOqOeQhua1geeoi+S4juS7u+WKoeiwg+W6puOAguWumOaWueaVsOaNru+8muaYh+iFvjk1MERULVBDMTYgVUJMMTI45py65Z6L5LiK5bmz5Z2H6L6T5YWlOThLIFRva2Vuc++8jCcKICAgICAgJ1A1MOmmluWtl+aXtuW7tjI3N+avq+enkuOAgeWNlea1gTEzOCBUb2tlbnMvc+OAgemXsuaXtuavj+WNoeavj+Wwj+aXtuaUtuWFpTExOOWFg+OAguW8gOa6kOeahOaYr+emu+e6v+aOqOeQhuahhuaetu+8jCcKICAgICAgJ0tWIENhY2hl566h55CG44CBUHJlZmlsbC9EZWNvZGXot6jmnLrliIbnprvkuI7ot6jlia/mnKzotJ/ovb3lnYfooaHkuI3lnKjojIPlm7TlhoXjgILvvIjmnaXmupDvvJpb6IW+6K6v5paw6Ze7XScKICAgICAgJyhodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTIwM0EwMUlCRTAwKe+9nDEy5pyIM+aXpe+8iScpCgppZHgyID0gTm9uZQpmb3IgaSwgbCBpbiBlbnVtZXJhdGUoTCk6CiAgICBpZiBsLnN0YXJ0c3dpdGgoJy0gKipBV1Plj5HluINFcmdv5byA5rqQ5p2D6YeN5qih5Z6LJyk6CiAgICAgICAgaWR4MiA9IGkKICAgICAgICBicmVhawphc3NlcnQgaWR4MiwgJ0FXUyDplJrngrnmnKrmib7liLAnCkwuaW5zZXJ0KGlkeDIsIGRzKQoKaW8ub3BlbihQLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKCdcbicuam9pbihMKSkKcHJpbnQoJ+W3suihpeWFpea4r+S6pOaJgOOAgURlZXBTZWVrIOS4pOadoScp
+# -*- coding: utf-8 -*-
+"""读者补采：把八条线索里未覆盖的补入 12-03 晚报。"""
+import io, sys
+sys.stdout.reconfigure(encoding='utf-8')
+P = '05_归档/2026-12/新闻晚报_2026-12-03.md'
+L = io.open(P, encoding='utf-8').read().split('\n')
+
+# ---------- 1. 财经新闻：港交所讨论延长交易时段（真正漏采） ----------
+hk = ('- **港交所就增设早间与晚间交易时段征询意见，早6时至9时、晚6时至翌日凌晨1时**：12月3日刊发'
+      '《香港证券市场的延长交易时段》讨论文件，讨论期至2027年1月29日。行政总裁陈翊庭称，早间、晚间、'
+      '两者同时增设、维持现状四个方向均开放讨论；初期拟仅涵盖恒指成分股等高流动性证券，中介机构可自行决定是否参与。'
+      '现行开市前、持续交易（含午休）与收市竞价时段预计维持不变。（来源：[中国经济网]'
+      '(https://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261203_3319253.shtml)｜12月3日）')
+
+idx = None
+for i, l in enumerate(L):
+    if l.startswith('- **30年期国债收益率盘中下探2%'):
+        idx = i
+        break
+assert idx, '锚点未找到'
+L.insert(idx, hk)
+
+# ---------- 2. 科技创新：DeepSeek 开源昇腾生产级推理代码（午报只报数据，本条为开源与可复用边界） ----------
+ds = ('- **DeepSeek开源DeepInfer昇腾版生产级推理代码，只支持昇腾950与V4.1-Flash单一模型**：12月1日晚开源，'
+      '覆盖核心算子、通信与内存管理、推理流程与任务调度。官方数据：昇腾950DT-PC16 UBL128机型上平均输入98K Tokens，'
+      'P50首字时延277毫秒、单流138 Tokens/s、闲时每卡每小时收入118元。开源的是离线推理框架，'
+      'KV Cache管理、Prefill/Decode跨机分离与跨副本负载均衡不在范围内。（来源：[腾讯新闻]'
+      '(https://news.qq.com/rain/a/20261203A01IBE00)｜12月3日）')
+
+idx2 = None
+for i, l in enumerate(L):
+    if l.startswith('- **AWS发布Ergo开源权重模型'):
+        idx2 = i
+        break
+assert idx2, 'AWS 锚点未找到'
+L.insert(idx2, ds)
+
+io.open(P, 'w', encoding='utf-8').write('\n'.join(L))
+print('已补入港交所、DeepSeek 两条')

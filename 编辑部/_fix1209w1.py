@@ -1,1 +1,72 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIiMTItMDkg5pma5oqlIOS/riA2IOmhuSBCIOe6p+adpea6kOagh+azqCArIDIg5p2h6YCf6KeI6LaF5a2X5pWwIiIiCmltcG9ydCBpbywgcmUKcCA9IHIiMDVf5b2S5qGjLzIwMjYtMTIv5paw6Ze75pma5oqlXzIwMjYtMTItMDkubWQiCnMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQpvcmlnID0gcwpsb2cgPSBbXQoKZGVmIHJlcChvbGQsIG5ldywgdGFnKToKICAgIGdsb2JhbCBzCiAgICBpZiBvbGQgbm90IGluIHM6CiAgICAgICAgbG9nLmFwcGVuZCgiTUlTUyAlcyIgJSB0YWcpOyByZXR1cm4KICAgIHMgPSBzLnJlcGxhY2Uob2xkLCBuZXcsIDEpCiAgICBsb2cuYXBwZW5kKCJPSyAgICVzIiAlIHRhZykKCiMgLS0tLSAxLiDpgJ/op4jnrKwz5p2h77ya5pWw5a2X6LS45piTIOKGkiDllYbliqHpg6jmnI3otLjlj7jop6Por7vpobXvvIjlrpjmlrnkuJPmlofvvIkgLS0tLQpyZXAoCiAi77yIW+WVhuWKoemDqOacjei0uOWPuF0oaHR0cHM6Ly9mbXMubW9mY29tLmdvdi5jbi96Y2ZnL3poemNmZy9hcnQvMjAyNi9hcnRfYmYzNzJjZWFhMzY0NGViOGIyM2I5N2FhOGI5MjMzYTYuaHRtbCnvvZwxMuaciDnml6UxOTowOO+8iVxuXG40LiAqKuW8uua1gemHjeemu+WtkCIsCiAi77yIW+WVhuWKoemDqOacjei0uOWPuF0oaHR0cHM6Ly9mbXMubW9mY29tLmdvdi5jbi96eGR0L2FydC8yMDI2L2FydF9hMWYwYzVmMDI1OWI0ZWE0ODJhNjkzYzMwOTk4ZDM0Zi5odG1sKe+9nDEy5pyIOeaXpTE5OjA477yJXG5cbjQuICoq5by65rWB6YeN56a75a2QIiwKICLpgJ/op4gzIOaVsOWtl+i0uOaYk+aUueino+ivu+mhtSIpCgojIC0tLS0gMi4g5q2j5paHIDI1IOihjCDljLvkv53lsYAg4oaSIOaWsOWNjue9keS4k+aWhyAtLS0tCnJlcCgKICLvvIjmnaXmupDvvJpb5paw5Y2O6LSi57uPXShodHRwczovL20uY25maW4uY29tL3l3LWxiL3ppeHVuLzIwMjYxMjA5LzQ1MDY3NzZfMS5odG1sKe+9nDEy5pyIOeaXpe+8iVxuXG4tICoq5oiR5Zu95YWD5a6H5a6ZIiwKICLvvIjmnaXmupDvvJpb5paw5Y2O572RXShodHRwczovL3d3dy5uZXdzLmNuL2ZvcnR1bmUvMjAyNjEyMDkvMzNmZTE3ZDhjMTFhNGQ5ZWIwMTcyOWVmNmU1YTg0MjcvYy5odG1sKe+9nDEy5pyIOeaXpe+8iVxuXG4tICoq5oiR5Zu95YWD5a6H5a6ZIiwKICLljLvkv53lsYAg4oaSIOaWsOWNjue9kSIpCgojIC0tLS0gMy4g5q2j5paHIDI3IOihjCDlhYPlroflrpkg4oaSIOWkruinhuaWsOmXu++8iOiFvuiur+i9rOi9ve+8jOagh+WOn+WPke+8iSAtLS0tCnJlcCgKICLvvIjmnaXmupDvvJpb5paw5Y2O6LSi57uPXShodHRwczovL20uY25maW4uY29tL3l3LWxiL3ppeHVuLzIwMjYxMjA5LzQ1MDY3NzZfMS5odG1sKe+9nDEy5pyIOeaXpe+8iSIsCiAi77yI5p2l5rqQ77yaW+WkruinhuaWsOmXu8K36IW+6K6v5paw6Ze7XShodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTIwOUEwQzNDSzAwKe+9nDEy5pyIOeaXpe+8iSIsCiAi5YWD5a6H5a6ZIOKGkiDlpK7op4bmlrDpl7vCt+iFvuiur+aWsOmXuyIpCgojIC0tLS0gNC4g5q2j5paHIDQxIOihjCDpppnmuK/lm73lgLog4oaSIOmHkeiejeaXtuaKpcK35Lit5Zu96YeR6J6N5paw6Ze7572RIC0tLS0KcmVwKAogIu+8iOadpea6kO+8mlvmlrDmtarotKLnu4/ovazovb3otKLmlL/pg6hdKGh0dHBzOi8vZmluYW5jZS5zaW5hLmNvbS5jbi83eDI0LzIwMjYtMTItMDkvZG9jLWlua2NwaWFxNTU5NTk3MC5zaHRtbCnvvZwxMuaciDnml6XvvIkiLAogIu+8iOadpea6kO+8mlvph5Hono3ml7bmiqXCt+S4reWbvemHkeiejeaWsOmXu+e9kV0oaHR0cHM6Ly93d3cuZmluYW5jaWFsbmV3cy5jb20uY24vMjAyNi0xMi8wOS9jb250ZW50XzQ2MjU4Mi5odG1sKe+9nDEy5pyIOeaXpe+8iSIsCiAi6aaZ5riv5Zu95YC6IOKGkiDph5Hono3ml7bmiqUiKQoKIyAtLS0tIDUuIOato+aWhyA3MSDooYwgQ291bnRlcnBvaW50IOKGkiDotKLpl7vCt+iFvuiur+aWsOmXuyAtLS0tCnJlcCgKICLvvIjmnaXmupDvvJpb6IW+6K6v5paw6Ze7XShodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTIwOUEwOFNSVzAwKe+9nDEy5pyIOeaXpe+8iSIsCiAi77yI5p2l5rqQ77yaW+i0oumXu8K36IW+6K6v5paw6Ze7XShodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTIwOUEwOFNSVzAwKe+9nDEy5pyIOeaXpe+8iSIsCiAiQ291bnRlcnBvaW50IOKGkiDotKLpl7vCt+iFvuiur+aWsOmXuyIpCgojIC0tLS0gNi4g5q2j5paHIDg3IOihjCDlpK7ooYzpgIblm57otK0g4oaSIOS6uuawkemTtuihjOWFrOW8gOW4guWcuuS4muWKoeWFrOWRiiAtLS0tCnJlcCgKICLvvIjmnaXmupDvvJpb5paw5Y2O6LSi57uPXShodHRwczovL20uY25maW4uY29tL3l3LWxiL3ppeHVuLzIwMjYxMjA5LzQ1MDY3NzZfMS5odG1sKe+9nDEy5pyIOeaXpe+8iSIsCiAi77yI5p2l5rqQ77yaW+S4reWbveS6uuawkemTtuihjF0oaHR0cHM6Ly93d3cucGJjLmdvdi5jbi96aGVuZ2NlaHVvYmlzaS8xMjUyMDcvMTI1MjEzLzEyNTQzMS8xMjU0NzUvMjAyNjEyMDkwODQ5MTIzODM5My9pbmRleC5odG1sKe+9nDEy5pyIOeaXpTA5OjIy77yJIiwKICLpgIblm57otK0g4oaSIOS6uuawkemTtuihjOWFrOWRiiIpCgojIC0tLS0gNy4g5q2j5paHIDEwNyDooYwg6IW+6L+c6ZK05LiaL+aWsOmSoiDihpIg6K+B5Yi45pe25oql5YWs5ZGK57K+6YCJIC0tLS0KcmVwKAogIu+8iOadpea6kO+8mlvkuJzmlrnotKLlr4xdKGh0dHBzOi8vZmluYW5jZS5lYXN0bW9uZXkuY29tL2EvMjAyNjEyMDkzOTUxMjk2OTExLmh0bWwp772cMTLmnIg55pelMTk6MzLvvIkiLAogIu+8iOadpea6kO+8mlvor4HliLjml7bmiqXCt2Xlhazlj7hdKGh0dHBzOi8vd3d3LnN0Y24uY29tL2FydGljbGUvZGV0YWlsLzQzNzQyMTIuaHRtbCnvvZwxMuaciDnml6UyMTowNe+8iSIsCiAi6IW+6L+c6ZK05LiaIOKGkiDor4HliLjml7bmiqUiKQoKIyAtLS0tIDguIOmAn+iniOesrDHmnaEg5Y6L5a2X5pWwIC0tLS0KcmVwKAogIioq5rKq5oyH5pS26LeMMC4xMiXmiqUzNjM1LjA354K577yM5Lik5biC5oiQ5LqkMS40MuS4h+S6v+WFg+e8qemHjzEzNTnkur/lhYPjgIIqKiDmt7Hor4HmiJDmjIfot4wwLjk0JeOAgeWIm+S4muadv+aMh+i3jDEuMzUl77yM6LaFNDQwMOWPquS4quiCoeS4i+i3jO+8jOaXhea4uOmFkuW6l+OAgeayueawlOOAgeWFieWIu+acuumAhuWKv+i1sOW8uuOAgiIsCiAiKirmsqrmjIfmlLbot4wwLjEyJeaKpTM2MzUuMDfngrnvvIzkuKTluILmiJDkuqQxLjQy5LiH5Lq/5YWD44CCKiog5rex6K+B5oiQ5oyH6LeMMC45NCXjgIHliJvkuJrmnb/mjIfot4wxLjM1Je+8jOi2hTQ0MDDlj6rkuKrogqHkuIvot4zvvIzml4XmuLjphZLlupfjgIHmsrnmsJTjgIHlhYnliLvmnLrpgIblir/mlLbmtqjjgIIiLAogIumAn+iniDEg5Y6L5a2X5pWwIikKCiMgLS0tLSA5LiDpgJ/op4jnrKw15p2hIOWOi+Wtl+aVsCAtLS0tCnJlcCgKICIqKuS4nOWQtOivgeWIuDExNS4xOeS6v+WFg+aUtui0reS4nOa1t+ivgeWIuDgzLjY4JeiCoeS7veiOt+ivgeebkeS8muaJueWkje+8jOi/m+WFpeWunuaWvemYtuauteOAgioqIOWIuOS4mummluS+i+WQjOecgeS4jeWQjOWcsOe6p+W4guWIuOWVhuaVtOWQiO+8jOWQiOW5tuWQjuaAu+i1hOS6pzMxMzkuODjkur/lhYPjgIIiLAogIioq5Lic5ZC06K+B5Yi4MTE1LjE55Lq/5YWD5pS26LSt5Lic5rW36K+B5Yi4ODMuNjgl6IKh5Lu96I636K+B55uR5Lya5om55aSN44CCKiog5Yi45Lia6aaW5L6L5ZCM55yB5LiN5ZCM5Zyw57qn5biC5Yi45ZWG5pW05ZCI77yM5ZCI5bm25ZCO5oC76LWE5LqnMzEzOS44OOS6v+WFg+OAgiIsCiAi6YCf6KeINSDljovlrZfmlbAiKQoKaW8ub3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMpCnByaW50KCJcbiIuam9pbihsb2cpKQpwcmludCgi5a2X5pWwICVkIOKGkiAlZCIgJSAobGVuKG9yaWcpLCBsZW4ocykpKQ==
+# -*- coding: utf-8 -*-
+"""12-09 晚报 修 6 项 B 级来源标注 + 2 条速览超字数"""
+import io, re
+p = r"05_归档/2026-12/新闻晚报_2026-12-09.md"
+s = io.open(p, encoding="utf-8").read()
+orig = s
+log = []
+
+def rep(old, new, tag):
+    global s
+    if old not in s:
+        log.append("MISS %s" % tag); return
+    s = s.replace(old, new, 1)
+    log.append("OK   %s" % tag)
+
+# ---- 1. 速览第3条：数字贸易 → 商务部服贸司解读页（官方专文） ----
+rep(
+ "（[商务部服贸司](https://fms.mofcom.gov.cn/zcfg/zhzcfg/art/2026/art_bf372ceaa3644eb8b23b97aa8b9233a6.html)｜12月9日19:08）\n\n4. **强流重离子",
+ "（[商务部服贸司](https://fms.mofcom.gov.cn/zxdt/art/2026/art_a1f0c5f0259b4ea482a693c30998d34f.html)｜12月9日19:08）\n\n4. **强流重离子",
+ "速览3 数字贸易改解读页")
+
+# ---- 2. 正文 25 行 医保局 → 新华网专文 ----
+rep(
+ "（来源：[新华财经](https://m.cnfin.com/yw-lb/zixun/20261209/4506776_1.html)｜12月9日）\n\n- **我国元宇宙",
+ "（来源：[新华网](https://www.news.cn/fortune/20261209/33fe17d8c11a4d9eb01729ef6e5a8427/c.html)｜12月9日）\n\n- **我国元宇宙",
+ "医保局 → 新华网")
+
+# ---- 3. 正文 27 行 元宇宙 → 央视新闻（腾讯转载，标原发） ----
+rep(
+ "（来源：[新华财经](https://m.cnfin.com/yw-lb/zixun/20261209/4506776_1.html)｜12月9日）",
+ "（来源：[央视新闻·腾讯新闻](https://news.qq.com/rain/a/20261209A0C3CK00)｜12月9日）",
+ "元宇宙 → 央视新闻·腾讯新闻")
+
+# ---- 4. 正文 41 行 香港国债 → 金融时报·中国金融新闻网 ----
+rep(
+ "（来源：[新浪财经转载财政部](https://finance.sina.com.cn/7x24/2026-12-09/doc-inkcpiaq5595970.shtml)｜12月9日）",
+ "（来源：[金融时报·中国金融新闻网](https://www.financialnews.com.cn/2026-12/09/content_462582.html)｜12月9日）",
+ "香港国债 → 金融时报")
+
+# ---- 5. 正文 71 行 Counterpoint → 财闻·腾讯新闻 ----
+rep(
+ "（来源：[腾讯新闻](https://news.qq.com/rain/a/20261209A08SRW00)｜12月9日）",
+ "（来源：[财闻·腾讯新闻](https://news.qq.com/rain/a/20261209A08SRW00)｜12月9日）",
+ "Counterpoint → 财闻·腾讯新闻")
+
+# ---- 6. 正文 87 行 央行逆回购 → 人民银行公开市场业务公告 ----
+rep(
+ "（来源：[新华财经](https://m.cnfin.com/yw-lb/zixun/20261209/4506776_1.html)｜12月9日）",
+ "（来源：[中国人民银行](https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026120908491238393/index.html)｜12月9日09:22）",
+ "逆回购 → 人民银行公告")
+
+# ---- 7. 正文 107 行 腾远钴业/新钢 → 证券时报公告精选 ----
+rep(
+ "（来源：[东方财富](https://finance.eastmoney.com/a/202612093951296911.html)｜12月9日19:32）",
+ "（来源：[证券时报·e公司](https://www.stcn.com/article/detail/4374212.html)｜12月9日21:05）",
+ "腾远钴业 → 证券时报")
+
+# ---- 8. 速览第1条 压字数 ----
+rep(
+ "**沪指收跌0.12%报3635.07点，两市成交1.42万亿元缩量1359亿元。** 深证成指跌0.94%、创业板指跌1.35%，超4400只个股下跌，旅游酒店、油气、光刻机逆势走强。",
+ "**沪指收跌0.12%报3635.07点，两市成交1.42万亿元。** 深证成指跌0.94%、创业板指跌1.35%，超4400只个股下跌，旅游酒店、油气、光刻机逆势收涨。",
+ "速览1 压字数")
+
+# ---- 9. 速览第5条 压字数 ----
+rep(
+ "**东吴证券115.19亿元收购东海证券83.68%股份获证监会批复，进入实施阶段。** 券业首例同省不同地级市券商整合，合并后总资产3139.88亿元。",
+ "**东吴证券115.19亿元收购东海证券83.68%股份获证监会批复。** 券业首例同省不同地级市券商整合，合并后总资产3139.88亿元。",
+ "速览5 压字数")
+
+io.open(p, "w", encoding="utf-8").write(s)
+print("\n".join(log))
+print("字数 %d → %d" % (len(orig), len(s)))

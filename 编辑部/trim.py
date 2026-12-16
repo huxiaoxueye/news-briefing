@@ -1,1 +1,424 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uCiMgLSotIGNvZGluZzogdXRmLTggLSotCiIiInRyaW0ucHkgIHYyLjAgIOKAlOKAlCDnr4fluYXlrprngrnmo4Dmn6XkuI7ljovnvKnovoXliqkKCuiDjOaZr++8iDIwMjYtMTEtMjgg56ys5LqM5qyh6Ieq5qOA5Y+R546w77yJ77yaCiAgICDnr4fluYXotoXpmZDmmK/nvJbovpHpg6jmnIDlpKfnmoTml7bpl7Tpu5HmtJ7jgILlrp7mtYvvvJoKICAgICAgwrcgMTEtMjcg5pep5oql77yaMjEg5aSE6LaFIDIwMCDlrZfvvIzpgJDmnaHliKDmlLkgOCDova7jgIHnuqYgMTQg5YiG6ZKfCiAgICAgIMK3IDExLTI4IOWNiOaKpe+8mjE0IOWkhOi2hSAyMDAg5a2X77yMMyDova7jgIHnuqYgMjUg5YiG6ZKfCiAgICAgIMK3IOWNleadoeWcqCAyMDDigJQyMTEg5a2X5Yy66Ze05Y+N5aSN5ouJ6ZSvIDLigJQ1IOasoeaJjeWOi+S4iwogICAg5qC55Zug5LiN5pivIuaUueW+l+aFoiLvvIzmmK8qKuS/oeaBr+S4jeWujOaVtCoq4oCU4oCU5q+P5qyh5Y+q6IO955yL5YiwIui2heS6hiA4IOWtlyLvvIwKICAgIOeci+S4jeWIsCLov5kgOCDlrZfor6Xku47lk6rliKAi77yM5LqO5piv5pW05p2h6YeN6K+744CB5pW05Y+l6YeN5YaZ44CB5YaN6YeN6LeR44CB5YaN5a+55LiN5LiK44CCCgp2MS4wIOi1sOeahOaYryLor43ooajljLnphY0i6Lev57q/77yI5om+5b2i5a656K+N44CB6IOM5pmv6K+N77yJ77yM5a6e5rWL5Y+s5Zue546H5LiN6Laz77yaCiAgICDnuq/mlbDmja7mnaHnm67vvIjlpoIgQUkg6K+E5rWL5qac5Y2V77yJ5LiA5Liq5L+u6L6e6K+N6YO95rKh5pyJ77yM5LiA5p2h5YCZ6YCJ5Lmf57uZ5LiN5Ye644CCCnYyLjAg5pS55Li6KirmjInlj6Xmi4bop6MqKuKAlOKAlOe8lui+keWIpOaWreWIoOS7gOS5iOaXtueci+eahOaYr+WPpeWtkO+8jOS4jeaYr+ivjeOAguW3peWFt+ebtOaOpeaKigogICAg5p2h55uu5YiH5oiQ5Y+l5a2Q77yM5qCH5Ye65q+P5Y+l5a2X5pWw5LiO5bGe5oCn77yI5a+86K+t77yP5pWw5o2u77yP6IOM5pmv77yP5byV6K+t77yP6L+H56iL77yJ77yMCiAgICDlho3mjIki5YCS6YeR5a2X5aGU5pyr5Y+l5LyY5YWIICsg6IOM5pmv5Y+l5LyY5YWIIue7meWHuioq5Yig5ZOq5Yeg5Y+l5q2j5aW95aSfKirnmoTnu4TlkIjmlrnmoYjjgIIKCueUqOazle+8mgogICAgcHl0aG9uIHRyaW0ucHkgPOeov+S7tui3r+W+hD4gICAgICAgICAgICAgICMg5YiX5Ye65YWo6YOo6LaF6ZmQ5p2h55uu5LiO5Yig5Y+l5pa55qGICiAgICBweXRob24gdHJpbS5weSA856i/5Lu26Lev5b6EPiAtLXNlYz3ooYzkuJogICAgICMg5Y+q55yL5p+Q5LiA6IqCCiAgICBweXRob24gdHJpbS5weSA856i/5Lu26Lev5b6EPiAtLXRvcD01ICAgICAgICAjIOWPqueci+i2heW+l+acgOWkmueahCA1IOadoQogICAgcHl0aG9uIHRyaW0ucHkgPOeov+S7tui3r+W+hD4gLS13b3JkICAgICAgICAgIyDpmYTluKbor43nuqflvq7osIPlu7rorq7vvIh2MS4wIOiDveWKm++8iQogICAgcHl0aG9uIHRyaW0ucHkgPOeov+S7tui3r+W+hD4gLS1qc29uICAgICAgICAgIyDmnLrlmajlj6/or7sKCuiuvuiuoeWOn+WIme+8mgogICAgwrcg5Y+q5bu66K6u44CB5LiN5Luj5pS544CC5Yig5ZOq5Y+l5piv57yW6L6R55qE5Yik5pat77yM5bel5YW36LSf6LSj5oqK6YCJ6aG55pGG5Ye65p2l44CCCiAgICDCtyDkvJjlhYjmlbTlj6XliKDvvIzkuI3lgZrpm7bmlaPmiqDlrZfigJTigJQi5Yig5pWw5a2X5Lya6Kem5Y+R5aSN6L+w5qC45a+577yM5pS55LiA6L2u562J5LqO55m95pS5IgogICAgICDvvIgyMDI2LTExLTI3IOWkjeebmOWunua1i++8ieOAguaVtOWPpeWIoOaOieS4gOe7hOaVsOaNru+8jOavlOaKoOaOieWHoOS4quaVsOWtl+WuieWFqOOAggogICAgwrcg6aaW5Y+l77yI5a+86K+t77yJ5rC45LiN6L+b5o6o6I2Q5bqP5YiX77ya5a6D5piv6L+Z5p2h5paw6Ze755qE57uT6K6677yM5Yig5LqG5p2h55uu5bCx5bqf5LqG44CCCiAgICDCtyDlrZfmlbDlj6PlvoTkuI4gc2VsZmNoZWNrLnB5IDhrIOmhueWujOWFqOS4gOiHtO+8jOWQpuWImeS4pOWkhOWvueS4jeS4iuS8muS6jOasoea1qui0ueaXtumXtOOAggoiIiIKaW1wb3J0IG9zCmltcG9ydCByZQppbXBvcnQgc3lzCmltcG9ydCBqc29uCgpWRVJTSU9OID0gInYyLjAiCgojIOS4jiBzZWxmY2hlY2sucHkgOGsg6aG55a6M5YWo5LiA6Ie055qE5Y+j5b6ECkxJTUlUX05PUk1BTCwgTElNSVRfRk9DVVMgPSAyMDAsIDI1MAoKIyAtLS0tIOivjee6p+W+ruiwg+Wxgu+8iHYxLjAg5L+d55WZ77yM5LuF5L2c6KGl5YWF77yJIC0tLS0KIyDkv6Hmga/lsYLnuqfvvJrmlbDlrZfotorkvY7otoror6XlhYjliKDjgIIKVFJJTV9QQVRURVJOUyA9IFsKICAgICgxLCAi56iL5bqm77yP6IyD5Zu05Ymv6K+NIiwKICAgICByIig/OuWkp+W5hXzmmL7okZd85piO5pi+fOaMgee7rXzov5vkuIDmraV85LiN5patfOenr+aegXzmnInlipt85omO5a6efOWFqOmdonzmt7HlhaV85YiH5a6efOacieaViHznqLPmraV8IgogICAgIHIi5oC75L2TfOWfuuacrHzovoPkuLp855u45a+5fOagvOWklnzlsKTlhbZ85p6B5aSnfOWFheWIhnzpq5jluqYpIiksCiAgICAoMSwgIuivhOS7t+aAp+S/rumlsOivrSIsCiAgICAgciIoPzrph43opoHnmoR85YWz6ZSu55qEfOaguOW/g+eahHzph43lpKfnmoR85Y6G5Y+y5oCn55qEfOmHjOeoi+eikeW8j+eahHzliY3miYDmnKrmnInnmoR85qCH5b+X5oCn55qEfCIKICAgICByIuWFt+aciS57Miw2feaEj+S5iXzlgLzlvpcuezIsNn3nmoTmmK8pIiksCiAgICAoMSwgIuaXtuaAgeWeq+ivjSIsCiAgICAgciIoPzrnm67liY185b2T5YmNfOeOsOmYtuautXzmiKroh7Pnm67liY185LiO5q2k5ZCM5pe2fOWQjOacn3zmraTlpJZ85Y+m5o2u5LqG6KejfOaNruaCiXzorrDogIXojrfmgokpIiksCiAgICAoMiwgIuiDjOaZr+mTuumZiO+8j+ayv+mdqSIsCiAgICAgciIoPzrmraTliY185pep5ZyofOiHqlte77yM44CC77ybXXsyLDh95Lul5p2lfOWbnumhvnzplb/mnJ/ku6XmnaV85aSa5bm05Lul5p2lfOi/keW5tOadpXwiCiAgICAgciLkuJrlhoXkurrlo6vmjIflh7p85biC5Zy65Lq65aOr6K6k5Li6fOWIhuaekOS6uuWjq+ihqOekuilbXuOAgu+8m117MiwzMH0iKSwKICAgICgyLCAi5py65p6E5bGl5Y6G77yP6Lqr5Lu96ZO66ZmIIiwKICAgICByIig/OuaIkOeri+S6jlxkezR95bm0fOaAu+mDqOS9jeS6jlte77yM44CC77ybXXsyLDEwfXzns7tbXu+8jOOAgu+8m117MiwxMn3lhajotYTlrZDlhazlj7h8IgogICAgIHIi5Li6W17vvIzjgILvvJtdezIsMTJ95peX5LiLfOazqOWGjOi1hOacrFte77yM44CC77ybXXsyLDEyfSkiKSwKICAgICgyLCAi5ZCM5LmJ6KGl5YWF6K+05piOIiwKICAgICByIlvvvIgoXSg/OuWNs3zkuZ/lsLHmmK985o2i6KiA5LmLKVte77yJKV17MiwzMH1b77yJKV0iKSwKICAgICgzLCAi6L+H56iL5o+P6L+w77yI5Y+v5pS55Li657uT5p6c77yJIiwKICAgICByIig/OumAmui/h3znu4/ov4d86YeH5Y+WfOi/kOeUqHzlgJ/liql85L6d5omYfOaMieeFpylbXu+8jOOAgu+8m117NCwzMH0iCiAgICAgciIoPzrmlrnlvI985omL5q61fOmAlOW+hHzlip7ms5V85qih5byPfOacuuWItikiKSwKICAgICgzLCAi5byV6K+t77yI5Y+v5pS56L2s6L+w77yJIiwKICAgICByIlvigJxcIl1bXuKAnVwi44CC77yb77yMXXs4LDUwfVvigJ1cIl0iKSwKXQoKIyDog4zmma/vvI/msr/pnannsbvmoIforrDvvJrlj6XlrZDlkb3kuK3ljbPop4bkuLoi5Y+v5LyY5YWI5YigIgpCR19NQVJLUyA9IFsi5q2k5YmNIiwgIuaXqeWcqCIsICLoh6oiLCAi5Lul5p2lIiwgIuWbnumhviIsICLplb/mnJ/ku6XmnaUiLCAi5aSa5bm05Lul5p2lIiwgIui/keW5tOadpSIsCiAgICAgICAgICAgICLkuJrlhoXkurrlo6siLCAi5biC5Zy65Lq65aOrIiwgIuWIhuaekOS6uuWjqyIsICLmja7mgokiLCAi6K6w6ICF6I635oKJIiwgIuaNruS7i+e7jSJdCgojIOi/h+eoi+aPj+i/sOagh+iusApQUk9DX01BUktTID0gWyLpgJrov4ciLCAi57uP6L+HIiwgIumHh+WPliIsICLov5DnlKgiLCAi5YCf5YqpIiwgIuS+neaJmCIsICLmjInnhaciLCAi6Ie05Yqb5LqOIiwKICAgICAgICAgICAgICAi5peo5ZyoIiwgIuedgOaJiyIsICLmjqjov5vokL3lrp4iXQoKIyDlvJXor63moIforrAKUVVPVEVfUkUgPSByZS5jb21waWxlKHIiW+KAnFwiXVte4oCdXCLjgILvvJtdezYsNjB9W+KAnVwiXSIpCgoKZGVmIHBsYWluX2xlbihpdCk6CiAgICAiIiLkuI4gc2VsZmNoZWNrLnB5IOWujOWFqOS4gOiHtOeahOato+aWh+Wtl+aVsOWPo+W+hO+8muWJlOmZpOadpea6kOagh+azqOOAgemTvuaOpeOAgU1hcmtkb3duIOespuWPt+OAgiIiIgogICAgcGxhaW4gPSByZS5zdWIociJb77yIKF1ccypcW1teXF1dKlxdXChbXildKlwpW17vvIkpXSpb77yJKV0iLCAiIiwgaXQpCiAgICBwbGFpbiA9IHJlLnN1YihyIlvvvIgoXVxzKlxbW15cXV0qXF1cKFteKV0qXClccypb77yJKV0iLCAiIiwgcGxhaW4pCiAgICBwbGFpbiA9IHJlLnN1YihyIlxbKFteXF1dKilcXVwoW14pXSpcKSIsIHIiXDEiLCBwbGFpbikKICAgIHBsYWluID0gcmUuc3ViKHIiXCpcKnxfX3xbKmA+XSIsICIiLCBwbGFpbikKICAgIHJldHVybiBsZW4ocmUuc3ViKHIiXHMiLCAiIiwgcGxhaW4pKQoKCmRlZiBzdHJpcF9zb3VyY2UoaXQpOgogICAgIiIi5Yml5o6J5pyr5bC+77yI5oiW5Lu75oSP5L2N572u77yJ55qE5p2l5rqQ5qCH5rOo5Y+K5YW25ZCO5YaF5a6544CCIiIiCiAgICBtID0gcmUuc2VhcmNoKHIiW++8iChdXHMq5p2l5rqQW++8mjpdIiwgaXQpCiAgICByZXR1cm4gaXRbOm0uc3RhcnQoKV0gaWYgbSBlbHNlIGl0CgoKZGVmIGNsZWFuKGl0KToKICAgICIiIuWOu+aOiemTvuaOpeS4jiBNYXJrZG93biDmoIforrDvvIznlZnnuq/mlofmnKznlKjkuo7lj6XnuqfliIbmnpDjgIIiIiIKICAgIHMgPSBzdHJpcF9zb3VyY2UoaXQpCiAgICBzID0gcmUuc3ViKHIiXFsoW15cXV0qKVxdXChbXildKlwpIiwgciJcMSIsIHMpCiAgICBzID0gcmUuc3ViKHIiXCpcKnxfX3xbKmA+XSIsICIiLCBzKQogICAgcmV0dXJuIHMuc3RyaXAoKQoKCmRlZiBzcGxpdF9zZW50ZW5jZXModGV4dCk6CiAgICAiIiLmjInlj6XmnKvmoIfngrnliIflj6XvvIzkv53nlZnmoIfngrnjgILov5Tlm57pnZ7nqbrlj6XliJfooajjgIIiIiIKICAgIHBhcnRzID0gcmUuc3BsaXQociIoPzw9W+OAgu+8ge+8n10pIiwgdGV4dCkKICAgIHJldHVybiBbcC5zdHJpcCgpIGZvciBwIGluIHBhcnRzIGlmIHAuc3RyaXAoKV0KCgpkZWYgc3BsaXRfY2xhdXNlcyh0ZXh0KToKICAgICIiIuWNleWPpeWkqumVv+aXtueahOmAgOi3r++8muaMieWIhuWPt++8j+mAl+WPt+WIh+aIkOWIhuWPpeOAgiIiIgogICAgcGFydHMgPSByZS5zcGxpdChyIig/PD1b77ybO10pfCg/PD3vvIwpIiwgdGV4dCkKICAgIHJldHVybiBbcC5zdHJpcCgpIGZvciBwIGluIHBhcnRzIGlmIHAuc3RyaXAoKV0KCgpkZWYgc2VudF9zdGF0KHMpOgogICAgIiIi6L+U5ZueICjnuq/mlofmnKwsIOWtl+aVsCwg5pWw5a2X5Liq5pWwLCDmlbDlrZfljaDmr5QpIiIiCiAgICBzID0gcmUuc3ViKHIiXHMiLCAiIiwgcykKICAgIG4gPSBsZW4ocykKICAgIG51bXMgPSByZS5maW5kYWxsKHIiXGQrKD86XC5cZCspPyIsIHMpCiAgICBkaWdpdHMgPSBzdW0obGVuKHgpIGZvciB4IGluIG51bXMpCiAgICByZXR1cm4gcywgbiwgbGVuKG51bXMpLCAoZGlnaXRzIC8gbiBpZiBuIGVsc2UgMCkKCgpkZWYgc2VudF90YWdzKHMsIGlkeCwgdG90YWwpOgogICAgIiIi57uZ5Y+l5a2Q5omT5bGe5oCn5qCH562+44CCIiIiCiAgICB0YWdzID0gW10KICAgIGlmIGlkeCA9PSAwOgogICAgICAgIHRhZ3MuYXBwZW5kKCLlr7zor60iKQogICAgXywgbiwgbmNudCwgcmF0aW8gPSBzZW50X3N0YXQocykKICAgIGlmIG5jbnQgPj0gMyBvciByYXRpbyA+IDAuMjg6CiAgICAgICAgdGFncy5hcHBlbmQoIuaVsOaNriIpCiAgICBpZiBhbnkobSBpbiBzIGZvciBtIGluIEJHX01BUktTKToKICAgICAgICB0YWdzLmFwcGVuZCgi6IOM5pmvIikKICAgIGlmIFFVT1RFX1JFLnNlYXJjaChzKToKICAgICAgICB0YWdzLmFwcGVuZCgi5byV6K+tIikKICAgIGlmIGFueShtIGluIHMgZm9yIG0gaW4gUFJPQ19NQVJLUyk6CiAgICAgICAgdGFncy5hcHBlbmQoIui/h+eoiyIpCiAgICBpZiBub3QgdGFnczoKICAgICAgICB0YWdzLmFwcGVuZCgi5Y+Z6L+wIikKICAgIHJldHVybiAiLyIuam9pbih0YWdzKQoKCmRlZiBkcm9wX3Njb3JlKHMsIGlkeCwgdG90YWwpOgogICAgIiIi5YiG5pWw6LaK5L2O6LaK6K+l5YWI5Yig44CC6aaW5Y+l5rC45LiN5Yig77yI57uZ6LaF5aSn5YC877yJ44CCIiIiCiAgICBpZiBpZHggPT0gMDoKICAgICAgICByZXR1cm4gOTk5OTkKICAgICMg5YCS6YeR5a2X5aGU77ya6LaK6Z2g5ZCO55qE5Y+l5a2Q6LaK5LiN6YeN6KaBCiAgICBzY29yZSA9ICh0b3RhbCAtIDEgLSBpZHgpICogMTAwCiAgICBpZiBhbnkobSBpbiBzIGZvciBtIGluIEJHX01BUktTKToKICAgICAgICBzY29yZSAtPSA1MDAgICAgICAgICAgIyDog4zmma/lj6Xmj5DliLDmnIDliY0KICAgIGlmIFFVT1RFX1JFLnNlYXJjaChzKToKICAgICAgICBzY29yZSAtPSAyMDAgICAgICAgICAgIyDlvJXor63lj6/ovazov7DvvIzmrKHkuYsKICAgIF8sIG4sIG5jbnQsIHJhdGlvID0gc2VudF9zdGF0KHMpCiAgICBpZiBuY250ID49IDQgYW5kIHJhdGlvID4gMC4zNToKICAgICAgICBzY29yZSAtPSAxMjAgICAgICAgICAgIyDnuq/mlbDmja7nvZfliJflj6XvvIzmlbTlj6XliKDmjonmr5TmiqDmlbDlrZflronlhagKICAgIHJldHVybiBzY29yZQoKCmRlZiBzdWdnZXN0aW9ucyhpdCk6CiAgICAiIiLor43nuqflgJnpgInvvIzmjInkv6Hmga/lsYLnuqfmjpLluo/jgILov5Tlm54gWyjlsYLnuqcsIOivtOaYjiwg54mH5q61LCDlrZfmlbApXSIiIgogICAgcGxhaW4gPSBjbGVhbihpdCkKICAgIG91dCA9IFtdCiAgICBmb3IgbHYsIGxhYmVsLCBwYXQgaW4gVFJJTV9QQVRURVJOUzoKICAgICAgICBmb3IgbSBpbiByZS5maW5kaXRlcihwYXQsIHBsYWluKToKICAgICAgICAgICAgZnJhZyA9IG0uZ3JvdXAoMCkKICAgICAgICAgICAgaWYgbGVuKGZyYWcpIDwgMjoKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIG91dC5hcHBlbmQoKGx2LCBsYWJlbCwgZnJhZywgbGVuKGZyYWcpKSkKICAgIG91dC5zb3J0KGtleT1sYW1iZGEgeDogKHhbMF0sIC14WzNdKSkKICAgIHJldHVybiBvdXQKCgpkZWYgYnJpZWYoaXQsIG49NjApOgogICAgcyA9IHJlLnN1YihyIlwqXCp8WypgXSIsICIiLCBpdCkKICAgIHJldHVybiBzWzpuXSArICgi4oCmIiBpZiBsZW4ocykgPiBuIGVsc2UgIiIpCgoKZGVmIHNwbGl0X3NlY3Rpb25zKGJvZHkpOgogICAgb3V0ID0gW10KICAgIGZvciBtIGluIHJlLmZpbmRpdGVyKHIiXiMjXHMqW+S4gOS6jOS4ieWbm+S6lOWFreS4g+WFq+S5neWNgV0r44CBXHMqKC4rPylccyokIiwgYm9keSwgZmxhZ3M9cmUuTSk6CiAgICAgICAgb3V0LmFwcGVuZCgobS5ncm91cCgxKS5zdHJpcCgpLCBtLnN0YXJ0KCkpKQogICAgcmV0dXJuIG91dAoKCmRlZiBmaW5kX2l0ZW1zKGJvZHkpOgogICAgIiIi6L+U5ZueIFso6IqC5ZCNLCDmnaHnm67ljp/mlocsIOato+aWh+Wtl+aVsCwg5LiK6ZmQLCDotoXlrZfmlbApXSIiIgogICAgc2VjcyA9IHNwbGl0X3NlY3Rpb25zKGJvZHkpCiAgICBpdGVtcyA9IFtdCiAgICBmb3IgaSwgKG5hbWUsIHBvcykgaW4gZW51bWVyYXRlKHNlY3MpOgogICAgICAgIGNhcCA9IExJTUlUX0ZPQ1VTIGlmICLnibnliKvlhbPms6giIGluIG5hbWUgZWxzZSBMSU1JVF9OT1JNQUwKICAgICAgICBpZiAi6YCf6KeIIiBpbiBuYW1lOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIGVuZCA9IHNlY3NbaSArIDFdWzFdIGlmIGkgKyAxIDwgbGVuKHNlY3MpIGVsc2UgbGVuKGJvZHkpCiAgICAgICAgc2VnID0gYm9keVtwb3M6ZW5kXQogICAgICAgIGZvciBtbSBpbiByZS5maW5kaXRlcihyIl5ccypbLSpdXHMrKC4rKSQiLCBzZWcsIGZsYWdzPXJlLk0pOgogICAgICAgICAgICBpdCA9IG1tLmdyb3VwKDEpCiAgICAgICAgICAgIG4gPSBwbGFpbl9sZW4oaXQpCiAgICAgICAgICAgIGl0ZW1zLmFwcGVuZCgobmFtZSwgaXQsIG4sIGNhcCwgbiAtIGNhcCkpCiAgICByZXR1cm4gaXRlbXMKCgpkZWYgYmVzdF9jb21ibyhzZW50cywgbmVlZCk6CiAgICAiIiLmnprkuL7lj6/pgInliKDlj6Xnu4TlkIjvvIzmib4i5Yig5aSfIG5lZWQg5LiU5Yig5b6X5pyA5bCRIueahOaWueahiOOAggoKICAgIOi0quW/g+S8muS4uuihpSA4IOWtl+WQnuaOiSAxMTYg5a2X55qE5aSn5Y+l4oCU4oCU5omA5Lul6KaB5p6a5Li+44CC5Y+l5a2Q5pWw5LiA6IisIOKJpDjvvIwKICAgIDJeOD0yNTYg57uE5ZCI77yM5Luj5Lu35Y+v5b+955Wl44CCCgogICAg6L+U5ZueICjpgInkuK3kuIvmoIfliJfooagsIOe0r+iuoeWtl+aVsCkg5oiWIChOb25lLCAwKQogICAgIiIiCiAgICBjYW5kID0gW2kgZm9yIGkgaW4gcmFuZ2UobGVuKHNlbnRzKSkgaWYgZHJvcF9zY29yZShzZW50c1tpXSwgaSwgbGVuKHNlbnRzKSkgPCA5OTk5OV0KICAgIGlmIG5vdCBjYW5kOgogICAgICAgIHJldHVybiBOb25lLCAwCiAgICBzaXplcyA9IHtpOiBzZW50X3N0YXQoc2VudHNbaV0pWzFdIGZvciBpIGluIGNhbmR9CiAgICBiZXN0LCBiZXN0X3RvdGFsID0gTm9uZSwgTm9uZQogICAgZm9yIG1hc2sgaW4gcmFuZ2UoMSwgMSA8PCBsZW4oY2FuZCkpOgogICAgICAgIHNlbCA9IFtjYW5kW2tdIGZvciBrIGluIHJhbmdlKGxlbihjYW5kKSkgaWYgbWFzayAmICgxIDw8IGspXQogICAgICAgIHRvdGFsID0gc3VtKHNpemVzW2ldIGZvciBpIGluIHNlbCkKICAgICAgICBpZiB0b3RhbCA8IG5lZWQ6CiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgIyDkuLvnm67moIfvvJrliKDlvpfmnIDlsJHvvIjotoXlh7ogbmVlZCDnmoTkvZnph4/mnIDlsI/vvInvvJvmrKHnm67moIfvvJrkvJjlhYjkvY7liIblj6UKICAgICAgICBrZXkgPSAodG90YWwsIHN1bShkcm9wX3Njb3JlKHNlbnRzW2ldLCBpLCBsZW4oc2VudHMpKSBmb3IgaSBpbiBzZWwpKQogICAgICAgIGlmIGJlc3RfdG90YWwgaXMgTm9uZSBvciBrZXkgPCBiZXN0X3RvdGFsOgogICAgICAgICAgICBiZXN0LCBiZXN0X3RvdGFsID0gc2VsLCBrZXkKICAgIHJldHVybiBiZXN0LCAoYmVzdF90b3RhbFswXSBpZiBiZXN0X3RvdGFsIGVsc2UgMCkKCgpkZWYgbGVhZF9jb25mbGljdChsZWFkLCBrZXB0X3RleHQpOgogICAgIiIi5qOA5p+l5Yig5Y+l5ZCO5a+86K+t5piv5ZCm6L+Y5oiQ56uL44CCCgogICAg5YW45Z6L5aGM6Zm377ya5a+86K+t6K+0IuWbm+amnCIi5LiJ6aG55Li+5o6qIiLkuKTmnaHkuLvnur8i77yM5q2j5paH5Y206KKr5Yig5Ymp5LiA6aG544CCCiAgICDlgZrms5XvvJrlj5blr7zor63ph4znmoQiTu+8i+mHj+ivjSLvvIzmlbDor6Xph4/or43lnKjliKDlkI7mraPmlofph4zlh7rnjrDlh6DmrKHvvIzkuI3otrPliJnmiqXorabjgIIKCiAgICDov5nmmK8qKueyl+ajgCoq77yM5Y+q6LSf6LSj6K6p57yW6L6R5Zue5aS055yL5LiA55y877yM5LiN5YGa5Yik5a6a44CCCiAgICAiIiIKICAgIHRhYmxlID0geyLkuIAiOiAxLCAi5LqMIjogMiwgIuS4pCI6IDIsICLkuIkiOiAzLCAi5ZubIjogNCwgIuS6lCI6IDUsICLlha0iOiA2LAogICAgICAgICAgICAgIuS4gyI6IDcsICLlhasiOiA4LCAi5LmdIjogOSwgIuWNgSI6IDEwfQogICAgaGl0cyA9IHJlLmZpbmRhbGwociIoW+S4gOS6jOS4ieWbm+S6lOWFreS4g+WFq+S5neWNgeS4pF18XGR7MSwyfSlccyoo5LiqfOmhuXzmnaF85Y+qfOWutnzmppx85pa56Z2ifOexuykiLAogICAgICAgICAgICAgICAgICAgICAgbGVhZCkKICAgIGlmIG5vdCBoaXRzOgogICAgICAgIHJldHVybiBOb25lCiAgICB3YXJucyA9IFtdCiAgICBmb3IgcmF3LCB1bml0IGluIGhpdHM6CiAgICAgICAgY250ID0gaW50KHJhdykgaWYgcmF3LmlzZGlnaXQoKSBlbHNlIHRhYmxlLmdldChyYXcsIDApCiAgICAgICAgIyDlj6rmioogM+KAlDEwIOW9k+S9nCLliIbpobnmnprkuL4i77ybIjY25Liq5qih5Z6LIui/meexu+aAu+mHj+S4jeaYr+WIhumhue+8jOS4jeajgAogICAgICAgIGlmIG5vdCAoMyA8PSBjbnQgPD0gMTApOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgICMgIuS4ieWkp+aMh+aVsCIi5LqU5aSn5Li+5o6qIumHjOeahCLlpKci5piv5YmN57yA77yM5LiN5piv5Y+v5aSN546w55qE6K6h6YeP5Y2V5L2N77yMCiAgICAgICAgIyDlt7Lku44gdW5pdCDliJfooajliZTpmaTvvIzlkKbliJnmr4/nr4fpg73kvJrooqvor6/miqXjgIIKICAgICAgICBpZiBrZXB0X3RleHQuY291bnQodW5pdCkgPCBjbnQ6CiAgICAgICAgICAgIHdhcm5zLmFwcGVuZChmIuWvvOivreensOOAjHtyYXd9e3VuaXR944CN77yM5Yig5ZCO5q2j5paH6K+l5a2X5LuF5Ye6546wICIKICAgICAgICAgICAgICAgICAgICAgICAgIGYie2tlcHRfdGV4dC5jb3VudCh1bml0KX0g5qyh77yM6K+35qC45a+55YiG6aG55piv5ZCm6KKr5Yig5q6LIikKICAgIHJldHVybiAi77ybIi5qb2luKGRpY3QuZnJvbWtleXMod2FybnMpKSBpZiB3YXJucyBlbHNlIE5vbmUKCgpkZWYgcmVwb3J0KHBhdGgsIG9ubHlfc2VjPU5vbmUsIHRvcD1Ob25lLCB3aXRoX3dvcmQ9RmFsc2UpOgogICAgYm9keSA9IG9wZW4ocGF0aCwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpCiAgICBpdGVtcyA9IGZpbmRfaXRlbXMoYm9keSkKICAgIG92ZXIgPSBbeCBmb3IgeCBpbiBpdGVtcyBpZiB4WzRdID4gMF0KICAgIGlmIG9ubHlfc2VjOgogICAgICAgIG92ZXIgPSBbeCBmb3IgeCBpbiBvdmVyIGlmIG9ubHlfc2VjIGluIHhbMF1dCiAgICBvdmVyLnNvcnQoa2V5PWxhbWJkYSB4OiAteFs0XSkKICAgIGlmIHRvcDoKICAgICAgICBvdmVyID0gb3Zlcls6dG9wXQoKICAgIHByaW50KGYidHJpbS5weSB7VkVSU0lPTn3jgIB7b3MucGF0aC5iYXNlbmFtZShwYXRoKX0iKQogICAgbl9vdmVyID0gbGVuKFt4IGZvciB4IGluIGl0ZW1zIGlmIHhbNF0gPiAwXSkKICAgICMg6YC86L+R5LiK6ZmQ77ya5L2Z6YePIOKJpDUl77yI5Y2zIDIwMCDlrZfkuIrpmZDkuIvkvZkgMTAg5a2X5Lul5YaF77yJ44CC6L+Z5pivIjIwMOKAlDIxMSDlrZcKICAgICMg5Y+N5aSN5ouJ6ZSvIueahOmrmOWNseWMuuKAlOKAlOeOsOWcqOayoei2he+8jOS9huS4i+asoeaUueeov+S4gOWKqOWwsei2he+8jOaJgOS7peimgeaPkOekuuOAggogICAgIyDnlKggOTUlIOiAjOmdniA5MCXvvJo5MCUg5aSq5a6977yM5pyJ55qE56i/5LiA5Y2K5p2h55uu6YO9566XIumAvOi/kSLvvIzmj5DnpLrnrYnkuo7msqHmnInjgIIKICAgIE5FQVJfUkFUSU8gPSAwLjA1CiAgICBuZWFyX2l0ZW1zID0gW3ggZm9yIHggaW4gaXRlbXMgaWYgLWludCh4WzNdICogTkVBUl9SQVRJTykgPD0geFs0XSA8PSAwXQogICAgcHJpbnQoZiLmraPmlofmnaHnm64ge2xlbihpdGVtcyl9IOadoSDvvZwg6LaF6ZmQIHtuX292ZXJ9IOadoSIKICAgICAgICAgIGYiIO+9nCDpgLzov5HkuIrpmZDvvIjkvZnph4/iiaQ1Je+8iXtsZW4obmVhcl9pdGVtcyl9IOadoSIpCgogICAgZGVmIHNob3dfbmVhcihjYXBfbj0xMik6CiAgICAgICAgaWYgbm90IG5lYXJfaXRlbXM6CiAgICAgICAgICAgIHJldHVybgogICAgICAgICMg5oyJICLlgLzkuI3lgLzlvpfnnIsiIOaOkuW6j++8muS9memHj+i2iuWwj+i2iumdoOWJje+8iDIwMCDmu6HmoLznmoTmjpLmnIDliY3vvIkKICAgICAgICByb3dzID0gc29ydGVkKG5lYXJfaXRlbXMsIGtleT1sYW1iZGEgeDogLSh4WzJdIC8geFszXSkpCiAgICAgICAgcHJpbnQoZiJcbi0tLSDpgLzov5HkuIrpmZAge2xlbihuZWFyX2l0ZW1zKX0g5p2h77yI5L2Z6YePIOKJpDEwIOWtl++8jOWGjeaUueS4gOWPpeWwseS8mui2he+8iS0tLSIpCiAgICAgICAgZm9yIHNlYywgaXQsIG4sIGNhcCwgb3Zlcl9uIGluIHJvd3NbOmNhcF9uXToKICAgICAgICAgICAgcHJpbnQoZiIgIOOAjHtzZWN944CNe25977yPe2NhcH3jgIDkvZkge2NhcCAtIG59IOWtl+OAgHticmllZihpdCwgNDYpfSIpCiAgICAgICAgaWYgbGVuKHJvd3MpID4gY2FwX246CiAgICAgICAgICAgIHByaW50KGYiICDigKbigKblj6bmnIkge2xlbihyb3dzKSAtIGNhcF9ufSDmnaHvvIznlKggLS1qc29uIOWPluWFqOmHjyIpCgogICAgaWYgbm90IG92ZXI6CiAgICAgICAgcHJpbnQoIlxuICDinIUg5peg6LaF6ZmQ5p2h55uu77yM5peg6ZyA5Y6L57yp44CCIikKICAgICAgICBzaG93X25lYXIoKQogICAgICAgIHJldHVybiAwCgogICAgcHJpbnQoZiJcbnsnPScgKiA3MH0iKQogICAgZm9yIGlkeCwgKHNlYywgaXQsIG4sIGNhcCwgb3Zlcl9uKSBpbiBlbnVtZXJhdGUob3ZlciwgMSk6CiAgICAgICAgcHJpbnQoZiJcbuOAkHtpZHh944CR44CMe3NlY33jgI17bn0g5a2X77yP5LiK6ZmQIHtjYXB944CA4oaSIOmcgOWIoCB7b3Zlcl9ufSDlrZciKQogICAgICAgIHRleHQgPSBjbGVhbihpdCkKICAgICAgICBzZW50cyA9IHNwbGl0X3NlbnRlbmNlcyh0ZXh0KQoKICAgICAgICBpZiBsZW4oc2VudHMpIDw9IDE6CiAgICAgICAgICAgICMg5Y2V5Y+l6ZW/56i/77ya5oyJ5YiG5Y+l5YiX5Ye65p2l77yM6K6p57yW6L6R6Ieq5bex6YCJ5Lii5ZOq5LiA57uECiAgICAgICAgICAgIGNsID0gc3BsaXRfY2xhdXNlcyh0ZXh0KQogICAgICAgICAgICBpZiBsZW4oY2wpIDw9IDE6CiAgICAgICAgICAgICAgICBwcmludCgiICAgICDvvIjml6Dms5XliIfliIbigJTigJTmnKzmnaHkuLrljZXlj6Xnn63nqL/vvIzlu7rorq7miYvlt6XmlbTlj6Xph43lhpnvvIkiKQogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgcHJpbnQoZiIgICAgIOacrOadoeS4uuWNleWPpeWkmuaVsOaNruW5tuWIl++8jOWFsSB7bGVuKGNsKX0g5Liq5YiG5Y+l77yaIikKICAgICAgICAgICAgZm9yIG5vLCBjIGluIGVudW1lcmF0ZShjbCwgMSk6CiAgICAgICAgICAgICAgICBfLCBsbiwgbmNudCwgXyA9IHNlbnRfc3RhdChjKQogICAgICAgICAgICAgICAgcHJpbnQoZiIgICAgICAg5YiG5Y+le25vfSBbe2xufeWtl8K35pWw5o2ue25jbnR96aG5XSB7YnJpZWYoYywgNTApfSIpCiAgICAgICAgICAgIHByaW50KCIgICAgIOKGkiDkv53nlZkgMuKAlDMg57uE5qC45b+D5pWw5o2u77yM5YW25L2Z5Yig6Zmk5oiW6L2s6KGo5qC877ybIgogICAgICAgICAgICAgICAgICAi5bm25YiX5pWw5o2u5Yig5pW057uE5LiN5Yig5Y2V6aG5IikKICAgICAgICAgICAgY29udGludWUKCiAgICAgICAgcHJpbnQoZiIgICAgIOacrOadoSB7bGVuKHNlbnRzKX0g5Y+l77yaIikKICAgICAgICBmb3IgaSwgcyBpbiBlbnVtZXJhdGUoc2VudHMpOgogICAgICAgICAgICBfLCBzbiwgXywgXyA9IHNlbnRfc3RhdChzKQogICAgICAgICAgICBwcmludChmIiAgICAgICDlj6V7aSsxfSBbe3NufeWtl8K3e3NlbnRfdGFncyhzLCBpLCBsZW4oc2VudHMpKX1dIHticmllZihzLCA1MCl9IikKCiAgICAgICAgc2VsLCBhY2MgPSBiZXN0X2NvbWJvKHNlbnRzLCBvdmVyX24pCiAgICAgICAgaWYgc2VsIGlzIE5vbmU6CiAgICAgICAgICAgIHByaW50KGYiICAgICDimqAg5Yig5Lu75L2V5Y2V5Y+l6YO95LiN5aSf4oCU4oCU5Y+q6IO95pS56L2s6L+w5oiW5ouG5p2h77yI5ouG5p2h5LyY5LqO5oqg5a2X77yJIikKICAgICAgICAgICAgY29udGludWUKCiAgICAgICAgIyDotoXpop3ov4flpJrlsLHlvZPmsqHlu7rorq7vvJrlj6rotoUgMSDlrZfljbTorqnliKAgMTYg5a2X77yM57yW6L6R5LiN5Lya54Wn5YGa77yMCiAgICAgICAgIyDlj43ogIzlpJroirHkuIDova7liKTmlq3jgILov5nnp43mg4XlhrXnm7TmjqXor7Qi5pS55Yeg5Liq5a2X5Y2z5Y+vIuOAggogICAgICAgIGlmIGFjYyA+IG1heChvdmVyX24gKiAyLjUsIDEyKToKICAgICAgICAgICAgcHJpbnQoZiIgICAgIPCfkqEg5Y+q6LaFIHtvdmVyX259IOWtl+KAlOKAlOS4jeWAvOW+l+aVtOWPpeWIoO+8iOacgOi/keWPr+WIoOWPpSB7YWNjfSDlrZfvvInjgIIiKQogICAgICAgICAgICAjIOWFiOeci+acieayoeacieS/rui+nuWPr+aKoAogICAgICAgICAgICBzZyA9IHN1Z2dlc3Rpb25zKGl0KQogICAgICAgICAgICBzaG93biA9IDAKICAgICAgICAgICAgZm9yIGx2LCBsYWJlbCwgZnJhZywgbG4gaW4gc2c6CiAgICAgICAgICAgICAgICBpZiBzaG93biA+PSAzOgogICAgICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgICAgICAgICBwcmludChmIiAgICAgICAgW0x7bHZ9XSB7bGFiZWx977yae2ZyYWd977yILXtsbn3vvIkiKQogICAgICAgICAgICAgICAgc2hvd24gKz0gMQogICAgICAgICAgICBpZiBzaG93biBhbmQgc3VtKHhbM10gZm9yIHggaW4gc2cpID49IG92ZXJfbjoKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgICMg5rKh5pyJ5L+u6L6e5Y+v5oqg77ya5aSa5Y2K5piv5pWw5o2u5a+G6ZuG5Z6L77yM57uZIuaVsOaNrueYpui6qyLmlrnmoYgKICAgICAgICAgICAgZGVuc2UgPSBbXQogICAgICAgICAgICBmb3IgaSwgcyBpbiBlbnVtZXJhdGUoc2VudHMpOgogICAgICAgICAgICAgICAgXywgc24sIG5jbnQsIF8gPSBzZW50X3N0YXQocykKICAgICAgICAgICAgICAgIGlmIG5jbnQgPj0gMzoKICAgICAgICAgICAgICAgICAgICBkZW5zZS5hcHBlbmQoKGkgKyAxLCBzbiwgbmNudCkpCiAgICAgICAgICAgIGlmIGRlbnNlOgogICAgICAgICAgICAgICAgcHJpbnQoZiIgICAgICAgIOacrOadoeS4uuaVsOaNruWvhumbhuWei++8jOaXoOS/rui+nuWPr+WIoOOAguaVsOaNrueYpui6q+WPr+mAie+8miIpCiAgICAgICAgICAgICAgICBmb3Igbm8sIHNuLCBuY250IGluIHNvcnRlZChkZW5zZSwga2V5PWxhbWJkYSB4OiAteFsyXSlbOjNdOgogICAgICAgICAgICAgICAgICAgIHBlciA9IHNuIC8gbmNudAogICAgICAgICAgICAgICAgICAgIHNhdmUgPSBpbnQocGVyICogbWF4KDEsIG5jbnQgLy8gMikpCiAgICAgICAgICAgICAgICAgICAgcHJpbnQoZiIgICAgICAgICDlj6V7bm9977yae3NufeWtl+WQqyB7bmNudH0g6aG55pWw5o2u77yMIgogICAgICAgICAgICAgICAgICAgICAgICAgIGYi56CN5o6J5Y2K5pWw5pWw5o2u57qm55yBIHtzYXZlfSDlrZfvvIjkv53nlZnmppzpppbvvI/mgLvpop3nrYnpppbpobnvvIkiKQogICAgICAgICAgICAgICAgaWYgb3Zlcl9uID49IDIwOgogICAgICAgICAgICAgICAgICAgIHByaW50KGYiICAgICAgICDihpIg5oiW5pW05p2h5ouG5Lik5p2h77ya5pys5p2h5pWw5o2u6Laz5Lul54us56uL5oiQ56+HIikKICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgIHByaW50KGYiICAgICAgICDmnKzmnaHml6DmlbDmja7lr4bpm4blj6XvvIzkuZ/kuI3lrpzmlbTlj6XliKDigJTigJTlu7rorq7lubbov5vkuIrkuIDmnaHlkIjlubblj5nov7AiKQogICAgICAgICAgICBjb250aW51ZQoKICAgICAgICBub3MgPSAi44CBIi5qb2luKGYi5Y+le2krMX0iIGZvciBpIGluIHNvcnRlZChzZWwpKQogICAgICAgIGtlcHQgPSAiIi5qb2luKHMgZm9yIGksIHMgaW4gZW51bWVyYXRlKHNlbnRzKSBpZiBpIG5vdCBpbiBzZWwpCiAgICAgICAgcHJpbnQoZiIgICAgIOKchSDmnIDlsJHliKDms5XvvJrliKAge25vc33vvIgte2FjY30g5a2X77yJ4oaSIOS9mSB7biAtIGFjY30g5a2XIikKICAgICAgICBpZiBhY2MgLSBvdmVyX24gPj0gMjU6CiAgICAgICAgICAgIHByaW50KGYiICAgICAgICDms6jvvJrliKDlrozotoXlh7rnm67moIcge2FjYyAtIG92ZXJfbn0g5a2X77yM5Y+v5Y+q5pS55YW25Lit5LiA5Y+l5Li66L2s6L+w5Lul5bCR5YigIikKCiAgICAgICAgd2FybiA9IGxlYWRfY29uZmxpY3Qoc2VudHNbMF0sIGtlcHQpCiAgICAgICAgaWYgd2FybjoKICAgICAgICAgICAgcHJpbnQoZiIgICAgIOKaoCDlr7zor63loYzpmbfpo47pmanvvJp7d2Fybn0iKQogICAgICAgICAgICBwcmludChmIiAgICAgICAg4oaSIOatpOadoeW7uuiuruaUueaLhuS4pOadoe+8jOaIluS/neeVmeWIhumhueOAgeaUueS7juWIq+WkhOWOi+e8qSIpCgogICAgICAgIGlmIHdpdGhfd29yZDoKICAgICAgICAgICAgc2cgPSBzdWdnZXN0aW9ucyhpdCkKICAgICAgICAgICAgaWYgc2c6CiAgICAgICAgICAgICAgICBwaWNrLCBhMiA9IFtdLCAwCiAgICAgICAgICAgICAgICBmb3IgbHYsIGxhYmVsLCBmcmFnLCBsbiBpbiBzZzoKICAgICAgICAgICAgICAgICAgICBpZiBhMiA+PSBvdmVyX246CiAgICAgICAgICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgICAgICAgICAgICAgcGljay5hcHBlbmQoKGx2LCBsYWJlbCwgZnJhZywgbG4pKQogICAgICAgICAgICAgICAgICAgIGEyICs9IGxuCiAgICAgICAgICAgICAgICBwcmludChmIiAgICAg6K+N57qn5b6u6LCD77yI57Sv6K6hIHthMn0g5a2X77yJ77yaIikKICAgICAgICAgICAgICAgIGZvciBsdiwgbGFiZWwsIGZyYWcsIGxuIGluIHBpY2s6CiAgICAgICAgICAgICAgICAgICAgcHJpbnQoZiIgICAgICAgW0x7bHZ9XSB7bGFiZWx977yae2ZyYWd977yILXtsbn3vvIkiKQoKICAgIHByaW50KGYiXG57Jz0nICogNzB9IikKICAgIHByaW50KCLnlKjms5XvvJrlhYjmjInlu7rorq7liKDmlbTlj6XvvIjlgJLph5HlrZfloZTmnKvlj6XkvJjlhYjjgIHog4zmma/lj6XkvJjlhYjvvInvvIzlpJ/mlbDlsLHlgZzjgIIiKQogICAgcHJpbnQoIiAgICAgIOaVtOWPpeWIoOaOieS4gOe7hOaVsOaNru+8jOavlOaKoOaOieWHoOS4quaVsOWtl+WuieWFqOKAlOKAlOaKoOaVsOWtl+S8muinpuWPkeWkjei/sOaguOWvueOAgiIpCiAgICBwcmludCgiICAgICAg6aaW5Y+l77yI5a+86K+t77yJ5LiN5Yig77ya5a6D5piv5pys5p2h57uT6K6677yM5Yig5LqG5p2h55uu5bCx5bqf5LqG44CCIikKICAgIHNob3dfbmVhcigpCiAgICByZXR1cm4gbGVuKG92ZXIpCgoKZGVmIG1haW4oKToKICAgIGFyZ3MgPSBzeXMuYXJndlsxOl0KICAgIGlmIG5vdCBhcmdzIG9yIGFyZ3NbMF0gaW4gKCItaCIsICItLWhlbHAiKToKICAgICAgICBwcmludChfX2RvY19fKQogICAgICAgIHJldHVybiAyCiAgICBwYXRoID0gYXJnc1swXQogICAgaWYgbm90IG9zLnBhdGguZXhpc3RzKHBhdGgpOgogICAgICAgIHByaW50KGYi5om+5LiN5Yiw5paH5Lu277yae3BhdGh9IikKICAgICAgICByZXR1cm4gMgogICAgb25seV9zZWMgPSBOb25lCiAgICB0b3AgPSBOb25lCiAgICBmb3IgYSBpbiBhcmdzWzE6XToKICAgICAgICBpZiBhLnN0YXJ0c3dpdGgoIi0tc2VjPSIpOgogICAgICAgICAgICBvbmx5X3NlYyA9IGEuc3BsaXQoIj0iLCAxKVsxXQogICAgICAgIGVsaWYgYS5zdGFydHN3aXRoKCItLXRvcD0iKToKICAgICAgICAgICAgdG9wID0gaW50KGEuc3BsaXQoIj0iLCAxKVsxXSkKICAgIGlmICItLWpzb24iIGluIGFyZ3M6CiAgICAgICAgYm9keSA9IG9wZW4ocGF0aCwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpCiAgICAgICAgZGF0YSA9IFtdCiAgICAgICAgZm9yIHMsIGl0LCBuLCBjLCBvIGluIGZpbmRfaXRlbXMoYm9keSk6CiAgICAgICAgICAgIGlmIG8gPD0gMDoKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIHRleHQgPSBjbGVhbihpdCkKICAgICAgICAgICAgc2VudHMgPSBzcGxpdF9zZW50ZW5jZXModGV4dCkKICAgICAgICAgICAgc2VsLCBhY2MgPSBiZXN0X2NvbWJvKHNlbnRzLCBvKSBpZiBsZW4oc2VudHMpID4gMSBlbHNlIChOb25lLCAwKQogICAgICAgICAgICBrZXB0ID0gIiIuam9pbih4IGZvciBpLCB4IGluIGVudW1lcmF0ZShzZW50cykgaWYgc2VsIGFuZCBpIG5vdCBpbiBzZWwpCiAgICAgICAgICAgIGRhdGEuYXBwZW5kKHsi6IqCIjogcywgIuWtl+aVsCI6IG4sICLkuIrpmZAiOiBjLCAi6LaFIjogbywKICAgICAgICAgICAgICAgICAgICAgICAgICLmkZjopoEiOiBicmllZihpdCwgNDApLAogICAgICAgICAgICAgICAgICAgICAgICAgIuWIoOWPpSI6IFtpICsgMSBmb3IgaSBpbiBzb3J0ZWQoc2VsKV0gaWYgc2VsIGVsc2UgW10sCiAgICAgICAgICAgICAgICAgICAgICAgICAi5Y+v5YeP5a2X5pWwIjogYWNjLAogICAgICAgICAgICAgICAgICAgICAgICAgIuWvvOivremjjumZqSI6IGxlYWRfY29uZmxpY3Qoc2VudHNbMF0sIGtlcHQpIGlmIHNlbCBlbHNlIE5vbmV9KQogICAgICAgIHByaW50KGpzb24uZHVtcHMoZGF0YSwgZW5zdXJlX2FzY2lpPUZhbHNlLCBpbmRlbnQ9MikpCiAgICAgICAgcmV0dXJuIDAKICAgIHJldHVybiAwIGlmIHJlcG9ydChwYXRoLCBvbmx5X3NlYywgdG9wLCAiLS13b3JkIiBpbiBhcmdzKSA9PSAwIGVsc2UgMQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICBzeXMuZXhpdChtYWluKCkp
+#!/usr/bin/env python
+# -*- coding: utf-8 -*-
+"""trim.py  v2.0  —— 篇幅定点检查与压缩辅助
+
+背景（2026-11-28 第二次自检发现）：
+    篇幅超限是编辑部最大的时间黑洞。实测：
+      · 11-27 早报：21 处超 200 字，逐条删改 8 轮、约 14 分钟
+      · 11-28 午报：14 处超 200 字，3 轮、约 25 分钟
+      · 单条在 200—211 字区间反复拉锯 2—5 次才压下
+    根因不是"改得慢"，是**信息不完整**——每次只能看到"超了 8 字"，
+    看不到"这 8 字该从哪删"，于是整条重读、整句重写、再重跑、再对不上。
+
+v1.0 走的是"词表匹配"路线（找形容词、背景词），实测召回率不足：
+    纯数据条目（如 AI 评测榜单）一个修辞词都没有，一条候选也给不出。
+v2.0 改为**按句拆解**——编辑判断删什么时看的是句子，不是词。工具直接把
+    条目切成句子，标出每句字数与属性（导语／数据／背景／引语／过程），
+    再按"倒金字塔末句优先 + 背景句优先"给出**删哪几句正好够**的组合方案。
+
+用法：
+    python trim.py <稿件路径>              # 列出全部超限条目与删句方案
+    python trim.py <稿件路径> --sec=行业     # 只看某一节
+    python trim.py <稿件路径> --top=5        # 只看超得最多的 5 条
+    python trim.py <稿件路径> --word         # 附带词级微调建议（v1.0 能力）
+    python trim.py <稿件路径> --json         # 机器可读
+
+设计原则：
+    · 只建议、不代改。删哪句是编辑的判断，工具负责把选项摆出来。
+    · 优先整句删，不做零散抠字——"删数字会触发复述核对，改一轮等于白改"
+      （2026-11-27 复盘实测）。整句删掉一组数据，比抠掉几个数字安全。
+    · 首句（导语）永不进推荐序列：它是这条新闻的结论，删了条目就废了。
+    · 字数口径与 selfcheck.py 8k 项完全一致，否则两处对不上会二次浪费时间。
+"""
+import os
+import re
+import sys
+import json
+
+VERSION = "v2.0"
+
+# 与 selfcheck.py 8k 项完全一致的口径
+LIMIT_NORMAL, LIMIT_FOCUS = 200, 250
+
+# ---- 词级微调层（v1.0 保留，仅作补充） ----
+# 信息层级：数字越低越该先删。
+TRIM_PATTERNS = [
+    (1, "程度／范围副词",
+     r"(?:大幅|显著|明显|持续|进一步|不断|积极|有力|扎实|全面|深入|切实|有效|稳步|"
+     r"总体|基本|较为|相对|格外|尤其|极大|充分|高度)"),
+    (1, "评价性修饰语",
+     r"(?:重要的|关键的|核心的|重大的|历史性的|里程碑式的|前所未有的|标志性的|"
+     r"具有.{2,6}意义|值得.{2,6}的是)"),
+    (1, "时态垫词",
+     r"(?:目前|当前|现阶段|截至目前|与此同时|同期|此外|另据了解|据悉|记者获悉)"),
+    (2, "背景铺陈／沿革",
+     r"(?:此前|早在|自[^，。；]{2,8}以来|回顾|长期以来|多年以来|近年来|"
+     r"业内人士指出|市场人士认为|分析人士表示)[^。；]{2,30}"),
+    (2, "机构履历／身份铺陈",
+     r"(?:成立于\d{4}年|总部位于[^，。；]{2,10}|系[^，。；]{2,12}全资子公司|"
+     r"为[^，。；]{2,12}旗下|注册资本[^，。；]{2,12})"),
+    (2, "同义补充说明",
+     r"[（(](?:即|也就是|换言之)[^）)]{2,30}[）)]"),
+    (3, "过程描述（可改为结果）",
+     r"(?:通过|经过|采取|运用|借助|依托|按照)[^，。；]{4,30}"
+     r"(?:方式|手段|途径|办法|模式|机制)"),
+    (3, "引语（可改转述）",
+     r"[“\"][^”\"。；，]{8,50}[”\"]"),
+]
+
+# 背景／沿革类标记：句子命中即视为"可优先删"
+BG_MARKS = ["此前", "早在", "自", "以来", "回顾", "长期以来", "多年以来", "近年来",
+            "业内人士", "市场人士", "分析人士", "据悉", "记者获悉", "据介绍"]
+
+# 过程描述标记
+PROC_MARKS = ["通过", "经过", "采取", "运用", "借助", "依托", "按照", "致力于",
+              "旨在", "着手", "推进落实"]
+
+# 引语标记
+QUOTE_RE = re.compile(r"[“\"][^”\"。；]{6,60}[”\"]")
+
+
+def plain_len(it):
+    """与 selfcheck.py 完全一致的正文字数口径：剔除来源标注、链接、Markdown 符号。"""
+    plain = re.sub(r"[（(]\s*\[[^\]]*\]\([^)]*\)[^）)]*[）)]", "", it)
+    plain = re.sub(r"[（(]\s*\[[^\]]*\]\([^)]*\)\s*[）)]", "", plain)
+    plain = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", plain)
+    plain = re.sub(r"\*\*|__|[*`>]", "", plain)
+    return len(re.sub(r"\s", "", plain))
+
+
+def strip_source(it):
+    """剥掉末尾（或任意位置）的来源标注及其后内容。"""
+    m = re.search(r"[（(]\s*来源[：:]", it)
+    return it[:m.start()] if m else it
+
+
+def clean(it):
+    """去掉链接与 Markdown 标记，留纯文本用于句级分析。"""
+    s = strip_source(it)
+    s = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", s)
+    s = re.sub(r"\*\*|__|[*`>]", "", s)
+    return s.strip()
+
+
+def split_sentences(text):
+    """按句末标点切句，保留标点。返回非空句列表。"""
+    parts = re.split(r"(?<=[。！？])", text)
+    return [p.strip() for p in parts if p.strip()]
+
+
+def split_clauses(text):
+    """单句太长时的退路：按分号／逗号切成分句。"""
+    parts = re.split(r"(?<=[；;])|(?<=，)", text)
+    return [p.strip() for p in parts if p.strip()]
+
+
+def sent_stat(s):
+    """返回 (纯文本, 字数, 数字个数, 数字占比)"""
+    s = re.sub(r"\s", "", s)
+    n = len(s)
+    nums = re.findall(r"\d+(?:\.\d+)?", s)
+    digits = sum(len(x) for x in nums)
+    return s, n, len(nums), (digits / n if n else 0)
+
+
+def sent_tags(s, idx, total):
+    """给句子打属性标签。"""
+    tags = []
+    if idx == 0:
+        tags.append("导语")
+    _, n, ncnt, ratio = sent_stat(s)
+    if ncnt >= 3 or ratio > 0.28:
+        tags.append("数据")
+    if any(m in s for m in BG_MARKS):
+        tags.append("背景")
+    if QUOTE_RE.search(s):
+        tags.append("引语")
+    if any(m in s for m in PROC_MARKS):
+        tags.append("过程")
+    if not tags:
+        tags.append("叙述")
+    return "/".join(tags)
+
+
+def drop_score(s, idx, total):
+    """分数越低越该先删。首句永不删（给超大值）。"""
+    if idx == 0:
+        return 99999
+    # 倒金字塔：越靠后的句子越不重要
+    score = (total - 1 - idx) * 100
+    if any(m in s for m in BG_MARKS):
+        score -= 500          # 背景句提到最前
+    if QUOTE_RE.search(s):
+        score -= 200          # 引语可转述，次之
+    _, n, ncnt, ratio = sent_stat(s)
+    if ncnt >= 4 and ratio > 0.35:
+        score -= 120          # 纯数据罗列句，整句删掉比抠数字安全
+    return score
+
+
+def suggestions(it):
+    """词级候选，按信息层级排序。返回 [(层级, 说明, 片段, 字数)]"""
+    plain = clean(it)
+    out = []
+    for lv, label, pat in TRIM_PATTERNS:
+        for m in re.finditer(pat, plain):
+            frag = m.group(0)
+            if len(frag) < 2:
+                continue
+            out.append((lv, label, frag, len(frag)))
+    out.sort(key=lambda x: (x[0], -x[3]))
+    return out
+
+
+def brief(it, n=60):
+    s = re.sub(r"\*\*|[*`]", "", it)
+    return s[:n] + ("…" if len(s) > n else "")
+
+
+def split_sections(body):
+    out = []
+    for m in re.finditer(r"^##\s*[一二三四五六七八九十]+、\s*(.+?)\s*$", body, flags=re.M):
+        out.append((m.group(1).strip(), m.start()))
+    return out
+
+
+def find_items(body):
+    """返回 [(节名, 条目原文, 正文字数, 上限, 超字数)]"""
+    secs = split_sections(body)
+    items = []
+    for i, (name, pos) in enumerate(secs):
+        cap = LIMIT_FOCUS if "特别关注" in name else LIMIT_NORMAL
+        if "速览" in name:
+            continue
+        end = secs[i + 1][1] if i + 1 < len(secs) else len(body)
+        seg = body[pos:end]
+        for mm in re.finditer(r"^\s*[-*]\s+(.+)$", seg, flags=re.M):
+            it = mm.group(1)
+            n = plain_len(it)
+            items.append((name, it, n, cap, n - cap))
+    return items
+
+
+def best_combo(sents, need):
+    """枚举可选删句组合，找"删够 need 且删得最少"的方案。
+
+    贪心会为补 8 字吞掉 116 字的大句——所以要枚举。句子数一般 ≤8，
+    2^8=256 组合，代价可忽略。
+
+    返回 (选中下标列表, 累计字数) 或 (None, 0)
+    """
+    cand = [i for i in range(len(sents)) if drop_score(sents[i], i, len(sents)) < 99999]
+    if not cand:
+        return None, 0
+    sizes = {i: sent_stat(sents[i])[1] for i in cand}
+    best, best_total = None, None
+    for mask in range(1, 1 << len(cand)):
+        sel = [cand[k] for k in range(len(cand)) if mask & (1 << k)]
+        total = sum(sizes[i] for i in sel)
+        if total < need:
+            continue
+        # 主目标：删得最少（超出 need 的余量最小）；次目标：优先低分句
+        key = (total, sum(drop_score(sents[i], i, len(sents)) for i in sel))
+        if best_total is None or key < best_total:
+            best, best_total = sel, key
+    return best, (best_total[0] if best_total else 0)
+
+
+def lead_conflict(lead, kept_text):
+    """检查删句后导语是否还成立。
+
+    典型塌陷：导语说"四榜""三项举措""两条主线"，正文却被删剩一项。
+    做法：取导语里的"N＋量词"，数该量词在删后正文里出现几次，不足则报警。
+
+    这是**粗检**，只负责让编辑回头看一眼，不做判定。
+    """
+    table = {"一": 1, "二": 2, "两": 2, "三": 3, "四": 4, "五": 5, "六": 6,
+             "七": 7, "八": 8, "九": 9, "十": 10}
+    hits = re.findall(r"([一二三四五六七八九十两]|\d{1,2})\s*(个|项|条|只|家|榜|方面|类)",
+                      lead)
+    if not hits:
+        return None
+    warns = []
+    for raw, unit in hits:
+        cnt = int(raw) if raw.isdigit() else table.get(raw, 0)
+        # 只把 3—10 当作"分项枚举"；"66个模型"这类总量不是分项，不检
+        if not (3 <= cnt <= 10):
+            continue
+        # "三大指数""五大举措"里的"大"是前缀，不是可复现的计量单位，
+        # 已从 unit 列表剔除，否则每篇都会被误报。
+        if kept_text.count(unit) < cnt:
+            warns.append(f"导语称「{raw}{unit}」，删后正文该字仅出现 "
+                         f"{kept_text.count(unit)} 次，请核对分项是否被删残")
+    return "；".join(dict.fromkeys(warns)) if warns else None
+
+
+def report(path, only_sec=None, top=None, with_word=False):
+    body = open(path, encoding="utf-8").read()
+    items = find_items(body)
+    over = [x for x in items if x[4] > 0]
+    if only_sec:
+        over = [x for x in over if only_sec in x[0]]
+    over.sort(key=lambda x: -x[4])
+    if top:
+        over = over[:top]
+
+    print(f"trim.py {VERSION}　{os.path.basename(path)}")
+    n_over = len([x for x in items if x[4] > 0])
+    # 逼近上限：余量 ≤5%（即 200 字上限下余 10 字以内）。这是"200—211 字
+    # 反复拉锯"的高危区——现在没超，但下次改稿一动就超，所以要提示。
+    # 用 95% 而非 90%：90% 太宽，有的稿一半条目都算"逼近"，提示等于没有。
+    NEAR_RATIO = 0.05
+    near_items = [x for x in items if -int(x[3] * NEAR_RATIO) <= x[4] <= 0]
+    print(f"正文条目 {len(items)} 条 ｜ 超限 {n_over} 条"
+          f" ｜ 逼近上限（余量≤5%）{len(near_items)} 条")
+
+    def show_near(cap_n=12):
+        if not near_items:
+            return
+        # 按 "值不值得看" 排序：余量越小越靠前（200 满格的排最前）
+        rows = sorted(near_items, key=lambda x: -(x[2] / x[3]))
+        print(f"\n--- 逼近上限 {len(near_items)} 条（余量 ≤10 字，再改一句就会超）---")
+        for sec, it, n, cap, over_n in rows[:cap_n]:
+            print(f"  「{sec}」{n}／{cap}　余 {cap - n} 字　{brief(it, 46)}")
+        if len(rows) > cap_n:
+            print(f"  ……另有 {len(rows) - cap_n} 条，用 --json 取全量")
+
+    if not over:
+        print("\n  ✅ 无超限条目，无需压缩。")
+        show_near()
+        return 0
+
+    print(f"\n{'=' * 70}")
+    for idx, (sec, it, n, cap, over_n) in enumerate(over, 1):
+        print(f"\n【{idx}】「{sec}」{n} 字／上限 {cap}　→ 需删 {over_n} 字")
+        text = clean(it)
+        sents = split_sentences(text)
+
+        if len(sents) <= 1:
+            # 单句长稿：按分句列出来，让编辑自己选丢哪一组
+            cl = split_clauses(text)
+            if len(cl) <= 1:
+                print("     （无法切分——本条为单句短稿，建议手工整句重写）")
+                continue
+            print(f"     本条为单句多数据并列，共 {len(cl)} 个分句：")
+            for no, c in enumerate(cl, 1):
+                _, ln, ncnt, _ = sent_stat(c)
+                print(f"       分句{no} [{ln}字·数据{ncnt}项] {brief(c, 50)}")
+            print("     → 保留 2—3 组核心数据，其余删除或转表格；"
+                  "并列数据删整组不删单项")
+            continue
+
+        print(f"     本条 {len(sents)} 句：")
+        for i, s in enumerate(sents):
+            _, sn, _, _ = sent_stat(s)
+            print(f"       句{i+1} [{sn}字·{sent_tags(s, i, len(sents))}] {brief(s, 50)}")
+
+        sel, acc = best_combo(sents, over_n)
+        if sel is None:
+            print(f"     ⚠ 删任何单句都不够——只能改转述或拆条（拆条优于抠字）")
+            continue
+
+        # 超额过多就当没建议：只超 1 字却让删 16 字，编辑不会照做，
+        # 反而多花一轮判断。这种情况直接说"改几个字即可"。
+        if acc > max(over_n * 2.5, 12):
+            print(f"     💡 只超 {over_n} 字——不值得整句删（最近可删句 {acc} 字）。")
+            # 先看有没有修辞可抠
+            sg = suggestions(it)
+            shown = 0
+            for lv, label, frag, ln in sg:
+                if shown >= 3:
+                    break
+                print(f"        [L{lv}] {label}：{frag}（-{ln}）")
+                shown += 1
+            if shown and sum(x[3] for x in sg) >= over_n:
+                continue
+            # 没有修辞可抠：多半是数据密集型，给"数据瘦身"方案
+            dense = []
+            for i, s in enumerate(sents):
+                _, sn, ncnt, _ = sent_stat(s)
+                if ncnt >= 3:
+                    dense.append((i + 1, sn, ncnt))
+            if dense:
+                print(f"        本条为数据密集型，无修辞可删。数据瘦身可选：")
+                for no, sn, ncnt in sorted(dense, key=lambda x: -x[2])[:3]:
+                    per = sn / ncnt
+                    save = int(per * max(1, ncnt // 2))
+                    print(f"         句{no}：{sn}字含 {ncnt} 项数据，"
+                          f"砍掉半数数据约省 {save} 字（保留榜首／总额等首项）")
+                if over_n >= 20:
+                    print(f"        → 或整条拆两条：本条数据足以独立成篇")
+            else:
+                print(f"        本条无数据密集句，也不宜整句删——建议并进上一条合并叙述")
+            continue
+
+        nos = "、".join(f"句{i+1}" for i in sorted(sel))
+        kept = "".join(s for i, s in enumerate(sents) if i not in sel)
+        print(f"     ✅ 最少删法：删 {nos}（-{acc} 字）→ 余 {n - acc} 字")
+        if acc - over_n >= 25:
+            print(f"        注：删完超出目标 {acc - over_n} 字，可只改其中一句为转述以少删")
+
+        warn = lead_conflict(sents[0], kept)
+        if warn:
+            print(f"     ⚠ 导语塌陷风险：{warn}")
+            print(f"        → 此条建议改拆两条，或保留分项、改从别处压缩")
+
+        if with_word:
+            sg = suggestions(it)
+            if sg:
+                pick, a2 = [], 0
+                for lv, label, frag, ln in sg:
+                    if a2 >= over_n:
+                        break
+                    pick.append((lv, label, frag, ln))
+                    a2 += ln
+                print(f"     词级微调（累计 {a2} 字）：")
+                for lv, label, frag, ln in pick:
+                    print(f"       [L{lv}] {label}：{frag}（-{ln}）")
+
+    print(f"\n{'=' * 70}")
+    print("用法：先按建议删整句（倒金字塔末句优先、背景句优先），够数就停。")
+    print("      整句删掉一组数据，比抠掉几个数字安全——抠数字会触发复述核对。")
+    print("      首句（导语）不删：它是本条结论，删了条目就废了。")
+    show_near()
+    return len(over)
+
+
+def main():
+    args = sys.argv[1:]
+    if not args or args[0] in ("-h", "--help"):
+        print(__doc__)
+        return 2
+    path = args[0]
+    if not os.path.exists(path):
+        print(f"找不到文件：{path}")
+        return 2
+    only_sec = None
+    top = None
+    for a in args[1:]:
+        if a.startswith("--sec="):
+            only_sec = a.split("=", 1)[1]
+        elif a.startswith("--top="):
+            top = int(a.split("=", 1)[1])
+    if "--json" in args:
+        body = open(path, encoding="utf-8").read()
+        data = []
+        for s, it, n, c, o in find_items(body):
+            if o <= 0:
+                continue
+            text = clean(it)
+            sents = split_sentences(text)
+            sel, acc = best_combo(sents, o) if len(sents) > 1 else (None, 0)
+            kept = "".join(x for i, x in enumerate(sents) if sel and i not in sel)
+            data.append({"节": s, "字数": n, "上限": c, "超": o,
+                         "摘要": brief(it, 40),
+                         "删句": [i + 1 for i in sorted(sel)] if sel else [],
+                         "可减字数": acc,
+                         "导语风险": lead_conflict(sents[0], kept) if sel else None})
+        print(json.dumps(data, ensure_ascii=False, indent=2))
+        return 0
+    return 0 if report(path, only_sec, top, "--word" in args) == 0 else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

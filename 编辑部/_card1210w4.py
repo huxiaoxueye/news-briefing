@@ -1,1 +1,19 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gIjA3X+S4tOaXti/ml6XlpI3nm5jljaFfMjAyNi0xMi5tZCIKcyA9IGlvLm9wZW4ocCwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpCgpvbGQgPSAoCiAgICAi5Lik5qyh6YeN6K+V5Y2z5YGc5omL77yM5pyq5YGa5peg6LCT56m66LeR77yJKiogfCAxLzEgfCAiCikKbmV3ID0gKAogICAgIuS4pOasoemHjeivleWNs+WBnOaJi++8jOacquWBmuaXoOiwk+epuui3keOAgueUqOaItyAyMjoxNyDlj5HmnaXjgIzlvq7kv6HmjqjpgIHjgI3mv4DmtLvkvJror53lkI4gYC0tZmluaXNoYCDkuIDmrKHph43mjqjmiJDlip/vvIhIVFRQIDIwMO+8jDMuM3PvvInvvIwiCiAgICAiYC0tc3RhdHVzYCDov5Tlm57noIEgMO+8jOWPsOi0puOAjGZpbmlzaCAyMjoxNzozNu+8iOWFsSAxIOasoe+8ie+8jOatpOWJjeWksei0pSAzIOasoe+8jOi/nyA3NyDliIYgMzYg56eS44CN44CC5Yik5Li65LiN5a6I5pe24oCU4oCUIgogICAgIuS4jiAxMi0wNiDmmZrmiqXjgIExMi0wOCDmmZrmiqXlkIzkuIDlrprorrrvvJrph43mjqjmiJDlip/kuI3nrYnkuo7lh4bml7bvvIzpgJrpgZPlpLHotKXkuZ/nrpfov5/liLDvvIkqKiB8IDEvMSB8ICIKKQphc3NlcnQgb2xkIGluIHMsICLmjIfmoIfooYzplJrngrnmnKrljLnphY0iCnMgPSBzLnJlcGxhY2Uob2xkLCBuZXcsIDEpCgppby5vcGVuKHAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUocykKcHJpbnQoIuWkjeebmOWNoeW3suihpeiusOmHjeaOqOaIkOWKnyIp
+# -*- coding: utf-8 -*-
+import io
+
+p = "07_临时/日复盘卡_2026-12.md"
+s = io.open(p, encoding="utf-8").read()
+
+old = (
+    "两次重试即停手，未做无谓空跑）** | 1/1 | "
+)
+new = (
+    "两次重试即停手，未做无谓空跑。用户 22:17 发来「微信推送」激活会话后 `--finish` 一次重推成功（HTTP 200，3.3s），"
+    "`--status` 返回码 0，台账「finish 22:17:36（共 1 次），此前失败 3 次，迟 77 分 36 秒」。判为不守时——"
+    "与 12-06 晚报、12-08 晚报同一定论：重推成功不等于准时，通道失败也算迟到）** | 1/1 | "
+)
+assert old in s, "指标行锚点未匹配"
+s = s.replace(old, new, 1)
+
+io.open(p, "w", encoding="utf-8").write(s)
+print("复盘卡已补记重推成功")

@@ -1,1 +1,21 @@
-aW1wb3J0IHVybGxpYi5yZXF1ZXN0LCB1cmxsaWIucGFyc2UsIGpzb24sIGRhdGV0aW1lCgpkZWYgcShuYW1lLCBwYWdlPTEpOgogICAgYmFzZSA9ICgnaHR0cDovL3d3dy5jbmluZm8uY29tLmNuL25ldy9mdWxsdGV4dFNlYXJjaC9mdWxsP3NlYXJjaGtleT0nICsgdXJsbGliLnBhcnNlLnF1b3RlKG5hbWUpICsKICAgICAgICAgICAgJyZzZGF0ZT0yMDI2LTEyLTEwJmVkYXRlPTIwMjYtMTItMTEmaXNmdWxsdGV4dD1mYWxzZSZzb3J0TmFtZT1ub3RoaW5nJnNvcnRUeXBlPWRlc2MmcGFnZU51bT0lZCZwYWdlU2l6ZT01MCcgJSBwYWdlKQogICAgcmVxID0gdXJsbGliLnJlcXVlc3QuUmVxdWVzdChiYXNlLCBoZWFkZXJzPXsnVXNlci1BZ2VudCc6ICdNb3ppbGxhLzUuMCcsICdBY2NlcHQnOiAnYXBwbGljYXRpb24vanNvbicsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICdSZWZlcmVyJzogJ2h0dHA6Ly93d3cuY25pbmZvLmNvbS5jbi8nfSkKICAgIGQgPSBqc29uLmxvYWRzKHVybGxpYi5yZXF1ZXN0LnVybG9wZW4ocmVxLCB0aW1lb3V0PTMwKS5yZWFkKCkuZGVjb2RlKCd1dGYtOCcsICdpZ25vcmUnKSkKICAgIHByaW50KG5hbWUsICd0b3RhbCcsIGQuZ2V0KCd0b3RhbEFubm91bmNlbWVudCcpLCAncGFnZXMnLCBkLmdldCgndG90YWxwYWdlcycpLCAncGFnZScsIHBhZ2UpCiAgICBmb3IgYSBpbiAoZC5nZXQoJ2Fubm91bmNlbWVudHMnKSBvciBbXSk6CiAgICAgICAgdHQgPSBhWydhbm5vdW5jZW1lbnRUaXRsZSddLnJlcGxhY2UoJzxlbT4nLCAnJykucmVwbGFjZSgnPC9lbT4nLCAnJykKICAgICAgICB0ID0gZGF0ZXRpbWUuZGF0ZXRpbWUuZnJvbXRpbWVzdGFtcChhWydhbm5vdW5jZW1lbnRUaW1lJ10gLyAxMDAwKQogICAgICAgIHByaW50KCcgICcsIHQuc3RyZnRpbWUoJyVtLSVkICVIOiVNJyksIGFbJ3NlY0NvZGUnXSwgdHRbOjUwXSwgJ3wnLAogICAgICAgICAgICAgICdodHRwOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLyVzLyVzLlBERicgJSAodC5zdHJmdGltZSgnJVktJW0tJWQnKSwgYVsnYWRqdW5jdFVybCddLnNwbGl0KCcvJylbLTFdLnJlcGxhY2UoJy5QREYnLCAnJykpKQoKZm9yIG4gaW4gWyfkuK3ov5zmtbfmjqcnLCAn6Ii56Ii26K6i6YCgJ106CiAgICBmb3IgcCBpbiAoMSwgMik6CiAgICAgICAgdHJ5OgogICAgICAgICAgICBxKG4sIHApCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOgogICAgICAgICAgICBwcmludCgnRVJSJywgZSk=
+import urllib.request, urllib.parse, json, datetime
+
+def q(name, page=1):
+    base = ('http://www.cninfo.com.cn/new/fulltextSearch/full?searchkey=' + urllib.parse.quote(name) +
+            '&sdate=2026-12-10&edate=2026-12-11&isfulltext=false&sortName=nothing&sortType=desc&pageNum=%d&pageSize=50' % page)
+    req = urllib.request.Request(base, headers={'User-Agent': 'Mozilla/5.0', 'Accept': 'application/json',
+                                                'Referer': 'http://www.cninfo.com.cn/'})
+    d = json.loads(urllib.request.urlopen(req, timeout=30).read().decode('utf-8', 'ignore'))
+    print(name, 'total', d.get('totalAnnouncement'), 'pages', d.get('totalpages'), 'page', page)
+    for a in (d.get('announcements') or []):
+        tt = a['announcementTitle'].replace('<em>', '').replace('</em>', '')
+        t = datetime.datetime.fromtimestamp(a['announcementTime'] / 1000)
+        print('  ', t.strftime('%m-%d %H:%M'), a['secCode'], tt[:50], '|',
+              'http://static.cninfo.com.cn/finalpage/%s/%s.PDF' % (t.strftime('%Y-%m-%d'), a['adjunctUrl'].split('/')[-1].replace('.PDF', '')))
+
+for n in ['中远海控', '船舶订造']:
+    for p in (1, 2):
+        try:
+            q(n, p)
+        except Exception as e:
+            print('ERR', e)

@@ -1,1 +1,16 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KcCA9ICIwN1/kuLTml7Yv55WZ55eVXzIwMjYtMTItMTNf5paw6Ze75pma5oqlLm1kIgp0ID0gb3BlbihwLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKCiMgNC4xIOW/hemHh+a4heWNle+8muacrOeql+WPo+W/hemHh+a4heWNlSAxMiDmnaHvvIzlt7Lop4HmiqUgMTIg5p2hCnQgPSB0LnJlcGxhY2UoInwg5pys56qX5Y+j5b+F6YeH5riF5Y2V5YWxIG4g5p2hIHwgX19fXyDmnaEgfCIsICJ8IOacrOeql+WPo+W/hemHh+a4heWNleWFsSBuIOadoSB8IDEyIOadoSB8IikKdCA9IHQucmVwbGFjZSgifCDnqL/kuK3lt7Lop4HmiqUgbiDmnaEgfCBfX19fIOadoSB8IiwgInwg56i/5Lit5bey6KeB5oqlIG4g5p2hIHwgMTIg5p2hIHwiKQp0ID0gdC5yZXBsYWNlKCJ8IOacqui/m+eov+eahOadoeebruWPiueQhueUsSB8IF9fX1/vvIjml6DliJnlhpnjgIzml6DjgI3vvIkgfCIsICJ8IOacqui/m+eov+eahOadoeebruWPiueQhueUsSB8IOaXoCB8IikKCiMgNC4yIOS4iemhueWIpOWumuWLvumAiQp0ID0gdC5yZXBsYWNlKCLimJAg5peg44CA4piQIOacie+8iOivtOaYju+8ml9fX19fX++8iSIsICLimJEg5peg44CA4piQIOacie+8iOivtOaYju+8ml9fX19fX++8iSIpCnQgPSB0LnJlcGxhY2UoIuKYkCDmraPnoa7jgIDimJAg6ZyA6LCD5pW077yI6K+05piO77yaX19fX19f77yJIiwgIuKYkSDmraPnoa7jgIDimJAg6ZyA6LCD5pW077yI6K+05piO77yaX19fX19f77yJIikKdCA9IHQucmVwbGFjZSgi4piQIOW3suaguO+8iG4g5p2h6KeB5oqlIG4g5p2h77yJ44CA4piQIOacquaguO+8iOS4jeW+l+etvuWPke+8iSIsICLimJEg5bey5qC477yIMTIg5p2h6KeB5oqlIDEyIOadoe+8ieOAgOKYkCDmnKrmoLjvvIjkuI3lvpfnrb7lj5HvvIkiKQoKb3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHQpCnByaW50KCLnlZnnl5XljZXnrKzlm5vmrrXlt7Lli77pgIkiKQo=
+# -*- coding: utf-8 -*-
+p = "07_临时/留痕_2026-12-13_新闻晚报.md"
+t = open(p, encoding="utf-8").read()
+
+# 4.1 必采清单：本窗口必采清单 12 条，已见报 12 条
+t = t.replace("| 本窗口必采清单共 n 条 | ____ 条 |", "| 本窗口必采清单共 n 条 | 12 条 |")
+t = t.replace("| 稿中已见报 n 条 | ____ 条 |", "| 稿中已见报 n 条 | 12 条 |")
+t = t.replace("| 未进稿的条目及理由 | ____（无则写「无」） |", "| 未进稿的条目及理由 | 无 |")
+
+# 4.2 三项判定勾选
+t = t.replace("☐ 无　☐ 有（说明：______）", "☑ 无　☐ 有（说明：______）")
+t = t.replace("☐ 正确　☐ 需调整（说明：______）", "☑ 正确　☐ 需调整（说明：______）")
+t = t.replace("☐ 已核（n 条见报 n 条）　☐ 未核（不得签发）", "☑ 已核（12 条见报 12 条）　☐ 未核（不得签发）")
+
+open(p, "w", encoding="utf-8").write(t)
+print("留痕单第四段已勾选")

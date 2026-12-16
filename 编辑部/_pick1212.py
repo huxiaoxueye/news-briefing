@@ -1,1 +1,43 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IHJlCgp0eHQgPSBvcGVuKCdfZW0xMjEydzgudHh0JywgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCmJsb2NrcyA9IHJlLnNwbGl0KHInXG5ccytcZCtcLiAnLCB0eHQpCmtleXMgPSBbJ0dQVC02LjMnLCAnQXN0cmEnLCAn6Iux5Lyf6L6+JywgJ01lcmNvcicsICfph4/lrZDmioDmnK8nLCAn572R57uc5a6J5YWoJywgJ1JJU0MtVicsICfljbDlsLzkurrlt6Xmmbrog70nLCAnU0FCSScsICfohJHmnLrmjqXlj6MnLAogICAgICAgICfotLnojqsnLCAn5py65qKw6IeCJywgJ+iIquWxlScsICflpKfkvJfmsb3ovaYnLCAn5ryP5rSeJywgJ09FQ0QnLCAn5Y+R5pS55aeUJywgJ+WPkeWxleWSjOaUuemdqeW3peS9nOS8muiuricsICfpq5jnsr7lsJbkuqfkuJrnrZHln7onLAogICAgICAgICfmlrDog73mupDoo4XmnLonLCAn5Zu96ZmF6YeR6J6N5Lit5b+DJywgJ+mbhOWuieaWsOWMuicsICfkv53ku6MnLCAn5rKq5rexMzAwJywgJ+aMh+aVsOagt+acrCcsICfovbvlt6UnLCAn5pm66IO956m/5oi0JywgJ+mSm+eZveeyiScsCiAgICAgICAgJ+WFg+WZqOS7tua2qOS7tycsICfnoavljJblt6UnLCAn6Iiq6L+QJywgJ+WBnOeBqycsICfnrKwyMui9ricsICfms5Xlm70nLCAn6Iux5Zu9MTDmnIgnLCAn5b635Zu95YmN5LiJ5a2j5bqmJywgJ+i0p+eJqei0uOaYkycsCiAgICAgICAgJ+S4tOaXtuWbveS8micsICfpmLLljavpooTnrpcnLCAn5Lul6Imy5YiX5paw5pS/5bqcJywgJ+WKoOaymScsICfntKLpqazph4wnLCAn6ams6YeM5YWwJywgJ+eRnuWuieiIquepuicsICflpYjpo54nLCAn5L+E572X5pav56ys5LiJ5a2j5bqmJywKICAgICAgICAn5aWl5Zyw5YipJywgJ+mSu+S6lScsICfpu4Tph5EnLCAn5rK55Lu3JywgJ+e+juiCoeaUtuebmCcsICfkuK3mpoLogqEnLCAn6YeR6b6Z5oyH5pWwJywgJ+WNmumAmicsICdTS+a1t+WKm+WjqycsICfnkIbotKInLAogICAgICAgICfkuK3lsI/pk7booYwnLCAn5YyX5Lqk5omAJywgJ+S4jeiJr+i1hOS6pycsICfmtojotLnotLfotLTmga8nLCAnT3BlbkFJJywgJ+WugeW+t+aXtuS7oycsICflpKnpvZDplILkuJonLCAn5bKa5Zu+JywgJ+adsOWIm+aZuuiDvScsCiAgICAgICAgJ+mVv+Wuieaxvei9picsICfosarlqIEnLCAn5b+r5oSP55S15qKvJywgJ+eroOa6kOmSqOS4micsICflsJTlurfliLboja8nLCAn55uQ55Sw5rivJywgJ+ael+a0i+iDvea6kCcsICflm7TmtbfogqHku70nLCAn5a6B5rOi5bu65belJywKICAgICAgICAn5bGx5Lic6I2v5467JywgJ+S4reWbvea1t+ayuScsICfpmobln7onLCAn54+C546b56eR5oqAJywgJ+aZtuWNjuW+ricsICfnsq7po58nLCAnNDAw5YWs5pakJywgJ0xNRScsICfnvo7lhYPmjIfmlbAnLCAn576O5YC6JywKICAgICAgICAn5qyn5YC6JywgJ+WvjOaXtkE1MCcsICfnvo7ogZTlgqjnkIbkuosnLCAn5Y+k5bCU5pav5q+UJywgJ+W3tOWwlOmHkScsICfmkqTplIAnLCAn5Zu95pmfJywgJ+aIkOmDveWNjuW+ricsICfmtZnlpKfnvZHmlrAnLAogICAgICAgICdEZWVwU2VlaycsICfkuZDliJvmioDmnK8nLCAn5Lit6LSi5pyf6LSnJywgJ+mTtuays+ivgeWIuCcsICflronms7Dnp5HmioAnLCAn5ZiJ5a6e5Lqs5LicJywgJ+a1t+WFs+aAu+e9sicsICflvKDlhpvmiaknLCAn5Lit6K+B5Y2PJywKICAgICAgICAn5Yav5b636I6x5oGpJywgJ+WItuijgeacn+mZkCcsICfog6HloZ4nLCAn55m95a6rJywgJ+S8iuaclycsICfmlrDlhaXogYzlkZjlt6UnLCAn5piO5LqaJywgJ+S4reaMh+eglOeptumZoicsICflhazli59SRUlUcycsICflu7rkv6EnLAogICAgICAgICflkIzmupDlurcnLCAn5YWx6L+b6IKh5Lu9JywgJ+S6lOa0i+iHquaOpycsICflj4zmrKPmnZDmlpknLCAn6LWb5b6u5b6u55S1JywgJ+eUs+S4h+Wuj+a6kCcsICflipvli6TotYTmupAnLCAn6Im+5q+U5qOuJywgJ+ays+WNl+mTneWei+adkCcsCiAgICAgICAgJ+S8l+WFtOiPjOS4micsICfmgqblurfoja/kuJonLCAn5Lqs5paw6I2v5LiaJywgJ+m6u+eWuScsICflsI/mnpfliLboja8nLCAn5bel5Lia5a6J5YWo5bGAJywgJ+eIseWPuOWHrycsICfph5Hnm77ogqHku70nLCAn5Yaw5bed572R57ucJywKICAgICAgICAn6b6Z55S15Y2O6ZGrJywgJ+WJkeahpeenkeaKgCcsICflvq7lr7znurPnsbMnLCAn5Lq66YCg5aSq6ZizJywgJ+aZuuiDveWItumAoOS4ieW5tCcsICfljJfkuqzor5XngrknLCAn5Y2B5LqU5LqUJywgJ+i3qOWig+aUr+S7mCcsICflm73lgLonLAogICAgICAgICfmsJHpl7TmipXotYQnLCAn5Lit6ZW/5pyf6LWE6YeRJywgJ+mZqei1hCcsICflhbvogIHph5EnLCAnRVRGJywgJ+iQneWNnCcsICfor43lhYMnLCAn5Yqp6LS3JywgJ+aguOiNrycsICfmnLrluoonLCAn5L2O56m6JywKICAgICAgICAnZVZUT0wnLCAn5ZWG5Lia6Iiq5aSpJywgJ+mbtumHjeWKmycsICfogZTlkIjpo57mnLonLCAn5Y2O57695YWI57+UJywgJ+e6teaoquiCoeS7vScsICfpq5jln5/np5HmioAnLCAn5oqX6YeP5a2QJywgJ1BDQicsICfmoLjmioDmnK8nLAogICAgICAgICfnlLXmsJTljJYnLCAn6IW+5Yay56eR5a2m5a62JywgJ+emj+W7uuWugeWkjycsICfoh6rliqjpqb7pqbYnLCAn5pm66am+5pS26LS5JywgJ+WYieiFvicsICfmsZXlpLQnLCAn5aKo6bG85peF6KGMJywgJ+ays+WMl+WJjemmluWvjCcsCiAgICAgICAgJ+azouWPuOeZuycsICflrpfppqXojoknLCAn5pu+5q+T576kJywgJ+iwt+eIseWHjCcsICfms73ov57mlq/ln7onLCAn5pmu5LqsJywgJ+eJueacl+aZricsICfms5Xlm73lm73msJHorq7kvJonLCAn5a6J5Yqg5ouJJywgJ+WGheWhlOWwvOS6muiDoSddCnNlZW4gPSBzZXQoKQpvdXQgPSBbXQpmb3IgYiBpbiBibG9ja3M6CiAgICBtID0gcmUubWF0Y2gocicoLis/KVx1MzAwMFx1MzAxMCgxMi0xWzEyXSBcZFxkOlxkXGQpXHUzMDExJywgYikKICAgIGlmIG5vdCBtOgogICAgICAgIGNvbnRpbnVlCiAgICB0aXRsZSwgdCA9IG0uZ3JvdXAoMSkuc3RyaXAoKSwgbS5ncm91cCgyKQogICAgdSA9IHJlLnNlYXJjaChyJyhodHRwcz86Ly9cUyspJywgYikKICAgIGlmIGFueShrIGluIHRpdGxlIGZvciBrIGluIGtleXMpOgogICAgICAgIGsgPSB0aXRsZVs6MjJdCiAgICAgICAgaWYgayBpbiBzZWVuOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIHNlZW4uYWRkKGspCiAgICAgICAgb3V0LmFwcGVuZCgodCwgdGl0bGUsIHUuZ3JvdXAoMSkgaWYgdSBlbHNlICcnKSkKb3V0LnNvcnQocmV2ZXJzZT1UcnVlKQp3aXRoIG9wZW4oJ19waWNrMTIxMi50eHQnLCAndycsIGVuY29kaW5nPSd1dGYtOCcpIGFzIGY6CiAgICBmb3IgdCwgdGksIHUgaW4gb3V0OgogICAgICAgIGYud3JpdGUodCArICcgfCAnICsgdGkgKyAnIHwgJyArIHUgKyAnXG4nKQpwcmludChsZW4ob3V0KSkK
+# -*- coding: utf-8 -*-
+import re
+
+txt = open('_em1212w8.txt', encoding='utf-8').read()
+blocks = re.split(r'\n\s+\d+\. ', txt)
+keys = ['GPT-6.3', 'Astra', '英伟达', 'Mercor', '量子技术', '网络安全', 'RISC-V', '印尼人工智能', 'SABI', '脑机接口',
+        '费莫', '机械臂', '航展', '大众汽车', '漏洞', 'OECD', '发改委', '发展和改革工作会议', '高精尖产业筑基',
+        '新能源装机', '国际金融中心', '雄安新区', '保代', '沪深300', '指数样本', '轻工', '智能穿戴', '钛白粉',
+        '元器件涨价', '硫化工', '航运', '停火', '第22轮', '法国', '英国10月', '德国前三季度', '货物贸易',
+        '临时国会', '防卫预算', '以色列新政府', '加沙', '索马里', '马里兰', '瑞安航空', '奈飞', '俄罗斯第三季度',
+        '奥地利', '钻井', '黄金', '油价', '美股收盘', '中概股', '金龙指数', '博通', 'SK海力士', '理财',
+        '中小银行', '北交所', '不良资产', '消费贷贴息', 'OpenAI', '宁德时代', '天齐锂业', '岚图', '杰创智能',
+        '长安汽车', '豪威', '快意电梯', '章源钨业', '尔康制药', '盐田港', '林洋能源', '围海股份', '宁波建工',
+        '山东药玻', '中国海油', '隆基', '珂玛科技', '晶华微', '粮食', '400公斤', 'LME', '美元指数', '美债',
+        '欧债', '富时A50', '美联储理事', '古尔斯比', '巴尔金', '撤销', '国晟', '成都华微', '浙大网新',
+        'DeepSeek', '乐创技术', '中财期货', '银河证券', '安泰科技', '嘉实京东', '海关总署', '张军扩', '中证协',
+        '冯德莱恩', '制裁期限', '胡塞', '白宫', '伊朗', '新入职员工', '明亚', '中指研究院', '公募REITs', '建信',
+        '同源康', '共进股份', '五洋自控', '双欣材料', '赛微微电', '申万宏源', '力勤资源', '艾比森', '河南铝型材',
+        '众兴菌业', '悦康药业', '京新药业', '麻疹', '小林制药', '工业安全局', '爱司凯', '金盾股份', '冰川网络',
+        '龙电华鑫', '剑桥科技', '微导纳米', '人造太阳', '智能制造三年', '北京试点', '十五五', '跨境支付', '国债',
+        '民间投资', '中长期资金', '险资', '养老金', 'ETF', '萝卜', '词元', '助贷', '核药', '机床', '低空',
+        'eVTOL', '商业航天', '零重力', '联合飞机', '华羽先翔', '纵横股份', '高域科技', '抗量子', 'PCB', '核技术',
+        '电气化', '腾冲科学家', '福建宁夏', '自动驾驶', '智驾收费', '嘉腾', '汕头', '墨鱼旅行', '河北前首富',
+        '波司登', '宗馥莉', '曾毓群', '谷爱凌', '泽连斯基', '普京', '特朗普', '法国国民议会', '安加拉', '内塔尼亚胡']
+seen = set()
+out = []
+for b in blocks:
+    m = re.match(r'(.+?)\u3000\u3010(12-1[12] \d\d:\d\d)\u3011', b)
+    if not m:
+        continue
+    title, t = m.group(1).strip(), m.group(2)
+    u = re.search(r'(https?://\S+)', b)
+    if any(k in title for k in keys):
+        k = title[:22]
+        if k in seen:
+            continue
+        seen.add(k)
+        out.append((t, title, u.group(1) if u else ''))
+out.sort(reverse=True)
+with open('_pick1212.txt', 'w', encoding='utf-8') as f:
+    for t, ti, u in out:
+        f.write(t + ' | ' + ti + ' | ' + u + '\n')
+print(len(out))

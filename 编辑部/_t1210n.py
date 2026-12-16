@@ -1,1 +1,38 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCByZQoKUCA9ICcwNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vljYjmiqVfMjAyNi0xMi0xMC5tZCcKcyA9IGlvLm9wZW4oUCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCgojIOWumuS9jeWNmumAmuadoeaVtOauteabv+aNogptID0gcmUuc2VhcmNoKHInLSBcKlwq5Y2a6YCa56ys5Zub6LSi5a2jLio/XG4nLCBzKQphc3NlcnQgbSwgJ01JU1MgYmNvbScKbmV3X2Jjb20gPSAoCiAgICAnLSAqKuWNmumAmuesrOWbm+i0ouWto+iQpeaUtjM1NOS6v+e+juWFg+WQjOavlOWinjk3Je+8jEFJ5Y2K5a+85L2T5pS25YWl5aKeMjQ1JSoq77ya5Y2a6YCa5b2T5Zyw5pe26Ze0MTLmnIg55pel5YWs5biD5oiq6IezMTHmnIgx5pel55qE56ys5Zub6LSi5a2j5Lia57up77yMJwogICAgJ+aUtuWFpTM1NOS6v+e+juWFg+OAgeWQjOavlOWinumVvzk3Je+8jEFJ5Y2K5a+85L2T5pS25YWl5ZCM5q+U5aKeMjQ1Je+8jOWdh+i2heWIhuaekOW4iOmihOacn++8mzIwMjfotKLlubRBSeaUtuWFpeaMh+W8leS4iuiwg+iHszEyNTDkur/nvo7lhYPvvIwnCiAgICAn5bm25o6I5p2D6IezMjAyN+W5tOacq+acgOmrmDIwMOS6v+e+juWFg+Wbnui0reOAgkNFT+mZiOemj+mYs+ensDIwMjfotKLlubRMUFPmnLrmiL/phY3lpZfln7rmnKzplIHlrprvvIwnCiAgICAn5pm25ZyG44CB5YaF5a2Y44CB5Z+65p2/5bey57qz5YWl5o6S5Lqn44CC77yI5p2l5rqQ77yaW+S4iua1t+ivgeWIuOaKpcK35Lic5pa56LSi5a+MXShodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjEwMzk1MjEzNjA0MC5odG1sKe+9nDEy5pyIMTDml6UxMDo0MO+8iVxuJwopCnMgPSBzWzptLnN0YXJ0KCldICsgbmV3X2Jjb20gKyBzW20uZW5kKCk6XQoKbTIgPSByZS5zZWFyY2gocictIFwqXCrlm73lhoXph5HppbDlhYvku7cuKj9cbicsIHMpCmFzc2VydCBtMiwgJ01JU1MgZ29sZCcKbmV3X2dvbGQgPSAoCiAgICAnLSAqKuWbveWGhemHkemlsOWFi+S7t+WFqOe6v+a2qOegtDExNDHlhYPvvIzlm73pmYXnjrDotKfph5Hpk7bnm5jkuK3lkIzmraXlpKfot4wqKu+8mjEy5pyIMTDml6XlkajlpKfnpo/otrPph5HmiqUxMTQx5YWDL+WFi+a2qDEw5YWD44CBJwogICAgJ+iAgeWHpOelpTExMznlhYMv5YWL5raoMTTlhYPjgIHlkajnlJ/nlJ8xMTM25YWDL+WFi+a2qDEw5YWD77yM5rC06LSd6YeR5Lu3OTY05YWDL+WFi++8m+WbveWGhembtuWUruiwg+S7t+i3n+maj+S4iuS4gOS6pOaYk+aXpeWbvemZhemHkeS7t++8jCcKICAgICfkuI7lvZPml6Xnm5jkuK3lrZjlnKjml7bmu57jgILlkIzml6XnjrDotKfpu4Tph5Hml6XlhoXot4zluYXkuIDluqbmianoh7MyJeaKpTM3NTYuMDbnvo7lhYMv55uO5Y+444CB546w6LSn55m96ZO26LeMNCXmiqU0NS4wOee+juWFgy/nm47lj7jvvIwnCiAgICAn5biD5rK555uY5Lit6LeM56C0OTDnvo7lhYPvvI/mobbjgILvvIjmnaXmupDvvJpb5Lic5pa56LSi5a+MXShodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjEwMzk1MjE2NDkxOS5odG1sKeOAgScKICAgICdb5Lic5pa56LSi5a+MXShodHRwczovL2ZpbmFuY2UuZWFzdG1vbmV5LmNvbS9hLzIwMjYxMjEwMzk1MjA5OTU0MS5odG1sKe+9nDEy5pyIMTDml6UxMTo1Me+8jzA5OjQ277yJXG4nCikKcyA9IHNbOm0yLnN0YXJ0KCldICsgbmV3X2dvbGQgKyBzW20yLmVuZCgpOl0KCmlvLm9wZW4oUCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzKQoKIyDlm57or7vmoKHpqowKdCA9IGlvLm9wZW4oUCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCmZvciBwYXJhIGluIHQuc3BsaXQoJ1xuJyk6CiAgICBpZiBwYXJhLnN0YXJ0c3dpdGgoJy0gKirljZrpgJrnrKzlm5votKLlraMnKSBvciBwYXJhLnN0YXJ0c3dpdGgoJy0gKirlm73lhoXph5HppbDlhYvku7cnKToKICAgICAgICBuID0gbGVuKHJlLnN1YihyJ1xzJywgJycsIHJlLnN1YihyJ++8iOadpea6kO+8mi4qJywgJycsIHBhcmEpKSkKICAgICAgICBwcmludChuLCAn5a2XIHwnLCBwYXJhWzozMF0pCnUgPSByZS5maW5kYWxsKHInaHR0cHM/Oi8vW15cc1wp772cXSsnLCB0KQpwcmludCgn6ZO+5o6lJywgbGVuKHUpLCAn5ZSv5LiAJywgbGVuKHNldCh1KSkp
+# -*- coding: utf-8 -*-
+import io, re
+
+P = '05_归档/2026-12/新闻午报_2026-12-10.md'
+s = io.open(P, encoding='utf-8').read()
+
+# 定位博通条整段替换
+m = re.search(r'- \*\*博通第四财季.*?\n', s)
+assert m, 'MISS bcom'
+new_bcom = (
+    '- **博通第四财季营收354亿美元同比增97%，AI半导体收入增245%**：博通当地时间12月9日公布截至11月1日的第四财季业绩，'
+    '收入354亿美元、同比增长97%，AI半导体收入同比增245%，均超分析师预期；2027财年AI收入指引上调至1250亿美元，'
+    '并授权至2027年末最高200亿美元回购。CEO陈福阳称2027财年LPS机房配套基本锁定，'
+    '晶圆、内存、基板已纳入排产。（来源：[上海证券报·东方财富](https://finance.eastmoney.com/a/202612103952136040.html)｜12月10日10:40）\n'
+)
+s = s[:m.start()] + new_bcom + s[m.end():]
+
+m2 = re.search(r'- \*\*国内金饰克价.*?\n', s)
+assert m2, 'MISS gold'
+new_gold = (
+    '- **国内金饰克价全线涨破1141元，国际现货金银盘中同步大跌**：12月10日周大福足金报1141元/克涨10元、'
+    '老凤祥1139元/克涨14元、周生生1136元/克涨10元，水贝金价964元/克；国内零售调价跟随上一交易日国际金价，'
+    '与当日盘中存在时滞。同日现货黄金日内跌幅一度扩至2%报3756.06美元/盎司、现货白银跌4%报45.09美元/盎司，'
+    '布油盘中跌破90美元／桶。（来源：[东方财富](https://finance.eastmoney.com/a/202612103952164919.html)、'
+    '[东方财富](https://finance.eastmoney.com/a/202612103952099541.html)｜12月10日11:51／09:46）\n'
+)
+s = s[:m2.start()] + new_gold + s[m2.end():]
+
+io.open(P, 'w', encoding='utf-8').write(s)
+
+# 回读校验
+t = io.open(P, encoding='utf-8').read()
+for para in t.split('\n'):
+    if para.startswith('- **博通第四财季') or para.startswith('- **国内金饰克价'):
+        n = len(re.sub(r'\s', '', re.sub(r'（来源：.*', '', para)))
+        print(n, '字 |', para[:30])
+u = re.findall(r'https?://[^\s\)｜]+', t)
+print('链接', len(u), '唯一', len(set(u)))

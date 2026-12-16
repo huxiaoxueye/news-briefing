@@ -1,1 +1,41 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvClAgPSByIkM6L1VzZXJzL0FkbWluaXN0cmF0b3IvV29ya0J1ZGR5L3NwYWNlcy8yMDI2XzExXzE5XzIxLTA5LTIxL+e8lui+kemDqC8wNV/lvZLmoaMvMjAyNi0xMi/mlrDpl7vljYjmiqVfMjAyNi0xMi0wNC5tZCIKcyA9IGlvLm9wZW4oUCwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpCgpkZWYgUihvbGQsIG5ldywgY250PTEpOgogICAgZ2xvYmFsIHMKICAgIG4gPSBzLmNvdW50KG9sZCkKICAgIGlmIG4gIT0gY250OgogICAgICAgIHByaW50KCJNSVNTIiwgbiwgb2xkWzo0Nl0pOyByZXR1cm4KICAgIHMgPSBzLnJlcGxhY2Uob2xkLCBuZXcpOyBwcmludCgiT0siLCBvbGRbOjM0XSkKCiMgQSDohb7orq/mlrDpl7vovazovb3lkI7nvIDvvIjmjIkgLS1saW5rcyDlrp7mtYsgbWVkaWEg5a2X5q6177yJClIoIu+8iFvohb7orq/mlrDpl7tdKGh0dHBzOi8vbmV3cy5xcS5jb20vcmFpbi9hLzIwMjYxMjA0QTA3Slk2MDAp772cMTLmnIg05pel77yJIiwKICAi77yIWzIx5LiW57qq57uP5rWO5oql6YGTwrfohb7orq/mlrDpl7tdKGh0dHBzOi8vbmV3cy5xcS5jb20vcmFpbi9hLzIwMjYxMjA0QTA3Slk2MDAp772cMTLmnIg05pel77yJIikKUigi77yIW+iFvuiur+aWsOmXu10oaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjEyMDRBMDVJMTMwMCnvvZwxMuaciDTml6XvvIkiLAogICLvvIhb55WM6Z2i5paw6Ze7wrfohb7orq/mlrDpl7tdKGh0dHBzOi8vbmV3cy5xcS5jb20vcmFpbi9hLzIwMjYxMjA0QTA1STEzMDAp772cMTLmnIg05pel77yJIikKUigi77yIW+iFvuiur+aWsOmXu10oaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjEyMDRBMDRQRUMwMCnvvZwxMuaciDTml6XvvIkiLAogICLvvIhb5q+P5pel57uP5rWO5paw6Ze7wrfohb7orq/mlrDpl7tdKGh0dHBzOi8vbmV3cy5xcS5jb20vcmFpbi9hLzIwMjYxMjA0QTA0UEVDMDAp772cMTLmnIg05pel77yJIikKUigi77yI5p2l5rqQ77yaW+iFvuiur+aWsOmXu10oaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjEyMDRBMDRQRUMwMCnvvZwxMuaciDTml6XvvIkiLAogICLvvIjmnaXmupDvvJpb5q+P5pel57uP5rWO5paw6Ze7wrfohb7orq/mlrDpl7tdKGh0dHBzOi8vbmV3cy5xcS5jb20vcmFpbi9hLzIwMjYxMjA0QTA0UEVDMDAp772cMTLmnIg05pel77yJIikKUigi77yIW+iFvuiur+aWsOmXu10oaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjEyMDRBMDdURU0wMCnvvZwxMTozMOWNiOebmO+8iSIsCiAgIu+8iFvnlYzpnaLmlrDpl7vCt+iFvuiur+aWsOmXu10oaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjEyMDRBMDdURU0wMCnvvZwxMTozMOWNiOebmO+8iSIpClIoIu+8iFvohb7orq/mlrDpl7tdKGh0dHBzOi8vbmV3cy5xcS5jb20vcmFpbi9hLzIwMjYxMjA0QTA1UUlEMDAp772cMTLmnIg05pel5Y2I55uY77yJIiwKICAi77yIW+i0ouiBlOekvsK36IW+6K6v5paw6Ze7XShodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTIwNEEwNVFJRDAwKe+9nDEy5pyINOaXpeWNiOebmO+8iSIpClIoIu+8iOadpea6kO+8mlvohb7orq/mlrDpl7tdKGh0dHBzOi8vbmV3cy5xcS5jb20vcmFpbi9hLzIwMjYxMjA0QTA1WEQ3MDAp772c5Y+R5biD77yaMTLmnIg05pel77yJIiwKICAi77yI5p2l5rqQ77yaWzIx5LiW57qq57uP5rWO5oql6YGTwrfohb7orq/mlrDpl7tdKGh0dHBzOi8vbmV3cy5xcS5jb20vcmFpbi9hLzIwMjYxMjA0QTA1WEQ3MDAp772c5Y+R5biD77yaMTLmnIg05pel77yJIikKCiMgQiDlubTku73vvJrlm73pmYXmlrDpl7vml6XmnKzmnaEKUigiKirml6XmnKzlr7nljY7ng63plYDplIzpkqLlj43lgL7plIDnqI4xMuaciDPml6XnlJ/mlYjvvIzkuK3lm73kuqflk4HnqI7njoc1MC4xJeiHszU1LjMlKioiLAogICIqKuaXpeacrOWvueWNjueDremVgOmUjOmSouWPjeWAvumUgOeojjIwMjblubQxMuaciDPml6XnlJ/mlYjvvIzkuK3lm73kuqflk4HnqI7njoc1MC4xJeiHszU1LjMlKioiKQojIEIg5bm05Lu977ya54m55Yir5YWz5rOo6ZKi5p2Q5p2hClIoIuaXpeacrOWvueWNjueDremVgOmUjOmSojUwLjEl6IezNTUuMyXkupTlubTnqI4xMuaciDPml6XnlJ/mlYgiLAogICLml6XmnKzlr7nljY7ng63plYDplIzpkqI1MC4xJeiHszU1LjMl5LqU5bm056iOMjAyNuW5tDEy5pyIM+aXpeeUn+aViCIpCgojIEMg5Z+66L6F5p2h6LaFIDIwMCDlrZfvvJrljovnvKkKUigiKirkv4Tlhpvov57nu63nrKzkuInlpKnnqbrooq3ln7rovoXvvIzlpaXkvK/pmobljLrotK3niankuK3lv4PpgYfooq3oh7Q15q27MjnkvKQqKu+8muS5jOaWueensOi0reeJqeS4reW/g+Wxi+mhtuiiq+eCuOWHuuWkp+a0nuOAgee7k+aehOS4pemHjeaNn+avge+8jOatu+S6oeS6uuaVsOeUsTTkurrkuIrosIPoh7M15Lq677yb5biC5Lit5b+D6Iux5Zu95aSn5L2/5a6Y6YK45LiO5b635Zu95L2/6aaG5Lqm5Zyo6KKt5Ye75Lit5Y+X5o2f44CC5b635Zu95a6j5biD5YaN5o+Q5L6bSVJJUy1UIFNMTemYsuepuuWvvOW8ue+8jOW5tuWPrOingeS/hOmpu+W+t+Wkp+S9v+OAguS/hOWkluS6pOmDqOWPpuWwseS4gOS7vee9keS8oOmprOWFi+m+meS4juiLseWbvemmluebuOmAmuivneiusOW9leWPrOingeiLseazlempu+S/hOWkp+S9v++8jOaLieWkq+e9l+Wkq+ensOOAjOacieWFheWIhueQhueUseebuOS/oeaYr+ecn+eahOOAjeS9huacquaPkOS+m+ivgeaNru+8jOiLseazleWdh+aMh+WFtuS8qumAoOOAgu+8iOadpea6kO+8mlvkuK3mlrDnpL7Ct+iFvuiur+aWsOmXu10oaHR0cHM6Ly9uZXdzLnFxLmNvbS9yYWluL2EvMjAyNjEyMDNBMEZHTVQwMCnjgIFb5L+E572X5pav5Y2r5pif6YCa6K6v56S+XShodHRwczovL3NwdXRuaWtuZXdzLmNuLzIwMjYxMjA0LzEwNzQ0NzM0NjIuaHRtbCnvvZwxMuaciDPml6XvvIkiLAogICIqKuS/hOWGm+i/nue7reesrOS4ieWkqeepuuiireWfuui+he+8jOWlpeS8r+mahuWMuui0reeJqeS4reW/g+mBh+iireiHtDXmrbsyOeS8pCoq77ya5LmM5pa556ew6LSt54mp5Lit5b+D5bGL6aG26KKr54K45Ye65aSn5rSe44CB57uT5p6E5Lil6YeN5o2f5q+B77yM5q275Lqh5Lq65pWw55SxNOS6uuS4iuiwg+iHszXkurrvvJvoi7Hlm73lpKfkvb/lrpjpgrjkuI7lvrflm73kvb/ppobkuqblj5fmjZ/vvIzlvrfmlrnlrqPluIPlho3mj5DkvptJUklTLVQgU0xN6Ziy56m65a+85by55bm25Y+s6KeB5L+E6am75b635aSn5L2/44CC5L+E5aSW5Lqk6YOo5Y+m5bCx5LiA5Lu9572R5Lyg6ams5YWL6b6Z5LiO6Iux5Zu96aaW55u46YCa6K+d6K6w5b2V5Y+s6KeB6Iux5rOV5aSn5L2/77yM5ouJ5aSr572X5aSr56ew44CM5pyJ5YWF5YiG55CG55Sx55u45L+h5piv55yf55qE44CN5L2G5pyq5o+Q6K+B5o2u77yM6Iux5rOV5Z2H5oyH5YW25Lyq6YCg44CC77yI5p2l5rqQ77yaW+S4reaWsOekvsK36IW+6K6v5paw6Ze7XShodHRwczovL25ld3MucXEuY29tL3JhaW4vYS8yMDI2MTIwM0EwRkdNVDAwKeOAgVvkv4TljavmmJ/npL5dKGh0dHBzOi8vc3B1dG5pa25ld3MuY24vMjAyNjEyMDQvMTA3NDQ3MzQ2Mi5odG1sKe+9nDEy5pyIM+aXpe+8iSIpCgppby5vcGVuKFAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUocykKcHJpbnQoImRvbmUiKQ==
+# -*- coding: utf-8 -*-
+import io
+P = r"C:/Users/Administrator/WorkBuddy/spaces/2026_11_19_21-09-21/编辑部/05_归档/2026-12/新闻午报_2026-12-04.md"
+s = io.open(P, encoding="utf-8").read()
+
+def R(old, new, cnt=1):
+    global s
+    n = s.count(old)
+    if n != cnt:
+        print("MISS", n, old[:46]); return
+    s = s.replace(old, new); print("OK", old[:34])
+
+# A 腾讯新闻转载后缀（按 --links 实测 media 字段）
+R("（[腾讯新闻](https://news.qq.com/rain/a/20261204A07JY600)｜12月4日）",
+  "（[21世纪经济报道·腾讯新闻](https://news.qq.com/rain/a/20261204A07JY600)｜12月4日）")
+R("（[腾讯新闻](https://news.qq.com/rain/a/20261204A05I1300)｜12月4日）",
+  "（[界面新闻·腾讯新闻](https://news.qq.com/rain/a/20261204A05I1300)｜12月4日）")
+R("（[腾讯新闻](https://news.qq.com/rain/a/20261204A04PEC00)｜12月4日）",
+  "（[每日经济新闻·腾讯新闻](https://news.qq.com/rain/a/20261204A04PEC00)｜12月4日）")
+R("（来源：[腾讯新闻](https://news.qq.com/rain/a/20261204A04PEC00)｜12月4日）",
+  "（来源：[每日经济新闻·腾讯新闻](https://news.qq.com/rain/a/20261204A04PEC00)｜12月4日）")
+R("（[腾讯新闻](https://news.qq.com/rain/a/20261204A07TEM00)｜11:30午盘）",
+  "（[界面新闻·腾讯新闻](https://news.qq.com/rain/a/20261204A07TEM00)｜11:30午盘）")
+R("（[腾讯新闻](https://news.qq.com/rain/a/20261204A05QID00)｜12月4日午盘）",
+  "（[财联社·腾讯新闻](https://news.qq.com/rain/a/20261204A05QID00)｜12月4日午盘）")
+R("（来源：[腾讯新闻](https://news.qq.com/rain/a/20261204A05XD700)｜发布：12月4日）",
+  "（来源：[21世纪经济报道·腾讯新闻](https://news.qq.com/rain/a/20261204A05XD700)｜发布：12月4日）")
+
+# B 年份：国际新闻日本条
+R("**日本对华热镀锌钢反倾销税12月3日生效，中国产品税率50.1%至55.3%**",
+  "**日本对华热镀锌钢反倾销税2026年12月3日生效，中国产品税率50.1%至55.3%**")
+# B 年份：特别关注钢材条
+R("日本对华热镀锌钢50.1%至55.3%五年税12月3日生效",
+  "日本对华热镀锌钢50.1%至55.3%五年税2026年12月3日生效")
+
+# C 基辅条超 200 字：压缩
+R("**俄军连续第三天空袭基辅，奥伯隆区购物中心遇袭致5死29伤**：乌方称购物中心屋顶被炸出大洞、结构严重损毁，死亡人数由4人上调至5人；市中心英国大使官邸与德国使馆亦在袭击中受损。德国宣布再提供IRIS-T SLM防空导弹，并召见俄驻德大使。俄外交部另就一份网传马克龙与英国首相通话记录召见英法驻俄大使，拉夫罗夫称「有充分理由相信是真的」但未提供证据，英法均指其伪造。（来源：[中新社·腾讯新闻](https://news.qq.com/rain/a/20261203A0FGMT00)、[俄罗斯卫星通讯社](https://sputniknews.cn/20261204/1074473462.html)｜12月3日）",
+  "**俄军连续第三天空袭基辅，奥伯隆区购物中心遇袭致5死29伤**：乌方称购物中心屋顶被炸出大洞、结构严重损毁，死亡人数由4人上调至5人；英国大使官邸与德国使馆亦受损，德方宣布再提供IRIS-T SLM防空导弹并召见俄驻德大使。俄外交部另就一份网传马克龙与英国首相通话记录召见英法大使，拉夫罗夫称「有充分理由相信是真的」但未提证据，英法均指其伪造。（来源：[中新社·腾讯新闻](https://news.qq.com/rain/a/20261203A0FGMT00)、[俄卫星社](https://sputniknews.cn/20261204/1074473462.html)｜12月3日）")
+
+io.open(P, "w", encoding="utf-8").write(s)
+print("done")

@@ -1,1 +1,22 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCgpwID0gIjA1X+W9kuahoy8yMDI2LTEyL+aWsOmXu+aZmuaKpV8yMDI2LTEyLTA3Lm1kIgpzID0gaW8ub3BlbihwLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKCmFuY2hvciA9ICItICoq54m56ZSQ5b636aKE5Lit5qCH5Zu9572R5Lic5YyX5Yy65Z+f6YeH6LStIgppID0gcy5maW5kKGFuY2hvcikKYXNzZXJ0IGkgPiAwCgppdGVtID0gKAogICAgIi0gKirkuJzpmLPlhYnmi5825Lq/6IezMTLkur/lhYPlm57otK3lubblhajpg6jms6jplIDvvIzku7fmoLzkuIrpmZAzMy42OOWFgy/ogqEqKu+8miIKICAgICLlhazlj7gxMuaciDfml6XmmZrmiqvpnLLku6Xpm4bkuK3nq57ku7fmlrnlvI/lm57otK3ogqHku73nmoTmlrnmoYjvvIzmi5/kvb/nlKjoh6rmnInmiJboh6rnrbnotYTph5Hlm57otK3vvIwiCiAgICAi5Zue6LSt6YeR6aKd5LiN5L2O5LqONuS6v+WFg+S4lOS4jei2hei/hzEy5Lq/5YWD77yM5Lu35qC85LiN6auY5LqOMzMuNjjlhYMv6IKh77yM5Zue6LSt6IKh5Lu955So5LqO5rOo6ZSA5bm25YeP5bCR5rOo5YaM6LWE5pys44CCIgogICAgIuWQjOaXpeaZmuWNjuaHi+enkeaKgOS6puaKq+mcsjMuNeS6v+iHszfkur/lhYPlm57otK3mlrnmoYjvvIzku7fmoLzkuIrpmZA0NS4wNeWFgy/ogqHjgIIiCiAgICAi5b2T5pel5rKq5rex5Lik5biC5oqr6Zyy5Zue6LSt5aKe5oyB57G75YWs5ZGK6YC+MzDmnaHvvIzms6jplIDlvI/lm57otK3ljaDmr5Tmj5DljYfjgIIiCiAgICAi77yI5p2l5rqQ77yaW+W3qOa9rui1hOiur10oaHR0cDovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEyLTA4LzEyMjU3MTIwODAuUERGKe+9nDEy5pyIN+aXpe+8iVxuXG4iCikKCnMgPSBzWzppXSArIGl0ZW0gKyBzW2k6XQppby5vcGVuKHAsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUocykKcHJpbnQoIm9rIiwgbGVuKHMpKQ==
+# -*- coding: utf-8 -*-
+import io
+
+p = "05_归档/2026-12/新闻晚报_2026-12-07.md"
+s = io.open(p, encoding="utf-8").read()
+
+anchor = "- **特锐德预中标国网东北区域采购"
+i = s.find(anchor)
+assert i > 0
+
+item = (
+    "- **东阳光拟6亿至12亿元回购并全部注销，价格上限33.68元/股**："
+    "公司12月7日晚披露以集中竞价方式回购股份的方案，拟使用自有或自筹资金回购，"
+    "回购金额不低于6亿元且不超过12亿元，价格不高于33.68元/股，回购股份用于注销并减少注册资本。"
+    "同日晚华懋科技亦披露3.5亿至7亿元回购方案，价格上限45.05元/股。"
+    "当日沪深两市披露回购增持类公告逾30条，注销式回购占比提升。"
+    "（来源：[巨潮资讯](http://static.cninfo.com.cn/finalpage/2026-12-08/1225712080.PDF)｜12月7日）\n\n"
+)
+
+s = s[:i] + item + s[i:]
+io.open(p, "w", encoding="utf-8").write(s)
+print("ok", len(s))
